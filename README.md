@@ -20,7 +20,9 @@ Specializovaný výukový chatbot pro předmět **Matematika I (1M)** na Fakult�
    ```bash
    git clone https://github.com/267005/fsi-math-tutor.git
    cd fsi-math-tutor
-   2. **Vytvoření a aktivace virtuálního prostředí (doporučeno):**
+   ```
+
+2. **Vytvoření a aktivace virtuálního prostředí (doporučeno):**
    * **Windows:**
      ```bash
      python -m venv venv
@@ -35,3 +37,22 @@ Specializovaný výukový chatbot pro předmět **Matematika I (1M)** na Fakult�
 3. **Instalace potřebných knihoven:**
    ```bash
    pip install -r requirements.txt
+   ```
+
+4. **Nastavení OpenAI API klíče:**
+   Zkopírujte soubor `.env.example`, přejmenujte jej na `.env` a doplňte svůj klíč:
+   ```env
+   OPENAI_API_KEY=sk-vas-api-klic
+   ```
+   *(Alternativně lze API klíč vložit až po spuštění aplikace přímo do textového pole v levém postranním panelu.)*
+
+5. **Spuštění webové aplikace:**
+   ```bash
+   streamlit run app.py
+   ```
+   *(Na Windows lze aplikaci spustit také poklikáním na soubor `spustit.bat`.)*
+
+   Po spuštění se aplikace automaticky otevře v prohlížeči na adrese `http://localhost:8501`.
+
+## Poznámka k databázi podkladů
+Předpřipravená vektorová databáze se studijními materiály FSI VUT je již součástí repozitáře ve složce `data/chroma_db/`, takže aplikaci lze spustit ihned bez opětovného zpracování dokumentů. Pro případnou aktualizaci databáze z podkladů slouží skript `python build_db.py`.
