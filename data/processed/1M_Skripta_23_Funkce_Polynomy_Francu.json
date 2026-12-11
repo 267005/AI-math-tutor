@@ -1,0 +1,242 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_23_Funkce_Polynomy_Francu.pdf",
+  "hlavni_tema": "polynomy",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.38",
+      "tema": "polynomy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Polynom (mnohočlen) stupně $n$ ($n \\in \\mathbb{N}$) je funkce tvaru $$P(x) = \\sum_{i=0}^{n} a_i x^i = a_n x^n + a_{n-1} x^{n-1} + \\dots + a_0,$$ kde čísla $a_n, \\dots, a_1, a_0$ nazýváme koeficienty, koeficient při nejvyšší mocnině však musí být nenulový: $a_n \\neq 0$. Koeficient $a_0$ se nazývá absolutní člen polynomu a $n$ je stupeň polynomu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.40",
+      "tema": "operace_s_polynomy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $P_m(x) = a_m x^m + \\dots + a_1 x + a_0$ polynom stupně $m$ a $Q_n(x) = b_n x^n + \\dots + b_1 x + b_0$ polynom stupně $n$. Potom platí: \\begin{enumerate}[(a)] \\item Polynomy $P(x)$ a $Q(x)$ jsou si rovny, píšeme $P = Q$, pokud jsou stejného stupně a mají stejné koeficienty, tj. jejich rozdíl $P(x) - Q(x)$ je nulový polynom. \\item Pro číslo $c \\neq 0$ je násobek $cP(x)$ polynom stejného stupně s koeficienty $c \\cdot a_i$. \\item Součet $P(x) + Q(x)$ je polynomem stupně nejvýše $\\max(m, n)$ s koeficienty $a_i + b_i$, pro $i \\le \\min(m, n)$. Pro $i > \\min(m, n)$ bereme „chybějící“ koeficienty $a_i$ nebo $b_i$ jako nulové. \\item Součin $P(x) \\cdot Q(x)$ je polynom stupně $n + m$ s koeficienty $c_k$ rovnými součtu $\\sum a_i b_j$ přes $i \\in \\{0, 1, \\dots, n\\}$, $j \\in \\{0, 1, \\dots, m\\}$ splňujícím $i + j = k$. \\end{enumerate}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.41",
+      "tema": "operace_s_polynomy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Sčítání a násobení polynomů je komutativní a asociativní $$Q(x) + P(x) = P(x) + Q(x), \\quad (P(x) + Q(x)) + R(x) = P(x) + (Q(x) + R(x)),$$ $$Q(x) \\cdot P(x) = P(x) \\cdot Q(x), \\quad (P(x) \\cdot Q(x)) \\cdot R(x) = P(x) \\cdot (Q(x) \\cdot R(x))$$ a obě operace jsou spojeny distributivním zákonem: $$(P(x) + Q(x)) \\cdot R(x) = P(x) \\cdot R(x) + Q(x) \\cdot R(x),$$ $$P(x) \\cdot (Q(x) + R(x)) = P(x) \\cdot Q(x) + P(x) \\cdot R(x).$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.42",
+      "tema": "deleni_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $P(x)$ polynom stupně $m$ a $Q(x)$ nenulový polynom stupně $n$, $n \\le m$. Potom existuje právě jeden polynom $P_p(x)$ stupně $m - n$ zvaný podíl a polynom $P_r(x)$ stupně $r$, $r < n$ zvaný zbytek takový, že platí $$\\frac{P(x)}{Q(x)} = P_p(x) + \\frac{P_r(x)}{Q(x)}, \\quad \\text{neboli} \\quad P(x) = P_p(x) \\cdot Q(x) + P_r(x).$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.43",
+      "tema": "koreny_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Každé číslo $\\alpha$ takové, že platí $P(\\alpha) = 0$ se nazývá kořen polynomu $P(x)$. Číslo $\\alpha$ může být reálné nebo komplexní podle oboru, ve kterém pracujeme.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.44 (a)",
+      "tema": "koreny_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $P(x) = x^2 + 4x - 5$ je reálný polynom druhého stupně.",
+      "postup_latex": "Rozkladem $x^2 + 4x - 5 = (x - 1)(x + 5)$ zjistíme, že jak polynom, tak rovnice mají dva kořeny $\\alpha_1 = 1$ a $\\alpha_2 = -5$. Rešením nerovnice $x^2 + 4x - 5 < 0$ je interval $(-5, 1)$.",
+      "vysledek_latex": "\\alpha_1 = 1, \\alpha_2 = -5"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.44 (b)",
+      "tema": "koreny_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $P(x) = x^4 - 1$ je reálný polynom 4. stupně.",
+      "postup_latex": "Úpravou na tvar $P(x) = x^4 - 1 = (x - 1)(x + 1)(x^2 + 1)$ je vidět, že polynom v reálném oboru má dva kořeny $\\alpha_1 = 1$ a $\\alpha_2 = -1$. Rozkladem $x^2 + 1 = (x - i)(x + i)$ zjišťujeme, že polynom má v komplexním oboru další dva ryze imaginární kořeny $\\alpha_3 = i$ a $\\alpha_4 = -i$.",
+      "vysledek_latex": "P(x) = (x - 1)(x + 1)(x - i)(x + i)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.44 (c)",
+      "tema": "koreny_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $P(x) = x^3 + 1$ je reálný polynom třetího stupně.",
+      "postup_latex": "Rozklad pomocí vzorce $A^3 + B^3 = (A + B)(A^2 - AB + B^2)$ dává $P(x) = (x + 1)(x^2 - x + 1)$. Rešením kvadratické rovnice $x^2 - x + 1 = 0$ dostáváme další dva komplexní kořeny.",
+      "vysledek_latex": "P(x) = (x + 1)\\left(x - \\frac{1}{2}(1 + \\sqrt{3}i)\\right)\\left(x - \\frac{1}{2}(1 - \\sqrt{3}i)\\right)"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.45",
+      "tema": "zakladni_veta_algebry",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Každý polynom stupně $n \\ge 1$ má v komplexním oboru alespoň jeden komplexní kořen. Platí to pro každý reálný i komplexní polynom.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.47",
+      "tema": "korenovy_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $P_n(x)$ polynom stupně $n > 1$ a $\\alpha$ jeho kořen. Potom existuje polynom $P_{n-1}(x)$ stupně $n - 1$ takový, že $$P_n(x) = (x - \\alpha) P_{n-1}(x).$$",
+      "postup_latex": "Důkaz plyne z rozkladu $x^k - \\alpha^k = (x - \\alpha)(x^{k-1} + x^{k-2}\\alpha + \\dots + \\alpha^{k-1})$.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.48",
+      "tema": "korenovy_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Každý polynom $P(x) = x^n + a_{n-1}x^{n-1} + \\dots + a_1x + a_0$ stupně $n \\ge 1$ má právě $n$ kořenů v komplexním oboru v následujícím smyslu: Existují (ne nutně různá) komplexní čísla $\\alpha_1, \\dots, \\alpha_n$ taková, že $$P(x) = (x - \\alpha_1)(x - \\alpha_2)\\dots(x - \\alpha_n).$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.49",
+      "tema": "realny_polynom_v_komplexnim_oboru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Každý reálný polynom stupně $n \\ge 1$ v komplexním oboru má buď reálné kořeny $\\alpha_i$ nebo dvojice komplexně sdružených kořenů $\\beta_i, \\overline{\\beta_i}$.",
+      "postup_latex": null,
+      "vysledek_latex": "P(x) = (x - \\alpha_1)^{m_1} \\dots (x^2 + q_1x + r_1)^{n_1} \\dots"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.50 (a)",
+      "tema": "rozklad_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Polynom $P_2(x) = x^2 - 2x + 1$.",
+      "postup_latex": "Úpravou na čtverec.",
+      "vysledek_latex": "P_2(x) = (x - 1)^2"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.50 (b)",
+      "tema": "rozklad_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Polynom $P_4(x) = x^4 - x^3$.",
+      "postup_latex": "Vytknutím $x^3$.",
+      "vysledek_latex": "P_4(x) = x^3(x - 1)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.50 (c)",
+      "tema": "rozklad_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Reálný polynom $P_2(x) = x^2 + 1$.",
+      "postup_latex": "V komplexním oboru rozložíme na součet čtverců/rozdíl mocnin.",
+      "vysledek_latex": "P_2(x) = (x + i)(x - i)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.50 (d)",
+      "tema": "rozklad_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Reálný polynom $P_4(x) = x^4 - 16$.",
+      "postup_latex": "Postupným rozkladem pomocí vzorce $a^2 - b^2$.",
+      "vysledek_latex": "P_4(x) = (x - 2)(x + 2)(x - 2i)(x + 2i)"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.53",
+      "tema": "hornerovo_schema",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Polynom $P(x) = a_n x^n + \\dots + a_1 x + a_0$ lze přepsat ve tvaru $$P(x) = ((\\dots(((a_n x + a_{n-1}) x + a_{n-2})x + a_{n-3}) x + \\dots + a_2) x + a_1) x + a_0,$$ který umožní výpočet hodnoty polynomu $n$-tého stupně pomocí $2n$ operací bez ukládání mezivýsledků.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4.54",
+      "tema": "racionalni_koreny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte všechny racionální kořeny polynomu $P(x) = 4x^3 - 8x^2 - 11x - 3$.",
+      "postup_latex": "Možní kandidáti $\\alpha = p/q$, kde $p$ dělí $-3$ a $q$ dělí $4$. Hornerovým schématem ověříme kořeny.",
+      "vysledek_latex": "\\alpha_1 = -\\frac{1}{2}, \\alpha_2 = 3, \\alpha_3 = -\\frac{1}{2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4.55",
+      "tema": "sestaveni_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete polynom nejnižšího stupně tak, aby $\\alpha_1 = 0$ byl jednoduchý kořen, $\\alpha_2 = -1$ byl dvojnásobný kořen, $\\alpha_3 = i$ a $\\alpha_4 = -i$.",
+      "postup_latex": "Sestavíme kořenový součin $P(x) = x(x - (-1))^2(x - i)(x - (-i))$ a roznásobíme.",
+      "vysledek_latex": "P(x) = x^5 + 2x^4 + 2x^3 + 2x^2 + x"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.56 (a)",
+      "tema": "rozklad_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozložte polynom v reálném oboru: $P(x) = x^4 - 1$.",
+      "postup_latex": "Použijeme vzorec $a^2 - b^2$.",
+      "vysledek_latex": "P(x) = (x^2 + 1)(x + 1)(x - 1)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.56 (b)",
+      "tema": "rozklad_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozložte polynom v reálném oboru: $P(x) = 16x^4 - 9$.",
+      "postup_latex": "Vytknutím a vzorcem $a^2 - b^2$.",
+      "vysledek_latex": "P(x) = 16\\left(x^2 + \\frac{3}{4}\\right)\\left(x + \\frac{\\sqrt{3}}{2}\\right)\\left(x - \\frac{\\sqrt{3}}{2}\\right)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.56 (c)",
+      "tema": "rozklad_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozložte polynom v reálném oboru: $P(x) = x^2 + 2x + 5$.",
+      "postup_latex": "Diskriminant $D < 0$.",
+      "vysledek_latex": "\\text{nelze v reálném oboru rozložit}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.56 (d)",
+      "tema": "rozklad_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozložte polynom v reálném oboru: $P(x) = x^3 + 1$.",
+      "postup_latex": "Vzorec $A^3 + B^3$.",
+      "vysledek_latex": "P(x) = (x + 1)(x^2 - x + 1)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.56 (e)",
+      "tema": "rozklad_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozložte polynom v reálném oboru: $P(x) = x^4 + 1$.",
+      "postup_latex": "Přičteme a odečteme $2x^2$.",
+      "vysledek_latex": "P(x) = (x^2 - x\\sqrt{2} + 1)(x^2 + x\\sqrt{2} + 1)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.56 (f)",
+      "tema": "rozklad_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozložte polynom v reálném oboru: $P(x) = x^8 - 16$.",
+      "postup_latex": "S využitím postupu v příkladu (e).",
+      "vysledek_latex": "P(x) = (x^2 - 2x + 2)(x^2 + 2x + 2)(x^2 + 2)(x - \\sqrt{2})(x + \\sqrt{2})"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.56 (g)",
+      "tema": "rozklad_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozložte polynom v reálném oboru: $P(x) = x^5 + x^4 + x^3 - x^2 - x - 1$.",
+      "postup_latex": "Vytknutím $x^3$.",
+      "vysledek_latex": "P(x) = (x - 1)(x^2 + x + 1)^2"
+    }
+  ]
+}

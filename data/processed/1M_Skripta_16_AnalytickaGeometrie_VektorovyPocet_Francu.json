@@ -1,0 +1,125 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_16_AnalytickaGeometrie_VektorovyPocet_Francu.pdf",
+  "hlavni_tema": "Analytická geometrie - Vektorový počet",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.1",
+      "tema": "vazany_vektor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Uspořádanou dvojici bodů $A = [x_A, y_A, z_A]$, $B = [x_B, y_B, z_B]$ nazveme vázaný vektor v $\\mathbb{R}^3$ s počátkem v bodě $A$ a s koncem v bodě $B$. Značíme ho $\\vec{AB}$. Vázaný vektor $\\vec{AB}$ má své umístění -- počáteční bod $A$, složky $(x_B - x_A, y_B - y_A, z_B - z_A)$, velikost $|\\vec{AB}| = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2}$, tj. délku úsečky $AB$. Pokud $A \\neq B$, vektor $\\vec{AB}$ má také svůj směr, který je určen množinou přímek rovnoběžných s úsečkou $AB$, a svoji orientaci na přímce. V případě $A = B$ dostáváme nulový vektor, který má nulovou velikost, ale nemá směr ani orientaci.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.2",
+      "tema": "ekvivalence_vazanych_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vázané vektory $\\vec{AB}$, $\\vec{CD}$ jsou ekvivalentní $\\vec{AB} \\sim \\vec{CD}$, pokud mají stejné složky, tj. platí $x_B - x_A = x_D - x_C$, $y_B - y_A = y_D - y_C$, $z_B - z_A = z_D - z_C$. Množinu ekvivalentních vázaných vektorů nazveme volným vektorem $\\mathbf{u}$, který je reprezentován trojicí čísel $\\mathbf{u} = (u_1, u_2, u_3)$, také $(u_x, u_y, u_z)$, které nazýváme složkami nebo souřadnicemi volného vektoru $\\mathbf{u}$. Velikost volného vektoru je $|\\mathbf{u}| = \\sqrt{u_1^2 + u_2^2 + u_3^2}$. Nenulový vektor $\\mathbf{u} \\neq (0,0,0)$ má svůj směr a orientaci.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.3",
+      "tema": "vazany_a_volny_vektor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vázaný vektor $\\vec{AB}$ určený body $A = [8, 7, 3]$, $B = [14, 10, 5]$ má souřadnice $(6, 3, 2)$ a velikost $\\sqrt{6^2 + 3^2 + 2^2} = 7$. Pro libovolná $x, y, z \\in \\mathbb{R}$ je ekvivalentní s vázanými vektory s počátečními body $[x, y, z]$ a koncovými body $[x+6, y+3, z+2]$, které mají stejné souřadnice $6, 3, 2$, stejnou velikost, stejný směr i orientaci. Tvoří tak volný vektor $\\mathbf{v} = (6, 3, 2)$ se souřadnicemi $v_x = 3, v_y = 6, v_z = 2$ a stejnou velikostí $|\\mathbf{v}| = \\sqrt{3^2 + 6^2 + 2^2} = 7$.",
+      "postup_latex": null,
+      "vysledek_latex": "\\mathbf{v} = (6, 3, 2), |\\mathbf{v}| = 7"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.5",
+      "tema": "smerove_kosiny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $\\mathbf{v} = (v_x, v_y, v_z)$ nenulový volný vektor v $\\mathbb{R}^3$. Kolmé průměty vektoru $\\mathbf{v}$ do souřadnicových os $x, y, z$ jsou jeho souřadnice $v_x, v_y, v_z$. Úhly, které svírá vektor $\\mathbf{v}$ se souřadnicovými poloosami $x, y, z$, označíme po řadě $\\alpha, \\beta, \\gamma$. Čísla $\\cos \\alpha, \\cos \\beta, \\cos \\gamma$ se nazývají směrové kosíny vektoru $\\mathbf{v}$. Velikost vektoru $\\mathbf{v}$ je $|\\mathbf{v}| = \\sqrt{v_x^2 + v_y^2 + v_z^2}$. Vektor o velikosti 1 se nazývá jednotkový. Jednotkové vektory ve směru poloos $x, y, z$ označíme $\\mathbf{i} = (1, 0, 0)$, $\\mathbf{j} = (0, 1, 0)$, $\\mathbf{k} = (0, 0, 1)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.6",
+      "tema": "smerove_kosiny_vztahy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $\\mathbf{v} = (v_x, v_y, v_z)$ nenulový volný vektor v $\\mathbb{R}^3$. Potom platí: $$|\\mathbf{v}| \\equiv v = \\sqrt{v_x^2 + v_y^2 + v_z^2}, \\quad v_x = v \\cos \\alpha, \\quad v_y = v \\cos \\beta, \\quad v_z = v \\cos \\gamma$$ Pomocí jednotkových vektorů $\\mathbf{i}, \\mathbf{j}, \\mathbf{k}$ lze vektor $\\mathbf{v}$ vyjádřit $\\mathbf{v} = v_x \\mathbf{i} + v_y \\mathbf{j} + v_z \\mathbf{k}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.8",
+      "tema": "operace_s_vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Součet vektorů $\\mathbf{u}$ a $\\mathbf{v}$ je vektor definovaný součtem jejich souřadnic: $$\\mathbf{u} + \\mathbf{v} \\equiv (u_1, u_2, u_3) + (v_1, v_2, v_3) := (u_1 + v_1, u_2 + v_2, u_3 + v_3)$$. Operace násobení vektoru skalárem $c \\in \\mathbb{R}$: každou složku násobíme číslem $c$: $$c \\mathbf{u} \\equiv c (u_1, u_2, u_3) := (c u_1, c u_2, c u_3)$$. Operace odčítání vektorů je dána vztahem $\\mathbf{u} - \\mathbf{v} = \\mathbf{u} + (-1) \\mathbf{v}$, tj. $$\\mathbf{u} - \\mathbf{v} \\equiv (u_1, u_2, u_3) - (v_1, v_2, v_3) := (u_1 - v_1, u_2 - v_2, u_3 - v_3)$$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.10",
+      "tema": "skalarni_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buďte $\\mathbf{u}, \\mathbf{v}$ vektory v $\\mathbb{R}^3$. Jejich skalární součin $\\mathbf{u} \\cdot \\v$ je skalár (tj. číslo) $$\\mathbf{u} \\cdot \\v := u v \\cos \\phi$$, kde $u, v$ jsou velikosti vektorů $\\mathbf{u}, \\mathbf{v}$ a $\\phi$ úhel, který vektory svírají.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.11",
+      "tema": "skalarni_soucin_vlastnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Pro skalární součin vektorů $\\mathbf{u} = (u_1, u_2, u_3), \\mathbf{v} = (v_1, v_2, v_3)$ platí $$\\mathbf{u} \\cdot \\mathbf{v} := u_1 v_1 + u_2 v_2 + u_3 v_3$$. (b) Skalární součin je komutativní, tj. pro každé dva vektory platí $\\mathbf{u} \\cdot \\mathbf{v} = \\mathbf{v} \\cdot \\mathbf{u}$. (c) Skalární součin je lineární v obou proměnných, tj. $\\forall c_1, c_2 \\in \\mathbb{R}$ a vektory $\\mathbf{u}_1, \\mathbf{u}_2$ platí $$(c_1 \\mathbf{u}_1 + c_2 \\mathbf{u}_2) \\cdot \\mathbf{v} = c_1(\\mathbf{u}_1 \\cdot \\mathbf{v}) + c_2(\\mathbf{u}_2 \\cdot \\mathbf{v}), \\quad \\mathbf{u} \\cdot (c_1 \\mathbf{v}_1 + c_2 \\mathbf{v}_2) = c_1(\\mathbf{u} \\cdot \\mathbf{v}_1) + c_2(\\mathbf{u} \\cdot \\mathbf{v}_2)$$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.13",
+      "tema": "skalarni_soucin_priklad",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte velikost, úhel a skalární součin vektorů $\\mathbf{u} = (8, 6, 5)$, $\\mathbf{v} = (5, -8, 6)$.",
+      "postup_latex": "Velikost vektoru $\\mathbf{u}$ je $|\\mathbf{u}| = \\sqrt{8^2 + 6^2 + 5^2} = \\sqrt{125} \\doteq 11.18$, velikost vektoru $\\mathbf{v}$ je $|\\mathbf{v}| = \\sqrt{5^2 + (-8)^2 + 6^2} = \\sqrt{125} \\doteq 11.18$. Skalární součin je $\\mathbf{u} \\cdot \\mathbf{v} = 8 \\cdot 5 + 6 \\cdot (-8) + 5 \\cdot 6 = 22$. Kosinus úhlu je $\\cos \\phi = \\mathbf{u}\\cdot\\mathbf{v}/(|\\mathbf{u}| \\cdot |\\mathbf{v}|) = 22/125 = 0.176$. Vektory proto svírají úhel v radiánech $\\arccos(0.176) \\doteq 1.394 \\text{ rad}$, což je asi $80^\\circ$.",
+      "vysledek_latex": "|\\mathbf{u}| = \\sqrt{125}, |\\mathbf{v}| = \\sqrt{125}, \\mathbf{u} \\cdot \\mathbf{v} = 22, \\phi \\doteq 80^\\circ"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.14",
+      "tema": "vektorovy_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buďte $\\mathbf{u}, \\mathbf{v}$ vektory v $\\mathbb{R}^3$ svírající úhel $\\phi$. Vektorový součin $\\mathbf{u} \\times \\mathbf{v}$ je (a) vektor $\\mathbf{w}$, který je kolmý na vektory $\\mathbf{u}, \\mathbf{v}$ (pokud $\\phi \\neq 0$ a $\\phi \\neq \\pi$), (b) má velikost $|\\mathbf{w}| = |\\mathbf{u}| |\\mathbf{v}| \\sin \\phi$, (c) jeho orientace je taková, že trojice vektorů $\\mathbf{u}, \\mathbf{v}, \\mathbf{w}$ tvoří pravotočivý systém.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.15",
+      "tema": "vektorovy_soucin_vztahy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buďte $\\mathbf{u} = (u_1, u_2, u_3)$, $\\mathbf{v} = (v_1, v_2, v_3)$ vektory v $\\mathbb{R}^3$ a $\\mathbf{i}, \\mathbf{j}, \\mathbf{k}$ jsou jednotkové vektory souřadnicových poloos: $\\mathbf{i} = (1, 0, 0)$, $\\mathbf{j} = (0, 1, 0)$, $\\mathbf{k} = (0, 0, 1)$. Potom platí: $$\\mathbf{u} \\times \\mathbf{v} = \\begin{vmatrix} u_1 & u_2 & u_3 \\\\ v_1 & v_2 & v_3 \\\\ \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\end{vmatrix} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ u_1 & u_2 & u_3 \\\\ v_1 & v_2 & v_3 \\end{vmatrix} = \\left( \\begin{vmatrix} u_2 & u_3 \\\\ v_2 & v_3 \\end{vmatrix}, \\begin{vmatrix} u_3 & u_1 \\\\ v_3 & v_1 \\end{vmatrix}, \\begin{vmatrix} u_1 & u_2 \\\\ v_1 & v_2 \\end{vmatrix} \\right) = (u_2 v_3 - u_3 v_2, u_3 v_1 - u_1 v_3, u_1 v_2 - u_2 v_1)$$. (b) Vektorový součin není komutativní, ale tzv. antikomutativní: $\\mathbf{v} \\times \\mathbf{u} = -(\\mathbf{u} \\times \\mathbf{v})$. (c) Vektorový součin je lineární v obou proměnných.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.17",
+      "tema": "smiseny_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buďte $\\mathbf{u}, \\mathbf{v}, \\mathbf{w}$ vektory v $\\mathbb{R}^3$. Jejich smíšený součin označený $[\\mathbf{u}, \\mathbf{v}, \\mathbf{w}]$ je skalár, tj. číslo, které dostaneme, když vektorový součin prvního a druhého vektoru skalárně vynásobíme třetím vektorem, tj. $$[\\mathbf{u}, \\mathbf{v}, \\mathbf{w}] = (\\mathbf{u} \\times \\mathbf{v}) \\cdot \\mathbf{w}$$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.18",
+      "tema": "smiseny_soucin_vlastnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buďte $\\mathbf{u}, \\mathbf{v}, \\mathbf{w}$ vektory v $\\mathbb{R}^3$. Potom smíšený součin lze vyjádřit jako $$[\\mathbf{u}, \\mathbf{v}, \\mathbf{w}] = \\mathbf{u} \\cdot (\\mathbf{v} \\times \\mathbf{w}) \\quad \\text{nebo} \\quad [\\mathbf{u}, \\mathbf{v}, \\mathbf{w}] = (\\mathbf{u} \\times \\mathbf{v}) \\cdot \\mathbf{w}$$. Smíšený součin vektorů lze zapsat ve tvaru determinantu složek vektorů: $$[\\mathbf{u}, \\mathbf{v}, \\mathbf{w}] = \\begin{vmatrix} u_1 & u_2 & u_3 \\\\ v_1 & v_2 & v_3 \\\\ w_1 & w_2 & w_3 \\end{vmatrix}$$. Součin není komutativní, při změně pořadí vektorů se mění znaménko podle znaménka permutace.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

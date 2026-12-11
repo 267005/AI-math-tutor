@@ -1,0 +1,215 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_16_Mikulacek.pdf",
+  "hlavni_tema": "derivace_funkce_lhospitalovo_pravidlo",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ a $g(x)$ jsou funkce a mají konečné derivace, $x_0 \\in \\mathbb{R}^*$. Nechť platí $\\lim_{x \\to x_0} f(x) = \\lim_{x \\to x_0} g(x) = 0$ nebo $\\lim_{x \\to x_0} |f(x)| = \\lim_{x \\to x_0} |g(x)| = \\infty$. Existuje-li $\\lim_{x \\to x_0} \\frac{f'(x)}{g'(x)}$, existuje i $\\lim_{x \\to x_0} \\frac{f(x)}{g(x)}$ a platí $$\\lim_{x \\to x_0} \\frac{f(x)}{g(x)} = \\lim_{x \\to x_0} \\frac{f'(x)}{g'(x)}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "typy_neurcitych_vyrazu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "1. $\\frac{f(x)}{g(x)} \\dots\\dots \\frac{0}{0}$ nebo $\\frac{\\infty}{\\infty}$ \\\\ 2. $f(x) \\cdot g(x) \\dots\\dots 0 \\cdot \\infty$ \\\\ $f(x) \\cdot g(x) = \\frac{f(x)}{\\frac{1}{g(x)}}$ převedeme na $\\frac{0}{0}$ \\\\ $f(x) \\cdot g(x) = \\frac{g(x)}{\\frac{1}{f(x)}}$ převedeme na $\\frac{\\infty}{\\infty}$ \\\\ 3. $[f(x) - g(x)] \\dots\\dots \\infty - \\infty$ \\\\ Pokud nelze výrazy jednoduše algebraicky upravit, položíme $\\varphi(x) = \\frac{1}{f(x)}, \\psi(x) = \\frac{1}{g(x)}$, tedy $\\lim_{x \\to x_0} \\varphi(x) = \\lim_{x \\to x_0} \\psi(x) = 0$. Pak $f(x) - g(x) = \\frac{1}{\\varphi(x)} - \\frac{1}{\\psi(x)} = \\frac{\\psi(x) - \\varphi(x)}{\\varphi(x) \\cdot \\psi(x)}$ převedeme na $\\frac{0}{0}$. \\\\ 4. $f(x)^{g(x)} \\dots\\dots 0^0, \\infty^0, 1^\\infty$ \\\\ $f(x)^{g(x)} = e^{g(x) \\ln f(x)}$ a stačí tedy spočítat $\\lim_{x \\to x_0} g(x) \\ln f(x)$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "uhel_krivek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\varphi : y = f(x)$ a $\\psi : y = g(x)$ jsou křivky dané explicitně. Nechť existuje průsečík těchto křivek $X = [x_0, y_0]$ takový, že $y_0 = f(x_0) = g(x_0)$. Pak úhel $\\alpha$, který křivky v bodě $X$ svírají, je dán vztahem $$\\operatorname{tg}(\\alpha) = \\left| \\frac{k_1 - k_2}{1 + k_1 \\cdot k_2} \\right|,$$ kde $k_1 = f'(x_0)$ a $k_2 = g'(x_0)$ jsou směrnice tečen ke křivkám $\\varphi$ a $\\psi$ v bodě $X = [x_0, y_0]$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1(a)",
+      "tema": "tečna_ke_křivce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Napište rovnici tečny ke křivce $y = f(x)$ v bodě $A$: $f(x) = \\frac{1}{x}, A = [\\frac{1}{2}, ?]$",
+      "postup_latex": "f'(x) = -\\frac{1}{x^2}, f'(\\frac{1}{2}) = -4. f(\\frac{1}{2}) = 2 \\Rightarrow A = [\\frac{1}{2}, 2]. Rovnice tečny má tvar y = kx + b: 2 = -4 \\cdot \\frac{1}{2} + b \\Rightarrow b = 4.",
+      "vysledek_latex": "y = -4x + 4"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1(b)",
+      "tema": "tečna_ke_křivce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Napište rovnici tečny ke křivce $y = f(x)$ v bodě $A$: $f(x) = e^{-x} \\cos 2x, A = [0, ?]$",
+      "postup_latex": "f'(x) = -e^{-x}\\cos(2x) - 2e^{-x}\\sin(2x), f'(0) = -1, f(0) = 1 \\Rightarrow A = [0, 1]. Rovnice tečny: y = -x + b \\Rightarrow b = 1.",
+      "vysledek_latex": "y = -x + 1"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "uhel_krivek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete úhel křivek $f(x) = x^2$ a $g(x) = x^3$.",
+      "postup_latex": "Průsečíky: x^2 = x^3 \\Rightarrow x = 0 \\text{ nebo } x = 1 \\Rightarrow A(0,0), B(1,1). Derivace: f'(x) = 2x, g'(x) = 3x^2. V bodě A: k_1 = 0, k_2 = 0 \\Rightarrow \\alpha_A = 0. V bodě B: k_1 = 2, k_2 = 3 \\Rightarrow \\operatorname{tg} \\alpha_B = \\frac{1}{7}.",
+      "vysledek_latex": "\\alpha_A = 0, \\alpha_B = \\arctan \\frac{1}{7}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3",
+      "tema": "uhel_krivek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete úhel, pod kterým protíná graf funkce $f(x) = \\ln(x - 1)$ osu $x$.",
+      "postup_latex": "\\ln(x - 1) = 0 \\Rightarrow x = 2 \\Rightarrow A(2, 0). Derivace: f'(x) = \\frac{1}{x - 1} \\Rightarrow f'(2) = 1. Úhel tečny s osou x: \\operatorname{tg} \\alpha = |f'(2)| = 1.",
+      "vysledek_latex": "\\alpha = \\frac{\\pi}{4}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(a)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to 0} \\frac{e^x - e^{-x} - 2x}{x - \\sin x}",
+      "postup_latex": "\\lim_{x \\to 0} \\frac{e^x + e^{-x} - 2}{1 - \\cos x} = \\lim_{x \\to 0} \\frac{e^x - e^{-x}}{\\sin x} = \\lim_{x \\to 0} \\frac{e^x + e^{-x}}{\\cos x}",
+      "vysledek_latex": "2"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(b)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to \\frac{\\pi}{4}} \\frac{\\operatorname{tg} x - 1}{\\sin 4x}",
+      "postup_latex": "\\lim_{x \\to \\frac{\\pi}{4}} \\frac{\\frac{1}{\\cos^2 x}}{4 \\cos 4x} = \\frac{1}{(\\sqrt{2}/2)^2}{-4}",
+      "vysledek_latex": "-\\frac{1}{2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(c)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to 0} \\frac{x - \\sin x}{1 - \\cos x}",
+      "postup_latex": "\\lim_{x \\to 0} \\frac{1 - \\cos x}{\\sin x} = \\lim_{x \\to 0} \\frac{\\sin x}{\\cos x}",
+      "vysledek_latex": "0"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(d)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to 1} (1 - x) \\operatorname{tg} \\frac{\\pi x}{2}",
+      "postup_latex": "\\lim_{x \\to 1} \\frac{1 - x}{\\operatorname{cotg} \\frac{\\pi x}{2}} = \\lim_{x \\to 1} \\frac{-1}{-\\frac{1}{\\sin^2 \\frac{\\pi x}{2}} \\cdot \\frac{\\pi}{2}} = \\lim_{x \\to 1} \\frac{2 \\sin^2 \\frac{\\pi x}{2}}{\\pi}",
+      "vysledek_latex": "\\frac{2}{\\pi}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(e)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to \\infty} (\\pi - 2 \\operatorname{arctg} x) \\ln x",
+      "postup_latex": "\\lim_{x \\to \\infty} \\frac{\\pi - 2 \\operatorname{arctg} x}{\\frac{1}{\\ln x}} = \\lim_{x \\to \\infty} \\frac{-\\frac{2}{1+x^2}}{-\\frac{1}{x(\\ln x)^2}} = \\lim_{x \\to \\infty} \\frac{2x(\\ln x)^2}{1+x^2} = \\dots = 2 \\lim_{x \\to \\infty} \\frac{1}{x}",
+      "vysledek_latex": "0"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(f)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to 0^+} \\left(\\frac{1}{x}\\right)^{\\operatorname{tg} x}",
+      "postup_latex": "\\lim_{x \\to 0^+} e^{-\\operatorname{tg} x \\ln x}, \\quad \\lim_{x \\to 0^+} \\operatorname{tg} x \\ln x = \\lim_{x \\to 0^+} \\frac{\\ln x}{\\operatorname{cotg} x} = \\lim_{x \\to 0^+} \\frac{\\sin^2 x}{x} = 0",
+      "vysledek_latex": "1"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(g)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to 1} \\frac{x^3 - 3x + 2}{x^4 - 4x + 3}",
+      "postup_latex": "\\lim_{x \\to 1} \\frac{3x^2 - 3}{4x^3 - 4} = \\lim_{x \\to 1} \\frac{6x}{12x^2}",
+      "vysledek_latex": "\\frac{1}{2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(h)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to 0} (\\cos x)^{\\frac{1}{x^2}}",
+      "postup_latex": "\\lim_{x \\to 0} e^{\\frac{1}{x^2} \\ln \\cos x}, \\quad \\lim_{x \\to 0} \\frac{\\ln \\cos x}{x^2} = \\lim_{x \\to 0} \\frac{-\\frac{\\sin x}{\\cos x}}{2x} = \\lim_{x \\to 0} \\frac{-\\frac{1}{\\cos^2 x}}{2} = -\\frac{1}{2}",
+      "vysledek_latex": "\\frac{1}{\\sqrt{e}}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(i)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to \\infty} x^{\\frac{1}{x}}",
+      "postup_latex": "\\lim_{x \\to \\infty} e^{\\frac{1}{x} \\ln x}, \\quad \\lim_{x \\to \\infty} \\frac{\\ln x}{x} = \\lim_{x \\to \\infty} \\frac{\\frac{1}{x}}{1} = 0",
+      "vysledek_latex": "1"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(j)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to 0^+} x^{\\frac{3}{4 + \\ln x}}",
+      "postup_latex": "\\lim_{x \\to 0^+} e^{\\frac{3 \\ln x}{4 + \\ln x}} = e^{\\lim_{x \\to 0^+} \\frac{3 \\ln x}{4 + \\ln x}} = e^3",
+      "vysledek_latex": "e^3"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(k)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to \\infty} x \\sin \\frac{a}{x}",
+      "postup_latex": "\\lim_{x \\to \\infty} \\frac{\\sin \\frac{a}{x}}{\\frac{1}{x}} = \\lim_{x \\to \\infty} \\frac{\\cos \\frac{a}{x} \\cdot (-\\frac{a}{x^2})}{-\\frac{1}{x^2}} = \\lim_{x \\to \\infty} a \\cos \\frac{a}{x}",
+      "vysledek_latex": "a"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(l)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to 0} \\left(\\operatorname{cotg} x - \\frac{1}{x}\\right)",
+      "postup_latex": "\\lim_{x \\to 0} \\left(\\frac{\\cos x}{\\sin x} - \\frac{1}{x}\\right) = \\lim_{x \\to 0} \\frac{x \\cos x - \\sin x}{x \\sin x} = \\lim_{x \\to 0} \\frac{-x \\sin x}{\\sin x + x \\cos x}",
+      "vysledek_latex": "0"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(m)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to 1} \\left(\\frac{1}{x - 1} - \\frac{1}{\\ln x}\\right)",
+      "postup_latex": "\\lim_{x \\to 1} \\frac{\\ln x - (x - 1)}{(x - 1) \\ln x} = \\dots = \\lim_{x \\to 1} \\frac{-\\frac{1}{x^2}}{\\frac{1}{x} + \\frac{1}{x^2}}",
+      "vysledek_latex": "-\\frac{1}{2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(n)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to 0^+} \\left(\\frac{1}{x} - \\frac{1}{\\sin x}\\right)",
+      "postup_latex": "\\lim_{x \\to 0^+} \\frac{\\sin x - x}{x \\sin x} = \\lim_{x \\to 0^+} \\frac{\\cos x - 1}{\\sin x + x \\cos x} = \\lim_{x \\to 0^+} \\frac{-\\sin x}{2 \\cos x - x \\sin x}",
+      "vysledek_latex": "0"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(o)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to 0^+} (\\operatorname{arcsin} x)^{\\operatorname{tg} x}",
+      "postup_latex": "\\lim_{x \\to 0^+} e^{\\operatorname{tg} x \\ln \\operatorname{arcsin} x}, \\quad \\lim_{x \\to 0^+} \\frac{\\ln \\operatorname{arcsin} x}{\\operatorname{cotg} x} = \\lim_{x \\to 0^+} \\frac{-\\sin^2 x}{\\operatorname{arcsin} x \\cdot \\sqrt{1-x^2}} = 0",
+      "vysledek_latex": "1"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4(p)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\lim_{x \\to \\infty} (\\sqrt{x^2 + x} - x)",
+      "postup_latex": "\\lim_{x \\to \\infty} \\frac{(\\sqrt{x^2 + x} - x)(\\sqrt{x^2 + x} + x)}{\\sqrt{x^2 + x} + x} = \\lim_{x \\to \\infty} \\frac{x}{\\sqrt{x^2 + x} + x} = \\lim_{x \\to \\infty} \\frac{1}{\\sqrt{1 + \\frac{1}{x}} + 1}",
+      "vysledek_latex": "\\frac{1}{2}"
+    }
+  ]
+}

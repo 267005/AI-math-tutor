@@ -1,0 +1,53 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_01_MatematickaLogika_Vasik.pdf",
+  "hlavni_tema": "zakladni_pojmy_matematicke_logiky_a_operace_s_mnozinami",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.1",
+      "tema": "vyrok",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Výrok je libovolné tvrzení ve tvaru oznamovací věty, o jehož obsahu má smysl rozhodnout, zda je pravdivé nebo nepravdivé. Je-li výrok $A$ pravdivý, píšeme $p(A) = 1$, je-li nepravdivý, píšeme $p(A) = 0$. Symboly $0, 1$ nazýváme logické hodnoty.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.2",
+      "tema": "vyrokova_forma",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Výroková forma je tvrzení obsahující proměnné, z něhož se stane výrok po dosazení konstant za proměnné.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.1",
+      "tema": "vyrokova_forma",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$x + y > \\sqrt{z}$, $a \\parallel b$, vesnicí $A$ teče potok $B$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.2",
+      "tema": "negace_vyroku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Znegujte výrok: Všichni živí lidé jsou menší než $230cm$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.1",
+      "tema": "euklidova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Euklides) Existuje nekonečně mnoho prvočísel.",
+      "postup_latex": "Předpokládejme, že $p_1, \\dots, p_n$ jsou všechna prvočísla a uvažujme číslo $p = p_1 \\cdot p_2 \\dots \\cdot p_n + 1$. Pak $p$ není prvočíslo, neboť není mezi $p_1, \\dots, p_n$. Tedy $p$ musí mít prvočíselný dělitel, např. $p_i$. Pak $p_i \\mid p$ a $p_i \\mid (p_1 \\dots p_n) \\Rightarrow p_i \\mid (p - \\underbrace{p_1 \\dots p_n}_{1})$. Tedy $p_i \\mid 1$, spor.",
+      "vysledek_latex": null
+    }
+  ]
+}

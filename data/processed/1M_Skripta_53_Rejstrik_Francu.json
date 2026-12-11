@@ -1,0 +1,17 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_53_Rejstrik_Francu.pdf",
+  "hlavni_tema": "Rejstřík matematických pojmů",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "rejstrik",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rejstřík matematických pojmů a vět obsažených v textu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

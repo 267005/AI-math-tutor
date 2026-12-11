@@ -1,0 +1,44 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_34_AplikaceDerivace_TayloruvPolynom_Francu.pdf",
+  "hlavni_tema": "Aplikace derivace - Taylorův polynom",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7.1",
+      "tema": "tayloruv_polynom",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $f(x)$ má v bodě $x_0$ derivace do řádu $n$. Potom Taylorův polynom stupně $n$ se středem v bodě $x_0$ je polynom $$T_{n}^{f,x_0}(x) = \\sum_{k=0}^n \\frac{f^{(k)}(x_0)}{k!}(x-x_0)^k \\equiv f(x_0) + f'(x_0)(x-x_0) + \\frac{f''(x_0)}{2!}(x-x_0)^2 + \\dots + \\frac{f^{(n-1)}(x_0)}{(n-1)!}(x-x_0)^{n-1} + \\frac{f^{(n)}(x_0)}{n!}(x-x_0)^n.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7.4",
+      "tema": "tayloruv_zbytek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $T_n(x)$ Taylorův polynom funkce $f(x)$ stupně $n$ se středem v bodě $x_0$. Rozdíl $R_n(x) = f(x) - T_n(x)$ se nazývá Taylorův zbytek.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 7.5",
+      "tema": "taylorova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $f(x)$ má v okolí bodu $x_0$ derivace do řádu $(n+1)$. Potom pro každé $x$ v tomto okolí existuje $\\xi$ mezi body $x_0$ a $x$ takové, že Taylorův zbytek $R_n(x) = f(x) - T_n(x)$ lze vyjádřit ve tvaru $$R_n(x) = \\frac{f^{(n+1)}(\\xi)}{(n+1)!}(x-x_0)^{n+1}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 7.7",
+      "tema": "zobecnena_veta_o_stredni_hodnote",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buďte $F(t)$ a $g(t)$ spojité funkce na intervalu $\\langle a, b \\rangle$, mající derivace $F'(t)$, $g'(t)$, přičemž $g'(t) \\neq 0$ pro $t \\in (a, b)$. Potom existuje $\\xi \\in (a, b)$ takové, že $$\\frac{F(b) - F(a)}{g(b) - g(a)} = \\frac{F'(\\xi)}{g'(\\xi)}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

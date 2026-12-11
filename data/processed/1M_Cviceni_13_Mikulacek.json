@@ -1,0 +1,116 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_13_Mikulacek.pdf",
+  "hlavni_tema": "Základní elementární funkce - Racionální lomené funkce",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "racionalni_lomené_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $P(x)$ je reálný polynom stupně $m$ a $Q(x)$ nenulový polynom stupně $n$. Potom funkce $$R(x) = \\frac{P(x)}{Q(x)}$$ se nazývá reálná racionální lomená funkce nebo jen racionální funkce.\\n- pokud $m < n$, mluvíme o ryze lomené racionální funkci\\n- pokud $m > n$, mluvíme o neryze lomené racionální funkci\\n- definičním oborem jsou všechna reálná (komplexní) čísla kromě kořenů polynomu $Q(x)$, kterých je konečně mnoho\\n- každou neryze lomenou racionální funkce lze rozložit na součet polynomu a ryze lomené racionální funkce\\n\\nPředpokládejme, že máme racionální lomenou funkci ve tvaru $$f(x) = \\frac{a_m x^m + \\dots + a_0}{b_n x^n + \\dots + b_0},$$\npotom platí\\n- vertikální asymptoty odpovídají kořenům polynomu ve jmenovateli, tedy $b_n x^n + \\dots + b_0$,\\n- pokud $m < n$ : horizontální asymptota je osa $x$\\n- pokud $m = n$ : horizontální asymptota je $y = \\frac{a_m}{b_m}$\\n- pokud $m > n$ : horizontální asymptota neexistuje\\n- pokud $m = n = 1$ nebo $m = 0, n = 1$ : grafem funkce je hyperbola",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Zlomky tvaru $$\\frac{A}{(x-\\alpha)^k}, \\quad \\frac{Bx+C}{(x^2+px+q)^l},$$ kde $p^2 - 4q < 0$, $A,B,C \\in \\mathbb{R}$ a $k,l \\in \\mathbb{N}$, nazýváme parciální zlomky.\\n\\nNechť $P(x)$ je polynom stupně $m$ a $Q(x)$ polynom vyššího stupně $n$ s kořenovým rozkladem $$Q(x) = a_n(x-\\alpha_1)^{m_1} (x-\\alpha_2)^{m_2} \\cdots (x-\\alpha_k)^{m_k} (x^2+p_1x+q_1)^{n_1} (x^2+p_2x+q_2)^{n_2} \\cdots (x^2+p_lx+q_l)^{n_l},$$ přičemž $m_1 + m_2 + \\dots + m_k + 2(n_1 + n_2 + \\dots + n_l) = n$. Potom existují reálná čísla $A_{ij}, B_{ij}, C_{ij}$ taková, že platí $$\\frac{P(x)}{Q(x)} = \\sum_{i=1}^{m_1} \\frac{A_{1i}}{(x-\\alpha_1)^i} + \\dots + \\sum_{i=1}^{m_k} \\frac{A_{ki}}{(x-\\alpha_i)^i} + \\sum_{j=1}^{n_1} \\frac{B_{1j}x + C_{1j}}{(x^2+p_1x+q_1)^j} + \\dots + \\sum_{j=1}^{n_l} \\frac{B_{nj}x + C_{nj}}{(x^2+p_jx+q_j)^j}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 1a",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$R = \\frac{x^4 + 6x^2 + x - 2}{x^4 - 2x^3}$$",
+      "postup_latex": null,
+      "vysledek_latex": "$$1 + \\frac{1}{x^3} - \\frac{3}{x} + \\frac{5}{x - 2}$$"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 1b",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$R = \\frac{7x + 5}{(x - 1)(x + 2)(x + 3)}$$",
+      "postup_latex": null,
+      "vysledek_latex": "$$\\frac{1}{x - 1} + \\frac{3}{x + 2} - \\frac{4}{x + 3}$$"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 1c",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$R = \\frac{x + 10}{(x - 2)^2(x + 1)}$$",
+      "postup_latex": null,
+      "vysledek_latex": "$$-\\frac{1}{x - 2} + \\frac{1}{x + 1} + \\frac{4}{(x - 2)^2}$$"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 1d",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$R = \\frac{1}{x^4 + 1}$$",
+      "postup_latex": null,
+      "vysledek_latex": "$$\\frac{-\\frac{1}{2\\sqrt{2}}x + \\frac{1}{2}}{x^2 - \\sqrt{2}x + 1} + \\frac{\\frac{1}{2\\sqrt{2}}x + \\frac{1}{2}}{x^2 + \\sqrt{2}x + 1}$$"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 1e",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$R = \\frac{1}{(x + 1)(x^2 + x + 1)^2}$$",
+      "postup_latex": null,
+      "vysledek_latex": "$$\\frac{1}{x + 1} - \\frac{x}{(x^2 + x + 1)^2} - \\frac{x}{x^2 + x + 1}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1a",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$R = \\frac{x^4 + 6x^2 + x - 2}{x^4 - 2x^3}$$",
+      "postup_latex": "neryze racionální funkce $\\implies$ nutné podělit\\n$$R = 1 + \\frac{2x^3 + 6x^2 + x - 2}{x^4 - 2x^3}$$\\nrozložíme jmenovatel: $x^4 - 2x^3 = x^3(x - 2)$\\n$$\\frac{2x^3 + 6x^2 + x - 2}{x^4 - 2x^3} = \\frac{A}{x^3} + \\frac{B}{x^2} + \\frac{C}{x} + \\frac{D}{x - 2} \\quad / \\cdot x^3(x - 2)$$\\n$$2x^3 + 6x^2 + x - 2 = A(x - 2) + Bx(x - 2) + Cx^2(x - 2) + Dx^3$$\\n$x = 0 : -2 = -2A \\implies A = 1$\\n$x = 2 : 40 = 8D \\implies D = 5$\\nPorovnání koeficientů:\\n$x^3 : 2 = C + D \\implies C = -3$\\n$x^2 : 6 = B - 2C \\implies B = 0$",
+      "vysledek_latex": "$$\\frac{x^4 + 6x^2 + x - 2}{x^4 - 2x^3} = 1 + \\frac{1}{x^3} - \\frac{3}{x} + \\frac{5}{x - 2}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1b",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$R = \\frac{7x + 5}{(x - 1)(x + 2)(x + 3)}$$",
+      "postup_latex": "racionální funkce v základním tvaru $\\implies$ rovnou rozklad na parciální zlomky\\n$$\\frac{7x + 5}{(x - 1)(x + 2)(x + 3)} = \\frac{A}{x - 1} + \\frac{B}{x + 2} + \\frac{C}{x + 3} \\quad / \\cdot (x - 1)(x + 2)(x + 3)$$\\n$$7x + 5 = A(x + 2)(x + 3) + B(x - 1)(x + 3) + C(x - 1)(x + 2)$$\\n$x = 1 : 12 = A \\cdot 3 \\cdot 4 \\implies A = 1$\\n$x = -2 : -9 = B \\cdot (-3) \\cdot 1 \\implies B = 3$\\n$x = -3 : -16 = C \\cdot (-4) \\cdot (-1) \\implies C = -4$",
+      "vysledek_latex": "$$\\frac{7x + 5}{(x - 1)(x + 2)(x + 3)} = \\frac{1}{x - 1} + \\frac{3}{x + 2} - \\frac{4}{x + 3}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1c",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$R = \\frac{x + 10}{(x - 2)^2(x + 1)}$$",
+      "postup_latex": "racionální funkce v základním tvaru $\\implies$ rozklad na parciální zlomky\\n$$\\frac{x + 10}{(x - 2)^2(x + 1)} = \\frac{A}{x - 2} + \\frac{B}{x + 1} + \\frac{C}{(x - 2)^2} \\quad / \\cdot (x - 2)^2(x + 1)$$\\n$$x + 10 = A(x - 2)(x + 1) + B(x - 2)^2 + C(x + 1)$$\\n$x = 2 : 12 = C \\cdot (2 + 1) \\implies C = 4$\\n$x = -1 : 9 = B \\cdot ((-1) - 2)^2 \\implies 9 = 9B \\implies B = 1$\\nPorovnání koeficientů u $x^2 : A + B = 0 \\implies A = -1$",
+      "vysledek_latex": "$$\\frac{x + 10}{(x - 2)^2(x + 1)} = -\\frac{1}{x - 2} + \\frac{1}{x + 1} + \\frac{4}{(x - 2)^2}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1d",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$R = \\frac{1}{x^4 + 1}$$",
+      "postup_latex": "ryze lomená racionální funkce\\nrozložíme jmenovatel: $x^4 + 1 = x^4 + 2x^2 + 1 - 2x^2 = (x^2 + 1)^2 - 2x^2 = (x^2 + \\sqrt{2}x + 1)(x^2 - \\sqrt{2}x + 1)$\\n$$\\frac{1}{x^4 + 1} = \\frac{Ax + B}{x^2 - \\sqrt{2}x + 1} + \\frac{Cx + D}{x^2 + \\sqrt{2}x + 1}$$\\n$$1 = (Ax + B)(x^2 + \\sqrt{2}x + 1) + (Cx + D)(x^2 - \\sqrt{2}x + 1)$$\\nporovnání koeficientů:\\n$x^3 : 0 = A + C$\\n$x^2 : 0 = \\sqrt{2}A + B - \\sqrt{2}C + D$\\n$x^1 : 0 = A + \\sqrt{2}B + C - \\sqrt{2}D$\\n$x^0 : 1 = B + D$\\nřešením soustavy je: $A = -\\frac{1}{2\\sqrt{2}}, C = \\frac{1}{2\\sqrt{2}}, B = \\frac{1}{2}, D = \\frac{1}{2}$",
+      "vysledek_latex": "$$\\frac{1}{x^4 + 1} = \\frac{-\\frac{1}{2\\sqrt{2}}x + \\frac{1}{2}}{x^2 - \\sqrt{2}x + 1} + \\frac{\\frac{1}{2\\sqrt{2}}x + \\frac{1}{2}}{x^2 + \\sqrt{2}x + 1}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1e",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$R = \\frac{1}{(x + 1)(x^2 + x + 1)^2}$$",
+      "postup_latex": "ryze lomená racionální funkce\\n$$\\frac{1}{(x + 1)(x^2 + x + 1)^2} = \\frac{A}{x + 1} + \\frac{Bx + C}{(x^2 + x + 1)^2} + \\frac{Dx + E}{x^2 + x + 1}$$\\n$$1 = A(x^4 + 2x^3 + 3x^2 + 2x + 1) + (Bx + C)(x + 1) + (Dx + E)(x + 1)(x^2 + x + 1)$$\\n$x = -1 : A = 1$\\nporovnání koeficientů:\\n$x^4 : 0 = A + D \\implies D = -1$\\n$x^3 : 0 = 2A + 2D + E \\implies E = 0$\\n$x^2 : 0 = 3A + B + 2D + 2E \\implies B = -1$\\n$x^0 : 1 = A + C + E \\implies C = 0$",
+      "vysledek_latex": "$$\\frac{1}{(x + 1)(x^2 + x + 1)^2} = \\frac{1}{x + 1} - \\frac{x}{(x^2 + x + 1)^2} - \\frac{x}{x^2 + x + 1}$$"
+    }
+  ]
+}

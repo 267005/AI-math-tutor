@@ -1,0 +1,359 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_12_DerivaceFunkce_Vasik.pdf",
+  "hlavni_tema": "Derivace funkce",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 12.1",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f$ je vlastní funkce, $x_0 \\in \\mathbb{R}$. Existuje-li vlastní limita $\\lim_{x \\to x_0} \\frac{f(x)-f(x_0)}{x-x_0}$, nazýváme tuto limitu derivací funkce $f$ v bodě $X_0$ a značíme ji $f'(x_0)$. Neexistuje-li tato limita, řekneme, že funkce $f$ nemá v bodě $x_0$ derivaci. Derivace zprava: $f'_+(x) = \\lim_{x \\to x_0^+} \\frac{f(x)-f(x_0)}{x-x_0}$, derivace zleva: $f'_-(x_0) = \\lim_{x \\to x_0^-} \\frac{f(x)-f(x_0)}{x-x_0}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 12.2",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $M \\subseteq D_f$ je množina těch bodů, v nichž má $f$ derivaci. Pak funkce $f'(x_0)$ pro $X_0 \\in M$ se nazývá derivací funkce $f(x)$ a značí se $f'(x)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 12.1",
+      "tema": "vlastnosti_derivace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Funkce $f(x)$ má v bodě $X_0 \\in \\mathbb{R}$ derivaci $\\Leftrightarrow f$ má v $X_0$ derivaci zprava i zleva a platí $f'_+(x_0) = f'_-(x_0)$ \\newline (b) Má-li funkce $f$ v bodě $X_0$ derivaci, pak je v tomto bodě spojitá.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 12.1",
+      "tema": "derivace_absolutni_hodnoty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f(x) = |x|, X_0 = 0$",
+      "postup_latex": "$f'_+(0) = \\lim_{x \\to 0^+} \\frac{|x|-0}{x-0} = \\lim_{x \\to 0^+} \\frac{|x|}{x} = \\lim_{x \\to 0^+} \\frac{x}{x} = 1$, $f'_-(0) = \\lim_{x \\to 0^-} \\frac{|x|-0}{x-0} = \\lim_{x \\to 0^-} \\frac{-x}{x} = -1$",
+      "vysledek_latex": "f'_+(0) \\neq f'_-(0) \\Rightarrow f(x) = |x| \\text{ nemá v bodě } 0 \\text{ derivaci}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 12.2",
+      "tema": "derivace_konstanty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f(x) = C$ má v každém bodě $X_0 \\in \\mathbb{R}$ derivaci rovnou 0.",
+      "postup_latex": "$f'(x_0) = \\lim_{x \\to x_0} \\frac{f(x)-f(x_0)}{x-x_0} = \\lim_{x \\to x_0} \\frac{c-c}{x-x_0} = \\lim_{x \\to x_0} \\frac{0}{x-x_0} = 0$",
+      "vysledek_latex": "0"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Věta 12.2",
+      "tema": "prehled_vzorce_derivovani",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) $(c)' = 0 \\quad (11) (\\arcsin x)' = \\frac{1}{\\sqrt{1-x^2}} \\newline (2) (x^a)' = a \\cdot x^{a-1} \\quad (12) (\\arccos x)' = -\\frac{1}{\\sqrt{1-x^2}} \\newline (3) (e^x)' = e^x \\quad (13) (\\arctan x)' = \\frac{1}{1+x^2} \\newline (4) (a^x)' = a^x \\cdot \\ln a \\quad (14) (\\text{arccotan } x)' = -\\frac{1}{1+x^2} \\newline (5) (\\ln x)' = \\frac{1}{x} \\quad (15) (C \\cdot f(x))' = C \\cdot f'(x) \\newline (6) (\\log_a x)' = \\frac{1}{x \\ln a} \\quad (16) (f \\pm g)' = f' \\pm g' \\newline (7) (\\sin x)' = \\cos x \\quad (17) (f \\cdot g)' = f'g + fg' \\newline (8) (\\cos x)' = -\\sin x \\quad (18) \\left(\\frac{f}{g}\\right)' = \\frac{f'g - fg'}{g^2} \\newline (9) (\\tan x)' = \\frac{1}{\\cos^2 x} \\quad (19) (f[\\varphi(x)])' = f'[\\varphi(x)] \\cdot \\varphi'(x) \\newline (10) (\\text{cotan } x)' = -\\frac{1}{\\sin^2 x} \\quad (20) (f(x)^{g(x)})' = e^{g(x)\\ln f(x)} = e^{g \\ln f} \\left[g'\\ln f + g \\cdot \\frac{f'}{f}\\right]",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (1)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\frac{5x^2}{\\sqrt[5]{x}} + 30\\sqrt[15]{x} + \\frac{6}{\\sqrt[3]{x}}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (2)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\sqrt[3]{\\frac{x^2}{\\sqrt{x^4 \\sqrt{x^3}}}}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (3)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\frac{x^3 + 3x^2 - 1}{x^4 + 2}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (4)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = (5x^4 - 3x^3 + 2x - 11)^6$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (5)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\sqrt[4]{1 + \\sqrt[3]{1 + \\sqrt{x}}}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (6)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\cos(5x + 3)$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (7)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\sin^3 x^5$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (8)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\sin^2(3x + 5)$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (9)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\tan(x^2 + 1)$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (10)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\sin(\\sin(\\sin x))$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (11)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\sin^3(\\cos^2(\\tan x))$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (12)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\frac{\\cos^2 x}{\\cos x^2}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (13)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\log_2^2 x$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (14)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = 3^{\\ln x^2}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (15)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\ln \\text{arccotan } \\frac{1}{\\sqrt{x}}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (16)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = 10^{x \\cdot \\tan x}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (17)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\frac{2}{\\sqrt{\\tan x}}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (18)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = x^{\\sin x}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (19)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = x^{\\sin^2 x^3 \\ln x^2}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (20)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\sqrt{x \\sin x \\sqrt{1 - x^2}}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12.3 (21)",
+      "tema": "zderivujte",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = \\frac{2x + 1}{3} + e^{-5} + e^{-x}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 12.1",
+      "tema": "pravidla_derivovani",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$(f \\cdot g)' = f'g + fg'; (f \\cdot g \\cdot h)' = f'gh + fg'h + fgh', \\dots$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 12.2",
+      "tema": "derivace_limita",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Označíme-li $x = x_0 + h$, lze derivaci podat ve tvaru $f'(x_0) = \\lim_{h \\to 0} \\frac{f(x_0+h)-f(x_0)}{h}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 12.3",
+      "tema": "nevlastni_derivace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řekneme, že funkce $f$ má v bodě $X_0 \\in \\mathbb{R}$ nevlastní derivaci $\\infty (-\\infty)$, právě když platí $\\lim_{x \\to x_0} \\frac{f(x)-f(x_0)}{x-x_0} = \\infty (-\\infty)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 12.4",
+      "tema": "vyssi_derivace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Derivaci funkce řádu $n$ definujeme $n$-krát provedeným opakováním derivace funkce $f$, značíme $f^{(i)}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 12.4",
+      "tema": "vyssi_derivace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$(e^x)^{(n)} = e^x, \\quad (a^x)^{(n)} = a^x \\cdot \\ln^n a$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 12.5",
+      "tema": "vyssi_derivace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f(x) = e^{-x^2}$. Spočtěte $f''(x), f''(0)$.",
+      "postup_latex": "$f'(x) = -2xe^{-x^2}, \\quad f''(x) = -2e^{-x^2} + 4x^2e^{-x^2} = e^{-x^2}(4x^2 - 2)$",
+      "vysledek_latex": "f''(0) = -2"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 12.6",
+      "tema": "vyssi_derivace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f(x) = \\ln(1 + 2x)$. Spočtěte $f'''(x)$.",
+      "postup_latex": "$f'(x) = \\frac{2}{1+2x}, \\quad f''(x) = \\frac{-4}{(1+2x)^2}",
+      "vysledek_latex": "f'''(x) = \\frac{16}{(1+2x)^3}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 12.7",
+      "tema": "vyssi_derivace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočtěte $f'', f''(0), f''(1)$ pro $f(x) = x\\sqrt{x^2+3}$",
+      "postup_latex": null,
+      "vysledek_latex": "f''(0) = 0, f''(1) = \\frac{11}{8}"
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 12.3",
+      "tema": "tecna_normala",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rovnice přímky jdoucí bodem $[x_0, f(x_0)]$ a směrnicí $k$: $y - y_0 = k(x - x_0)$. Přitom směrnice técny je $k_t = f'(x_0)$. Přímka jdoucí bodem $[X_0, f(X_0)]$ kolmo k tečně se nazývá normála. Pro $f'(x_0) \\neq 0$ je směrnice normály $k_n = -\\frac{1}{f'(x_0)}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 12.8",
+      "tema": "tecna_normala",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Napište rovnici tečny a normály k hyperbole $xy = 1$ v bodě $A = [\\frac{1}{2}, 2]$.",
+      "postup_latex": "$y = f(x) = \\frac{1}{x}, f'(x) = -\\frac{1}{x^2}, f'(\\frac{1}{2}) = -4 \\newline t: y - 2 = -4(x - \\frac{1}{2}) \\Rightarrow 4x + y - 4 = 0 \\newline n: y - 2 = \\frac{1}{4}(x - \\frac{1}{2}) \\Rightarrow 2x - 8y + 15 = 0$",
+      "vysledek_latex": "t: 4x + y - 4 = 0, n: 2x - 8y + 15 = 0"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 12.9",
+      "tema": "uhel_krivek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete úhel, pod kterým se protínají grafy funkcí $f_1(x) = x^2, f_2(x) = x^3$.",
+      "postup_latex": "$x^2 = x^3, x^3 - x^2 = 0, x^2(x-1) = 0 \\Rightarrow \\text{Průsečíky } [1,1] \\text{ a } [0,0] \\newline (1) A = [1,1], f'_1 = 2x, f'_2 = 3x^2, h_1 = 2, h_2 = 3, \\tan \\alpha = \\frac{h_1-h_2}{1+h_1h_2} = \\frac{1}{7} \\newline (2) B = [0,0], h_1 = h_2 = 0, \\alpha = 0$",
+      "vysledek_latex": "\\alpha = \\text{arccotan } 7"
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 12.4",
+      "tema": "fyzikalni_aplikace_derivace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $s(t)$ je dráha bodu za čas $t$. Pak $\\frac{s(t)-s(t_0)}{t-t_0}$ znamená rychlost... Pak $v = s'(t_0)$ značí okamžitou rychlost bodu v čase $t_0$, a $a = s''(t_0) = v'(t_0)$ je zrychlení.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

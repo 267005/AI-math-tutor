@@ -1,0 +1,152 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_22_Mikulacek.pdf",
+  "hlavni_tema": "integrace_racionalne_lomene_funkce",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "integrace_racionalne_lomene_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\int R(x) \\, dx = \\int \\frac{P_m(x)}{Q_n(x)} \\, dx$$\nRacionálně lomenou funkci $R(x)$ převedeme na parciální zlomky a ty pak zintegrujeme. V rámci kurzu 1M se bude řešit pouze integrace racionálně lomené funkce, pokud jmenovatel nemá komplexní kořeny.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "parcialni_zlomky_prvniho_typu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Integrace parciálních zlomků prvního typu (reálné kořeny):\n$$\\int \\frac{1}{(x - \\alpha)^k} \\, dx = \\begin{bmatrix} \\text{substituce} \\\\ x - \\alpha = t \\end{bmatrix}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "parcialni_zlomky_druheho_typu",
+      "metodicky_pokyn": "Integrál převedeme na součet dvou integrálů, z nichž první má v čitateli derivaci trojčlenu ze jmenovatele a druhý nemá v čitateli x.",
+      "obsah_latex": "Integrace parciálních zlomků druhého typu (komplexní kořeny):\n$$\\int \\frac{Bx + C}{(x^2 + 2x + q)^k} \\, dx$$\nkde trojčlen $x^2 + 2x + q$ má záporný diskriminant (nemá reálné kořeny).\n$$\\int \\frac{Bx + C}{(x^2 + 2x + q)^k} \\, dx = \\frac{B}{2} \\int \\frac{2x + 2}{(x^2 + 2x + q)^k} \\, dx + \\int \\frac{D}{(x^2 + 2x + q)^k} \\, dx$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "1.",
+      "tema": "parcialni_zlomky_druheho_typu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\int \\frac{2x + 2}{(x^2 + 2x + q)^k} \\, dx = \\begin{bmatrix} \\text{substituce} \\\\ x^2 + 2x + q = t \\end{bmatrix}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "2.",
+      "tema": "parcialni_zlomky_druheho_typu",
+      "metodicky_pokyn": "jmenovatel doplníme na čtverec",
+      "obsah_latex": "$$\\int \\frac{1}{(x^2 + 2x + q)^k} \\, dx = \\begin{bmatrix} \\text{jmenovatel doplníme} \\\\ \\text{na čtverec} \\end{bmatrix} = \\int \\frac{1}{[(x - a)^2 + b^2]^k} \\, dx = \\begin{bmatrix} \\text{substituce} \\\\ x - a = bt \\end{bmatrix}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "rekurzivni_vzorec",
+      "metodicky_pokyn": "Nakonec to převedeme na",
+      "obsah_latex": "$$I_k = \\int \\frac{1}{(t^2 + 1)^k} \\, dt = \\frac{2k - 3}{2k - 2} I_{k-1} + \\frac{1}{2k - 2} \\frac{t}{(t^2 + 1)^{k-1}}, \\quad I_1 = \\operatorname{arctg} t$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 1 (a)",
+      "tema": "integrace_racionalne_lomene_funkce",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "$$\\int \\frac{4 - 4x}{4x^2 - 4x + 1} \\, dx$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 1 (b)",
+      "tema": "integrace_racionalne_lomene_funkce",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "$$\\int \\frac{6x + 6}{2x^2 + 3x} \\, dx$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 1 (c)",
+      "tema": "integrace_racionalne_lomene_funkce",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "$$\\int \\frac{x^2 - x + 7}{(x - 2)^2(x + 1)} \\, dx$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 1 (d)",
+      "tema": "integrace_racionalne_lomene_funkce",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "$$\\int \\frac{4x^2 - 12x - 10}{(x^2 - 5)(x - 6)} \\, dx$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 1 (e)",
+      "tema": "integrace_racionalne_lomene_funkce",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "$$\\int \\frac{x}{(x - 1)(x + 1)^2} \\, dx$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (a)",
+      "tema": "integrace_racionalne_lomene_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\int \\frac{4 - 4x}{4x^2 - 4x + 1} \\, dx$$",
+      "postup_latex": "$$\\int \\frac{4 - 4x}{(2x - 1)^2} \\, dx = \\int \\left[ -\\frac{2}{2x - 1} + \\frac{2}{(2x - 1)^2} \\right] \\, dx = -\\int \\frac{2}{2x - 1} \\, dx + \\int \\frac{2}{(2x - 1)^2} \\, dx$$",
+      "vysledek_latex": "$$-\\ln |2x - 1| - \\frac{1}{2x - 1} + c$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (b)",
+      "tema": "integrace_racionalne_lomene_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\int \\frac{6x + 6}{2x^2 + 3x} \\, dx$$",
+      "postup_latex": "$$\\int \\left( \\frac{2}{x} + \\frac{2}{2x + 3} \\right) \\, dx = 2\\ln |x| + \\ln |2x + 3|$$",
+      "vysledek_latex": "$$\\ln |x^2(2x + 3)| + c$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (c)",
+      "tema": "integrace_racionalne_lomene_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\int \\frac{x^2 - x + 7}{(x - 2)^2(x + 1)} \\, dx$$",
+      "postup_latex": "$$\\int \\left( \\frac{1}{x + 1} + \\frac{3}{(x - 2)^2} \\right) \\, dx = \\ln |x + 1| - \\frac{3}{x - 2}$$",
+      "vysledek_latex": "$$\\ln |x + 1| - \\frac{3}{x - 2} + c$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (d)",
+      "tema": "integrace_racionalne_lomene_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\int \\frac{4x^2 - 12x - 10}{(x^2 - 5)(x - 6)} \\, dx$$",
+      "postup_latex": "$$\\int \\left( \\frac{1}{x - \\sqrt{5}} + \\frac{1}{x + \\sqrt{5}} + \\frac{2}{x - 6} \\right) \\, dx = \\ln |x - \\sqrt{5}| + \\ln |x + \\sqrt{5}| + 2\\ln |x - 6|$$",
+      "vysledek_latex": "$$\\ln |x^2 - 5| + 2\\ln |x - 6| + c$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (e)",
+      "tema": "integrace_racionalne_lomene_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\int \\frac{x}{(x - 1)(x + 1)^2} \\, dx$$",
+      "postup_latex": "$$\\int \\left( \\frac{1}{4} \\frac{1}{x - 1} - \\frac{1}{4} \\frac{1}{x - 1} + \\frac{1}{2} \\frac{1}{(x - 1)^2} \\right) \\, dx$$",
+      "vysledek_latex": "$$\\frac{1}{4}\\ln |x - 1| - \\frac{1}{4}\\ln |x + 1| - \\frac{1}{2(x + 1)} + c$$"
+    }
+  ]
+}

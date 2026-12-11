@@ -1,0 +1,197 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_08_Polynomy_Vasik.pdf",
+  "hlavni_tema": "polynomy",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 8.1",
+      "tema": "polynomy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Polynom je funkce tvaru $P(x) = a_n X^n + a_{n-1} X^{n-1} + ... + a_1 x + a_0$, $a_n \\neq 0$. $n$...stupeň polynomu, $a_i \\in \\mathbb{R}$...koeficienty.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.1",
+      "tema": "polynomy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "0. stupně $P(x) = a_0, a_0 \\neq 0$ ...lineární polynomy. Grafem je přímka\\\\1. stupně $P(x) = a_1 x + a_0, a_1 \\neq 0$ ...lineární polynomy. Grafem je přímka\\\\2. stupně $P(x) = a_2 x^2 + a_1 x + a_0, a_2 \\neq 0$ ...kvadratické\\\\3. stupně ...($***$)",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 8.1",
+      "tema": "komplexni_cisla",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Komplexní číslo $\\alpha = a + bi$, $i^2 = -1$, tj. $i = \\sqrt{-1}$; $\\alpha = a - bi$...komplexně sdružené",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 8.2",
+      "tema": "koreny_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Číslo $\\alpha$ (reálné nebo komplexní) se nazývá kořenem polynomu $P(x) \\Leftrightarrow P(\\alpha) = 0$. Říkáme též, že $\\alpha$ je řešením algebraické rovnice $P(x) = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.2",
+      "tema": "koreny_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$x^2 + x - 2$ má kořeny $\\alpha_1 = 1, \\alpha_2 = -2$\\\\ $x^4 - 1$ má kořeny $1, -1, i, -i$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 8.2",
+      "tema": "hledani_korenu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Hledání kořenů polynomů)\\\\\n(a) $n = 0, 1, 2$ ...jednoduché\\\\ $n = 3$ ...Cartanovy vzorce, podobně $n = 4$\\\\ $n > 4$ ...neexistuje vzorec\\\\\\n(b) Odhad racionálních a celočíselných kořenů $P(x) = A_n X^n + ... + A_0, A_i \\in \\mathbb{Z}$:\\\\- Každý celočíselný kořen dělí číslo $A_0$\\\\- Každý racionální kořen $\\alpha = \\frac{p}{q}$ ($***$) $p/A_0, q/A_0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.1",
+      "tema": "zakladni_veta_algebry",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Základní věta algebry). Každý polynom stupně $n \\ge 1$ má alespoň jeden kořen.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.2",
+      "tema": "rozklad_na_korenove_faktory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(O rozkladu polynomu na kořenové faktory). Ke každému polynomu $P(x)$ stupně $n \\ge 1$ existuje $n$ čísel $\\alpha_1, ..., \\alpha_n \\in \\mathbb{C}$ tak, že $P(x) = a_n(x - \\alpha_1)(x - \\alpha_2)...(x - \\alpha_n)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 8.3",
+      "tema": "rozklad_na_korenove_faktory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Je zřejmé, že všechna čísla $\\alpha_i$ jsou kořeny polynomu $P(x)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 8.4",
+      "tema": "nasobnost_korenu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "V rozkladu ($***$) se mohou některé členy $(x - \\alpha_i)$ opakovat víckrát. Pokud se v tomto rozkladu vyskytuje člen $(x - \\alpha)$ právě $k$-krát, tak říkáme, že $\\alpha$ je $K$-násobným kořenem polynomu $P(x)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.3",
+      "tema": "nasobnost_korenu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$P(x) = x^2 - 2x + 1 = (x-1)^2, \\quad X_{1,2} = 1$\\\\ $P(x) = x^4 - x^3 = x^3(x-1), \\quad X_{1,2,3} = 0, x_4 = 1$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Důsledek 8.1",
+      "tema": "koreny_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Polynom stupně $n$ má právě $n$ kořenů, jestliže přitom $K$-násobný kořen počítáme $K$-krát.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.3",
+      "tema": "komplexni_koreny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Má-li polynom $P(x)$ komplexní kořen $\\alpha$, pak má i komplexně sdružený kořen $\\bar{\\alpha}$, přičemž násobnosti obou těchto kořenů jsou stejné.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.4",
+      "tema": "sestaveni_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete polynom nejnižšího stupně, znáte-li jeho kořeny $x = 0$...trojnásobný, $x = 2$, $x = \\pm i$.",
+      "postup_latex": "$P(x) = x^3(x - 2)(x + 1)(x - 1) = (x^4 - 2x^3)(x^2 + 1) = x^6 - 2x^5 + x^4 - 2x^3$",
+      "vysledek_latex": "P(x) = x^6 - 2x^5 + x^4 - 2x^3"
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 8.5",
+      "tema": "kvadraticky_trojclen",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Kvadratický trojčlen $x^2 + px + q$, $D = p^2 - 4q$...diskriminant\\\\ (a) $D \\ge 0 : x^2 + px + q = 0$ má reálné kořeny $\\alpha_1, \\alpha_2$, takže $x^2 + px + q = (x - \\alpha_1)(x - \\alpha_2)$\\\\ (b) $D < 0 : x^2 + px + q = 0$ nemá reálné kořeny, nelze rozložit na součin v $\\mathbb{R}$. Tedy trojčlen s $D < 0$ má dva komplexní kořeny $\\alpha, \\bar{\\alpha}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.5",
+      "tema": "rozklad_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$x^2 + 1$ ...nemá reálné kořeny, nelze rozložit na součin v $\\mathbb{R}$, v $\\mathbb{C}$ ano\\\\ $x^2 + x + 1$ ...nemá reálné kořeny, nelze rozložit na součin v $\\mathbb{R}$, v $\\mathbb{C}$ ano\\\\ $x^2 - 3x + 2$ ...$x_1 = 2, x_2 = 1$, $x^2 - 3x + 2 = (x - 2)(x - 1)$ je rozklad v $\\mathbb{R}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 8.6",
+      "tema": "rozklad_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Přestože polynom se záporným diskriminantem $D < 0$ má dva imaginární kořeny $\\alpha, \\bar{\\alpha} \\in \\mathbb{C}$ tak platí: Dvojici imaginárních kořenů $\\alpha, \\bar{\\alpha}$ v rozkladu ($***$) odpovídá kvadratický trojčlen $x^2 + px + q$ se záporným diskriminantem.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.4",
+      "tema": "rozklad_v_realnovem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(O rozkladu polynomu v $\\mathbb{R}$). Nechť $\\alpha_1, ..., \\alpha_u \\in \\mathbb{R}$ jsou všechny reálné kořeny polynomu $P(x)$, přičemž násobnost $\\alpha_i$ je $h_i$. Pak $P(x) = (x - \\alpha_1)^{K_1} ... (x - \\alpha_u)^{K_u} [x^2 + p_1 x + q_1]^{l_1} ... [x^2 + p_0 x + q_0]^{l_0}$ kde $x^2 + p_j x + q_j$ jsou nerozložitelné kvadratické trojčleny se záporným diskriminantem, které odpovídají komplexním kořenům $P(x)$. Dále, $K_1 + ... + K_u + 2(l_1 + ... + l_0) = n$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.6",
+      "tema": "rozklad_v_realnovem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozložte na součin v $\\mathbb{R}$:\\\\ (a) $x^4 - 1 = (x^2 + 1)(x^2 - 1) = (x + 1)(x - 1)(x^2 + 1)$\\\\ (b) $16x^4 - 9 = (2x - \\sqrt{3})(2x + \\sqrt{3})(4x^2 + 3)$\\\\ (c) $x^2 + 2x + 5$ : nelze dále rozložit\\\\ (d) $x^3 + 1 = (x + 1)(x^2 - x + 1)$\\\\ (e) $x^4 + 1 = (x^4 + 2x^2 + 1) - 2x^2 = (x^2 + 1 - \\sqrt{2}x)(x^2 + 1 + \\sqrt{2}x)$\\\\ (f) $x^8 - 16$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 8.7",
+      "tema": "deleni_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Z rozkladu ($***$) plyne: Vydělením polynomu $P(x)$ polynomem $(x - \\alpha)$ získáme polynom $Q(x)$, jehož stupeň je o 1 menší než $P(x)$, tj. $P(x) : (x - \\alpha) = Q(x)$, $P(x) = (x - \\alpha)Q(x)$, $\\text{st} Q(x) = \\text{st}(P(x)) - 1$. Je-li $\\alpha \\in \\mathbb{C}$ imaginární kořen, tak $Q(x)$ má komplexní koeficienty.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.7",
+      "tema": "koreny_a_rozklad",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete kořeny $P(x) = x^5 - 4x^4 + x^3 - 4x^2$ a rozložte polynom na součin.",
+      "postup_latex": "Řeš.: $P(x) = x^2(x^3 - 4x^2 + x - 4) \\quad x_{1,2} = 0$...dvojnásobný kořen\\\\ $x^3 - 4x^2 + x - 4$ : kandidáti $\\pm 1, \\pm 2, \\pm 4$\\\\ $x_3 = 4$; snížíme stupeň vydělením: $(x^3 - 4x^2 + x - 4) : (x - 4) = x^2 + 1$\\\\ $x^2 + 1 : x_4 = i, x_5 = -i$.",
+      "vysledek_latex": "\\text{Rozklad v } \\mathbb{C} : P(x) = x^2(x - 4)(x + i)(x - i)\\\\ \\text{Rozklad v } \\mathbb{R} : P(x) = x^2(x - 4)(x^2 + 1)"
+    }
+  ]
+}

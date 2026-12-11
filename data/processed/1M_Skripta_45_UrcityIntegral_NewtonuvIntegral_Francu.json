@@ -1,0 +1,116 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_45_UrcityIntegral_NewtonuvIntegral_Francu.pdf",
+  "hlavni_tema": "Newtonův integrál a výpočet určitého integrálu",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "newtonuv_integral_uvod",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určitý integrál (kromě speciálních případů) nepočítáme podle definice Riemannova integrálu, ale pomocí primitivní funkce, tzv. Newtonova integrálu. Souvislost mezi Riemannovým integrálem a primitivní funkcí dává Newtonova-Leibnizova formule, pomocí které definujeme Newtonův integrál. K tomu potřebujeme větu o střední hodnotě.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 9.13",
+      "tema": "veta_o_stredni_hodnote_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je spojitá funkce na uzavřeném intervalu $\\langle a, b \\rangle$, $a < b$. Potom existuje bod $c \\in (a, b)$ takový, že $$\\int_a^b f(x)\\,dx = f(c) \\cdot (b - a)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "dukaz",
+      "oznaceni": null,
+      "tema": "veta_o_stredni_hodnote_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Obor hodnot funkce $f(x)$ spojité na intervalu $\\langle a, b \\rangle$ je uzavřený interval, který označíme $\\langle A, B \\rangle$. Podle tvrzení (g) Věty 9.10 platí nerovnost $A(b - a) \\le \\int_a^b f(x) \\le B(b - a)$, odkud plyne $$A \\le \\frac{1}{b - a} \\int_a^b f(x)\\,dx \\equiv y^* \\le B.$$ Funkce $f(x)$ je spojitá a nabývá proto všech hodnot v intervalu $\\langle A, B \\rangle$. Existuje tedy bod $c \\in (a, b)$ takový, že platí $f(c) = y^*$. Bod $c$ splňuje požadovanou rovnost.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": null,
+      "tema": "veta_o_stredni_hodnote_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Věta tvrdí, že pro spojitou funkci $f(x)$ na intervalu $\\langle a, b \\rangle$ existuje hodnota $f(c)$ taková, že obdélník s výškou $f(c)$ nad intervalem $\\langle a, b \\rangle$ má stejný obsah jako plocha pod grafem funkce $f(x)$ na stejném intervalu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 9.14",
+      "tema": "newtonuv_leibnizuv_vzorec",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je spojitá funkce na uzavřeném intervalu $\\langle a, b \\rangle$ a $F(x)$ primitivní funkce k funkci $f(x)$ na stejném intervalu. Potom Riemannův integrál funkce $f(x)$ lze vyjádřit pomocí primitivní funkce $F(x)$: $$\\int_a^b f(x)\\,dx = F(b) - F(a)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 9.15",
+      "tema": "newtonuv_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je spojitá funkce na uzavřeném intervalu $\\langle a, b \\rangle$ a $F(x)$ je funkce primitivní k funkci $f(x)$ na stejném intervalu. Potom Newtonův integrál funkce $f(x)$ na intervalu $\\langle a, b \\rangle$ je rozdíl hodnot funkce $F(x)$: $$\\int_a^b f(x)\\,dx = F(b) - F(a) = \\left[ \\lim_{x \\to b^-} F(x) - \\lim_{x \\to a^+} F(x) \\right]$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 9.16",
+      "tema": "newtonuv_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Primitivní funkce $F(x)$ k funkci $f(x)$ se liší jen o aditivní konstantu, píšeme $F(x) + c$, v jejich rozdílu se tyto konstanty odečtou. Newtonův integrál je tedy určen jednoznačně. Při výpočtu určitého integrálu k primitivní funkci $F(x)$ proto nepřidáváme konstantu $+c$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.17",
+      "tema": "urcity_integral_konstanta",
+      "metodicky_pokyn": "Spočítejte integrál z konstantní funkce k na omezeném intervalu.",
+      "obsah_latex": "$$\\int_a^b k\\,dx$$",
+      "postup_latex": "Primitivní funkcí k funkci $f(x) = k$ je $F(x) = kx + c$. Proto $$\\int_a^b k\\,dx = [kx + c]_a^b = kb + c - ka - c = kb - ka = k(b - a)$$",
+      "vysledek_latex": "k(b - a)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.18",
+      "tema": "urcity_integral_polynom",
+      "metodicky_pokyn": "Spočítejte integrál kvadratické funkce.",
+      "obsah_latex": "$$\\int_0^6 x(6 - x)\\,dx$$",
+      "postup_latex": "$$\\int_0^6 (6x - x^2)\\,dx = \\left[ 6\\frac{x^2}{2} - \\frac{x^3}{3} \\right]_0^6 = 3 \\cdot 6^2 - \\frac{6^3}{3} = 108 - 72 = 36$$",
+      "vysledek_latex": "36"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.19",
+      "tema": "urcity_integral_goniometricke_funkce",
+      "metodicky_pokyn": "Spočítejte integrál z funkce.",
+      "obsah_latex": "$$\\int_0^\\pi \\sin x\\,dx$$",
+      "postup_latex": "Primitivní funkce k funkci $f(x) = \\sin x$ je $F(x) = -\\cos x$. $$\\int_0^\\pi \\sin x\\,dx = [-\\cos x]_0^\\pi = -\\cos \\pi - (-\\cos 0) = -(-1) - (-1) = 1 + 1 = 2$$",
+      "vysledek_latex": "2"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 9.20",
+      "tema": "vlastnosti_urciteho_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro určité integrály platí: (a) Integrál je lineární v integrované funkci pro funkce $f(x), g(x)$ na intervalu pro $a < b$: $$\\int_a^b c f(x)\\,dx = c \\int_a^b f(x)\\,dx, \\quad \\int_a^b [f(x) + g(x)]\\,dx = \\int_a^b f(x)\\,dx + \\int_a^b g(x)\\,dx$$ (b) Integrál je aditivní vzhledem k integračnímu oboru: pro $a < c < b$ platí $$\\int_a^b f(x)\\,dx = \\int_a^c f(x)\\,dx + \\int_c^b f(x)\\,dx$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 9.21",
+      "tema": "sude_a_liche_funkce_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro určitý integrál přes symetrický interval $(-d, d)$, kde $0 < d \\le \\infty$ platí: (a) Jestliže funkce $f(x)$ je sudá, tj. $f(-x) = f(x)$ pro všechna $x \\in (-d, d)$, potom platí: $$\\int_{-d}^d f(x)\\,dx = 2 \\int_0^d f(x)\\,dx$$ (b) Jestliže funkce $f(x)$ je lichá, tj. $f(-x) = -f(x)$, a $\\int_0^d f(x) \\neq \\pm\\infty$, potom $$\\int_{-d}^d f(x)\\,dx = 0$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

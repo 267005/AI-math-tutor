@@ -1,0 +1,188 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_03_Mikulacek.pdf",
+  "hlavni_tema": "Matice a determinanty",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": null,
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Determinant lze počítat pouze u čtvercových matic. Funkce, která přiřadí čtvercové matici číslo (skalár). Čtvercová matice $A$ je taková matice, kde počet řádků je roven počtu sloupců. Determinant čtvercové matice $A$ typu $(n, n)$ značíme $|A|$ nebo $\\det(A)$. Determinanty stupně 1, 2, a 3 počítáme následujícími vzorci:\\n- $n = 1$: Determinant matice $A = a_{11}$\\n- $n = 2$: Determinant počítáme křížovým pravidlem $\\det(A) = \\begin{vmatrix} a_{11} & a_{12} \\\\ a_{21} & a_{22} \\end{vmatrix} = a_{11}a_{22} - a_{12}a_{21}$\\n- $n = 3$: Determinant počítáme Sarrusovým pravidlem $\\det(A) = \\begin{vmatrix} a_{11} & a_{12} & a_{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\end{vmatrix} = a_{11}a_{22}a_{33} + a_{21}a_{32}a_{13} + a_{31}a_{22}a_{33} - (a_{13}a_{22}a_{31} + a_{23}a_{32}a_{11} + a_{33}a_{12}a_{21})$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": null,
+      "tema": "submatice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Submatice $A_{ij}$ vznikne z matice $A$ vynecháním $i$-tého řádku a $j$-tého sloupce. Subdeterminant (minor) ze submatice $A_{ij}$ značíme $\\det(A_{ij})$. Matice je regulární, pokud $\\det(A) \\neq 0$ a singulární, pokud $\\det(A) = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Laplaceova věta",
+      "tema": "laplaceova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Determinant stupně $n \\geq 2$ lze rozepsat pomocí rozvoje podle $i$-tého řádku na součet $n$ subdeterminantů stupně $n - 1$:\\n$$\\det(A) = \\sum_{k=1}^{n} (-1)^{i+k} a_{ik} \\det(A_{ik})$$\\nnebo pomocí rozvoje podle $j$-tého sloupce opět na součet $n$ subdeterminantů stupně $n - 1$:\\n$$\\det(A) = \\sum_{k=1}^{n} (-1)^{k+j} a_{kj} \\det(A_{kj}).$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "elementarni_radkove_upravy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Při elementárních řádkových úpravách matice $A$ hodnota determinantu $\\det(A)$:\\n(a) změní znaménko při výměně dvou řádků,\\n(b) se vynásobí číslem $c$ pokud jeden řádek vynásobíme číslem $c$,\\n(c) se nezmění, pokud k danému řádku přičteme násobek jiného řádku.\\nDeterminant je nulový, pokud obsahuje nulový řádek nebo má dva stejné řádky anebo je jeden řádek násobkem druhého (jsou lineárně závislé). Transponováním se hodnota determinantu nemění, tedy platí: $\\det(A^T) = \\det(A)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "hodnost_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočtěte hodnost dané matice:\\n$A = \\begin{pmatrix} 3 & -2 & 4 & 2 \\\\ 1 & 2 & -4 & 1 \\\\ 2 & 0 & 1 & 5 \\\\ 2 & 3 & -1 & 2 \\end{pmatrix}$",
+      "postup_latex": "Aplikací elementárních řádkových úprav převedeme matici na schodovitý tvar.",
+      "vysledek_latex": "h(A) = 4"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "maticove_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dokažte, že daná matice $A$ vyhovuje rovnici $X^2 - 6X + 7E = 0$.\\n$A = \\begin{pmatrix} 1 & -1 \\\\ 2 & 5 \\end{pmatrix}$",
+      "postup_latex": "Dosadíme matici $A$ do levé strany rovnice a provedeme maticové operace.",
+      "vysledek_latex": "\\begin{pmatrix} 0 & 0 \\\\ 0 & 0 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3a",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete determinant následující matice:\\n$A = \\begin{pmatrix} 3 & 2 \\\\ 5 & 4 \\end{pmatrix}$",
+      "postup_latex": "\\det(A) = \\begin{vmatrix} 3 & 2 \\\\ 5 & 4 \\end{vmatrix} = 3 \\cdot 4 - 2 \\cdot 5",
+      "vysledek_latex": "2"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3b",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete determinant následující matice:\\n$B = \\begin{pmatrix} \\sqrt{a} & -1 \\\\ a & \\sqrt{a} \\end{pmatrix}$",
+      "postup_latex": "\\det(B) = \\begin{vmatrix} \\sqrt{a} & -1 \\\\ a & \\sqrt{a} \\end{vmatrix} = \\sqrt{a} \\cdot \\sqrt{a} - (-1) \\cdot a",
+      "vysledek_latex": "2a"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3c",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete determinant následující matice:\\n$C = \\begin{pmatrix} \\sin x & \\cos x \\\\ -\\cos x & \\sin x \\end{pmatrix}$",
+      "postup_latex": "\\det(C) = \\begin{vmatrix} \\sin x & \\cos x \\\\ -\\cos x & \\sin x \\end{vmatrix} = \\sin x \\cdot \\sin x - \\cos x \\cdot (-\\cos x)",
+      "vysledek_latex": "1"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4",
+      "tema": "laplaceuv_rozvoj",
+      "metodicky_pokyn": "Určete determinant pomocí Laplaceova rozvoje",
+      "obsah_latex": "$A = \\begin{pmatrix} 1 & 2 & 1 \\\\ 0 & 1 & -1 \\\\ 3 & 1 & 2 \\end{pmatrix}$",
+      "postup_latex": "Provedeme rozvoj podle vhodného řádku či sloupce.",
+      "vysledek_latex": "-6"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5a",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$A = \\begin{pmatrix} 3 & -2 & 4 \\\\ -1 & 5 & 3 \\\\ 2 & -4 & -3 \\end{pmatrix}$",
+      "postup_latex": "Výpočet pomocí Sarrusova pravidla.",
+      "vysledek_latex": "-39"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5b",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$B = \\begin{pmatrix} 2 & 6 & -1 \\\\ 3 & -2 & 4 \\\\ 1 & 5 & -3 \\end{pmatrix}$",
+      "postup_latex": "Výpočet pomocí Sarrusova pravidla.",
+      "vysledek_latex": "33"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5c",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$C = \\begin{pmatrix} 0 & 2 & 0 \\\\ 3 & 1 & -2 \\\\ 0 & -3 & 0 \\end{pmatrix}$",
+      "postup_latex": "Rozvoj podle prvního sloupce nebo řádku.",
+      "vysledek_latex": "0"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5d",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$D = \\begin{pmatrix} a & 1 & a \\\\ -1 & a & 1 \\\\ a & -1 & a \\end{pmatrix}$",
+      "postup_latex": "Výpočet pomocí Sarrusova pravidla.",
+      "vysledek_latex": "4a"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 6a",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$A = \\begin{pmatrix} 3 & 2 & 0 & 5 \\\\ 1 & 2 & -1 & 4 \\\\ 2 & -7 & 6 & 0 \\\\ -8 & 0 & 8 & 9 \\end{pmatrix}$",
+      "postup_latex": "Laplaceův rozvoj podle třetího řádku.",
+      "vysledek_latex": "-553"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 6b",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$B = \\begin{pmatrix} 1 & 2 & -1 & 3 \\\\ -2 & 0 & 0 & 2 \\\\ -1 & 1 & 0 & 4 \\\\ 2 & 3 & 0 & -1 \\end{pmatrix}$",
+      "postup_latex": "Laplaceův rozvoj podle třetího sloupce.",
+      "vysledek_latex": "-16"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 6c",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$C = \\begin{pmatrix} 3 & 1 & 1 & -1 \\\\ 2 & 1 & 0 & 1 \\\\ 4 & 2 & -3 & 5 \\\\ 6 & 1 & -2 & 0 \\end{pmatrix}$",
+      "postup_latex": "Úprava na trojúhelníkový tvar nebo Laplaceův rozvoj.",
+      "vysledek_latex": "-3"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 6d",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$D = \\begin{pmatrix} -1 & 1 & 1 & 1 \\\\ 1 & -1 & 1 & 1 \\\\ 1 & 1 & -1 & 1 \\\\ 1 & 1 & 1 & -1 \\end{pmatrix}$",
+      "postup_latex": "Úprava pomocí řádkových operací.",
+      "vysledek_latex": "-16"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7a",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$A = \\begin{pmatrix} 2 & -4 & 6 \\\\ 5 & 10 & -10 \\\\ -3 & -6 & 0 \\end{pmatrix}$",
+      "postup_latex": "Vytknutí konstant z řádků.",
+      "vysledek_latex": "-240"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7b",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$B = \\begin{pmatrix} 7 & -2 & 0 & 5 \\\\ -2 & 6 & -2 & 2 \\\\ 0 & -2 & 5 & 3 \\\\ 5 & 2 & 3 & 4 \\end{pmatrix}$",
+      "postup_latex": "Úprava matice pomocí řádkových a sloupcových operací.",
+      "vysledek_latex": "-972"
+    }
+  ]
+}

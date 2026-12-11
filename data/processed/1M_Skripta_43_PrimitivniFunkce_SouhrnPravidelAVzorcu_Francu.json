@@ -1,0 +1,125 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_43_PrimitivniFunkce_SouhrnPravidelAVzorcu_Francu.pdf",
+  "hlavni_tema": "Primitivní funkce - souhrn pravidel a vzorců",
+  "bloky": [
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Existence a jednoznačnost",
+      "tema": "primitivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Každá funkce spojitá na otevřeném intervalu $I$ má na tomto intervalu primitivní funkci. Primitivní funkce, pokud existuje, je určena jednoznačně až na aditivní konstantu, je jich proto nekonečně mnoho: je-li $F(x)$ primitivní, také $F(x) + c$ je primitivní.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Linearita",
+      "tema": "linearita_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Integrál je lineární, tj. zachovává součet a násobek číslem: $$\\int (a \\cdot f(x) + b \\cdot g(x)) \\, dx = a \\cdot \\int f(x) \\, dx + b \\cdot \\int g(x) \\, dx$__, přičemž pokud existují integrály na pravé straně, existuje i integrál na levé straně.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Integrace po částech",
+      "tema": "per_partes",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Integrace po částech (\\uv{per partes}): $$\\int u'(x) v(x) \\, dx = u(x) v(x) - \\int u(x) v'(x) \\, dx$$ přičemž pokud existují integrály na pravé straně, existuje i integrál na levé straně.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Substituce prvního druhu",
+      "tema": "substituce_prvniho_druhu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $g(x)$ diferencovatelná funkce definovaná na intervalu $(a, b)$ s hodnotami v $(A, B)$ a $f(t)$ funkce definovaná na intervalu $(A, B)$ s primitivní funkcí $F(t)$ na $(A, B)$. Potom platí $$\\int f(g(x)) \\cdot g'(x) \\, dx = F(g(x)) + c, \\quad x \\in (a, b)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Substituce druhého druhu",
+      "tema": "substituce_druheho_druhu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je spojitá funkce definovaná na intervalu $(a, b)$ a nechť $\\varphi(t)$ je funkce $\\varphi : t \\in (\\alpha, \\beta) \\mapsto x = \\varphi(t) \\in (a, b)$ spojitá a prostá (tj. rostoucí nebo klesající), která má na intervalu $(\\alpha, \\beta)$ spojitou derivaci $\\varphi'(t)$. Označme $t = \\psi(x)$ funkce inverzní k funkci $x = \\varphi(t)$, tj. $x = \\varphi(\\psi(x))$. Potom platí $$\\int f(x) \\, dx = H(\\psi(x)) + c, \\quad x \\in (a, b)$$, kde funkce $H(t)$ je funkce primitivní k funkci $f(\\varphi(t)) \\cdot \\varphi'(t)$, tj. $H(t) = \\int f(\\varphi(t)) \\cdot \\varphi'(t) \\, dt$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Speciální případy substituce",
+      "tema": "specialni_substituce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(i) Lineární substituce. Nechť $F(\\xi)$ je primitivní funkce k funkci $f(\\xi)$ na intervalu $I = (\\alpha, \\beta)$, přičemž $a \\neq 0$. Potom $$\\int f(ax + b) \\, dx = \\frac{1}{a} F(ax + b) + c, \\quad x \\in I^*$$ kde $I^*$ je interval s koncovými body $(\\alpha - b)/a$, $(\\beta - b)/a$. (ii) Logaritmická substituce. Pro funkci typu $f'(x)/f(x)$ platí: Bud' $f(x)$ diferencovatelná funkce nenulová na intervalu $I$. Potom $$\\int \\frac{f'(x)}{f(x)} \\, dx = \\ln(|f(x)|) + c, \\quad x \\in I$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": null,
+      "tema": "vyssi_transcendentni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Připomeňme, že každá spojitá funkce $f(x)$ má primitivní funkce $F(x)$, ale ne vždy lze primitivní funkci $F(x)$ vyjádřit pomocí elementárních funkcí, i když $f(x)$ je kombinace elementárních funkcí. V těchto případech primitivní funkce patří mezi tzv. vyšší transcendentní funkce, které nelze vyjádřit z elementárních funkcí pomocí konečného počtu operací sčítání, násobení, dělení a dosazování jedné funkce do druhé. Jsou to např. funkce $\\int \\sin x/x \\, dx$, $\\int \\sin x^2 \\, dx$, $\\int e^{-x^2} \\, dx$, $\\int 1/\\ln x \\, dx$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Seznam vybraných primitivních funkcí",
+      "tema": "seznam_vzoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Ve většině případů vedle základního odvozeného vzorce uvedeme také vzorec zobecněný pomocí Věty 8.7. Využijeme přitom označení: $X = ax + b$, kde $a \\neq 0$. V případě $a := 1$, $b := 0$, je $X = ax + b := x$, což vede na původní vzorec. V případě, kdy vzorec $\\int f(x) \\, dx$ platí pro interval $x \\in I$, interval primitivní funkce k funkci $f(X)$ nutno určit ze vztahu $X = ax + b \\in I$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Základní vzorce",
+      "tema": "vzorce_primitivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\int e^x \\, dx = e^x + c, \\quad x \\in (-\\infty, \\infty)$$ \\quad\\quad $$\\int e^X \\, dx = \\frac{e^X}{a} + c$$ \\newline $$\\int z^x = \\frac{z^x}{\\ln z} + c, \\quad x \\in (-\\infty, \\infty), (z > 0, z \\neq 1)$$ \\quad\\quad $$\\int z^X = \\frac{z^X}{a \\ln z} + c$$ \\newline $$\\int \\ln(x) \\, dx = x (\\ln(x) - 1) + c, \\quad x \\in (0, \\infty)$$ \\quad\\quad $$\\int \\ln(X) \\, dx = \\frac{X}{a} (\\ln(X) - 1) + c$$ \\newline $$\\int \\log_z(x) \\, dx = \\frac{x (\\ln(x) - 1)}{\\ln z} + c, \\quad x \\in (0, \\infty), (z > 0, z \\neq 1)$$ \\quad\\quad $$\\int \\log_z(X) \\, dx = \\frac{X(\\ln(X) - 1)}{a \\ln z} + c$$ \\newline $$\\int x^p \\, dx = \\frac{x^{p+1}}{p+1} + c, \\quad p \\neq -1, \\quad x \\in (0, \\infty)$$ \\quad\\quad $$\\int X^p \\, dx = \\frac{X^{p+1}}{a(p+1)} + c$$ \\newline $$\\int \\frac{1}{x} \\, dx = \\ln |x| + c, \\quad x \\in (-\\infty, 0) \\text{ a } x \\in (0, \\infty)$$ \\quad\\quad $$\\int \\frac{1}{X} \\, dx = \\frac{1}{a} \\ln |X| + c$$ \\newline $$\\int \\frac{1}{1 + x^2} \\, dx = \\operatorname{arctg} x + c, \\quad x \\in (-\\infty, \\infty)$$ \\quad\\quad $$\\int \\frac{1}{1 + X^2} \\, dx = \\frac{1}{a} \\operatorname{arctg} X + c$$ \\newline $$\\int \\frac{1}{1 - x^2} \\, dx = \\frac{1}{2} \\ln |1 + x| - \\frac{1}{2} \\ln |1 - x| + c, \\quad x \\in (-\\infty, -1), (-1, 1), (1, \\infty)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Vybrané iracionální funkce",
+      "tema": "iracionalni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\int \\sqrt{1 + x^2} \\, dx = \\frac{1}{2} \\ln \\left(x + \\sqrt{1 + x^2}\\right) + \\frac{1}{2} x \\sqrt{1 + x^2} + c, \\quad x \\in (-\\infty, \\infty)$$ \\newline $$\\int \\sqrt{1 - x^2} \\, dx = \\frac{1}{2} \\arcsin x + \\frac{x}{2} \\sqrt{1 - x^2} + c, \\quad x \\in (-1, 1)$$ \\newline $$\\int \\sqrt{x^2 - 1} \\, dx = \\frac{1}{2} x \\sqrt{x^2 - 1} - \\frac{1}{2} \\ln \\left(x + \\sqrt{x^2 - 1}\\right) + c, \\quad x \\in (-\\infty, -1), (1, \\infty)$$ \\newline $$\\int \\frac{1}{\\sqrt{1 + x^2}} \\, dx = \\ln \\left(x + \\sqrt{x^2 + 1}\\right) + c, \\quad x \\in (-\\infty, \\infty)$$ \\newline $$\\int \\frac{1}{\\sqrt{1 - x^2}} \\, dx = \\arcsin x + c, \\quad x \\in (-1, 1)$$ \\quad\\quad $$\\int \\frac{1}{\\sqrt{1 - X^2}} \\, dx = \\frac{1}{a} \\arcsin X + c$$ \\newline $$\\int \\frac{1}{\\sqrt{x^2 - 1}} \\, dx = \\ln \\left(x + \\sqrt{x^2 - 1}\\right) + c, \\quad x \\in (-\\infty, -1), (1, \\infty)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Goniometrické funkce",
+      "tema": "goniometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\int \\sin x \\, dx = - \\cos x + c, \\quad x \\in (-\\infty, \\infty)$$ \\quad\\quad $$\\int \\sin X \\, dx = - \\frac{1}{a} \\cos(X) + c$$ \\newline $$\\int \\cos x \\, dx = \\sin x + c, \\quad x \\in (-\\infty, \\infty)$$ \\quad\\quad $$\\int \\cos X \\, dx = \\frac{1}{a} \\sin(X) + c$$ \\newline $$\\int \\operatorname{tg} x \\, dx = - \\ln(| \\cos x |) + c, \\quad x \\in \\left(-\\frac{\\pi}{2} + k\\pi, \\frac{\\pi}{2} + k\\pi\\right)$$ \\newline $$\\int \\operatorname{cotg} x \\, dx = \\ln(| \\sin x |) + c, \\quad x \\in (k\\pi, \\pi + k\\pi)$$ \\newline $$\\int \\cos^2 x \\, dx = \\frac{1}{2} (x + \\sin x \\cos x) + c = \\frac{x}{2} + \\frac{1}{4} \\sin(2x) + c, \\quad x \\in (-\\infty, \\infty)$$ \\newline $$\\int \\sin^2 x \\, dx = \\frac{1}{2} (x - \\sin x \\cos x) + c = \\frac{x}{2} - \\frac{1}{4} \\sin(2x) + c, \\quad x \\in (-\\infty, \\infty)$$ \\newline $$\\int \\frac{1}{\\cos^2 x} \\, dx = \\operatorname{tg} x + c, \\quad x \\in \\left(-\\frac{\\pi}{2} + k\\pi, \\frac{\\pi}{2} + k\\pi\\right)$$ \\newline $$\\int \\frac{1}{\\sin^2 x} \\, dx = - \\operatorname{cotg} x + c, \\quad x \\in (k\\pi, \\pi + k\\pi)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Cyklometrické funkce",
+      "tema": "cyklometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\int \\arcsin x \\, dx = x \\arcsin x + \\sqrt{1 - x^2} + c, \\quad x \\in (-1, 1)$$ \\newline $$\\int \\arccos x \\, dx = x \\arccos x - \\sqrt{1 - x^2} + c, \\quad x \\in (-1, 1)$$ \\newline $$\\int \\operatorname{arctg} x \\, dx = x \\operatorname{arctg} x - \\frac{1}{2} \\ln(1 + x^2) + c, \\quad x \\in (-\\infty, \\infty)$$ \\newline $$\\int \\operatorname{arccotg} x \\, dx = x \\operatorname{arccotg} x + \\frac{1}{2} \\ln(1 + x^2) + c, \\quad x \\in (-\\infty, \\infty)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Hyperbolické funkce",
+      "tema": "hyperbolicke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\int \\sinh x \\, dx = \\cosh x + c, \\quad x \\in (-\\infty, \\infty)$$ \\quad\\quad $$\\int \\sinh X \\, dx = \\frac{1}{a} \\cosh X + c$$ \\newline $$\\int \\cosh x \\, dx = \\sinh x + c, \\quad x \\in (-\\infty, \\infty)$$ \\quad\\quad $$\\int \\cosh X \\, dx = \\frac{1}{a} \\sinh X + c$$ \\newline $$\\int \\operatorname{tgh} x \\, dx = \\ln(\\cosh x) + c, \\quad x \\in (-\\infty, \\infty)$$ \\quad\\quad $$\\int \\operatorname{tgh} X \\, dx = \\frac{1}{a} \\ln(\\cosh X) + c$$ \\newline $$\\int \\operatorname{cotgh} x \\, dx = \\ln(|\\sinh x|) + c, \\quad x \\in (-\\infty, 0) \\text{ a } x \\in (0, \\infty)$$ \\newline $$\\int \\frac{1}{\\cosh^2 x} \\, dx = \\operatorname{tgh} x + c, \\quad x \\in (-\\infty, \\infty)$$ \\newline $$\\int \\frac{1}{\\sinh^2 x} \\, dx = - \\operatorname{cotgh} x + c, \\quad x \\in (-\\infty, 0), (0, \\infty)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

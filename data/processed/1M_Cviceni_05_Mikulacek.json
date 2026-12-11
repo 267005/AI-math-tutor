@@ -1,0 +1,143 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_05_Mikulacek.pdf",
+  "hlavni_tema": "Matice a determinanty",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro čtvercové matice platí: $A \\cdot E = E \\cdot A = A$. Nechť $A$ je čtvercová matice typu $(n, n)$. Čtvercovou matici $B$ typu $(n, n)$ nazýváme inverzní matice k matici $A$, jestliže $A \\cdot B = B \\cdot A = E$. Matici inverzní k matici $A$ značíme $A^{-1}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "determinanty_a_hodnost",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Jsou-li matice $A$ a $B$ stejného typu, tak potom platí: $\\det(A \\cdot B) = \\det(A) \\cdot \\det(B)$. Regulární matice má determinant, tedy $\\det A \\neq 0$. Singulární matice má determinant roven nule, tedy $\\det A = 0$. Ke každé regulární matici $A$ existuje právě jedna matice inverzní $A^{-1}$. Nechť $A = a_{ij}$ je matice stupně $n$, pak jsou následující podmínky ekvivalentní: matice $A$ je regulární, $\\det A \\neq 0$; matice $A$ má největší možnou hodnost $h(A) = n$; matice $A$ má nezávislé řádky; matice $A$ má nezávislé sloupce.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "jordanova_eliminace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Inverzní matici k matici $A$ lze vypočítat z rozšířené matice $(A|E)$ typu $(n, n+n)$ převedením pomocí řádkových úprav na tvar, kdy v levé části místo matice $A$ vznikne jednotková matice $E$ a v pravé části místo jednotkové matice $E$ vznikne matice inverzní $A^{-1}$, tedy $$(A|E) \\sim \\text{elementární řádkové úpravy} \\sim (E|A^{-1})$$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "adjungovana_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A = (a_{ij})$ je čtvercová matice stupně $n$. Matici $A_{ij}$ vzniklou z matice $A$ vynecháním $i$-tého řádku a $j$-tého sloupce. Algebraickým doplňkem prvku $a_{ij}$ nazveme číslo $$d_{ij} = (-1)^{i+j} \\det(A_{ij})$$ Transponovanou matici algebraických doplňků nazveme adjungovaná matice k matici $A$ a označíme $$A^* = (d_{ij})^T$$ Je-li matice $A$ čtvercová, potom existuje matice adjungovaná $A^*$ a platí $$A \\cdot A^* = A^* \\cdot A = \\det(A) \\cdot E$$ a je-li matice $A$ regulární, $\\det A \\neq 0$, pak získáme vztah $$A^{-1} = \\frac{1}{\\det(A)} A^*$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "maticove_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Maticové rovnice jsou např. tvaru $$A \\cdot X = B$$ za předpokladu, že matice mají takové typy, že dané operace a rovnosti jsou definované. Ekvivalentní úpravy maticových rovnic nemění množinu všech řešení za předpokladu, že pro dané typy matic jsou operace definovaná. Mezi ekvivalentní úpravy patří: (a) přičtení stejné matice k oběma stranám rovnice, (b) násobení obou stran rovnice stejným nenulovým číslem, (c) násobení obou stran rovnice stejnou regulární maticí zleva, (d) násobení obou stran rovnice stejnou regulární maticí zprava. Pozor, násobení matic není komutativní, nelze měnit pořadí matic v součinu! Pro regulární matice $A$ a $B$ platí: $(A^{-1})^{-1} = A$, $(AB)^{-1} = B^{-1}A^{-1}$, $(A^T)^{-1} = (A^{-1})^T$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (a)",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": "Jordanovou eliminací určete inverzní matici",
+      "obsah_latex": "$$A = \\begin{pmatrix} -2 & -1 & 1 \\\\ 2 & 0 & 0 \\\\ -2 & 1 & 1 \\end{pmatrix}$$",
+      "postup_latex": "$$\\left(\\begin{array}{rrr|rrr} -2 & -1 & 1 & 1 & 0 & 0 \\\\ 2 & 0 & 0 & 0 & 1 & 0 \\\\ -2 & 1 & 1 & 0 & 0 & 1 \\end{array}\\right) \\sim \\dots \\sim \\left(\\begin{array}{rrr|rrr} 1 & 0 & 0 & 0 & \\frac{1}{2} & 0 \\\\ 0 & 1 & 0 & \\frac{1}{2} & 0 & \\frac{1}{2} \\\\ 0 & 0 & 1 & -\\frac{1}{2} & 1 & \\frac{1}{2} \\end{array}\\right)$$",
+      "vysledek_latex": "$$A^{-1} = \\frac{1}{2} \\begin{pmatrix} 0 & 1 & 0 \\\\ -1 & 0 & 1 \\\\ 1 & 2 & 1 \\end{pmatrix}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (b)",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": "Jordanovou eliminací určete inverzní matici",
+      "obsah_latex": "$$B = \\begin{pmatrix} 1 & 3 & 3 \\\\ 3 & 10 & 8 \\\\ 3 & 8 & 11 \\end{pmatrix}$$",
+      "postup_latex": "$$\\left(\\begin{array}{rrr|rrr} 1 & 3 & 3 & 1 & 0 & 0 \\\\ 3 & 10 & 8 & 0 & 1 & 0 \\\\ 3 & 8 & 11 & 0 & 0 & 1 \\end{array}\\right) \\sim \\dots \\sim \\left(\\begin{array}{rrr|rrr} 1 & 0 & 0 & 46 & -9 & -6 \\\\ 0 & 1 & 0 & -9 & 2 & 1 \\\\ 0 & 0 & 1 & -6 & 1 & 1 \\end{array}\\right)$$",
+      "vysledek_latex": "$$B^{-1} = \\begin{pmatrix} 46 & -9 & -6 \\\\ -9 & 2 & 1 \\\\ -6 & 1 & 1 \\end{pmatrix}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2 (a)",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": "Vypočítejte inverzní matice pomocí adjungované matice",
+      "obsah_latex": "$$A = \\begin{pmatrix} 2 & 3 & 1 \\\\ 7 & 9 & 5 \\\\ 3 & 4 & 3 \\end{pmatrix}$$",
+      "postup_latex": "$$|A| = -3, \\quad A^* = \\begin{pmatrix} 7 & -5 & 6 \\\\ -6 & 3 & -3 \\\\ 1 & 1 & -3 \\end{pmatrix}$$",
+      "vysledek_latex": "$$A^{-1} = \\begin{pmatrix} -\\frac{7}{3} & \\frac{5}{3} & -2 \\\\ 2 & -1 & 1 \\\\ -\\frac{1}{3} & -\\frac{1}{3} & 1 \\end{pmatrix}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2 (b)",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": "Vypočítejte inverzní matice pomocí adjungované matice",
+      "obsah_latex": "$$B = \\begin{pmatrix} 2 & 5 & 7 \\\\ 6 & 3 & 4 \\\\ 5 & -2 & -3 \\end{pmatrix}$$",
+      "postup_latex": "$$|B| = -1, \\quad B^* = \\begin{pmatrix} -1 & 1 & -1 \\\\ 38 & -41 & 34 \\\\ -27 & 29 & -24 \\end{pmatrix}$$",
+      "vysledek_latex": "$$B^{-1} = \\begin{pmatrix} 1 & -1 & 1 \\\\ -38 & 41 & -34 \\\\ 27 & -29 & 24 \\end{pmatrix}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2 (c)",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": "Vypočítejte inverzní matice pomocí adjungované matice",
+      "obsah_latex": "$$C = \\begin{pmatrix} 1 & 2 \\\\ 2 & 2 \\end{pmatrix}$$",
+      "postup_latex": "$$|C| = -2, \\quad C^* = \\begin{pmatrix} 2 & -2 \\\\ -2 & 1 \\end{pmatrix}$$",
+      "vysledek_latex": "$$C^{-1} = \\begin{pmatrix} -1 & 1 \\\\ 1 & -\\frac{1}{2} \\end{pmatrix}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2 (d)",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": "Vypočítejte inverzní matice pomocí adjungované matice",
+      "obsah_latex": "$$D = \\begin{pmatrix} 1 & 0 & 0 \\\\ 3 & 1 & 0 \\\\ 0 & 3 & 1 \\end{pmatrix}$$",
+      "postup_latex": "$$|D| = 1, \\quad D^* = \\begin{pmatrix} 1 & 0 & 0 \\\\ -3 & 1 & 0 \\\\ 9 & -3 & 1 \\end{pmatrix}$$",
+      "vysledek_latex": "$$D^{-1} = \\begin{pmatrix} 1 & 0 & 0 \\\\ -3 & 1 & 0 \\\\ 9 & -3 & 1 \\end{pmatrix}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (a)",
+      "tema": "maticove_rovnice",
+      "metodicky_pokyn": "Vyřešte následující maticové rovnice",
+      "obsah_latex": "$$A = \\begin{pmatrix} 1 & 2 & 0 \\\\ -1 & 1 & 0 \\\\ 1 & 2 & 1 \\end{pmatrix}, \\quad B = \\begin{pmatrix} 4 & 2 & 0 \\\\ -1 & 2 & 1 \\\\ 1 & -3 & 2 \\end{pmatrix}$$ $$XA - 4B = 2A$$",
+      "postup_latex": "$$X = (2A + 4B)A^{-1} = 2E + 4BA^{-1}$$",
+      "vysledek_latex": "$$X = \\begin{pmatrix} 10 & -8 & 0 \\\\ -\\frac{8}{3} & \\frac{22}{3} & 4 \\\\ -\\frac{32}{3} & -\\frac{20}{3} & 10 \\end{pmatrix}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (b)",
+      "tema": "maticove_rovnice",
+      "metodicky_pokyn": "Vyřešte následující maticové rovnice",
+      "obsah_latex": "$$A = \\begin{pmatrix} 1 & 2 & 1 \\\\ -1 & 1 & 2 \\\\ 2 & 2 & 1 \\end{pmatrix}, \\quad B = \\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 1 & 2 & 2 \\end{pmatrix}, \\quad C = \\begin{pmatrix} 1 & 0 & 0 \\\\ 1 & 1 & 0 \\\\ -1 & 0 & 1 \\end{pmatrix}$$ $$AX + B = C$$",
+      "postup_latex": "$$X = A^{-1}(C - B)$$",
+      "vysledek_latex": "$$X = \\begin{pmatrix} -2 & -2 & 0 \\\\ \\frac{5}{3} & 2 & -\\frac{2}{3} \\\\ -\\frac{4}{3} & -2 & \\frac{1}{3} \\end{pmatrix}$$"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4 (a)",
+      "tema": "maticove_rovnice",
+      "metodicky_pokyn": "Upravte následující maticové rovnice",
+      "obsah_latex": "$$3A + XB = E + 2X$$",
+      "postup_latex": "$$X(B - 2E) = E - 3A$$",
+      "vysledek_latex": "$$X = (E - 3A)(B - 2E)^{-1}$$"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4 (b)",
+      "tema": "maticove_rovnice",
+      "metodicky_pokyn": "Upravte následující maticové rovnice",
+      "obsah_latex": "$$2X - A = (X^T(B - 3E))^T$$",
+      "postup_latex": "$$2X - (B^T - 3E)X = A$$",
+      "vysledek_latex": "$$X = A(5E - B^T)^{-1}$$"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_41_PrimitivniFunkce_IntegraceRacionalnichFunkci_Francu.pdf",
+  "hlavni_tema": "Integrace racionálních funkcí",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "integrace_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Primitivní funkci libovolného polynomu na celém $\\mathbb{R} = (-\\infty,\\infty)$ vypočteme pomocí vzorce: $$\\int (x^n + a_{n-1} x^{n-1} + \\dots + a_3 x^3 + a_2 x^2 + a_1 x + a_0) dx = \\frac{x^{n+1}}{n+1} + a_{n-1} \\frac{x^n}{n} + \\dots + a_3 \\frac{x^4}{4} + a_2 \\frac{x^3}{3} + a_1 \\frac{x^2}{2} + a_0 x + c$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 8.22",
+      "tema": "racionalni_lomena_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Racionální lomená funkce $R(x)$ je funkce tvaru podílu dvou polynomů: $$R(x) = \\frac{P(x)}{Q(x)}, \\quad x \\in \\mathbb{R},$$ kde $P(x)$ je polynom stupně $m$ a $Q(x)$ polynom stupně $n \\ge 1$. Racionální funkci $R(x)$ nazveme ryze racionální, pokud $m < n$, tj. stupeň polynomu v čitateli je nižší než stupeň polynomu v jmenovateli. V opačném případě mluvíme o neryze racionální funkci.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.23",
+      "tema": "neryze_racionalni_funkce",
+      "metodicky_pokyn": "Využijeme techniku dělení polynomů P(x) : Q(x).",
+      "obsah_latex": "Nechť $P(x)$ je polynom stupně $m$ a $Q(x)$ polynom stupně $n$, přičemž $m \\ge n$. Potom existuje polynom $P_p(x)$ stupně $m-n$ a „reziduální“, tj. zbytkový polynom $P_r(x)$ stupně menšího než $n$ takový, že platí $$\\frac{P(x)}{Q(x)} = P_p(x) + \\frac{P_r(x)}{Q(x)}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 8.24",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Zlomky typu $$\\frac{A}{x - \\alpha}, \\quad \\text{případně } \\frac{A}{(x - \\alpha)^i} \\quad \\text{a} \\quad \\frac{Bx + C}{x^2 + px + q}, \\quad \\text{případně } \\frac{Bx + C}{(x^2 + px + q)^j}, \\quad \\text{přičemž } p^2 < 4q,$$ kde $A, B, C \\in \\mathbb{R}$, $i, j \\in \\mathbb{N}$, nazýváme parciální zlomky.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.25",
+      "tema": "rozklad_na_parcialni_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $P(x)$ je polynom stupně $m$ a $Q(x)$ polynom vyššího stupně $n > m$ s kořenovým rozkladem $$Q(x) = a_n(x-\\alpha_1)^{m_1}(x-\\alpha_2)^{m_2}\\dots(x-\\alpha_k)^{m_k}(x^2+p_1x+q_1)^{n_1}(x^2+p_2x+q_2)^{n_2}\\dots(x^2+p_\\ell x+q_\\ell)^{n_\\ell},$$ přičemž $m_1 + m_2 + \\dots + m_k + 2(n_1 + n_2 + \\dots + n_\\ell) = n$. Potom existují reálná čísla $A_{ij}, B_{ij}, C_{ij}$ taková, že platí $$\\frac{P(x)}{Q(x)} = \\sum_{i=1}^{m_1} \\frac{A_{1i}}{(x - \\alpha_1)^i} + \\dots + \\sum_{i=1}^{m_k} \\frac{A_{ki}}{(x - \\alpha_i)^i} + \\sum_{j=1}^{n_1} \\frac{B_{1j}x + C_{1j}}{(x^2 + p_1x + q_1)^j} + \\dots + \\sum_{j=1}^{n_\\ell} \\frac{B_{n_\\ell j}x + C_{n_\\ell j}}{(x^2 + p_\\ell x + q_\\ell)^j}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.28",
+      "tema": "integrace_racionalni_funkce",
+      "metodicky_pokyn": "Určete primitivní funkci.",
+      "obsah_latex": "$$\\int \\frac{2x^4 - 4x^3 + 7x + 4}{x^3 - x^2 - 2x} dx$$",
+      "postup_latex": "1. Dělení polynomů: $R(x) = 2x - 2 + \\frac{2x^2 + 3x + 4}{x^3 - x^2 - 2x}$. \n2. Rozklad jmenovatele: $Q(x) = x(x+1)(x-2)$. \n3. Parciální zlomky: $\\frac{A_1}{x} + \\frac{A_2}{x+1} + \\frac{A_3}{x-2}$. \n4. Výpočet koeficientů: $A_1 = -2, A_2 = 1, A_3 = 3$. \n5. Integrace jednotlivých členů.",
+      "vysledek_latex": "$x^2 - 2x - 2\\ln|x| + \\ln|x+1| + 3\\ln|x-2| + c$ na intervalech $(-\\infty, -1), (-1, 0), (0, 2), (2, \\infty)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.29",
+      "tema": "integrace_racionalni_funkce",
+      "metodicky_pokyn": "Určete primitivní funkci.",
+      "obsah_latex": "$$\\int \\frac{x^2 - 2}{x^4 - 2x^3 + 2x^2} dx$$",
+      "postup_latex": "1. Rozklad jmenovatele: $Q(x) = x^2(x^2 - 2x + 2)$. \n2. Rozklad na parciální zlomky: $\\frac{A_1}{x} + \\frac{A_2}{x^2} + \\frac{Bx + C}{x^2 - 2x + 2}$. \n3. Výpočet koeficientů: $A_1 = -1, A_2 = -1, B = 1, C = 0$. \n4. Integrace zlomků.",
+      "vysledek_latex": "$-\\ln|x| + \\frac{1}{x} + \\frac{1}{2}\\ln(x^2 - 2x + 2) + \\operatorname{arctg}(x - 1) + c$ na intervalech $(-\\infty, 0), (0, \\infty)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.30",
+      "tema": "integrace_racionalni_funkce",
+      "metodicky_pokyn": "Spočítejte primitivní funkci.",
+      "obsah_latex": "$$\\int \\frac{x^3 - 4x^2 + x - 2}{x^4 - 2x^3 + 2x^2 - 2x + 1} dx$$",
+      "postup_latex": "1. Rozklad jmenovatele: $Q(x) = (x - 1)^2(x^2 + 1)$. \n2. Parciální zlomky: $\\frac{A_1}{x-1} + \\frac{A_2}{(x-1)^2} + \\frac{Bx + C}{x^2 + 1}$. \n3. Výpočet koeficientů: $A_1 = 0, A_2 = -2, B = 1, C = 0$. \n4. Integrace zlomků.",
+      "vysledek_latex": "$\\frac{2}{x - 1} + \\frac{1}{2}\\ln(x^2 + 1) + c$ na intervalech $(-\\infty, 1), (1, \\infty)$"
+    }
+  ]
+}

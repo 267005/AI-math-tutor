@@ -1,0 +1,89 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_09_ZakladniPojmy_AlgebraickeStruktury_Francu.pdf",
+  "hlavni_tema": "Algebraické struktury",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.70",
+      "tema": "binarni_operace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Binární operací na množině $A$ nazveme zobrazení $f: A \\times A \\rightarrow A$, $f: [a_1, a_2] \\mapsto f(a_1, a_2) = a_3$, přičemž místo $f(a_1, a_2) = a_3$ nebo $[a_1, a_2, a_3] \\in F$ píšeme $a_1 * a_2 = a_3$. Symbol $*$ lze nahradit jinými znaky např. $\\cdot, \\circ, \\bullet, \\dots$. V obecnějším pojetí $n$-ární operací z $A_1 \\times A_2 \\times \\dots \\times A_n$ do $A_0$ rozumíme zobrazení $f: A_1 \\times A_2 \\times \\dots \\times A_n \\rightarrow A_0$. Často $A_1 = A_2 = \\dots = A_n = A_0 = A$, potom mluvíme o $n$-ární operaci na množině $A$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 1.71",
+      "tema": "argumenty_operace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Operace může mít $n = 0, 1, 2, 3, \\dots$ tzv. argumentů. Operaci s jedním argumentem nazýváme unární, například operace opačná hodnota $-r$ čísla $r$. Operace se dvěma argumenty se nazývá binární, například součet dvou čísel. Operace se třemi argumenty se nazývá ternární, například smíšený součin vektorů, viz Kapitola 3 Analytická geometrie. Přitom konstanty $0$ a $1$ nemají žádný argument, lze je považovat za nulární operaci.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.72",
+      "tema": "algebraicka_struktura",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Algebraickou strukturou rozumíme množinu spolu s nějakými operacemi, které jsou na ní definované.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.73",
+      "tema": "grupa",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Algebraická struktura na množině $G$ s binární operací $*$ se nazývá grupou, jestliže platí:\\n(G1) Pro všechna $a, b, c \\in G$ platí $(a * b) * c = a * (b * c)$.\\n(G2) Existuje prvek $e \\in G$, že pro každé $a \\in G$ platí $a * e = e * a = a$.\\n(G3) Pro každé $a \\in G$ existuje $b \\in G$, že platí $a * b = b * a = e$.\\nPokud operace $*$ je navíc komutativní, tj. pro každé $a, b \\in G$ platí $a * b = b * a$, mluvíme o komutativní grupě.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 1.74",
+      "tema": "vlastnosti_grupy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Vlastnost (G1) je asociativita operace, (G2) dává existenci neutrálního prvku a (G3) existenci inverzního prvku.\\n(b) Existenci neutrálního prvku – vlastnost (G2) – lze považovat za nulární operaci a existenci opačného prvku – (G3) – za unární operaci.\\n(c) Příkladem grupy je množina celých čísel $\\mathbb{Z}$ s operací sčítání: neutrálním prvkem je prvek $0$, každý prvek $a$ má prvek inverzní $-a$, v tomto případě nazvaný opačný. Podobně množiny racionálních $\\mathbb{Q}$, reálných $\\mathbb{R}$ i komplexních $\\mathbb{C}$ čísel s operací sčítání jsou grupy. Protože sčítání čísel je komutativní, tyto grupy se nazývají komutativní.\\n(d) Také množina nenulových racionálních čísel $\\mathbb{Q} \\setminus \\{0\\}$, nenulových reálných čísel $\\mathbb{R} \\setminus \\{0\\}$ a množina nenulových komplexních čísel $\\mathbb{C} \\setminus \\{0\\}$ s operací násobení jsou komutativní grupy. Neutrálním prvkem je číslo $1$ a inverzním prvkem k číslu $a$ je číslo $a^{-1} = 1/a$.\\n(e) Množina všech bijektivních zobrazení z $M$ do $M$ s operací skládání tvoří také grupu. Neutrálním prvkem je identické zobrazení $I_M$, inverzním prvkem je inverzní zobrazení. Tato grupa však není komutativní. V případě $M = \\{1, 2, 3, \\dots, n\\}$ dostáváme grupu permutací množiny $M$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.75",
+      "tema": "teleso",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Těleso je algebraická struktura s množinou $\\mathbb{T}$ se dvěma operacemi sčítání $+$ a násobení $\\cdot$, které splňují následující axiomy:\\n1. Množina $\\mathbb{T}$ s operací součtu $+: \\mathbb{T} \\times \\mathbb{T} \\rightarrow \\mathbb{T}$ je komutativní grupa:\\n• Operace je asociativní: $\\forall a, b, c \\in \\mathbb{T}$ platí $(a + b) + c = a + (b + c)$,\\n• Existuje neutrální prvek nula $0$: $\\forall a \\in \\mathbb{T}$ platí $a + 0 = 0 + a = a$,\\n• Pro každé $a \\in \\mathbb{T}$ existuje opačný prvek $-a$ splňující $a + (-a) = (-a) + a = 0$,\\n• Operace sčítání $+$ je komutativní: $\\forall a, b \\in \\mathbb{T}$ platí $b + a = a + b$.\\n2. Množina $\\mathbb{T}$ s operací násobení $\\cdot: \\mathbb{T} \\times \\mathbb{T} \\rightarrow \\mathbb{T}$ splňuje:\\n• Násobení je asociativní: $\\forall a, b, c \\in \\mathbb{T}$ platí $(a \\cdot b) \\cdot c = a \\cdot (b \\cdot c)$,\\n• Existuje neutrální prvek jednotka $1 \\neq 0$: $\\forall a \\in \\mathbb{T}$ platí $a \\cdot 1 = 1 \\cdot a = a$,\\n• Pro každé $a \\in \\mathbb{T}, a \\neq 0$ existuje inverzní prvek $a^{-1}$ splňující $a \\cdot a^{-1} = a^{-1} \\cdot a = 1$,\\n• Operace násobení $\\cdot$ je komutativní: $\\forall a, b \\in \\mathbb{T}$ platí $b \\cdot a = a \\cdot b$.\\n3. Obě operace jsou spojeny distributivními zákony:\\n• Pro každé $a, b, c \\in \\mathbb{T}$ platí $a \\cdot (b + c) = a \\cdot b + a \\cdot c$.\\n• Pro každé $a, b, c \\in \\mathbb{T}$ platí $(a + b) \\cdot c = a \\cdot c + b \\cdot c$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 1.76",
+      "tema": "vlastnosti_telesa",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Někteří autoři nepožadují komutativnost operace násobení. Rozlišují tak tělesa komutativní s komutativním násobením a tělesa nekomutativní, ve kterých násobení není komutativní.\\n(b) Množina racionálních čísel $\\mathbb{Q}$, reálných čísel $\\mathbb{R}$ i komplexních čísel $\\mathbb{C}$ jsou (komutativní) tělesa.\\n(c) V definici požadujeme, aby operace násobení byla komutativní. Množina kvaternionů $\\mathbb{H}$ je proto těleso nekomutativní, protože splňuje všechny axiomy tělesa kromě komutativnosti násobení.\\n(d) Existují i konečná tělesa, například množina $\\{0, 1, 2, 3, \\dots, p - 1\\}$, kde $p$ je prvočíslo, $p = 2, 3, 5, 7, 11, \\dots$. Výsledek operací sčítání i násobení jsou přitom „zbytky“ po dělení prvočíslem $p$: Například pro $p = 5$ je to množina $\\{0, 1, 2, 3, 4\\}$ s operacemi $1 + 2 = 3$, $2 + 3 = 0$, $3 + 4 = 2$, $2 \\cdot 3 = 1$, $3 \\cdot 4 = 2$, $\\dots$.\\n(e) Někteří autoři komutativní těleso nazývají pole. V anglické literatuře se totiž pro pole užívá pojem field.\\n(f) Jde o typický postup matematické abstrakce: obecný popis a vlastnosti abstraktní algebraické struktury mohou být využity v jednotlivých strukturách. Například vlastnosti grupy lze uplatnit pro číselné množiny $\\mathbb{Z}, \\mathbb{Q}, \\mathbb{R}, \\mathbb{C}$ s operací sčítání.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.77",
+      "tema": "linearni_prostor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Lineární prostor (také vektorový prostor) nad tělesem tzv. skalárů $\\mathbb{T}$, je množina $X$ prvků $x, y, z, \\dots$ s operacemi součtu $+$ a skalárního násobku jestliže:\\n1. Množina $X$ s binární operací součtu $+: X \\times X \\rightarrow X$ tvoří komutativní grupu:\\n• Pro každé $x, y, z \\in X$ platí $(x + y) + z = x + (y + z)$ – (asociativní zákon).\\n• Existuje prvek nula $0 \\in X$ splňující: $\\forall x \\in X$ platí $x + 0 = 0 + x = x$.\\n• Ke každému $x \\in X$ existuje opačný prvek $(-x)$ takový, že $x + (-x) = (-x) + x = 0$.\\n• Operace sčítání $+$ je komutativní: tj. $\\forall x, y \\in X$ platí $y + x = x + y$.\\n2. Operace skalárního násobku $\\mathbb{T} \\times X \\rightarrow X$ je:\\n• Asociativní: – Pro každé $\\alpha, \\beta \\in \\mathbb{T}, x \\in X$ platí $(\\alpha \\beta)x = \\alpha(\\beta x)$.\\n• Pro každé $x \\in X$ a jednotku $1$ tělesa $\\mathbb{T}$ platí: $1x = x$.\\n3. Obě operace jsou spojeny distributivními zákony:\\n• Pro každé $\\alpha, \\beta \\in \\mathbb{T}$ a každé $x \\in X$ platí $(\\alpha + \\beta)x = \\alpha x + \\beta x$.\\n• Pro každé $\\alpha \\in \\mathbb{T}$ a každé $x, y \\in X$ platí $\\alpha(x + y) = \\alpha x + \\alpha y$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 1.78",
+      "tema": "vlastnosti_linearjniho_prostoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) V lineárním prostoru je tělesem $\\mathbb{T}$ obvykle množina reálných čísel $\\mathbb{R}$, případně množina komplexních čísel $\\mathbb{C}$.\\n(b) Těleso reálných i komplexních čísel jsou lineární prostory. Prvky lineárních prostorů jsou obvykle vektory (odtud častý název vektorový prostor), body, ale i matice stejného typu, posloupnosti čísel, reálné spojité funkce nad uzavřeným nebo otevřeným intervalem a pod.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

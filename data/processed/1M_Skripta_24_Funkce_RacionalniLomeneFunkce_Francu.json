@@ -1,0 +1,125 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_24_Funkce_RacionalniLomeneFunkce_Francu.pdf",
+  "hlavni_tema": "Racionální lomené funkce",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.57",
+      "tema": "racionalni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $P(x)$ je reálný polynom stupně $m$ a $Q(x)$ nenulový reálný polynom stupně $n$. Potom funkce $$R(x) = \\frac{P(x)}{Q(x)}$$ se nazývá reálná racionální lomená funkce nebo jen racionální funkce. Je-li $m < n$, mluvíme o ryze lomené racionální funkci. Je-li $m \\ge n$, pak mluvíme o neryze lomené racionální funkci.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.58",
+      "tema": "racionalni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Definičním oborem racionální funkce $R(x) = \\frac{P(x)}{Q(x)}$ jsou všechna reálná (komplexní) čísla kromě kořenů polynomu $Q(x)$, kterých je konečně mnoho.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka",
+      "tema": "racionalni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "V případě, že polynomy $P(x)$ a $Q(x)$ v racionální funkci $P(x)/Q(x)$ lze částečně zkrátit, definiční obor funkce se může zvětšit o vykrácený kořen. Například zkrácením racionální funkce $\\frac{x-1}{x^2-1} \\equiv \\frac{x-1}{(x-1)(x+1)}$, která je definovaná pro $x \\neq \\pm 1$, dostaneme racionální funkci $\\frac{1}{x+1}$, která je definovaná pro $x \\neq -1$. Pro $x \\neq \\pm 1$ obě funkce dávají stejné hodnoty.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.59 (a)",
+      "tema": "racionalni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $R(x) = \\frac{x^2+1}{x^3-2x-1}$",
+      "postup_latex": null,
+      "vysledek_latex": "\\text{je ryze lomená racionální funkce.}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 4.59 (b)",
+      "tema": "racionalni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $R(x) = \\frac{x^4+x-2}{x^2-x-1}$",
+      "postup_latex": null,
+      "vysledek_latex": "\\text{je neryze lomená racionální funkce.}"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.60",
+      "tema": "deleni_polynomu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $P(x)$ je polynom stupně vyššího než polynom $Q(x)$ stupně $n$, ($m \\ge n$). Potom existují polynom $P_p(x)$ stupně $m-n$ a polynom $P_r(x)$ stupně menšího než $n$ takové, že platí $$\\frac{P(x)}{Q(x)} = P_p(x) + \\frac{P_r(x)}{Q(x)}, \\quad \\text{tj.} \\quad P(x) = P_p(x) \\cdot Q(x) + P_r(x).$$ Tedy každou neryze lomenou racionální funkci $P(x)/Q(x)$ lze rozložit na součet polynomu $P_p(x)$ a ryze lomené racionální funkce $P_r(x)/Q(x)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4.61 (a)",
+      "tema": "deleni_polynomu",
+      "metodicky_pokyn": "Vyjádřete racionální funkce jako součet polynomu a ryze lomené racionální funkce",
+      "obsah_latex": "R(x) = \\frac{-4x^2 + 10x - 1}{x^2 - 3x + 6}",
+      "postup_latex": "\\text{Polynomy vydělíme tak, jak jsme zvyklí ze střední školy.}",
+      "vysledek_latex": "R(x) = -4 + \\frac{-2x + 23}{x^2 - 3x + 6}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4.61 (b)",
+      "tema": "deleni_polynomu",
+      "metodicky_pokyn": "Vyjádřete racionální funkce jako součet polynomu a ryze lomené racionální funkce",
+      "obsah_latex": "R(x) = \\frac{2x^5 - x^4 + 3x^2 - x + 1}{x^2 - 2x + 4}",
+      "postup_latex": "\\text{Polynomy vydělíme tak, jak jsme zvyklí ze střední školy.}",
+      "vysledek_latex": "R(x) = 2x^3 + 3x^2 - 2x - 13 + \\frac{-19x + 53}{x^2 - 2x + 4}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.62",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Zlomky tvaru $$\\frac{A}{(x-\\alpha)^k} \\quad \\text{a} \\quad \\frac{Bx+C}{(x^2+px+q)^\\ell}, \\quad \\text{kde } p^2-4q < 0, \\ A, B, C \\in \\mathbb{R}, \\ k, \\ell \\in \\mathbb{N},$$ nazýváme parciální zlomky.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.63",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $P(x)$ je polynom stupně $m$ a $Q(x)$ polynom vyššího stupně $n$ s kořenovým rozkladem $$Q(x) = a_n(x-\\alpha_1)^{m_1}(x-\\alpha_2)^{m_2}\\cdots(x-\\alpha_k)^{m_k}(x^2+p_1x+q_1)^{n_1}(x^2+p_2x+q_2)^{n_2}\\cdots(x^2+p_j x+q_j)^{n_\\ell},$$ přičemž $m_1+m_2+\\dots+m_k+2(n_1+n_2+\\dots+n_\\ell)=n$. Potom existují reálná čísla $A_{ij}, B_{ij}, C_{ij}$ taková, že platí $$\\frac{P(x)}{Q(x)} = \\sum_{i=1}^{m_1} \\frac{A_{1i}}{(x-\\alpha_1)^i} + \\dots + \\sum_{i=1}^{m_k} \\frac{A_{ki}}{(x-\\alpha_i)^i} + \\sum_{j=1}^{n_1} \\frac{B_{1j}x+C_{1j}}{(x^2+p_1x+q_1)^j} + \\dots + \\sum_{j=1}^{n_\\ell} \\frac{B_{n_\\ell j}x+C_{n_\\ell j}}{(x^2+p_j x+q_j)^j}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4.64",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": "Rozložte na parciální zlomky funkci",
+      "obsah_latex": "R(x) = \\frac{2x^4 - 4x^3 + 7x + 4}{x^3 - x^2 - 2x}",
+      "postup_latex": "(1) Dělením polynomu $P(x)$ v čitateli polynomem $Q(x)$ ve jmenovateli dostáváme $(2x^4 - 4x^3 + 7x + 4) : (x^3 - x^2 - 2x) = 2x - 2$ zbytek $2x^2 + 3x + 4$. Funkci $R(x)$ jsme tak rozložili na součet polynomu a ryze racionální funkce: $R(x) = 2x - 2 + \\frac{2x^2 + 3x + 4}{x^3 - x^2 - 2x}$. \\\\ (2) Rozložíme jmenovatel: $Q(x) = x(x^2 - x - 2) = x(x + 1)(x - 2)$. \\\\ (3) Rozklad na parciální zlomky má tvar: $\\frac{2x^2 + 3x + 4}{x^3 - x^2 - 2x} = \\frac{A_1}{x} + \\frac{A_2}{x+1} + \\frac{A_3}{x-2}$. \\\\ (4) Určíme konstanty $A_1, A_2, A_3$: $2x^2 + 3x + 4 = A_1(x+1)(x-2) + A_2 x(x-2) + A_3 x(x+1)$. \\\\ (5) Dosazením kořenů $x=0$, $x=-1$, $x=2$ dostaneme $A_1 = -2, A_2 = 1, A_3 = 3$.",
+      "vysledek_latex": "R(x) = 2x - 2 - \\frac{2}{x} + \\frac{1}{x+1} + \\frac{3}{x-2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4.65",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": "Rozložte na parciální zlomky funkci",
+      "obsah_latex": "R(x) = \\frac{x^2 - 2}{x^4 - 2x^3 + 2x^2}",
+      "postup_latex": "(1) Rozložíme jmenovatel v reálném oboru: $Q(x) = x^4 - 2x^3 + 2x^2 = x^2(x^2 - 2x + 2)$. \\\\ (2) Kořen 0 je dvojnásobný, rozklad má tvar: $\\frac{x^2 - 2}{x^4 - 2x^3 + 2x^2} = \\frac{A_1}{x} + \\frac{A_2}{x^2} + \\frac{Bx+C}{x^2 - 2x + 2}$. \\\\ (3) Vynásobením jmenovatelem a porovnáním koeficientů dostaneme soustavu, ze které určíme konstanty $A_1 = -1, A_2 = -1, B = 1, C = 0$.",
+      "vysledek_latex": "R(x) = -\\frac{1}{x} - \\frac{1}{x^2} + \\frac{x}{x^2 - 2x + 2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4.66",
+      "tema": "parcialni_zlomky",
+      "metodicky_pokyn": "Rozložte na parciální zlomky funkci",
+      "obsah_latex": "R(x) = \\frac{x^3 - 4x^2 + x - 2}{x^4 - 2x^3 + 2x^2 - 2x + 1}",
+      "postup_latex": "(1) Rozložíme jmenovatel $Q(x) = (x-1)^2(x^2+1)$. \\\\ (2) Rozklad hledáme ve tvaru: $\\frac{x^3 - 4x^2 + x - 2}{x^4 - 2x^3 + 2x^2 - 2x + 1} = \\frac{A_1}{x-1} + \\frac{A_2}{(x-1)^2} + \\frac{Bx+C}{x^2+1}$. \\\\ (3) Výpočtem získáme koeficienty $A_1 = 0, A_2 = -2, B = 1, C = 0$.",
+      "vysledek_latex": "R(x) = -\\frac{2}{(x-1)^2} + \\frac{x}{x^2+1}"
+    }
+  ]
+}

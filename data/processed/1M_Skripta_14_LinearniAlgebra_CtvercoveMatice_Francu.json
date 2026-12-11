@@ -1,0 +1,206 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_14_LinearniAlgebra_CtvercoveMatice_Francu.pdf",
+  "hlavni_tema": "Lineární algebra - Čtvercové matice, inverzní matice, adjungovaná matice a vlastní čísla",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "ctvercove_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Čtvercové matice stejného stupně $n$, tj. stejného typu $n \\times n$, mají zvláštní postavení mezi maticemi: lze je jako čísla nejen navzájem sčítat, ale i násobit bez omezení. U čísel jednička hraje roli neutrálního prvku: pro každé číslo $x$ platí $x \\cdot 1 = 1 \\cdot x = x$. Mezi čtvercovými maticemi stejnou roli hraje jednotková matice $\\mathbf{E}$: pro každou matici $\\mathbf{A} \\in \\mathbb{R}^{n \\times n}$ platí $\\mathbf{A} \\cdot \\mathbf{E} = \\mathbf{E} \\cdot \\mathbf{A} = \\mathbf{A}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.70",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $\\mathbf{A}$ čtvercová matice typu $n \\times n$. Čtvercová matice $\\mathbf{B}$ typu $n \\times n$ se nazývá maticí inverzní k matici $\\mathbf{A}$, jestliže platí $$\\mathbf{A} \\cdot \\mathbf{B} = \\mathbf{E} \\quad \\text{a} \\quad \\mathbf{B} \\cdot \\mathbf{A} = \\mathbf{E} .$$ Matici inverzní k matici $\\mathbf{A}$ značíme $\\mathbf{A}^{-1}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.71",
+      "tema": "determinant_soucinu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buďte $\\mathbf{A}, \\mathbf{B}$ čtvercové matice stupně $n$. Potom platí: $$\\det(\\mathbf{A} \\cdot \\mathbf{B}) = \\det(\\mathbf{A}) \\cdot \\det(\\mathbf{B}).$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.72",
+      "tema": "regularni_singularni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Matici $\\mathbf{A}$ nazveme maticí regulární, jestliže $\\det(\\mathbf{A}) \\neq 0$. Jestliže $\\det(\\mathbf{A}) = 0$, matici $\\mathbf{A}$ nazveme maticí singulární.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.73",
+      "tema": "ekvivalence_regularity",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $\\mathbf{A}$ čtvercová matice stupně $n$. Následující podmínky jsou ekvivalentní: (a) Matice $\\mathbf{A}$ je regulární, tj. $\\det(\\mathbf{A}) \\neq 0$. (b) Matice $\\mathbf{A}$ má největší možnou hodnost $h(\\mathbf{A}) = n$. (c) Matice $\\mathbf{A}$ má nezávislé řádky. (d) Matice $\\mathbf{A}$ má nezávislé sloupce.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 2.74",
+      "tema": "singularni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Z předchozí věty plyne, že čtvercová matice $\\mathbf{A}$ typu $n \\times n$ je singulární, jestliže $\\det(\\mathbf{A}) = 0$, nebo $h(\\mathbf{A}) < n$, nebo má závislé řádky nebo závislé sloupce.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.75",
+      "tema": "existence_inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Ke každé regulární matici $\\mathbf{A}$ existuje právě jedna matice inverzní $\\mathbf{A}^{-1}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.76",
+      "tema": "vypocet_inverzni_matice",
+      "metodicky_pokyn": "Vypočítejte matici inverzní k matici pomocí řádkových úprav",
+      "obsah_latex": "Vypočítejte matici $\\mathbf{A}^{-1}$ inverzní k matici $$\\mathbf{A} = \\begin{pmatrix} 2 & 1 & 1 \\\\ 1 & 1 & 2 \\\\ 1 & 2 & 0 \\end{pmatrix}.$$",
+      "postup_latex": "Rozšířenou matici $(\\mathbf{A}|\\mathbf{E})$ postupně upravujeme řádkovými úpravami...",
+      "vysledek_latex": "$$\\mathbf{A}^{-1} = \\begin{pmatrix} \\frac{4}{5} & -\\frac{2}{5} & -\\frac{1}{5} \\\\ -\\frac{2}{5} & \\frac{1}{5} & \\frac{3}{5} \\\\ -\\frac{1}{5} & \\frac{3}{5} & -\\frac{1}{5} \\end{pmatrix} = \\frac{1}{5}\\begin{pmatrix} 4 & -2 & -1 \\\\ -2 & 1 & 3 \\\\ -1 & 3 & -1 \\end{pmatrix}$$"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.77",
+      "tema": "adjungovana_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $\\mathbf{A} = (a_{ij})$ čtvercová matice stupně $n$. Označme $\\mathbf{A}_{ij}$ matici vzniklou z matice $\\mathbf{A}$ vynecháním $i$-tého řádku a $j$-tého sloupce. Algebraickým doplňkem prvku $a_{ij}$ nazveme číslo $$d_{ij} = (-1)^{i+j} \\det(\\mathbf{A}_{ij}).$$ Transponovanou matici algebraických doplňků nazveme adjungovanou maticí k matici $\\mathbf{A}$ a označíme: $$\\mathbf{A}^* = (d_{ij})^T.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.78",
+      "tema": "vlastnosti_adjungovane_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Ke každé čtvercové matici $\\mathbf{A}$ existuje matice adjungovaná $\\mathbf{A}^*$ a platí $$\\mathbf{A} \\cdot \\mathbf{A}^* = \\mathbf{A}^* \\cdot \\mathbf{A} = \\det(\\mathbf{A}) \\cdot \\mathbf{E}. $$ V případě, kdy $\\det(\\mathbf{A}) \\neq 0$, dostáváme vztah pro výpočet inverzní matice: $$\\mathbf{A}^{-1} = \\frac{1}{\\det(\\mathbf{A})} \\mathbf{A}^*$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.79",
+      "tema": "vypocet_adjungovane_inverzni_matice",
+      "metodicky_pokyn": "Určete adjungovanou matici a inverzní matici",
+      "obsah_latex": "Určete adjungovanou matici a inverzní matici k matici $$\\mathbf{A} = \\begin{pmatrix} 3 & 1 & 2 \\\\ 2 & 2 & 3 \\\\ 1 & 2 & 0 \\end{pmatrix}.$$",
+      "postup_latex": "Adjungovanou matici podle Definice 2.77 dostaneme transponováním matice algebraických doplňků. Determinant $\\det(\\mathbf{A}) = -11$.",
+      "vysledek_latex": "$$\\mathbf{A}^{-1} = \\begin{pmatrix} \\frac{6}{11} & -\\frac{4}{11} & \\frac{1}{11} \\\\ -\\frac{3}{11} & \\frac{2}{11} & \\frac{5}{11} \\\\ -\\frac{2}{11} & \\frac{5}{11} & -\\frac{4}{11} \\end{pmatrix}$$"
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 2.80",
+      "tema": "srovnani_metod_inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Kterou metodou lze počítat inverzní matice z „velké“ matice? K výpočtu adjungované matice stupně $n$ potřebujeme spočítat $n^2$ subdeterminantů stupně $n-1$. Vzhledem k náročnosti výpočtu determinantů velké matice, inverzní matice k velké matici lze počítat jen pomocí řádkových úprav matice $(\\mathbf{A}|\\mathbf{E}) \\sim (\\mathbf{E}|\\mathbf{A}^{-1})$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.81",
+      "tema": "ekvivalentni_upravy_maticovych_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Potom při následujících úpravách se množina všech řešení maticové rovnice nemění: (a) přičtením stejné matice k oběma stranám rovnice, (b) násobením obou stran rovnice stejným nenulovým číslem, (c) násobením obou stran rovnice stejnou regulární maticí zleva, (d) násobením obou stran rovnice stejnou regulární maticí zprava.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.82",
+      "tema": "vlastnosti_inverznich_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro regulární matice $\\mathbf{A}, \\mathbf{B}$ platí: $$(\\mathbf{A}^{-1})^{-1} = \\mathbf{A} \\, , \\quad (\\mathbf{A} \\cdot \\mathbf{B})^{-1} = \\mathbf{B}^{-1} \\cdot \\mathbf{A}^{-1} \\, , \\quad (\\mathbf{A}^T)^{-1} = (\\mathbf{A}^{-1})^T.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.83",
+      "tema": "soustava_linearnich_rovnic",
+      "metodicky_pokyn": "Pomocí inverzní matice vyjádřete řešení soustavy",
+      "obsah_latex": "Pomocí inverzní matice vyjádřete řešení soustavy $n$ lineárních rovnic pro $n$ neznámých $$\\mathbf{A} \\cdot \\mathbf{x} = \\mathbf{b}.$$",
+      "postup_latex": "Za předpokladu, že matice soustavy $\\mathbf{A}$ je regulární, existuje matice inverzní $\\mathbf{A}^{-1}$. Vynásobením obou stran rovnice zleva maticí $\\mathbf{A}^{-1}$ dostáváme $\\mathbf{A}^{-1} \\cdot \\mathbf{A} \\cdot \\mathbf{x} = \\mathbf{A}^{-1} \\cdot \\mathbf{b}$.",
+      "vysledek_latex": "$$\\mathbf{x} = \\mathbf{A}^{-1} \\cdot \\mathbf{b}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.84",
+      "tema": "reseni_maticovych_rovnic",
+      "metodicky_pokyn": "Řešte rovnice s neznámou maticí X",
+      "obsah_latex": "Řešte rovnice s neznámou maticí $\\mathbf{X}$: (a) $\\mathbf{A}\\mathbf{X} = \\mathbf{B}$, (b) $\\mathbf{X}\\mathbf{A} = \\mathbf{B}$, (c) $\\mathbf{A}\\mathbf{X}\\mathbf{B} + \\mathbf{C} = \\mathbf{D}$, (d) $\\mathbf{A}^{-1}\\mathbf{X}\\mathbf{B}^T = \\mathbf{C}$.",
+      "postup_latex": "Předpokládáme, že matice jsou typu $n \\times n$. Pokud matice $\\mathbf{A}$ je regulární...",
+      "vysledek_latex": "(a) $\\mathbf{X} = \\mathbf{A}^{-1}\\mathbf{B}$, (b) $\\mathbf{X} = \\mathbf{B}\\mathbf{A}^{-1}$, (c) $\\mathbf{X} = \\mathbf{A}^{-1}(\\mathbf{D}-\\mathbf{C})\\mathbf{B}^{-1}$, (d) $\\mathbf{X} = \\mathbf{A}\\mathbf{C}(\\mathbf{B}^T)^{-1} \\equiv \\mathbf{A}\\mathbf{C}\\mathbf{B}^{-T}$"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.85",
+      "tema": "vlastni_cislo_vektor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\mathbf{A}$ je čtvercová matice $n \\times n$ reálných čísel. Komplexní číslo $\\lambda$ nazveme vlastním číslem matice $\\mathbf{A}$, jestliže soustava rovnic $$\\mathbf{A}\\mathbf{v} = \\lambda \\mathbf{v}$$ má nenulové řešení $\\mathbf{v}$. Nenulový vektor $\\mathbf{v}$ splňující $\\mathbf{A}\\mathbf{v} = \\lambda \\mathbf{v}$ nazveme vlastním vektorem příslušným vlastnímu číslu $\\lambda$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.86",
+      "tema": "charakteristicky_polynom",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Charakteristický polynom matice $\\mathbf{A}$ typu $n \\times n$ je polynom stupně $n$ $$P_n(\\lambda) = \\lambda^n - I_1(\\mathbf{A})\\lambda^{n-1} + I_2(\\mathbf{A})\\lambda^{n-2} - I_3(\\mathbf{A})\\lambda^{n-3} + \\dots + (-1)^{n-1}I_{n-1}(\\mathbf{A})\\lambda + (-1)^n I_n(\\mathbf{A}),$$ kde $I_k(\\mathbf{A})$ je $k$-tý invariant matice $\\mathbf{A}$, tj. součet všech hlavních subdeterminantů stupně $k$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.87",
+      "tema": "vypocet_vlastnich_cisel",
+      "metodicky_pokyn": "Určete vlastní čísla a příslušné vlastní vektory",
+      "obsah_latex": "Určete vlastní čísla a příslušné vlastní vektory matice $$\\mathbf{A} = \\begin{pmatrix} 1 & 5 \\\\ 1 & -3 \\end{pmatrix}.$$",
+      "postup_latex": "Stopa matice $\\text{Tr}(\\mathbf{A}) = -2$, $\\det \\mathbf{A} = -8$. Charakteristický polynom $P(\\lambda) = \\lambda^2 + 2\\lambda - 8$. Kořeny $\\lambda_1 = 2, \\lambda_2 = -4$.",
+      "vysledek_latex": "Vlastní čísla jsou $\\lambda_1 = 2, \\lambda_2 = -4$, příslušné vlastní vektory jsou $\\mathbf{v}_1 = \\begin{pmatrix} 5 \\\\ 1 \\end{pmatrix}, \\mathbf{v}_2 = \\begin{pmatrix} 1 \\\\ -1 \\end{pmatrix}$."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.88",
+      "tema": "vlastni_cisla_komplexni",
+      "metodicky_pokyn": "Určete vlastní čísla a příslušné vlastní vektory",
+      "obsah_latex": "Určete vlastní čísla a příslušné vlastní vektory matice $$\\mathbf{A} = \\begin{pmatrix} 3 & -4 \\\\ 2 & -1 \\end{pmatrix}.$$",
+      "postup_latex": "Stopa $\\text{Tr}(\\mathbf{A}) = 2$, $\\det \\mathbf{A} = 5$. Charakteristický polynom $P(\\lambda) = \\lambda^2 - 2\\lambda + 5$. Kořeny $\\lambda_{1,2} = 1 \\pm 2i$.",
+      "vysledek_latex": "Vlastní čísla $\\lambda_{1,2} = 1 \\pm 2i$, vektory $\\mathbf{v}_1 = \\begin{pmatrix} 1-i \\\\ 1 \\end{pmatrix}, \\mathbf{v}_2 = \\begin{pmatrix} 1+i \\\\ 1 \\end{pmatrix}$."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.89",
+      "tema": "vlastni_cisla_nasobna",
+      "metodicky_pokyn": "Určete vlastní čísla a příslušné vlastní vektory",
+      "obsah_latex": "Určete vlastní čísla a příslušné vlastní vektory matice $$\\mathbf{A} = \\begin{pmatrix} 2 & -1 \\\\ 1 & 4 \\end{pmatrix}.$$",
+      "postup_latex": "Stopa $\\text{Tr}(\\mathbf{A}) = 6$, $\\det \\mathbf{A} = 9$. $P(\\lambda) = \\lambda^2 - 6\\lambda + 9 = (\\lambda-3)^2$. Dvojnásobný kořen $\\lambda_{1,2} = 3$.",
+      "vysledek_latex": "Vlastní číslo $\\lambda_{1,2} = 3$, vlastní vektor $\\mathbf{v}_1 = \\begin{pmatrix} 1 \\\\ -1 \\end{pmatrix}$, generalized eigenvector $\\mathbf{w} = \\begin{pmatrix} -1 \\\\ 1 \\end{pmatrix}$."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.90",
+      "tema": "vlastni_cisla_matice_3x3",
+      "metodicky_pokyn": "Určete vlastní čísla a příslušné vlastní vektory",
+      "obsah_latex": "Určete vlastní čísla a příslušné vlastní vektory matice $$\\mathbf{A} = \\begin{pmatrix} 3 & -1 & 1 \\\\ 1 & 1 & 1 \\\\ 4 & -1 & 4 \\end{pmatrix}.$$",
+      "postup_latex": "Stopa $\\text{Tr}(\\mathbf{A}) = 8$, invariant $I_2(\\mathbf{A}) = 17$, $\\det(\\mathbf{A}) = 10$. Charakteristický polynom $P(\\lambda) = \\lambda^3 - 8\\lambda^2 + 17\\lambda - 10$. Kořeny jsou $\\lambda_1 = 1, \\lambda_2 = 2, \\lambda_3 = 5$.",
+      "vysledek_latex": "Vlastní čísla: $\\lambda_1 = 1, \\lambda_2 = 2, \\lambda_3 = 5$, příslušné vlastní vektory: $\\mathbf{v}_1 = (1, 1, -1)^T, \\mathbf{v}_2 = (1, -2, -3)^T, \\mathbf{v}_3 = (1, 1, 3)^T$."
+    }
+  ]
+}

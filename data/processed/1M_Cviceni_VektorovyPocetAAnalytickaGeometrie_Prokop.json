@@ -1,0 +1,638 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_VektorovyPocetAAnalytickaGeometrie_Prokop.pdf",
+  "hlavni_tema": "Analytická geometrie a vektorový počet",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 27",
+      "tema": "vektory_rovina_prostor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vektory značíme malými písmeny, např. $u$, $v$ a někdy tyto písmena pro přehlednost doplňujeme šipkou, kterou umisťujeme na tato písmenka, např. $\\vec{u}, \\vec{v}$. Vektory reprezentujeme pomocí jejich koncových souřadnic v rovině, resp. prostoru s tím, že jejich počáteční souřadnice jsou vždy v počátku souřadné soustavy, pokud není uvedeno jinak.\\n\\nVektory v rovině, tj. v $\\mathbb{R}^2$ definujeme tedy jako uspořádanou dvojici bodů\\n$$\\vec{u} = \\begin{pmatrix} u_x \\\\ u_y \\end{pmatrix},$$\\nkde $u_x$ je koncová $x$-ová souřadnice vektoru $\\vec{u}$ a $u_y$ je koncová $y$-ová souřadnice vektoru $\\vec{u}$. Počáteční souřadnice jsou všechny nulové pokud není uvedeno jinak.\\n\\nObdobně vektory v prostoru, tj. v $\\mathbb{R}^3$ definujeme jako uspořádanou trojici bodů\\n$$\\vec{v} = \\begin{pmatrix} v_x \\\\ v_y \\\\ v_z \\end{pmatrix},$$\\nkde $v_x$ je koncová $x$-ová souřadnice vektoru $\\vec{v}$, $v_y$ je koncová $y$-ová souřadnice vektoru $\\vec{v}$ a $v_z$ je $z$-ová souřadnice vektoru $\\vec{v}$. Počáteční souřadnice jsou všechny nulové pokud není uvedeno jinak.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 28",
+      "tema": "velikost_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $u$ je vektor v rovině ($\\mathbb{R}^2$) v prostoru ($\\mathbb{R}^3$) nebo $n$-rozměrném prostoru, pak velikost tohoto vektoru značíme jako $|u|$ a definujeme ji:\\n(i) Pro $u \\in \\mathbb{R}^2$:\\n$$|u| = \\sqrt{u_x^2 + u_y^2}.$$\\n(ii) Pro $u \\in \\mathbb{R}^3$:\\n$$|u| = \\sqrt{u_x^2 + u_y^2 + u_z^2}.$$\\n(iii) Pro $u \\in \\mathbb{R}^n$:\\n$$|u| = \\sqrt{u_1^2 + u_2^2 + \\dots + u_n^2}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 50",
+      "tema": "velikost_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme dva vektory $u$ a $v$, které jsou definovány jako\\n$$u = \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}, \\quad v = \\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix}.$$\\nUrčete jejich velikost, tj. $|u| = ? = |v|$.",
+      "postup_latex": "Přímo z definice dostáváme $|u| = \\sqrt{u_x^2 + u_y^2} = \\sqrt{2^2 + 3^2}$ a pro vektor $v$ obdobně $|v| = \\sqrt{v_x^2 + v_y^2 + v_z^2} = \\sqrt{1^2 + 2^2 + 3^2}$.",
+      "vysledek_latex": "|u| = \\sqrt{13}, \\quad |v| = \\sqrt{14}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 29",
+      "tema": "scitani_odcitani_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $u$ a $v$ jsou vektory, která mají $n \\in \\mathbb{N}$ složek. Pak vektor $w$, který definujeme jako součet, resp. rozdíl vektorů $u$ a $v$, tj. $w = u + v$, resp. $w = u - v$ má taktéž $n$ složek a platí\\n$$u = \\begin{pmatrix} u_1 \\\\ u_2 \\\\ \\vdots \\\\ u_n \\end{pmatrix}, \\quad v = \\begin{pmatrix} v_1 \\\\ v_2 \\\\ \\vdots \\\\ v_n \\end{pmatrix}, \\quad w = u \\pm v = \\begin{pmatrix} u_1 \\pm v_1 \\\\ u_2 \\pm v_2 \\\\ \\vdots \\\\ u_n \\pm v_n \\end{pmatrix}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 51",
+      "tema": "scitani_odcitani_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte součet $u + v$ a rozdíl $u - v$ vektorů $u$ a $v$, kde\\n$$u = \\begin{pmatrix} 1 \\\\ 2 \\\\ 1 \\end{pmatrix}, \\quad v = \\begin{pmatrix} 0 \\\\ 3 \\\\ -1 \\end{pmatrix}.$$",
+      "postup_latex": "Sčítání a odčítání provedeme po složkách pro $w_1 = u + v$ a $w_2 = u - v$.",
+      "vysledek_latex": "w_1 = \\begin{pmatrix} 1 \\\\ 5 \\\\ 0 \\end{pmatrix}, \\quad w_2 = \\begin{pmatrix} 1 \\\\ -1 \\\\ 2 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 30",
+      "tema": "nasobeni_vektoru_skalarem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $d \\in \\mathbb{R}$ je skalár (číslo) a nechť $u \\in \\mathbb{R}^n$ je $n$-rozměrný vektor, tj. $u = \\begin{pmatrix} u_1 \\\\ u_2 \\\\ \\vdots \\\\ u_n \\end{pmatrix}$. Pak součin vektoru $u$ a skaláru $d$ je definován jako\\n$$d \\cdot u = d \\cdot \\begin{pmatrix} u_1 \\\\ u_2 \\\\ \\vdots \\\\ u_n \\end{pmatrix} = \\begin{pmatrix} d \\cdot u_1 \\\\ d \\cdot u_2 \\\\ \\vdots \\\\ d \\cdot u_n \\end{pmatrix}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 52",
+      "tema": "nasobeni_vektoru_skalarem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $d$ je reálné číslo a $u$ je třírozměrný vektor. Určete součin $d \\cdot u$, kde\\n$$d = 5, \\quad u = \\begin{pmatrix} 2 \\\\ 3 \\\\ 5 \\end{pmatrix}.$$",
+      "postup_latex": "Vynásobíme každou složku vektoru skalárem $5$.",
+      "vysledek_latex": "\\begin{pmatrix} 10 \\\\ 15 \\\\ 25 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 31",
+      "tema": "skalarni_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $u \\in \\mathbb{R}^n$ a $v \\in \\mathbb{R}^n$ jsou $n$-rozměrné vektory, pak jejich skalární součin značíme $u \\cdot v$ definujeme jako\\n$$u \\cdot v = u_1 \\cdot v_1 + u_2 \\cdot v_2 + \\dots + u_n \\cdot v_n.$$\\nVýsledkem je číslo. Dále platí\\n$$u \\cdot v = |u| \\cdot |v| \\cdot \\cos(\\alpha),$$\nkde $\\alpha$ je úhel, který spolu svírají vektory $u$ a $v$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 53",
+      "tema": "skalarni_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme vektory $u$ a $v$, spočtěte jejich skalární součin a určete úhel, který spolu vektory $u$ a $v$ svírají, kde\\n$$u = \\begin{pmatrix} 1 \\\\ 8 \\\\ 3 \\end{pmatrix}, \\quad v = \\begin{pmatrix} 2 \\\\ 4 \\\\ 5 \\end{pmatrix}.$$",
+      "postup_latex": "Skalární součin spočteme jako součet součinů odpovídajících složek. Úhel určíme pomocí vzorce $\\alpha = \\arccos\\left(\\frac{u \\cdot v}{|u||v|}\\right).$",
+      "vysledek_latex": "u \\cdot v = 49, \\quad \\alpha = 31,8969^\\circ"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 54",
+      "tema": "skalarni_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete úhel co svírají vektory $u$ a $v$, kde\\n$$u = \\begin{pmatrix} 3 \\\\ 0 \\end{pmatrix}, \\quad v = \\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}.$$",
+      "postup_latex": "Využijeme vzorec pro kosinus úhlu mezi vektory a aplikujeme funkci arccos.",
+      "vysledek_latex": "\\alpha = \\frac{\\pi}{4} \\text{ rad} = 45^\\circ"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 32",
+      "tema": "vektorovy_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $u, v \\in \\mathbb{R}^3$ jsou vektory, které nejsou rovnoběžné a nechť $w$ je vektor, který je kolmý na tyto dva vektory. Pak vektor $w$ nazýváme vektorovým součinem vektorů $u$ a $v$. Vektorový součin značíme\\n$$w = u \\times v.$$\\nNavíc platí\\n$$|w| = |u||v|\\sin(\\alpha),$$\nkde $\\alpha$ je úhel, který svírají vektory $u$ a $v$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 55",
+      "tema": "levi_civituv_symbol",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete hodnoty Levi-Civitova symbolu:\\n(i) $\\varepsilon_{123} = ?$\\n(ii) $\\varepsilon_{213} = ?$\\n(iii) $\\varepsilon_{323} = ?$\\n(iv) $\\varepsilon_{321} = ?$\\n(v) $\\varepsilon_{231} = ?$\\n(vi) $\\varepsilon_{222} = ?$\\n(vii) $\\varepsilon_{132} = ?$",
+      "postup_latex": "Aplikujeme definici sudých a lichých permutací a vlastnost nulovosti při opakování indexů.",
+      "vysledek_latex": "(i) 1, (ii) -1, (iii) 0, (iv) -1, (v) 1, (vi) 0, (vii) -1"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 56",
+      "tema": "vektorovy_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vektorový součin vektorů $u$ a $v$, pomocí Levi-Civitova symbolu, kde\\n$$u = \\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix}, \\quad v = \\begin{pmatrix} 2 \\\\ 2 \\\\ 1 \\end{pmatrix}.$$",
+      "postup_latex": "Vypočteme jednotlivé složky pomocí vzorce s Levi-Civitovým symbolem $w_i = \\sum_{j,k=1}^3 \\varepsilon_{ijk} u_j v_k$.",
+      "vysledek_latex": "\\begin{pmatrix} -4 \\\\ 5 \\\\ -2 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 57",
+      "tema": "vektorovy_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte jednotlivé vektorové součiny $w = u \\times v$, kde\\n(i) $u = \\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix}, \\quad v = \\begin{pmatrix} 2 \\\\ 2 \\\\ 1 \\end{pmatrix}$\\n(ii) $u = \\begin{pmatrix} 4 \\\\ -2 \\\\ 8 \\end{pmatrix}, \\quad v = \\begin{pmatrix} -9 \\\\ 4 \\\\ 6 \\end{pmatrix}$",
+      "postup_latex": "Spočteme determinant matice s řádky $(i, j, k)$, složkami vektoru $u$ a složkami vektoru $v$.",
+      "vysledek_latex": "(i) \\begin{pmatrix} -4 \\\\ 5 \\\\ -2 \\end{pmatrix}, \\quad (ii) \\begin{pmatrix} -44 \\\\ -96 \\\\ -2 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 58",
+      "tema": "obsah_rovnobezniku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete obsah rovnoběžníku, který je určen vektory $u = \\begin{pmatrix} 2 & 2 & 3 \\end{pmatrix}^T$ a $v = \\begin{pmatrix} 5 & 8 & 6 \\end{pmatrix}^T$.",
+      "postup_latex": "Určíme vektorový součin pomocí determinantu a následně spočítáme jeho velikost, která odpovídá obsahu rovnoběžníku.",
+      "vysledek_latex": "\\begin{pmatrix} -12 \\\\ 3 \\\\ 6 \\end{pmatrix}, \\text{velikost / obsah: } \\sqrt{(-12)^2 + 3^2 + 6^2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 59",
+      "tema": "vektorovy_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme vektory $u = \\begin{pmatrix} -1 \\\\ -1 \\\\ 1 \\end{pmatrix}$ a $v = \\begin{pmatrix} 3 \\\\ 0 \\\\ -2 \\end{pmatrix}$, nalezněte k těmto vektorům vektor, který je na ně kolmý a vypočtěte obsah rovnoběžníku, tvořeného těmito vektory.",
+      "postup_latex": "Kolmý vektor $w$ obdržíme jako vektorový součin $u \\times v$. Spočteme determinant $\\begin{vmatrix} i & j & k \\\\ -1 & -1 & 1 \\\\ 3 & 0 & 2 \\end{vmatrix} = 2i + j + 3k$. Obsah rovnoběžníku je dán velikostí vektoru $|w|$.",
+      "vysledek_latex": "w = \\begin{pmatrix} 2 \\\\ 1 \\\\ 3 \\end{pmatrix}, S = |w| = \\sqrt{2^2 + 1^2 + 3^2} = \\sqrt{14}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 33",
+      "tema": "smiseny_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $u, v, w \\in \\mathbb{R}^3$ jsou vektory, pak smíšený součin těchto vektorů značíme $[u, v, w]$ a definujeme jej jako $$[u, v, w] := u \\cdot (v \\times w),$$ kde „$\\cdot$“ značí skalární součin a „$\\times$“ značí vektorový součin. Smíšený součin můžeme počítat buď pomocí přímého dosazení nebo jako determinant $$[u, v, w] = \\begin{vmatrix} u_1 & u_2 & u_3 \\\\ v_1 & v_2 & v_3 \\\\ w_1 & w_2 & w_3 \\end{vmatrix}.$$ Výsledkem smíšeného součinu je číslo.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Geometrická interpretace",
+      "tema": "smiseny_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Smíšený součin $[u, v, w]$ představuje objem rovnoběžnostěnu, který je určen třemi vektory $u, v, w$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 60",
+      "tema": "smiseny_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte pomocí smíšeného součinu objem rovnoběžnostěnu, který je určen vektory $u = \\begin{pmatrix} 2 \\\\ -1 \\\\ 3 \\end{pmatrix}$, $v = \\begin{pmatrix} 1 \\\\ 2 \\\\ 1 \\end{pmatrix}$, $w = \\begin{pmatrix} -2 \\\\ 3 \\\\ 4 \\end{pmatrix}$, k výpočtu využijte obě metody.",
+      "postup_latex": "(i) Vektorový součin $v \\times w = \\begin{pmatrix} 5 \\\\ -6 \\\\ 7 \\end{pmatrix}$, následně skalární součin s $u$. (ii) Výpočet determinantu třetího řádu.",
+      "vysledek_latex": "V = 37"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 34",
+      "tema": "body_v_rovin_a_prostoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme rovinu $\\mathbb{R}^2$, resp. prostor $\\mathbb{R}^3$, pak uspořádaná dvojice $A = \\begin{pmatrix} A_x \\\\ A_y \\end{pmatrix}$, resp. trojice $A = \\begin{pmatrix} A_x \\\\ A_y \\\\ A_z \\end{pmatrix}$ reálných čísel jsou bodem v rovině, resp. prostoru.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Rovnice přímky v rovině",
+      "tema": "primka_v_rovinie",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Obecná rovnice přímky: $$ax + by + c = 0.$$ Směrnicová rovnice přímky: $$y = kx + q.$$ Parametrická rovnice přímky: $$x = x_1 + s_1 t, \\quad y = y_1 + s_2 t \\quad (t \\in \\mathbb{R}).$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 61",
+      "tema": "vzdalenost_bodu_od_primky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete (nejkratší) vzdálenost bodu $[4; 2]$ od přímky $y = \\frac{1}{2}x + 3$.",
+      "postup_latex": "Převedeme na obecnou rovnici, nalezneme kolmici procházející zadaným bodem, určíme průsečík a spočteme vzdálenost dvou bodů.",
+      "vysledek_latex": "d = \\frac{\\sqrt{180}}{5} \\approx 2{,}683"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 29",
+      "tema": "vzdalenost_bodu_od_primky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme přímku v rovině danou rovnicí $ax + by + c = 0$, dále mějme bod $A = [A_x; A_y]$. Pak vzdálenost této přímky od bodu $A$ je dána vzorcem: $$d = \\frac{|a \\cdot A_x + b \\cdot A_y + c|}{\\sqrt{a^2 + b^2}}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 62",
+      "tema": "vzdalenost_bodu_od_primky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Ověřte platnost formule ve větě výše na předchozím řešeném příkladu.",
+      "postup_latex": "Dosazení do vzorce (74).",
+      "vysledek_latex": "d = \\frac{6}{\\sqrt{5}} \\approx 2{,}683"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 63",
+      "tema": "vzdalenost_rovnobeznych_primek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme dvě přímky dané rovnicemi $x - y = 0$ a $x - y - 4 = 0$. Jakou vzdálenost mají tyto přímky?",
+      "postup_latex": "Nalezení kolmice, průsečíků a výpočet vzdálenosti.",
+      "vysledek_latex": "d = \\sqrt{8} = 2\\sqrt{2}"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 30",
+      "tema": "vzdalenost_rovnobeznych_primek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme rovnoběžné přímky $ax + by + c_p = 0$ a $ax + by + c_q = 0$. Pak jejich vzdálenost je dána vzorcem: $$d = \\frac{|c_p - c_q|}{\\sqrt{a^2 + b^2}}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 64",
+      "tema": "vzdalenost_rovnobeznych_primek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Ověřte pravdivost formule z věty výše na posledním řešeném příkladě.",
+      "postup_latex": "Přímé dosazení do vzorce.",
+      "vysledek_latex": "d = 2\\sqrt{2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 65",
+      "tema": "primka_prochazejici_body",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme body $A_1 = [1; 0]$ a $A_2 = [5; 4]$. Nalezněte rovnici přímky, která jimi prochází, a rovnici osy úsečky $A_1A_2$.",
+      "postup_latex": "Dosazení bodů do směrnicového tvaru přímky, pro osu úsečky nalezení středu a kolmého normálového vektoru.",
+      "vysledek_latex": "y = x - 1 \\text{ (přímka)}, \\quad y = 5 - x \\text{ (osa úsečky)}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 66",
+      "tema": "prumeciky_primek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte všechny body, které jsou průsečíky dvou nebo tří přímek: $y = -2x + 4$, $y = 4x + 1$, $y = 5$.",
+      "postup_latex": "Ověření existence průsečíku všech tří přímek pomocí Frobeniovy věty a řešení soustav pro dvojice přímek.",
+      "vysledek_latex": "A_{12} = \\left[\\frac{1}{2}; 3\\right], \\; A_{23} = [1; 5], \\; A_{13} = \\left[-\\frac{1}{2}; 5\\right]"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 67",
+      "tema": "obsah_trojuhelniku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete obsah trojúhelníku určeného vrcholy $A = [1; 1]$, $B = [4; 2]$ a $C = [3; 5]$.",
+      "postup_latex": "(i) Použití determinantu. (ii) Pomocí délky strany a výšky.",
+      "vysledek_latex": "S = 5"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Přímka v prostoru",
+      "tema": "primka_v_prostoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Přímka v prostoru je dána parametrickou rovnicí: $$x = A_x + s_1 t, \\quad y = A_y + s_2 t, \\quad z = A_z + s_3 t \\quad (t \\in \\mathbb{R}).$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 68",
+      "tema": "primka_v_prostoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete parametrické vyjádření přímky v prostoru, která prochází body $A = [2; 3; -1]$ a $B = [0; -1; 5]$.",
+      "postup_latex": "Určení směrového vektoru $u = B - A$ a sestavení parametrické rovnice.",
+      "vysledek_latex": "x = 2 - 2t, \\; y = 3 - 4t, \\; z = -1 + 6t \\quad (t \\in \\mathbb{R})"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 69",
+      "tema": "vzajemna_poloha_primek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu přímek $p: x = -1+t, y = 2t, z = 3+2t$ a $q: x = -2-2s, y = 3+3s, z = 1+s$.",
+      "postup_latex": "Sestavení a řešení soustavy pro průsečík.",
+      "vysledek_latex": "\\text{mimoběžné}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Symetrický tvar přímky",
+      "tema": "symetricky_tvar_primky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Za předpokladu nenulových složek směrového vektoru můžeme přímku v prostoru vyjádřit ve tvaru: $$\\frac{x - A_x}{s_1} = \\frac{y - A_y}{s_2} = \\frac{z - A_z}{s_3}.$$ Tento tvar nazýváme symetrický tvar rovnice přímky.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 70",
+      "tema": "symetricky_tvar_primky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Napište symetrickou a parametrickou rovnici přímky v prostoru, která prochází body $A = [17; 5; -11]$ a $B = [21; 9; -9]$.",
+      "postup_latex": "Výpočet směrového vektoru a dosazení do symetrického a parametrického tvaru.",
+      "vysledek_latex": "\\frac{x - 21}{2} = \\frac{y - 9}{2} = z + 9, \\quad x = 21+4t, \\; y = 9+4t, \\; z = -9+2t"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "rovnice_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Je obecná rovnice roviny v prostoru. Koeficienty $a$, $b$ a $c$ tvoří normálový vektor $\\mathbf{n} = (a; b; c)$, který je kolmý na tuto rovinu. Dvě roviny v prostoru mohou mít vůči sobě jednu ze tří následujících poloh: (i) Rovnoběžné různé roviny: Obě roviny mají lineárně závislé normálové vektory, tj. jsou rovnoběžné a nemají žádný společný bod. (ii) Splývající roviny: Mají lineárně závislé normálové vektory a všechny jejich body, které je tvoří jsou jejich průsečíky, tj. roviny jsou totožné. (iii) Protínající se roviny: Jejich normálové vektory jsou lineárně nezávislé, tj. roviny nejsou rovnoběžné a mají nekonečně mnoho společných bodů, které tvoří přímku.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 71",
+      "tema": "prumik_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte množinu všech bodů, které sdílí roviny $2x + 3y - 2z + 3 = 0$ a $3x + y + z + 2 = 0$. A určete, který geometrický objekt tato množina bodů tvoří.",
+      "postup_latex": "$$\\begin{pmatrix} 2 & 3 & -2 & \\vert & -3 \\\\ 3 & 1 & 1 & \\vert & -2 \\end{pmatrix} \\sim \\begin{pmatrix} 2 & 3 & -2 & \\vert & -3 \\\\ 0 & -\\frac{7}{2} & 4 & \\vert & \\frac{5}{2} \\end{pmatrix}$$ Z Frobeniovy věty má soustava nekonečně mnoho řešení: $z = t$, $y = -\\frac{5}{6} + \\frac{8}{7}t$, $x = -\\frac{6}{7} - \\frac{10}{7}t$, kde $t \\in \\mathbb{R}$.",
+      "vysledek_latex": "\\text{Parametrická rovnice přímky: } z = t, y = -\\frac{5}{6} + \\frac{8}{7}t, x = -\\frac{6}{7} - \\frac{10}{7}t, t \\in \\mathbb{R}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 72",
+      "tema": "prumik_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Napište parametrickou a symetrickou rovnici přímky definovanou jako průnik rovin $p$ a $q$, kde $p: 2x - 3z + 4 = 0$, $q: x + y + 7 = 0$.",
+      "postup_latex": "$$\\begin{pmatrix} 1 & 1 & 0 & \\vert & -7 \\\\ 2 & 0 & -3 & \\vert & -4 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & 1 & 0 & \\vert & -7 \\\\ 0 & -2 & -3 & \\vert & 10 \\end{pmatrix}$$ Z Frobeniovy věty: $z = t$, $y = \\frac{10+3t}{-2} = -5 - \\frac{3}{2}t$, $x = -7 - \\frac{10+3t}{-2} = -2 + \\frac{3}{2}t$, kde $t \\in \\mathbb{R}$.",
+      "vysledek_latex": "z = t, y = -5 - \\frac{3}{2}t, x = -2 + \\frac{3}{2}t, t \\in \\mathbb{R}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 73",
+      "tema": "rovnice_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte rovnici roviny, která je určená body $A$, $B$ a $C$, kde $A = [0;1;2]$, $B = [-1;0;3]$ a $C = [3;1;0]$.",
+      "postup_latex": "Vytvoříme směrové vektory $\\vec{AB} = (-1; -1; 1)$ a $\\vec{AC} = (3; 0; -2)$. Vektorovým součinem získáme normálový vektor $\\mathbf{n} = (2; 1; 3)$. Obecná rovnice je $2x + y + 3z + d = 0$. Dosazením bodu $A$ dostaneme $d = -7$.",
+      "vysledek_latex": "2x + y + 3z - 7 = 0"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 74",
+      "tema": "rovnice_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte obecnou rovnici roviny, která prochází bodem $A = [3; 2; -3]$ a je kolmá na přímku $p$, kde $p: x = 1 - t, y = 2 + 2t, z = -t, t \\in \\mathbb{R}$.",
+      "postup_latex": "Normálový vektor roviny je roven směrovému vektoru přímky $p$: $\\mathbf{n} = (-1; 2; -1)$. Rovnice má tvar $-x + 2y - z + d = 0$. Po dosazení bodu $A$ získáme $d = -4$.",
+      "vysledek_latex": "-x + 2y - z - 4 = 0"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "4.2.4",
+      "tema": "kruznice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Kružnice je množina všech bodů v rovině, které mají od daného bodu (střed $S = [m; n]$) stejnou vzdálenost (poloměr $r$). Středová rovnice kružnice: $$(x - m)^2 + (y - n)^2 = r^2$$ Obecná rovnice kružnice: $$x^2 + y^2 - 2mx - 2ny + p = 0$$ kde $m^2 + n^2 - p > 0$ a $r = \\sqrt{m^2 + n^2 - p}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 75",
+      "tema": "kruznice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete středovou a obecnou rovnici kružnice, která má střed v bodě $S = [-7; 4]$ a zároveň tato kružnice prochází bodem $A = [2; 5]$.",
+      "postup_latex": "Poloměr $r = |AS| = \\sqrt{(2+7)^2 + (5-4)^2} = \\sqrt{82}$. Středová rovnice je $(x+7)^2 + (y-4)^2 = 82$. Úpravou získáme obecnou rovnici.",
+      "vysledek_latex": "\\text{Středová:} (x+7)^2 + (y-4)^2 = 82, \\quad \\text{Obecná:} x^2 + y^2 + 14x - 8y - 17 = 0"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 76",
+      "tema": "kruznice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte rovnici kružnice, která prochází body $A$, $B$ a $C$, kde $A = [0;0]$, $B = [4;2]$, $C = [2;6]$.",
+      "postup_latex": "Dosazením bodů do obecné rovnice $x^2 + y^2 + 2ax + 2by + c = 0$ získáme soustavu. Maticovým řešením dostaneme $c = 0$, $b = -3$, $a = -1$.",
+      "vysledek_latex": "x^2 + y^2 - 2x - 6y = 0"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "4.2.5",
+      "tema": "elipsa",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Elipsa je množina všech bodů v rovině, které mají od dvou různých bodů (ohnisek $F_1, F_2$) konstantní součet vzdáleností $2a$. Platí $a > b > 0$ a $e^2 = a^2 - b^2$. Středová rovnice s hlavní osou rovnoběžnou s osou $x$: $$\\frac{(x-m)^2}{a^2} + \\frac{(y-n)^2}{b^2} = 1$$ Středová rovnice s hlavní osou kolmou na osu $x$: $$\\frac{(x-m)^2}{b^2} + \\frac{(y-n)^2}{a^2} = 1$$ Obecná rovnice elipsy: $$px^2 + qy^2 + 2rx + 2sy + t = 0, \\quad pq > 0$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 77",
+      "tema": "elipsa",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete středovou a obecnou rovnici elipsy se středem v bodě $S = [-4; 3]$ a bodem $X = [-1; 4]$, je-li $a = 2\\sqrt{3}$ a hlavní osa je rovnoběžná s osou $x$.",
+      "postup_latex": "Do středové rovnice dosadíme $S$ a $a$, následně dosadíme bod $X$ pro výpočet $b^2 = 4 \\Rightarrow b = 2$. Úpravou získáme obecnou rovnici.",
+      "vysledek_latex": "\\text{Středová:} \\frac{(x+4)^2}{12} + \\frac{(y-3)^2}{4} = 1, \\quad \\text{Obecná:} x^2 + 3y^2 + 8x - 18y + 31 = 0"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "4.2.6",
+      "tema": "hyperbola",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Hyperbola je množina všech bodů v rovině, které mají konstantní absolutní hodnotu rozdílu vzdáleností od ohnisek $F_1, F_2$ rovnu $2a$. Platí $0 < a < e$, $b > 0$, $e^2 = a^2 + b^2$. Středová rovnice s hlavní osou rovnoběžnou s osou $x$: $$\\frac{(x-m)^2}{a^2} - \\frac{(y-n)^2}{b^2} = 1$$ Středová rovnice s hlavní osou kolmou na osu $x$: $$\\frac{(y-n)^2}{a^2} - \\frac{(x-m)^2}{b^2} = 1$$ Obecná rovnice: $$px^2 + qy^2 + 2rx + 2sy + t = 0, \\quad pq < 0$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 78",
+      "tema": "hyperbola",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete středovou a obecnou rovnici hyperboly se středem v bodě $S = [2; -5]$ a bodem $X = [-1; -2]$, je-li $b = 3\\sqrt{2}$ a hlavní osa je rovnoběžná s osou $y$.",
+      "postup_latex": "Do středové rovnice pro osu kolmou na osu $x$ dosadíme $S$ a $b$, ze souřadnic bodu $X$ dopočítáme $a^2 = 6$. Úpravou obdržíme obecnou rovnici.",
+      "vysledek_latex": "\\text{Středová:} \\frac{(y+5)^2}{6} - \\frac{(x-2)^2}{18} = 1, \\quad \\text{Obecná:} x^2 - 3y^2 - 4x - 30y - 53 = 0"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "4.2.7",
+      "tema": "parabola",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Parabola je množina všech bodů v rovině, které mají stejnou vzdálenost od ohniska $F$ a od řídící přímky $d$. Vrcholová rovnice pro osu kolmou na osu $x$ ohraničenou zleva: $$(y-n)^2 = 2p(x-m)$$ Pro zprava: $$(y-n)^2 = -2p(x-m)$$ Pro osu vodorovnou s osou $x$ ohraničenou zdola: $$(x-m)^2 = 2p(y-n)$$ Shora: $$(x-m)^2 = -2p(y-n)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 79",
+      "tema": "parabola",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vrcholovou a obecnou rovnici paraboly s vrcholem $V = [-5; 4]$ a bodem $C = [-8; 10]$, je-li její osa $o$ rovnoběžná s osou $x$.",
+      "postup_latex": "Použijeme rovnici pro parabolu ohraničenou zprava $(y-n)^2 = -2p(x-m)$. Dosazením vrcholu $V$ a bodu $C$ vypočítáme parametr $p = 6$. Vrcholová rovnice je $(y-4)^2 = -12(x+5)$, úpravou získáme obecnou rovnici.",
+      "vysledek_latex": "\\text{Vrcholová:} (y-4)^2 = -12(x+5), \\quad \\text{Obecná:} y^2 + 12x - 8y + 76 = 0"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte velikost vektoru, který je dán body $A$ a $B$, kde $A = [17; 5; -11]$, $B = [21; 9; -9]$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte velikost vektoru, který je dán body $A$ a $B$, kde $A = [14; 5; -12]$, $B = [22; 13; -8]$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "(3)",
+      "tema": "vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte velikost vektoru, který je dán body $A$ a $B$, kde $A = [11; 5; -13]$, $B = [23; 17; -7]$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "(4)",
+      "tema": "vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte velikost vektoru, který je dán body $A$ a $B$, kde $A = [8; 5; -14]$, $B = [24; 21; -6]$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "(5)",
+      "tema": "vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte velikost vektoru, který je dán body $A$ a $B$, kde $A = [5; 5; -15]$, $B = [25; 25; -5]$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "(6)",
+      "tema": "vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte velikost vektoru, který je dán body $A$ a $B$, kde $A = [2; 5; -16]$, $B = [26; 29; -4]$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "100",
+      "tema": "vztahy_primky_a_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu přímky $p$ a roviny $q$, vypočtěte úhel, který svírají a nalezněte jejich průsečík (pokud existuje), kde $p$ prochází body $A = [3;-1;4]$ a $B = [4;-1;2]$ a $q : 2x - y + 3z - 7 = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "101",
+      "tema": "vztahy_primky_a_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu přímky $p$ a roviny $q$, vypočtěte úhel, který svírají a nalezněte jejich průsečík (pokud existuje), kde $p$ prochází body $A = [13;1;4]$ a $B = [11;-2;2]$ a $q : x + 2y - 4z + 1 = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": "d = 3\\sqrt{17}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "102",
+      "tema": "vztahy_primky_a_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu přímky $p$ a roviny $q$, vypočtěte úhel, který svírají a nalezněte jejich průsečík (pokud existuje), kde $p$ prochází body $A = [-6;-5;8]$ a $B = [1;7;-2]$ a $q : x = -16+t, y = t-2s, z = 2t-3s$, kde $t, s \\in \\mathbb{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": "d = 10"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "103",
+      "tema": "vztahy_primky_a_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu přímky $p$ a roviny $q$, vypočtěte úhel, který svírají a nalezněte jejich průsečík (pokud existuje), kde $p$ prochází body $A = [2;1;3]$ a $B = [0;5;5]$ a $q : x = 1+4t-s, y = 2t-s, z = 1-3t+s$, kde $t, s \\in \\mathbb{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": "d = 25"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "104",
+      "tema": "vztahy_primky_a_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu přímky $p$ a roviny $q$, vypočtěte úhel, který svírají a nalezněte jejich průsečík (pokud existuje), kde $p : x = -1+2t, y = 3+4t, z = 3t$, kde $t \\in \\mathbb{R}$ a $q : 3x-3y+2z-5 = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": "d = \\frac{\\sqrt{14}}{3}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "105",
+      "tema": "vztahy_primky_a_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu přímky $p$ a roviny $q$, vypočtěte úhel, který svírají a nalezněte jejich průsečík (pokud existuje), kde $p : x = 7+5t, y = 4+t, z = 5+4t$, kde $t \\in \\mathbb{R}$ a $q : 3x-y+2z-5 = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": "d = \\sqrt{2}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "106",
+      "tema": "vztahy_primky_a_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu přímky $p$ a roviny $q$, vypočtěte úhel, který svírají a nalezněte jejich průsečík (pokud existuje), kde $p : x = t, y = 2+t, z = 0$, $q : x = 4+s+3r, y = s+2r, z = -8-2r$, kde $t, s, r \\in \\mathbb{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": "d = \\frac{11}{\\sqrt{5}}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "107",
+      "tema": "vztahy_primky_a_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu přímky $p$ a roviny $q$, vypočtěte úhel, který svírají a nalezněte jejich průsečík (pokud existuje), kde $p : x = 2-t, y = -5+3t, z = 7+2t$, $q : x = s, y = -7+s+3r, z = s+r$, kde $t, s, r \\in \\mathbb{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": "d = \\frac{39}{\\sqrt{34}}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "108",
+      "tema": "vztahy_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu rovin $p$ a $q$, určete úhel, který spolu roviny svírají a nalezněte množinu bodů, kterými obě tyto roviny prochází (pokud taková množina existuje), kde $p : 2x-5y+4z-10 = 0$ a $q : x-y-z-2 = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": "d \\approx 6,71"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "109",
+      "tema": "vztahy_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu rovin $p$ a $q$, určete úhel, který spolu roviny svírají a nalezněte množinu bodů, kterými obě tyto roviny prochází (pokud taková množina existuje), kde $p : 2x-y+2z-6 = 0$ a $q : 3x+4y-z+2 = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": "\\text{různoběžné, } \\alpha = 26^\\circ 34', P = \\left[-\\frac{7}{5}; \\frac{1}{5}\\right]"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "110",
+      "tema": "vztahy_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu rovin $p$ a $q$, určete úhel, který spolu roviny svírají a nalezněte množinu bodů, kterými obě tyto roviny prochází (pokud taková množina existuje), kde rovina $p$ prochází body $A = [1;-2;-2], B = [2;-1;1]$ a $C = [5;-1;2]$ a rovina $q$ prochází body $D = [-3;-1;6], E = [8;-3;2]$ a $F = [-6;1;5]$.",
+      "postup_latex": null,
+      "vysledek_latex": "\\text{různoběžné, } \\alpha = 45^\\circ, P = \\left[-\\frac{32}{13}; -\\frac{17}{13}\\right]"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "45",
+      "tema": "analyticka_geometrie",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte vzdálenost bodu od přímky resp. roviny.",
+      "postup_latex": null,
+      "vysledek_latex": "d \\approx 13,9"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "46",
+      "tema": "analyticka_geometrie",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte vzdálenost bodu od přímky resp. roviny.",
+      "postup_latex": null,
+      "vysledek_latex": "d \\approx 16,7"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "47",
+      "tema": "analyticka_geometrie",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte vzdálenost bodu od přímky resp. roviny.",
+      "postup_latex": null,
+      "vysledek_latex": "d \\approx 19,5"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "48",
+      "tema": "analyticka_geometrie",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte vzdálenost bodu od přímky resp. roviny.",
+      "postup_latex": null,
+      "vysledek_latex": "d \\approx 22,3"
+    }
+  ]
+}

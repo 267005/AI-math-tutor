@@ -1,0 +1,71 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_11_Mikulacek.pdf",
+  "hlavni_tema": "opakovani_na_prvni_zapoctovy_test",
+  "bloky": [
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "soustavy_linearnich_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte následující soustavu lineárních rovnic: $$ \\begin{cases} 2x_1 - 2x_2 + x_3 - x_4 = 1, \\\\ 2x_1 - x_2 - 3x_4 = 2, \\\\ 3x_1 - x_3 + x_4 = -3, \\\\ 2x_1 + 2x_2 - 2x_3 + 5x_4 = -6. \\end{cases} $$",
+      "postup_latex": null,
+      "vysledek_latex": "x_1 = 2, \\quad x_2 = 6, \\quad x_3 = \\frac{23}{3}, \\quad x_4 = -\\frac{4}{3}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "determinanty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočítejte determinant následující matice: $$ \\begin{vmatrix} 2 & -3 & 1 & 0 \\\\ 0 & -1 & 1 & 1 \\\\ 1 & -2 & 2 & -1 \\\\ 0 & 0 & 1 & 2 \\end{vmatrix} $$",
+      "postup_latex": null,
+      "vysledek_latex": "-7"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 3",
+      "tema": "maticove_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyjádřete neznámou matici $\\mathbf{X}$, která vyhovuje rovnici $$\\mathbf{X} \\cdot \\mathbf{A} + \\mathbf{B} = \\mathbf{C} - \\mathbf{X},$$ kde $$ \\mathbf{A} = \\begin{pmatrix} 0 & -1 & -1 \\\\ 1 & 1 & 3 \\\\ -1 & 0 & -1 \\end{pmatrix}, \\quad \\mathbf{B} = \\begin{pmatrix} 3 & 1 & -1 \\\\ 1 & 2 & 0 \\\\ -2 & 0 & 1 \\end{pmatrix}, \\quad \\mathbf{C} = \\begin{pmatrix} 2 & 0 & -3 \\\\ -1 & 0 & -6 \\\\ -3 & -1 & -1 \\end{pmatrix} $$",
+      "postup_latex": "\\mathbf{C} - \\mathbf{B} = \\begin{pmatrix} -1 & -1 & -2 \\\\ -2 & -2 & -6 \\\\ -1 & -1 & -2 \\end{pmatrix}, \\quad \\mathbf{D} = (\\mathbf{A} + \\mathbf{E})^{-1} = \\begin{pmatrix} 0 & 0 & -1 \\\\ -3 & -1 & -4 \\\\ 2 & 1 & 3 \\end{pmatrix}",
+      "vysledek_latex": "\\mathbf{X} = \\begin{pmatrix} -1 & -1 & -1 \\\\ -6 & -4 & -8 \\\\ -1 & -1 & -1 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4",
+      "tema": "vlastni_cisla_a_vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Najdi vlastní čísla matice $$ \\mathbf{A} = \\begin{pmatrix} 2 & 2 \\\\ 2 & -3 \\end{pmatrix} $$ a jejich odpovídající vlastní vektory.",
+      "postup_latex": "charakteristický polynom: \\lambda^2 + \\lambda - 10 = 0, \\quad \\lambda_{1,2} = \\frac{-1 \\pm \\sqrt{41}}{2}",
+      "vysledek_latex": "\\lambda_1 = \\frac{-\\sqrt{41}-1}{2} \\rightarrow \\mathbf{v}_1 = t\\left(\\frac{-\\sqrt{41}+5}{4}, 1\\right), t \\in \\mathbb{R}, \\quad \\lambda_2 = \\frac{\\sqrt{41}-1}{2} \\rightarrow \\mathbf{v}_2 = t\\left(\\frac{\\sqrt{41}+5}{4}, 1\\right), t \\in \\mathbb{R}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 5",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Načrtněte graf následující funkce: $$ f(x) = \\left|\\frac{1}{x+3} - 1\\right| + 1 $$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 6",
+      "tema": "definicni_obor_obor_hodnot",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Je dána funkce $f(x) = \\left|-\\sqrt[5]{(x-2)^3} + 2\\right|$. Určete definiční obor a obor hodnot.",
+      "postup_latex": null,
+      "vysledek_latex": "D(f) = \\mathbb{R}, \\quad H(f) = \\langle0, \\infty)"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 7",
+      "tema": "suda_licha_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozhodněte, je-li funkce $f(x) = \\ln \\frac{1-x}{1+x}$ sudá, případně lichá.",
+      "postup_latex": null,
+      "vysledek_latex": "Funkce je lichá, protože -f(x) = f(-x)"
+    }
+  ]
+}

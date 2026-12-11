@@ -1,0 +1,323 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_03_SoustavyLinearnichRovnic_Vasik.pdf",
+  "hlavni_tema": "Soustavy lineárních rovnic",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.1",
+      "tema": "soustavy_linearnich_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$ (1) \\begin{array}{rccrc} a_{11}x_1 + a_{12}x_2 & + \\dots + a_{1n}x_n & = & b_1 \\\\ a_{21}x_1 + a_{22}x_2 & + \\dots + a_{2n}x_n & = & b_2 \\\\ & \\vdots & & \\\\ a_{m1}x_1 + a_{m2}x_2 & + \\dots + a_{mn}x_n & = & b_m \\end{array} $$ kde $m, n \\in \\mathbb{N}$, $a_{ij} \\in \\mathbb{R}$, $b_i \\in \\mathbb{R}$. Nazýváme soustavu $m$ lineárních rovnic o $n$ neznámých. Prvky $a_{ij}$ nazýváme konstanty, prvky $b_i$ absolutní členy. Řešením soustavy (1) rozumíme každou soustavu $(\\alpha_1, \\dots, \\alpha_n)$ reálných čísel takovou, že po dosazení $\\alpha_i$ za $x_i$ budou splněny rovnice (1). Matici $A = \\begin{pmatrix} a_{11} & \\dots & a_{1n} \\\\ \\vdots & & \\vdots \\\\ a_{m1} & \\dots & a_{mn} \\end{pmatrix}$ nazýváme maticí systému, vektor $x = (x_1, \\dots, x_n)$ vektorem neznámých, vektor $b = (b_1, \\dots, b_m)$ vektorem pravých stran, matici $\\bar{A} = \\begin{pmatrix} a_{11} & \\dots & a_{1n} & b_1 \\\\ \\vdots & & \\vdots & \\vdots \\\\ a_{m1} & \\dots & a_{mn} & b_m \\end{pmatrix}$ rozšířenou maticí.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 3.1",
+      "tema": "maticovy_zapis",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Maticový zápis soustavy (1): $A \\cdot x^T = b^T$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 3.2",
+      "tema": "nelinearni_soustava",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Příklad nelineární soustavy rovnic",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.1",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\cdot x^T = b^T$ je soustava lineárních rovnic (1), kde $m = n$. Nechť $|A| \\neq 0$. Pak $X^T = A^{-1} \\cdot b^T$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "dukaz",
+      "oznaceni": null,
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$A \\cdot X^T = b^T$, vynásobíme celou rovnost zleva maticí $A^{-1}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.2",
+      "tema": "cramerovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť je dán systém rovnic (1), kde $m = n$, $|A| \\neq 0$. Pak systém (1) má právě jedno řešení $X_1 = \\frac{|D_1|}{|A|}, x_2 = \\frac{|D_2|}{|A|}, \\dots, X_n = \\frac{|D_n|}{|A|}$ kde $D_i$ je matice vzniklá z matice $A$ nahrazením $i$-tého sloupce sloupcem absolutních členů.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.1",
+      "tema": "cramerovo_pravidlo",
+      "metodicky_pokyn": "Proveďte zkoušku dosazením",
+      "obsah_latex": "$$ \\begin{aligned} x + 3y + z &= 5 \\\\ 3x + 2y - 4z &= 8 \\\\ 5y + 3z &= 1 \\end{aligned} $$ Pak $A = \\begin{pmatrix} 1 & 3 & 1 \\\\ 3 & 2 & -4 \\\\ 0 & 5 & 3 \\end{pmatrix}$, $D_1 = \\begin{pmatrix} 5 & 3 & 1 \\\\ 8 & 2 & -4 \\\\ 1 & 5 & 3 \\end{pmatrix}$, $D_2 = \\begin{pmatrix} 1 & 5 & 1 \\\\ 3 & 8 & -4 \\\\ 0 & 1 & 3 \\end{pmatrix}$, $D_3 = \\begin{pmatrix} 1 & 3 & 5 \\\\ 3 & 2 & 8 \\\\ 0 & 5 & 1 \\end{pmatrix}$. Spočteme $|A| = 14$, $|D_1| = 84$, $|D_2| = -14$, $|D_3| = 28$.",
+      "postup_latex": "Pak $X = \\frac{84}{14} = 6$, $y = \\frac{-14}{14} = -1$, $z = \\frac{28}{14} = 2$.",
+      "vysledek_latex": "x = 6, y = -1, z = 2"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.2",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": "Řešte výše uvedenou soustavu pomocí inverzní matice $A^{-1}$",
+      "obsah_latex": "$$ \\begin{aligned} 2x - 3y &= 4 \\\\ 5x + 7y &= -9 \\end{aligned} $$",
+      "postup_latex": null,
+      "vysledek_latex": "X = \\frac{1}{29}, y = -\\frac{38}{29}"
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 3.3",
+      "tema": "cramerovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Cramerovo pravidlo je výhodné použít tehdy, když nepotřebujeme znát všechny neznámé, nebo pokud jsou koeficienty rovnice výrazy.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.3",
+      "tema": "cramerovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$ \\begin{aligned} x \\cdot \\tan \\alpha + y &= \\sin(\\alpha + \\beta) \\\\ x - y \\tan \\alpha &= \\cos(\\alpha + \\beta) \\end{aligned} $$ $|A| = \\begin{vmatrix} \\tan \\alpha & 1 \\\\ 1 & -\\tan \\alpha \\end{vmatrix} = -\\tan^2 \\alpha - 1 = -\\frac{\\sin^2 \\alpha}{\\cos^2 \\alpha} - 1 = \\frac{-1}{\\cos^2 \\alpha}$ $|D_1| = \\begin{vmatrix} \\sin(\\alpha + \\beta) & 1 \\\\ \\cos(\\alpha + \\beta) & -\\tan \\alpha \\end{vmatrix} = -\\tan \\alpha \\cdot \\sin(\\alpha + \\beta) - \\cos(\\alpha + \\beta) = \\frac{-\\sin \\alpha(\\sin \\alpha \\cos \\beta + \\cos \\alpha \\sin \\beta) - \\cos \\alpha(\\cos \\alpha \\cos \\beta - \\sin \\alpha \\sin \\beta)}{\\cos \\alpha} = \\frac{-\\sin^2 \\alpha \\cos \\beta - \\cos^2 \\alpha \\cos \\beta}{\\cos \\alpha} = -\\frac{\\cos \\beta}{\\cos \\alpha}$",
+      "postup_latex": "Tedy $x = \\frac{|D_1|}{|A|} = \\cos \\alpha \\cos \\beta$",
+      "vysledek_latex": "x = \\cos \\alpha \\cos \\beta"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.2",
+      "tema": "vektor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$n$-rozměrným vektorem rozumíme uspořádanou $n$-tici čísel. $\\vec{u} = (u_1, \\dots, u_n)$. Sčítání vektorů: $\\vec{v} = (v_1, \\dots, v_n)$, $\\vec{u} + \\vec{v} = (u_1 + v_1, \\dots, u_n + v_n)$. Násobení vektorů skalárem: $C \\cdot \\vec{u} = (C \\cdot u_1, \\dots, C \\cdot u_n)$, $C \\in \\mathbb{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.3",
+      "tema": "linearni_kombinace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\vec{u}_1, \\dots, \\vec{u}_k$ jsou vektory, $C_1, \\dots, C_u \\in \\mathbb{R}$. Vektor $\\vec{v} = C_1 \\vec{u}_1 + \\dots + C_u \\vec{u}_k$ nazýváme lineární kombinací vektorů $\\vec{u}_1, \\dots, \\vec{u}_k$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.4",
+      "tema": "linearni_kombinace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$\\vec{u}_1 = (3, -1, 4, 0)$, $\\vec{u}_2 = (0, 1, -1, 1)$, $\\vec{u}_3 = (1, 1, -1, 1)$, $C_1 = 1$, $C_2 = -1$, $C_3 = 5$.",
+      "postup_latex": "Pak $\\vec{v} = C_1 \\vec{u}_1 + C_2 \\vec{u}_2 + C_3 \\vec{u}_3 = (3, -1, 4, 0) + (0, -1, 1, -1) + (5, 5, -5, 5) = (8, 3, 0, 4)$",
+      "vysledek_latex": "(8, 3, 0, 4)"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.4",
+      "tema": "linearni_zavislost",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řekneme, že $k$ vektorů $\\vec{u}_1, \\dots, \\vec{u}_k$ je lineárně závislých, pokud lze jeden z nich vyjádřit jako lineární kombinaci ostatních. V opačném případě se tyto vektory nazývají lineárně nezávislé.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.5",
+      "tema": "linearni_zavislost",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$\\vec{u}_1 = (2, -1, 3, 0)$, $\\vec{u}_2 = (1, 1, 1, 1)$, $\\vec{u}_3 = (4, 1, 5, 2)$. Tyto vektory jsou lineárně závislé, neboť $\\vec{u}_3 = 1 \\cdot \\vec{u}_1 + 2 \\cdot \\vec{u}_2$.",
+      "postup_latex": null,
+      "vysledek_latex": "lineárně závislé"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.3",
+      "tema": "linearni_zavislost",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) Obsahuje-li posloupnost $\\vec{u}_1, \\dots, \\vec{u}_k$ dva stejné vektory, tak je lineárně závislá. \\\\ (2) Je-li v posloupnosti $\\vec{u}_1, \\dots, \\vec{u}_k$ jeden vektor násobkem druhého, tak je tato posloupnost lineárně závislá. \\\\ (3) $\\vec{u}_1 = (1, 0, 0, \\dots, 0)$, $\\vec{u}_2 = (0, 1, 0, \\dots, 0)$, $\\dots$, $\\vec{u}_n = (0, 0, 0, \\dots, 1)$ je lineárně nezávislá posloupnost vektorů.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 3.4",
+      "tema": "hodnost_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Je-li $A$ matice typu $(m/n)$, tak její řádky jsou vlastně vektory. Těchto vektorů je $m$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.5",
+      "tema": "hodnost_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Hodností matice $A$ rozumíme maximální počet lineárně nezávislých řádků této matice. Značíme $h(A)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.6",
+      "tema": "schodovity_tvar",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řekneme, že matice $A$ typu $(m/n)$ má schodovitý tvar, pokud $A_{11} \\neq 0$, $a_{ij} \\neq 0$, $2 \\le i \\le h$, $1 \\le j_1 \\le j_2 \\le \\dots \\le j_h$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.7",
+      "tema": "elementarni_upravy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řádkovými elementárními úpravami matice $A$ rozumíme: \\\\ (1) Vynásobení nej. řádku nenulovým číslem \\\\ (2) Přičtení k nej. řádku matice $A$ jiného řádku vynásobeného nej. číslem \\\\ (3) Změnu pořadí řádků",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.4",
+      "tema": "schodovity_tvar",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) Každou matici lze pomocí konečného počtu elementárních úprav převést na schodovitý tvar. \\\\ (2) Řádkové elementární úpravy nemění hodnost matice. \\\\ (3) Hodnost matice je počet nenulových řádků schodovité matice, jež vznikne z $A$ elementárními úpravami.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.6",
+      "tema": "hodnost_matice",
+      "metodicky_pokyn": "Spočtěte hodnost matice",
+      "obsah_latex": "(a) $\\begin{pmatrix} 1 & 0 & 0 & 0 & 0 & 0 \\\\ 0 & 0 & 0 & 1 & 1 & 0 \\\\ 0 & 0 & 0 & 1 & 1 & 0 \\\\ 0 & 0 & 1 & 0 & 0 & 0 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & 0 & 0 & 0 & 0 & 0 \\\\ 0 & 0 & 0 & 1 & 1 & 0 \\\\ 0 & 0 & 0 & 0 & 0 & 0 \\\\ 0 & 0 & 1 & 0 & 0 & 0 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & 0 & 0 & 0 & 0 & 0 \\\\ 0 & 0 & 1 & 0 & 0 & 0 \\\\ 0 & 0 & 0 & 1 & 1 & 0 \\\\ 0 & 0 & 0 & 0 & 0 & 0 \\end{pmatrix}$ \\\\ (b) $\\begin{pmatrix} 2 & 4 & 6 & -8 & 0 \\\\ 3 & 7 & -2 & -1 & 5 \\\\ 10 & 22 & 8 & -18 & 10 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & 2 & 3 & -4 & 0 \\\\ 3 & 7 & -2 & -1 & 5 \\\\ 5 & 11 & 4 & -9 & 5 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & 2 & 3 & -4 & 0 \\\\ 0 & 1 & -11 & 11 & 5 \\\\ 0 & 1 & -11 & 11 & 5 \\end{pmatrix}$ \\\\ (c) $\\begin{pmatrix} 2 & 1 & 3 & -1 \\\\ 3 & -1 & 2 & 0 \\\\ 4 & -3 & 1 & 1 \\\\ 3 & 4 & 7 & -3 \\end{pmatrix} \\sim \\begin{pmatrix} 2 & 1 & 3 & -1 \\\\ 0 & 5 & 5 & -3 \\\\ 0 & -5 & -5 & 3 \\\\ 0 & -5 & -5 & 3 \\end{pmatrix}$",
+      "postup_latex": null,
+      "vysledek_latex": "(a) $h(A) = 3$, (b) $h(A) = 2$, (c) $h(A) = 2$"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.5",
+      "tema": "hodnost_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) $h(A) = h(A^T)$ \\\\ (2) Je-li $A$ čtvercová matice řádu $n$, pak $|A| \\neq 0 \\iff h(A) = n$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.6",
+      "tema": "frobeniova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $n$ je počet neznámých soustavy (1). Pak platí: \\\\ (a) Je-li $h(A) \\neq h(\\bar{A})$, pak soustava (1) nemá žádné řešení \\\\ (b) Je-li $h(A) = h(\\bar{A}) = n$ pak soustava (1) má jediné řešení \\\\ (c) Je-li $h(A) = h(\\bar{A}) < n$, pak soustava (1) má nekonečně mnoho řešení. (***)",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.7",
+      "tema": "gausova_eliminace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$ \\begin{aligned} x + 3y + z &= 5 && z = 2 \\\\ y + z &= 1 && y = -1 \\quad (zpětný \\ chod \\ Gausovy \\ eliminace) \\\\ -2z &= -4 && x = 6 \\end{aligned} $$",
+      "postup_latex": "1. Přímý chod Gausovy eliminace \\\\ 2. Diskuse o počtu řešení \\\\ 3. Zpětný chod Gausovy eliminace",
+      "vysledek_latex": "x = 6, y = -1, z = 2"
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 3.5",
+      "tema": "gausova_eliminace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Úprava matice na schodovitý tvar: K vynulování čísel pod nenulovým číslem $a_{ij}$ použijeme pouze číslo $a_{ij}$. Nepřehazovat sloupce.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.8",
+      "tema": "gausova_eliminace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) $$ \\begin{aligned} x + 3y + z &= 5 \\\\ 3x + 2y - 4z &= 8 \\\\ 5y + 3z &= 1 \\end{aligned} $$ $\\begin{pmatrix} 1 & 3 & 1 & 5 \\\\ 3 & 2 & -4 & 8 \\\\ 0 & 5 & 3 & 1 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & 3 & 1 & 5 \\\\ 0 & -7 & -7 & -7 \\\\ 0 & 5 & 3 & 1 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & 3 & 1 & 5 \\\\ 0 & 1 & 1 & 1 \\\\ 0 & 5 & 3 & 1 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & 3 & 1 & 5 \\\\ 0 & 1 & 1 & 1 \\\\ 0 & 0 & -2 & -4 \\end{pmatrix}$ \\\\ (b) $$ \\begin{aligned} x - y &= 2 \\\\ -x + y &= 1 \\end{aligned} $$ $\\begin{pmatrix} 1 & -1 & 2 \\\\ -1 & 1 & 1 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & -1 & 2 \\\\ 0 & 0 & 3 \\end{pmatrix}$ \\\\ $h(A) = 1, h(\\bar{A}) = 2...nemá \\ řešení$. Poslední rovnice: $0 \\cdot x_1 + 0 \\cdot x_2 = 3...Nesmysl$ \\\\ (c) $$ \\begin{aligned} 2x + 2y + 2z &= 4 \\\\ x + y + z &= 2 \\end{aligned} $$ $\\begin{pmatrix} 2 & 2 & 2 & 4 \\\\ 1 & 1 & 1 & 2 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & 1 & 1 & 2 \\\\ 0 & 0 & 0 & 0 \\end{pmatrix}$ \\\\ $h(A) = h(\\bar{A}) = 1 < 3 = n$, $3 - 1 = 2$ parametry",
+      "postup_latex": "(a) $h(A) = h(\\bar{A}) = 3$, zpětným chodem získáme $z = 2, y = -1, x = 6$. \\\\ (c) $z = p, y = g, x = 2 - p - g$.",
+      "vysledek_latex": "(a) x = 6, y = -1, z = 2; (c) z = p, y = g, x = 2 - p - g"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.8",
+      "tema": "gausova_eliminace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(d) $$ \\begin{aligned} X_1 + 4X_2 - 3X_3 &= 0 \\\\ X_1 - 3X_2 - X_3 &= 0 \\\\ 2X_1 + X_2 - 4X_3 &= 0 \\end{aligned} $$ $\\begin{pmatrix} 1 & 4 & -3 & 0 \\\\ 1 & -3 & -1 & 0 \\\\ 2 & 1 & -4 & 0 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & 4 & -3 & 0 \\\\ 0 & -7 & 2 & 0 \\\\ 0 & -7 & 2 & 0 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & 4 & -3 & 0 \\\\ 0 & -7 & 2 & 0 \\\\ 0 & 0 & 0 & 0 \\end{pmatrix}$ \\\\ $h(A) = h(\\bar{A}) = 2$, $3 - 2 = 1$ Parametr",
+      "postup_latex": "$x_3 = p, x_2 = \\frac{2}{7}p, x_1 = \\frac{13}{7}p$",
+      "vysledek_latex": "x_3 = p, x_2 = \\frac{2}{7}p, x_1 = \\frac{13}{7}p"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.8",
+      "tema": "gausova_eliminace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(e) $$ \\begin{aligned} X_1 + X_2 + X_3 + X_4 &= 5 \\\\ X_1 + 2X_2 + 3X_3 + 2X_4 &= 11 \\\\ X_1 + 3X_2 + 5X_3 + 3X_4 &= 17 \\\\ 2X_1 + 3X_2 + 4X_3 + 3X_4 &= 16 \\end{aligned} $$ $\\begin{pmatrix} 1 & 1 & 1 & 1 & 5 \\\\ 1 & 2 & 3 & 2 & 11 \\\\ 1 & 3 & 5 & 3 & 17 \\\\ 2 & 3 & 4 & 3 & 16 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & 1 & 1 & 1 & 5 \\\\ 0 & 1 & 2 & 1 & 6 \\\\ 0 & 2 & 4 & 2 & 12 \\\\ 0 & 1 & 2 & 1 & 6 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & 1 & 1 & 1 & 5 \\\\ 0 & 1 & 2 & 1 & 6 \\\\ 0 & 0 & 0 & 0 & 0 \\\\ 0 & 0 & 0 & 0 & 0 \\end{pmatrix}$ \\\\ $h(A) = h(\\bar{A}) = 2, n = 4 \\implies 2$ parametry",
+      "postup_latex": "$x_3 = r, x_4 = s$, $x_2 = 6 - 2r - s$, $x_1 = r - 1$",
+      "vysledek_latex": "x_3 = r, x_4 = s, x_2 = 6 - 2r - s, x_1 = r - 1"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.8",
+      "tema": "gausova_eliminace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(f) $$ \\begin{aligned} 2X_1 - 3X_2 + 5X_3 + 7X_4 &= 1 \\\\ 4X_1 - 6X_2 + 2X_3 + 3X_4 &= 2 \\\\ 2X_1 - 3X_2 - 11X_3 - 15X_4 &= 1 \\end{aligned} $$ $\\begin{pmatrix} 2 & -3 & 5 & 7 & 1 \\\\ 4 & -6 & 2 & 3 & 2 \\\\ 2 & -3 & -11 & -15 & 1 \\end{pmatrix} \\sim \\begin{pmatrix} 2 & -3 & 5 & 7 & 1 \\\\ 0 & 0 & -8 & -11 & 0 \\\\ 0 & 0 & 16 & 22 & 0 \\end{pmatrix} \\sim \\begin{pmatrix} 2 & -3 & 5 & 7 & 1 \\\\ 0 & 0 & -8 & -11 & 0 \\\\ 0 & 0 & 0 & 0 & 0 \\end{pmatrix}$ \\\\ $h(A) = h(\\bar{A}) = 2, n = 4 \\implies 2$ volné neznámé.",
+      "postup_latex": "Parametry mohou být $x_3, x_4$, neboť matice sestavená z koeficientů u $X_1, X_2$ není $(***)$. Zvolíme tedy za parametry $X_4, X_2$: $X_4 = p, X_2 = q$. Soustava bude mít tvar: $2x_1 + 5x_3 = 1 - 7p + 3q$, $-8x_3 = 11p$. Odtud $x_3 = -\\frac{11}{8}p$, $x_1 = \\frac{1}{2} + \\frac{3}{2}q - \\frac{3}{14}p$",
+      "vysledek_latex": "x_3 = -\\frac{11}{8}p, x_1 = \\frac{1}{2} + \\frac{3}{2}q - \\frac{3}{14}p, X_4 = p, X_2 = q"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.8",
+      "tema": "gausova_eliminace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(g) $$ \\begin{aligned} 5X_1 + 6X_2 - 2X_3 + 7X_4 + 4X_5 &= 0 \\\\ 2X_1 + 3X_2 - X_3 + 4X_4 + 2X_5 &= 0 \\\\ 7X_1 + 9X_2 - 3X_3 + 5X_4 + 6X_5 &= 0 \\\\ 5X_1 + 9X_2 - 3X_3 + X_4 + 6X_5 &= 0 \\end{aligned} $$ $\\begin{pmatrix} 5 & 6 & -2 & 7 & 4 & 0 \\\\ 2 & 3 & -1 & 4 & 2 & 0 \\\\ 7 & 9 & -3 & 5 & 6 & 0 \\\\ 5 & 9 & -3 & 1 & 6 & 0 \\end{pmatrix} \\sim \\dots \\sim \\begin{pmatrix} 5 & 6 & -2 & 7 & 4 & 0 \\\\ 0 & -3 & 1 & -6 & -2 & 0 \\\\ 0 & 0 & 0 & 1 & 0 & 0 \\\\ 0 & 0 & 0 & 0 & 0 & 0 \\end{pmatrix}$ \\\\ $h(A) = h(\\bar{A}) = 3, n = 5 \\implies 2$ parametry.",
+      "postup_latex": "Parametry nemohou být $X_5$, parametry nemohou být ani $x_5, x_1$. Zvolíme $x_5 = p, x_3 = q$: $5X_1 + 6X_2 + 7X_4 = 2q - 4p$, $-3X_2 - 6X_4 = -q + 2p$, $X_4 = 0$.",
+      "vysledek_latex": "x_4 = 0, x_2 = \\frac{q - 2p}{3}, x_1 = 0, x_5 = p, x_3 = q"
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 3.6",
+      "tema": "sloupcove_upravy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pozor na sloupcové úpravy: raději nepoužíváme, abychom nemuseli měnit pořadí neznámých.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Geometrická interpretace",
+      "tema": "geometricka_interpretace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Soustava 2 rovnic o 2 neznámých: $$ \\begin{aligned} ax + by &= c \\\\ dx + ey &= f \\end{aligned} $$ 2 přímky v $E_2$ mohou mít tyto polohy: \\\\ (a) protínat se v 1 bodě...1 řešení \\\\ (b) být rovnoběžné...........$\\emptyset$ řešení \\\\ (c) splývat........................$\\infty$ řešení",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 3.7",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Výpočet inverzní matice eliminační metodou: Řešíme maticovou rovnici $A \\cdot A^{-1} = E$, kde hledáme matici $A^{-1}$. Matice $E$ má $n$ sloupců $\\implies$ jde vlastně o $n$ soustav lin. rovnic se stejnou maticí $A$ a s $n$ pravými stranami, které jsou tvarovány sloupci matice $E$. Abychom nemuseli psát $n$ soustav, tak píšeme \"rozšířenou matici\" $(A|E)$. Po eliminaci dostaneme $(E|A^{-1})$. ",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.9",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$A = \\begin{pmatrix} 1 & 3 & 3 \\\\ 3 & 10 & 8 \\\\ 3 & 8 & 11 \\end{pmatrix}$ \\\\ $\\begin{pmatrix} 1 & 3 & 3 & 1 & 0 & 0 \\\\ 3 & 10 & 8 & 0 & 1 & 0 \\\\ 3 & 8 & 11 & 0 & 0 & 1 \\end{pmatrix} \\sim \\dots \\sim \\begin{pmatrix} 1 & 0 & 0 & 46 & -9 & -6 \\\\ 0 & 1 & 0 & -9 & 2 & 1 \\\\ 0 & 0 & 1 & -6 & 1 & 1 \\end{pmatrix}$",
+      "postup_latex": null,
+      "vysledek_latex": "A^{-1} = \\begin{pmatrix} 46 & -9 & -6 \\\\ -9 & 2 & 1 \\\\ -6 & 1 & 1 \\end{pmatrix}"
+    }
+  ]
+}

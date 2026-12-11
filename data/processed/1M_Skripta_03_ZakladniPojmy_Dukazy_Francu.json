@@ -1,0 +1,71 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_03_ZakladniPojmy_Dukazy_Francu.pdf",
+  "hlavni_tema": "zakladni_pojmy_dukazy_v_matematice",
+  "bloky": [
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.21",
+      "tema": "negace_vyroku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Platí následující vztahy pro negace složených výroků: (a) $\\neg(\\neg A) = A$ (zákon vyloučení třetího), (b) $\\neg(A \\land B) = \\neg A \\lor \\neg B$ (de Morganovo pravidlo), (c) $\\neg(A \\lor B) = \\neg A \\land \\neg B$ (de Morganovo pravidlo), (d) $\\neg(A \\Rightarrow B) = A \\land \\neg B$, (e) $\\neg(A \\Leftrightarrow B) = (A \\lor B) \\land (\\neg A \\lor \\neg B) = (A \\land \\neg B) \\lor (\\neg A \\land B)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.22",
+      "tema": "binarni_operace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť symboly $\\circ, *$ značí dvě binární operace. Následující vztahy nazýváme: (a) $a \\circ b = b \\circ a$ komutativní zákon, (b) $a \\circ (b \\circ c) = (a \\circ b) \\circ c$ asociativní zákon, (c) $a \\circ (b * c) = (a \\circ b) * (a \\circ c)$ distributivní zákon.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.23",
+      "tema": "logicke_spojky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro logické spojky $\\land, \\lor$ platí komutativní, asociativní a distributivní zákony: (a) $A \\land B = B \\land A$, $A \\lor B = B \\lor A$. (b) $A \\land (B \\land C) = (A \\land B) \\land C$, $A \\lor (B \\lor C) = (A \\lor B) \\lor C$. (c) $A \\land (B \\lor C) = (A \\land B) \\lor (A \\land C)$, $A \\lor (B \\land C) = (A \\lor B) \\land (A \\lor C)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.24",
+      "tema": "dukazy_implikace",
+      "metodicky_pokyn": "Dokažte přímo, nepřímo i sporem",
+      "obsah_latex": "Dokažte přímo, nepřímo i sporem, že $\\forall x \\in \\mathbb{N} : x \\ge 2 \\Rightarrow 6x + 3 > 13$.",
+      "postup_latex": "(a) Přímý důkaz: $x \\ge 2 \\Rightarrow 6x \\ge 12 \\Rightarrow 6x + 1 \\ge 12 + 1 \\Rightarrow 6x + 1 \\ge 13 \\Rightarrow 6x + 3 > 13$. (b) Nepřímý důkaz: Obměna implikace je $\\forall x \\in \\mathbb{N} : 6x + 3 \\le 13 \\Rightarrow x < 2$. Dokážeme: $6x + 3 \\le 13 \\Rightarrow 6x \\le 10 \\Rightarrow x \\le \\frac{10}{6} \\Rightarrow x < 2$. (c) Důkaz sporem: Negace implikace je $\\exists x \\in \\mathbb{N} : x \\ge 2 \\land 6x + 3 \\le 13$. Odtud $x \\ge 2 \\land 6x \\le 10 \\Rightarrow x \\ge 2 \\land x \\le \\frac{10}{6}$, což je spor, neboť žádné $x \\in \\mathbb{N}$ tuto vlastnost nemá.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.25",
+      "tema": "prvocisla",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Prvočísel je nekonečně mnoho.",
+      "postup_latex": "Předpokládejme, že všech prvočísel je konečně mnoho, označme je $p_1, p_2, \\dots, p_n$. Zkoumejme součin všech prvočísel $P = p_1 \\cdot p_2 \\cdot \\dots \\cdot p_n$. Číslo $P + 1$ při dělení kterýmkoliv prvočíslem $p_i$ dává zbytek $1$, proto není dělitelné žádným z prvočísel $p_1, \\dots, p_n$. Číslo $P + 1$ je proto dalším prvočíslem, což je ve sporu s předpokladem.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.26",
+      "tema": "matematicka_indukce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $V(n)$ výroková forma proměnné $n \\in \\mathbb{N}$. Nechť platí výrok $V(1)$. Pokud pro každé $n \\ge 1$ z platnosti výroku $V(n)$ plyne platnost výroku $V(n+1)$, potom výrok $V(n)$ platí pro všechna $n \\in \\mathbb{N}$. Postup lze zapsat symboly: $V(1) \\land (\\forall n \\in \\mathbb{N} \\text{ platí } (V(n) \\Rightarrow V(n+1))) \\Rightarrow \\forall n \\in \\mathbb{N} \\text{ platí } V(n)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.28",
+      "tema": "matematicka_indukce",
+      "metodicky_pokyn": "Pomocí matematické indukce dokažte",
+      "obsah_latex": "Pro $a, b \\in \\mathbb{N}$ řekneme, že $a$ dělí $b$ ($a|b$), jestliže existuje $c \\in \\mathbb{N}$ tak, že $b = ac$. Pomocí matematické indukce dokažte tvrzení „Pro každé přirozené $n$ je číslo $6^{2n} - 8$ dělitelné sedmi“, zapsané symbolicky: „$\\forall n \\in \\mathbb{N} \\text{ platí } 7|(6^{2n} - 8)$“.",
+      "postup_latex": "(a) Pro $n = 1$ máme $6^2 - 8 = 28 = 4 \\cdot 7$, tvrzení platí. (b) Předpokládejme platnost pro $n$, dokažme pro $n+1$: $6^{2(n+1)} - 8 = 6^{2n+2} - 8 = 36 \\cdot 6^{2n} - 8 = 35 \\cdot 6^{2n} + (6^{2n} - 8)$. První sčítanec je dělitelný 7, druhý podle indukčního předpokladu také.",
+      "vysledek_latex": "7|(6^{2n} - 8) \\text{ pro každé } n \\in \\mathbb{N}"
+    }
+  ]
+}

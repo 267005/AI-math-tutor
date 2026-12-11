@@ -1,0 +1,98 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_29_LimitaASpojitost_LimityNevlastniAVNevlastnichBodech_Francu.pdf",
+  "hlavni_tema": "Limita a spojitost - nevlastní limity, limity v nevlastních bodech, neurčité výrazy",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.22",
+      "tema": "okoli_nekonecna",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Libovolný interval $(K, \\infty)$, kde $K > 0$, nazveme okolím nekonečna, resp. $K$-okolí nekonečna. Množinu všech okolí nekonečna označíme $\\mathcal{O}(\\infty)$. Podobně libovolný interval $(-\\infty, -K)$ nazveme okolím minus nekonečna, případně $K$-okolím minus nekonečna. Množinu všech těchto okolí označíme $\\mathcal{O}(-\\infty)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.24",
+      "tema": "nevlastni_limity",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $f(x)$ je definovaná v ryzím okolí bodu $x_0$. Potom $$\\lim_{x \\to x_0} f(x) = \\infty \\iff \\forall K > 0 \\ \\exists \\delta > 0 \\ \\forall x \\neq x_0, \\ |x - x_0| < \\delta \\text{ platí } f(x) > K ,$$ $$\\iff \\forall U \\in \\mathcal{O}(\\infty) \\ \\exists V \\in \\mathcal{O}(x_0), \\ \\forall x \\in V \\, x \\neq x_0 \\text{ platí } f(x) \\in U .$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.26",
+      "tema": "limity_v_nevlastnich_bodech",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$\\lim_{x \\to \\infty} f(x) = A \\iff \\forall \\varepsilon > 0 \\ \\exists L > 0 \\ \\forall x > L \\text{ platí } |f(x) - A| < \\varepsilon .$\\\\$\\lim_{x \\to -\\infty} f(x) = A \\iff \\forall \\varepsilon > 0 \\ \\exists L > 0 \\ \\forall x < -L \\text{ platí } |f(x) - A| < \\varepsilon .$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.27",
+      "tema": "limita_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $x_0 \\in \\mathbb{R}^* = \\mathbb{R} \\cup \\{-\\infty, \\infty\\}$ a $A \\in \\mathbb{R}^*$. Potom $$\\lim_{x \\to x_0} f(x) = A \\iff \\forall U \\in \\mathcal{O}(A) \\ \\exists V \\in \\mathcal{O}(x_0), \\text{ že } \\forall x \\neq x_0, \\ x \\in V \\text{ platí } f(x) \\in U ,$$ v případě jednostranné limity v bodě $x_0$ bereme odpovídající jednostranná okolí bodu $x_0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 5.28",
+      "tema": "vlastnosti_limit_posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Limita posloupnosti je určena jednoznačně.\\\\(b) Nechť $\\{a_n\\}$ je konvergentní posloupnost s limitou $A$. Potom každá vybraná podposloupnost $\\{a_{n_k}\\} \\subset \\{a_n\\}$ je také konvergentní a má stejnou limitu $A$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 5.29",
+      "tema": "pravidla_pocitani_s_nevlastnimi_limitami",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro reálné číslo $A$ platí:\\\\(a) Součet: $A + \\infty = \\infty + A = \\infty + \\infty = \\infty$, $A - \\infty = -\\infty + A = -\\infty - \\infty = -\\infty$.\\\\(b) Násobek a součin: Je-li $A > 0$ potom $A \\cdot \\infty = \\infty$ a $A \\cdot (-\\infty) = -\\infty$. Je-li $A < 0$ potom $A \\cdot \\infty = -\\infty$ a $A \\cdot (-\\infty) = \\infty$. Navíc $\\infty \\cdot \\infty = (-\\infty) \\cdot (-\\infty) = \\infty$ a $\\infty \\cdot (-\\infty) = (-\\infty) \\cdot \\infty = -\\infty$.\\\\(c) Dělení „nekonečnem“: Je-li $A$ konečné, potom $\\frac{A}{\\infty} = \\frac{A}{-\\infty} = 0$.\\\\(d) Dělení kladnou „nulou“: Jestliže $\\lim_{x \\to x_0} g(x) = 0$ a v okolí bodu $x_0$ platí $g(x) > 0$, potom pro $A > 0$ je $\\lim_{x \\to x_0} \\frac{A}{g(x)} = \\infty$ a pro $A < 0$ je $\\lim_{x \\to x_0} \\frac{A}{g(x)} = -\\infty$.\\\\(e) Dělení zápornou „nulou“: Podobně, pokud v okolí $g(x) < 0$ a $A \\neq 0$, potom $\\lim_{x \\to x_0} \\frac{A}{g(x)} = -\\text{sgn}(A) \\cdot \\infty$.\\\\(f) Mocnina: Pro $A > 1$ platí $A^\\infty = \\infty$ a $A^{-\\infty} = 0$. Pro $A \\in (0, 1)$ platí $A^\\infty = 0$ a $A^{-\\infty} = \\infty$.\\\\(g) Změna proměnné: (složená funkce), například pokud $y = \\frac{1}{x}$ potom $\\lim_{x \\to \\infty} f(x) = \\lim_{y \\to 0^+} f\\left(\\frac{1}{y}\\right)$ a $\\lim_{x \\to 0^+} f(x) = \\lim_{y \\to \\infty} f\\left(\\frac{1}{y}\\right)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 5.30 (a)",
+      "tema": "neurcite_vyrazy_limita",
+      "metodicky_pokyn": "Určete limitu",
+      "obsah_latex": "\\lim_{x \\to \\infty} \\left(\\sqrt{x} - \\sqrt{x - 1}\\right)",
+      "postup_latex": "\\left(\\sqrt{x} - \\sqrt{x - 1}\\right) \\frac{\\sqrt{x} + \\sqrt{x - 1}}{\\sqrt{x} + \\sqrt{x - 1}} = \\frac{x - (x - 1)}{\\sqrt{x} + \\sqrt{x - 1}} = \\frac{1}{\\sqrt{x} + \\sqrt{x - 1}}",
+      "vysledek_latex": "0"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 5.30 (b)",
+      "tema": "neurcite_vyrazy_limita",
+      "metodicky_pokyn": "Určete limitu",
+      "obsah_latex": "\\lim_{x \\to a} \\frac{x^m - a^m}{x^n - a^n}, \\text{ kde } m, n \\in \\mathbb{N}, \\, a > 0",
+      "postup_latex": "\\frac{(x - a)(x^{m-1} + x^{m-2}a + \\dots + x a^{m-2} + a^{m-1})}{(x - a)(x^{n-1} + x^{n-2}a + \\dots + x a^{n-2} + a^{n-1})}",
+      "vysledek_latex": "\\frac{m}{n} a^{m-n}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 5.30 (c)",
+      "tema": "neurcite_vyrazy_limita",
+      "metodicky_pokyn": "Vypočtěte limitu",
+      "obsah_latex": "\\lim_{x \\to \\pi/2} \\frac{1 - \\sin x}{\\cos^2 x}",
+      "postup_latex": "\\frac{1 - \\sin x}{\\cos^2 x} \\cdot \\frac{1 + \\sin x}{1 + \\sin x} = \\frac{1 - \\sin^2 x}{\\cos^2 x(1 + \\sin x)} = \\frac{\\cos^2 x}{\\cos^2 x(1 + \\sin x)} = \\frac{1}{1 + \\sin x}",
+      "vysledek_latex": "\\frac{1}{2}"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 5.31",
+      "tema": "dulezite_limity",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1 , \\quad \\lim_{x \\to 0} \\frac{e^x - 1}{x} = 1 , \\quad \\lim_{x \\to 0} \\frac{\\ln(1 + x)}{x} = 1 .$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

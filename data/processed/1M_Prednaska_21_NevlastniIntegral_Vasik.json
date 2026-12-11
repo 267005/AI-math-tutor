@@ -1,0 +1,188 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_21_NevlastniIntegral_Vasik.pdf",
+  "hlavni_tema": "nevlastni_integral",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 21.1",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $a \\in \\mathbb{R}$, $f$ je funkce definovaná na $\\langle a, \\infty)$ taková, že $\\int_a^t f(x)dx$ existuje pro libovolné $t \\in \\mathbb{R}$, $t > a$. Existuje-li vlastní limita $\\lim_{t \\to \\infty} \\int_a^t f(x)dx$, tak řekneme, že nevlastní integrál $\\int_a^\\infty f(x)dx$ konverguje a klademe $\\int_a^\\infty f(x)dx = \\lim_{t \\to \\infty} \\int_a^t f(x)dx$. V opačném případě říkáme, že $\\int_a^\\infty f(x)dx$ diverguje.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 21.1",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Analogicky definujeme nevlastní integrál $\\int_{-\\infty}^a f(x)dx$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 21.2",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f$ je funkce definovaná na $(-\\infty, \\infty)$ taková, že $\\int_c^d f(x)dx$ existuje pro libovolné $c, d \\in \\mathbb{R}$. Řekneme, že nevlastní integrál $\\int_{-\\infty}^\\infty f(x)dx$ konverguje, právě když pro nějaké $a \\in \\mathbb{R}$ konvergují oba nevlastní integrály $\\int_a^\\infty f(x)dx$, $\\int_{-\\infty}^a f(x)dx$ a klademe $\\int_{-\\infty}^\\infty f(x)dx = \\int_{-\\infty}^a f(x)dx + \\int_a^\\infty f(x)dx$. Přitom $\\int_{-\\infty}^\\infty f(x)dx$ nezávisí na volbě $a \\in \\mathbb{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 21.1",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\int_a^\\infty f(x)dx$ konverguje a nechť existuje $\\lim_{x \\to \\infty} f(x) = C \\in \\mathbb{R}^*$. Pak $C = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 21.2",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Konverguje-li $\\int_a^\\infty |f(x)|dx$, pak konverguje i $\\int_a^\\infty f(x)dx$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 21.3",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řekneme, že $\\int_a^\\infty f(x)dx$ konverguje absolutně, pokud konverguje $\\int_a^\\infty |f(x)|dx$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 21.4",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $a, b \\in \\mathbb{R}$, $a < b$ a nechť $f$ je funkce definovaná na $\\langle a, b)$. Řekneme, že $b$ je singulární bod funkce $f$, právě když $f$ není ohraničená na $\\langle a, b)$, avšak $\\int_a^t f(x)dx$ existuje pro libovolné $t \\in \\mathbb{R}$, $a \\le t < b$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 21.5",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f$ je funkce definovaná na $\\langle a, b)$ a nechť $b$ je jejím singulárním bodem. Existuje-li vlastní limita $\\lim_{t \\to b^-} \\int_a^t f(x)dx$, řekneme, že nevlastní integrál $\\int_a^b f(x)dx$ konverguje a klademe $\\int_a^b f(x)dx = \\lim_{t \\to b^-} \\int_a^t f(x)dx$. V opačném případě říkáme, že nevlastní integrál $\\int_a^b f(x)dx$ diverguje.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 21.2",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Analogicky definujeme, že singulární bod $a$ pro funkci $f$ definovanou na $(a, b \\rangle$ a nevlastní integrál $\\int_a^b f(x)dx$, kde $a$ je singulárním bodem. Obecně lze uvažovat nevlastní integrál $\\int_a^b f(x)dx$, kde oba body $a, b$ jsou singulární body funkce $f$ a uvnitř intervalu $(a, b)$ leží konečná množina $\\{x_1, \\dots, x_n; a < x_1 < x_2 \\dots < x_n < b\\}$ dalších singulárních bodů této funkce.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 21.3",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Shrnutí: I. $\\int_a^\\infty f(x)dx = \\lim_{t \\to \\infty} \\int_a^t f(x)dx$, $\\int_{-\\infty}^a f(x)dx = \\lim_{t \\to -\\infty} \\int_t^a f(x)dx$, $\\int_{-\\infty}^\\infty f(x)dx = \\int_{-\\infty}^a f(x)dx + \\int_a^\\infty f(x)dx$. II. $b$ singulární bod: $\\int_a^b f(x)dx = \\lim_{t \\to b^-} \\int_a^t f(x)dx$; $a$ singulární bod: $\\int_a^b f(x)dx = \\lim_{t \\to a^+} \\int_t^b f(x)dx$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 21.1",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$\\int_1^\\infty \\frac{dx}{x^2}$",
+      "postup_latex": "\\lim_{t \\to \\infty} \\int_1^t x^{-2}dx = \\lim_{t \\to \\infty} \\left[\\frac{x^{-1}}{-1}\\right]_1^t = \\lim_{t \\to \\infty} \\left(-\\frac{1}{t} + 1\\right) = 1.",
+      "vysledek_latex": "\\int_1^\\infty \\frac{1}{x^2} dx = 1 \\text{, konverguje}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 21.2",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$\\int_{-\\infty}^\\infty \\frac{1}{1+x^2} dx$",
+      "postup_latex": "\\int_0^\\infty \\frac{1}{1+x^2} dx = \\lim_{t \\to \\infty} \\int_0^t \\frac{1}{1+x^2} dx = \\lim_{t \\to \\infty} [\\arctan x]_0^t = \\lim_{t \\to \\infty} \\arctan t = \\frac{\\pi}{2}; \\quad \\int_{-\\infty}^0 \\frac{1}{1+x^2} dx = +\\frac{\\pi}{2} \\text{ analogicky}",
+      "vysledek_latex": "\\int_{-\\infty}^\\infty \\frac{1}{1+x^2} dx = \\frac{\\pi}{2} + \\frac{\\pi}{2} = \\pi"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 21.3",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": "derivujte",
+      "obsah_latex": "$\\int_0^\\infty \\sin x dx$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 21.4",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$\\int_{-1}^1 \\ln |x| dx$",
+      "postup_latex": "(a) \\int_0^1 \\ln x dx = \\lim_{t \\to 0^+} \\int_t^1 \\ln x dx = \\lim_{t \\to 0^+} [x \\ln x - x]_t^1 = \\lim_{t \\to 0^+} (-1 - t \\ln t + t). \\lim_{t \\to 0^+} t \\ln t = [0 \\cdot \\infty] = \\lim_{t \\to 0^+} \\frac{\\ln t}{t^{-1}} = \\lim_{t \\to 0^+} \\frac{\\frac{1}{t}}{-\\frac{1}{t^2}} = \\lim_{t \\to 0^+} (-t) = 0. \\text{ Tedy } \\int_0^1 \\ln x dx = -1. (b) \\text{ analogicky, } \\int_{-1}^0 \\ln(-x)dx = -1.",
+      "vysledek_latex": "\\int_{-1}^1 \\ln |x| dx = -1 - 1 = -2"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 21.5",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": "Dokažte",
+      "obsah_latex": "Dokažte, že konvergence a hodnota nevlast. integrálu $\\int_{-\\infty}^\\infty f(x)dx$ nezávisí na volbě $a \\in \\mathbb{R}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 21.6",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$\\int_0^{\\pi/2} \\text{cotan } x dx = \\int_0^{\\pi/2} \\frac{\\cos x}{\\sin x} dx$: sin. bod je 0",
+      "postup_latex": "\\lim_{t \\to 0^+} \\int_t^{\\pi/2} \\frac{\\cos x}{\\sin x} dx = \\lim_{t \\to 0^+} [\\ln |\\sin x|]_t^{\\pi/2} = \\lim_{t \\to 0^+} (0 - \\ln |\\sin t|) = - \\lim_{t \\to 0^+} \\ln |\\sin t| = \\infty",
+      "vysledek_latex": "\\text{Tedy integrál diverguje.}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 21.7",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$\\int_0^4 \\frac{x dx}{\\sqrt{16-x^2}}$: sin. bod je 4",
+      "postup_latex": "\\lim_{t \\to 4^-} \\int_0^t \\frac{x dx}{\\sqrt{16-x^2}}: \\int \\frac{x dx}{\\sqrt{16-x^2}} \\begin{vmatrix} 16-x^2 = u \\\\ -2xdx = du \\end{vmatrix} = -\\frac{1}{2} \\int u^{-\\frac{1}{2}} du = -\\frac{1}{2} \\cdot \\frac{u^{\\frac{1}{2}}}{\\frac{1}{2}} = -\\sqrt{u} = -\\sqrt{16-x^2}; \\quad \\lim_{t \\to 4^-} \\int_0^t \\frac{x dx}{\\sqrt{16-x^2}} = \\lim_{t \\to 4^-} \\left[-\\sqrt{16-x^2}\\right]_0^t = \\lim_{t \\to 4^-} \\left(-\\sqrt{16-t^2} + 4\\right) = 4",
+      "vysledek_latex": "4"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 21.8",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$\\int_0^1 \\frac{dx}{x}$: 0 je singulární bod",
+      "postup_latex": "\\lim_{t \\to 0^+} \\int_t^1 \\frac{dx}{x} = \\lim_{t \\to 0^+} [\\ln |x|]_t^1 = \\lim_{t \\to 0^+} (0 - \\ln t) = \\infty",
+      "vysledek_latex": "\\text{diverguje}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 21.9",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$\\int_0^\\infty e^{-5x}dx$",
+      "postup_latex": "\\lim_{t \\to \\infty} \\int_0^t e^{-5x}dx = \\lim_{t \\to \\infty} \\left[-\\frac{1}{5}e^{-5x}\\right]_0^t = \\lim_{t \\to \\infty} \\left(-\\frac{1}{5}e^{-5t} + \\frac{1}{5}\\right) = \\frac{1}{5}",
+      "vysledek_latex": "\\frac{1}{5}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 21.10",
+      "tema": "nevlastni_integral",
+      "metodicky_pokyn": "D.Ú.",
+      "obsah_latex": "Domácí úkol: \\int_{-1}^1 \\frac{dx}{\\sqrt{1-x^2}}, \\int_1^\\infty \\frac{dx}{x}, \\int_0^8 \\frac{dx}{\\sqrt[3]{x}}, \\int_{-\\infty}^\\infty \\frac{2x}{1+x^2}dx, \\int_0^2 \\frac{dx}{x \\ln^2 x}, \\int_0^2 \\frac{dx}{x \\ln x}, \\int_1^3 \\frac{dx}{\\sqrt[3]{(2-x)^2}}",
+      "postup_latex": null,
+      "vysledek_latex": "\\int_{-1}^1 \\frac{dx}{\\sqrt{1-x^2}} = \\pi, \\quad \\int_1^\\infty \\frac{dx}{x} \\text{ diverguje}, \\quad \\int_0^8 \\frac{dx}{\\sqrt[3]{x}} = 4\\sqrt{2}, \\quad \\int_{-\\infty}^\\infty \\frac{2x}{1+x^2}dx \\text{ diverguje}, \\quad \\int_0^2 \\frac{dx}{x \\ln^2 x} = \\frac{1}{\\ln 2}, \\quad \\int_0^2 \\frac{dx}{x \\ln x} \\text{ diverguje}, \\quad \\int_1^3 \\frac{dx}{\\sqrt[3]{(2-x)^2}} = 6"
+    }
+  ]
+}

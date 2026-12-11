@@ -1,0 +1,224 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_15_Mikulacek.pdf",
+  "hlavni_tema": "derivace_funkce",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": null,
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je funkce a $x_0$ vnitřní bod definičního oboru funkce $f$. Derivace funkce $f(x)$ v bodě $x_0$ je číslo označované $f'(x_0)$ rovné limitě $$f'(x_0) = \\lim_{x \\to x_0} \\frac{f(x) - f(x_0)}{x - x_0}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Derivaci označujeme apostrofem u funkce, tedy $f'$ nebo ve tvaru zlomku se symboly $d$, tedy $$f' \\equiv \\frac{\\text{d}f}{\\text{d}x}, \\quad f'(x_0) \\equiv \\frac{\\text{d}f}{\\text{d}x}(x_0)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Derivaci funkce lze také vyjádřit pomocí substituce $h = x - x_0$, tedy $$f'(x_0) = \\lim_{h \\to 0} \\frac{f(x_0 + h) - f(x_0)}{h}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": null,
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Geometricky derivace funkce v bodě vyjadřuje směrnici tečny ke grafu funkce v daném bodě. Pokud je derivace kladná, funkce je v okolí rostoucí a pokud je derivace záporná, funkce v okolí klesá. Pokud limita neexistuje nebo není konečná, pak říkáme, že derivace neexistuje. Má-li funkce derivaci v každém bodě intervalu $(a, b)$, pak říkáme, že je funkce diferencovatelná. Hodnoty derivací diferencovatelné funkce tvoří opět funkci.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": null,
+      "tema": "derivace_vyssich_radu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $f(x)$ má $k$-tou derivaci $f^{(k)}(x)$ v každém bodě $x$ nějakého okolí bodu $x_0$, potom $(k+1)$-derivace funkce $f(x)$ v bodě $x_0$ je limita $$f^{k+1}(x_0) = \\lim_{x \\to x_0} \\frac{f^{(k)}(x) - f^{(k)}(x_0)}{x - x_0} = \\lim_{h \\to 0} \\frac{f^{(k)}(x_0 + h) - f^{(k)}(x_0)}{h}$$ Množinu funkcí s derivacemi do řádu $k$ (včetně) na intervalu $I$ se označuje $C^k(I)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "pravidla_derivovani",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Základní pravidla derivování: \\begin{itemize} \\item $(cf)' = c \\cdot f'$ \\item $(f \\pm g)' = f' \\pm g'$ \\item $(fg)' = f'g + fg'$ \\item $\\left(\\frac{f}{g}\\right)' = \\frac{f'g - fg'}{g^2}$ \\item $(f[g(x)])' = f'[g(x)] \\cdot g'(x)$ \\item $c' = 0$ \\item $(x^a)' = ax^{a-1}$ \\item $(e^x)' = e^x$ \\item $(a^x)' = a^x \\cdot \\ln a$ \\item $(\\ln x)' = \\frac{1}{x}$ \\item $(\\log_a x)' = \\frac{x}{\\ln a}$ \\item $(\\sin x)' = \\cos x$ \\item $(\\cos x)' = -\\sin x$ \\item $(\\operatorname{tg} x)' = \\frac{1}{\\cos^2 x}$ \\item $(\\operatorname{cotg} x)' = -\\frac{1}{\\sin^2 x}$ \\item $(\\arcsin x)' = \\frac{1}{\\sqrt{1-x^2}}$ \\item $(\\arccos x)' = -\\frac{1}{\\sqrt{1-x^2}}$ \\item $(\\operatorname{arctg} x)' = \\frac{1}{1+x^2}$ \\item $(\\operatorname{arccotg} x)' = -\\frac{1}{1+x^2}$ \\end{itemize} Další užitečný vztah: $u^v = e^{v \\ln u}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1a",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = (5x^4 - 3x^3 + 2x - 11)^6$",
+      "postup_latex": null,
+      "vysledek_latex": "$y' = 6(5x^4 - 3x^3 + 2x - 11)^5(20x^3 - 9x^2 + 2)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1b",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = \\sqrt[3]{x^2 \\sqrt{x^4 \\sqrt{x^3}}}$",
+      "postup_latex": "$y' = (x^{\\frac{19}{12}})'$",
+      "vysledek_latex": "$y' = \\frac{19}{12}x^{\\frac{7}{12}}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1c",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = \\frac{5x^2}{\\sqrt[5]{x}} + 30\\sqrt[15]{x} + \\frac{6}{\\sqrt[3]{x}}$",
+      "postup_latex": null,
+      "vysledek_latex": "$y' = 5x^{\\frac{9}{5}} + \\frac{2}{x^{\\frac{14}{15}}} - \\frac{2}{x^{\\frac{4}{3}}}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1d",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = \\frac{x^3 + 2x^2 - 1}{x^4 + 2}$",
+      "postup_latex": null,
+      "vysledek_latex": "$y' = \\frac{3x^2 + 4x}{x^4 + 2} - \\frac{4x^3 \\cdot (x^3 + 2x^2 - 1)}{(x^4 + 2)^2}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1e",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = \\cos(5x + 3)$",
+      "postup_latex": null,
+      "vysledek_latex": "$y' = -5\\sin(5x + 3)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1f",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = \\sin^3 x^5$",
+      "postup_latex": null,
+      "vysledek_latex": "$y' = 15x^4 \\cos(x^5) \\sin^2(x^5)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1g",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = \\operatorname{tg}(x^2 + 1)$",
+      "postup_latex": null,
+      "vysledek_latex": "$y' = 2x \\frac{1}{\\cos^2(x^2 + 1)}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1h",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = \\sin(\\sin(\\sin(x)))$",
+      "postup_latex": null,
+      "vysledek_latex": "$y' = \\cos(\\sin(\\sin x)) \\cos(\\sin x) \\cos x$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1i",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = \\sin^3(\\cos^2(\\operatorname{tg}x))$",
+      "postup_latex": null,
+      "vysledek_latex": "$y' = 3\\sin^2(\\cos^2(\\operatorname{tg}x)) \\cdot \\cos(\\cos^2(\\operatorname{tg}x)) \\cdot 2\\cos(\\operatorname{tg}x) \\cdot \\sin(\\operatorname{tg} x) \\cdot \\frac{1}{\\cos^2 x}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1j",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = \\frac{\\cos^2 x}{\\cos x^2}$",
+      "postup_latex": null,
+      "vysledek_latex": "$y' = \\frac{2x \\cos^2(x) \\sin(x^2)}{\\cos^2(x^2)} - \\frac{2\\cos(x)\\sin(x)}{\\cos(x^2)}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2a",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = \\frac{1}{4} \\ln \\frac{x^2 - 1}{x^2 + 1}$",
+      "postup_latex": null,
+      "vysledek_latex": "$y' = \\frac{x}{(x^2 + 1)(x^2 - 1)}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2b",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = \\sqrt{x + 1} - \\ln(1 + \\sqrt{x + 1})$",
+      "postup_latex": "$y' = \\frac{1}{2\\sqrt{x + 1}} - \\frac{1}{1 + \\sqrt{x + 1}} \\cdot \\frac{1}{2\\sqrt{x + 1}}$",
+      "vysledek_latex": "$y' = \\frac{1}{2(1 + \\sqrt{x + 1})}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2c",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = \\ln \\sqrt{\\frac{1 - \\sin x}{1 + \\sin x}}$",
+      "postup_latex": "$y' = \\sqrt{\\frac{1 + \\sin x}{1 - \\sin x}} \\cdot \\frac{1}{2} \\sqrt{\\frac{1 + \\sin x}{1 - \\sin x}} \\cdot \\frac{-\\cos x(1 + \\sin x) - (1 - \\sin x)\\cos x}{(1 + \\sin x)^2}$",
+      "vysledek_latex": "$y' = -\\frac{1}{\\cos x}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2d",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = \\arcsin(\\sin x - \\cos x)$",
+      "postup_latex": "$y' = \\frac{\\cos x + \\sin x}{\\sqrt{1 - (\\sin x - \\cos x)^2}}$",
+      "vysledek_latex": "$y' = \\frac{\\cos x + \\sin x}{2\\sin x \\cos x}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2e",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = x \\arcsin \\sqrt{\\frac{x}{1 + x}} + \\operatorname{arctg} \\sqrt{x} - \\sqrt{x}$",
+      "postup_latex": "$y' = \\arcsin \\sqrt{\\frac{x}{1+x}} + x \\cdot \\frac{1}{\\sqrt{1-\\frac{x}{1+x}}} \\cdot \\frac{1}{2}\\sqrt{\\frac{x}{1+x}} \\cdot \\frac{1}{(1+x)^2} + \\frac{1}{2\\sqrt{x}(x+1)} - \\frac{1}{2\\sqrt{x}}$",
+      "vysledek_latex": "$y' = \\arcsin \\sqrt{\\frac{x}{1+x}}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2f",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = \\operatorname{arctg} \\frac{\\sin x + \\cos x}{\\sin x - \\cos x}$",
+      "postup_latex": "$y' = \\frac{1}{1 + \\left(\\frac{\\sin x + \\cos x}{\\sin x - \\cos x}\\right)^2} \\cdot \\frac{(\\cos x - \\sin x)(\\sin x - \\cos x) - (\\sin x + \\cos x)(\\cos x + \\sin x)}{(\\sin x - \\cos x)^2}$",
+      "vysledek_latex": "$y' = -1$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2g",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = (x - 2)\\sqrt{1 + e^x} - \\ln \\frac{\\sqrt{1 + e^x} - 1}{\\sqrt{1 + e^x} + 1}$",
+      "postup_latex": "$y' = \\sqrt{1+e^x} + (x-2)\\frac{1}{2\\sqrt{1+e^x}}e^x - \\frac{1}{\\frac{\\sqrt{1+e^x}-1}{\\sqrt{1+e^x}+1}} \\cdot \\frac{\\frac{1}{2\\sqrt{1+e^x}}e^x(\\sqrt{1+e^x}+1) - (\\sqrt{1+e^x}-1)\\frac{1}{2\\sqrt{1+e^x}}e^x}{(\\sqrt{1+e^x}+1)^2}$",
+      "vysledek_latex": "$y' = \\frac{x e^x}{2\\sqrt{1+e^x}}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2h",
+      "tema": "derivace_funkce",
+      "metodicky_pokyn": "Vypočítejte derivace následujících funkcí.",
+      "obsah_latex": "$y = \\ln \\sqrt[4]{\\frac{x^2 + x + 1}{x^2 - x + 1}} + \\frac{1}{2\\sqrt{3}} \\left(\\operatorname{arctg} \\frac{2x + 1}{\\sqrt{3}} + \\operatorname{arctg} \\frac{2x - 1}{\\sqrt{3}}\\right)$",
+      "postup_latex": "$y' = \\sqrt[4]{\\frac{x^2 - x + 1}{x^2 + x + 1}} \\cdot \\frac{1}{4} \\cdot \\left(\\frac{x^2 + x + 1}{x^2 - x + 1}\\right)^{-\\frac{3}{4}} \\cdot \\frac{(2x+1)(x^2-x+1) - (2x-1)(x^2+x+1)}{(x^2-x+1)^2} + \\frac{1}{2\\sqrt{3}} \\left(\\frac{1}{\\frac{4x^2+4x+1}{3}+1} \\cdot \\frac{2}{\\sqrt{3}} + \\frac{1}{\\frac{4x^2-4x+1}{3}+1} \\cdot \\frac{2}{\\sqrt{3}}\\right)$",
+      "vysledek_latex": "$y' = \\frac{1}{x^4 + x^2 + 1}$"
+    }
+  ]
+}

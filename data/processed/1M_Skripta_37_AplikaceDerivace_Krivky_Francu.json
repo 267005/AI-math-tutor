@@ -1,0 +1,314 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_37_AplikaceDerivace_Krivky_Francu.pdf",
+  "hlavni_tema": "Aplikace derivace",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "7E. Křivky",
+      "tema": "krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Obrazně řečeno křivka v rovině je množina bodů, která vznikne pohybem pera po papíře. Předpokládáme přitom, že hrot pera je stále v kontaktu s papírem a hrot pera je bod – má nulový průměr. Polohu [x, y] hrotu pera v rovině papíru v čase t popisují dvě funkce X(t), Y(t) určující jeho souřadnice x = X(t), y = Y(t). Tyto funkce jsou definované a spojité na nějakém intervalu I.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7.40",
+      "tema": "krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buďte X(t) a Y(t) dvě funkce definované a spojité na intervalu I, který může být otevřený nebo uzavřený, omezený i neomezený, případně celé R. Křivkou v rovině nazveme množinu \\( \\gamma = \\{[x, y] \\in \\mathbb{R}^2 | x = X(t), y = Y(t), t \\in I\\} \\) a \\( P = \\{x = X(t), y = Y(t), t \\in I\\} \\) nazveme parametrizací P křivky \\( \\gamma \\).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 7.41",
+      "tema": "krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Křivky budeme označovat řeckým písmenem \\( \\gamma \\). Užívá se také symbol k nebo K podle českého \"křivka\" a německého \"die Kurve\", nebo C z anglického \"curve\". Značení není jednotné. V teorii množin se prvky – body označují malými písmeny a množiny velkými písmeny. Křivka jakožto množina bodů by se proto měla označovat velkým písmenem, v geometrii se však obvykle body označují velkými písmeny A, B, P, ... a množiny malými písmeny: například přímky p, q, kružnice k, l, roviny a úhly \\( \\alpha, \\beta, \\gamma \\). (b) Stručně můžeme říci, že křivka je spojitým obrazem intervalu, tj. křivka je obor hodnot (obraz) spojitého zobrazení \\( t \\in I \\mapsto [X(t), Y(t)] \\in \\mathbb{R}^2 \\).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "7E. Křivky",
+      "tema": "krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Graf spojité funkce \\( f(x) \\) na intervalu I je křivka, kdy \\( X(t) = t \\) a \\( Y(t) = f(t) \\), \\( t \\in I \\). Například parametrizace \\( x = t, y = t^2, t \\in \\mathbb{R} \\) dává parabolu. Graf nespojitě funkce není křivka. Mnohé křivky však nejsou grafem žádné funkce, například kružnice. Na druhou stranu, pokud \\( X(t) \\) je funkce rostoucí (nebo klesající), křivka je grafem nějaké funkce. Skutečně: k funkci \\( X(t) \\) existuje inverzní \\( X^{-1}(x) \\), která určuje funkci \\( f(x) = Y(X^{-1}(x)) \\).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7.42",
+      "tema": "regulární křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Necht’ funkce X(t) a Y(t) jsou definované a spojité na intervalu I. Předpokládejme, že funkce mají navíc na I spojité derivace \\( X'(t) \\) a \\( Y'(t) \\) na celém intervalu I, v případných krajních bodech intervalu derivace jednostranné. Předpokládejme navíc \\( (X'(t), Y'(t)) \\neq (0, 0) \\) pro všechna \\( t \\in I \\). Potom křivku nazveme křivkou regulární, nebo také hladkou.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "7E. Křivky",
+      "tema": "regulární křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Křivku \\( \\gamma \\) nazveme po částech regulární, pokud funkce \\( X(t), Y(t) \\) jsou spojité na celém I, ale jejich derivace jsou spojité na intervalu I s výjimkou konečně mnoha bodů. Přesněji derivace \\( X'(t), Y'(t) \\) jsou spojité na intervalech \\( I_1 = (a, t_1), I_2 = (t_1, t_2), \\ldots, I_k = (t_{k-1}, b) \\), přičemž v bodech \\( t_i \\) existují pouze jednostranné limity derivace. Body, ve kterých spojité funkce \\( X(t) \\) nebo \\( Y(t) \\) nemají spojitou derivaci, nazveme singulární, ostatním bodům, ve kterých oboustranné derivace existují, říkáme regulární.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 7.43",
+      "tema": "regulární křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Derivace podle proměnné t, která mívá význam času, se ve fyzice značí tečkou, např. \\( \\dot{X}(t) \\). (b) Podmínku \\( (X'(t), Y'(t)) \\neq (0, 0) \\) lze také ekvivalentně zapsat ve tvaru \\( (X'(t))^2 + (Y'(t))^2 > 0 \\) nebo \\( |X'(t)| + |Y'(t)| > 0 \\). (c) Podmínka \\( (X'(t), Y'(t)) \\neq (0, 0) \\) je velmi důležitá. Představíme-li si význam parametru t jako času, potom parametrické rovnice křivky mají význam pohybu bodu \\( [X'(t), Y'(t)] \\) po křivce \\( \\gamma \\) a \\( (X'(t), Y'(t)) \\) je vektorem rychlosti tohoto pohybu. Podmínka říká, že tato rychlost nesmí klesnout na nulu. Bez \"zastavení\" křivka nemůže mít singulární bod, tj. \"zlom\" nebo \"špičku\".",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "7E. Křivky",
+      "tema": "regulární křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Například křivka daná parametricky \\( x = t^3, y = t^2 \\) pro \\( t \\in \\langle -1, 1 \\rangle \\) má v bodě \\( [0, 0] \\) pro \\( t = 0 \\) zlom, tzv. \"bod vratu\". Skutečně, z parametrických rovnic plyne \\( y = t^2 = \\sqrt[3]{x^2} \\). Funkce \\( y = f(x) \\) má v nule různé jednostranné derivace, tj. směrnice tečny, viz Obr. 7.20: \\( \\lim_{x \\to 0^-} f'(x) = -\\infty, \\lim_{x \\to 0^+} f'(x) = \\infty \\). Bod vratu je umožněn nesplněním podmínky \\( (X'(0), Y'(0)) = (3t^2, 2t) |_{t=0} = (0, 0) \\).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "7E. Křivky",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "V případě omezeného uzavřeného intervalu \\( I = \\langle a, b \\rangle \\) body \\( [X(a), Y(a)] \\) a \\( [X(b), Y(b)] \\) nazýváme koncovými body. Pokud interval I je neomezený, křivka nemá jeden nebo oba koncové body. Křivka s oběma koncovými body je vždy omezená.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7.44",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Křivku nazveme uzavřenou, pokud její koncové body splývají, tj. parametrizace křivky splňuje \\( [X(a), Y(a)] = [X(b), Y(b)] \\).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "7E. Křivky",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "V případě regulární uzavřené křivky požadujeme, aby existovala parametrizace křivky mající nejen stejné koncové body \\( [X(a), Y(a)] = [X(b), Y(b)] \\) ale i stejné jednostranné derivace v koncových bodech, tj. \\( X'(a+) = X'(b-) , Y'(a+) = Y'(b-) \\).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "7E. Křivky",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "V případě uzavřené křivky za koncové body můžeme zvolit libovolný bod křivky. Funkce \\( X(t), Y(t) \\) definující na intervalu \\( \\langle a, b \\rangle \\) uzavřenou křivku jsou částmi spojitých funkcí periodickými na celém \\( \\mathbb{R} \\) s periodou \\( b - a \\). Prodloužením bychom však dostali jinou křivku, i když by se množina bodů nezměnila.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7.45",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Křivku nazveme jednoduchou, prostou, také neprotínající se, pokud \\( [X(s), Y(s)] \\neq [X(t), Y(t)] , \\forall s, t \\in I , s < t , \\) v případě uzavřené křivky s výjimkou \\( s = a \\) a \\( t = b \\). Pokud rovnost nastane pro nějaké \\( a \\leq s < t < b \\), řekneme, že křivka se protíná v tomto bodě, křivka je protínající se, a bod nazveme dvojnásobný, případně vícenásobný.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "7E. Křivky",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Křivku nazveme orientovanou, pokud je dána její orientace, tj. \"směr pohybu po křivce\". V tomto případě relaci \\( \\approx \\) užíváme: dvě parametrizace jsou ekvivalentní, pokud existuje rostoucí funkce \\( \\phi : I_1 \\to I_2 \\) (vylučující funkce klesající), taková, že platí \\( X_1(t) = X_2(\\phi(t)), Y_1(t) = Y_2(\\phi(t)) \\) pro všechna \\( t \\in I_1 \\). V tomto případě navíc rozlišujeme parametrizace, které jsou orientované souhlasně – při rostoucím parametru t se bod \\( [X(t), Y(t)] \\) pohybuje podle orientace křivky – a parametrizace orientované opačně, nesouhlasně s orientovanou křivkou.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "7E. Křivky",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pokud množina \\( \\gamma \\) je omezená, mluvíme o křivce omezené (ohraničené), v opačném případě o křivce neomezené (neohraničené).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7.46",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Křivku nazveme \\( C^k \\)-hladkou případně nekonečně hladkou, pokud funkce \\( X(t) \\) a \\( Y(t) \\) mají spojité derivace do řádu k, případně spojité derivace všech řádů. Terminologie zde není jednotná, obvykle hladkou křivkou rozumíme křivku, kterou lze parametrizovat funkcemi \\( X(t), Y(t) \\), které mají spojité první derivace.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "7E. Křivky",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Příklady: (a) Úsečka \\( x = t, y = kt + q \\) pro \\( t \\in \\langle 0, 1 \\rangle \\) je jednoduchou omezenou otevřenou regulární křivkou s koncovými body. Pokud se omezíme na \\( t \\in (0, 1) \\) úsečka–křivka nemá koncové body (lze je však snadno doplnit). V případě \\( t \\in \\langle 0, \\infty \\rangle \\) křivka je neomezená a má jen jeden koncový bod, přímka \\( t \\in (-\\infty, \\infty) \\) je neomezená regulární křivka bez koncových bodů. (b) Podobně grafy funkcí \\( x^2, x^3, e^x, \\sin x, \\cos x, \\ldots \\) na \\( \\mathbb{R} \\) jsou jednoduché otevřené regulární neomezené křivky. Grafy těchto funkcí na omezeném uzavřeném intervalu jsou také jednoduché otevřené regulární, ale omezené křivky s koncovými body. (c) Kružnice \\( x = r \\cos t, y = r \\sin t \\) pro \\( t \\in \\langle 0, 2\\pi \\rangle \\) a elipsa \\( x = a \\cos t, y = b \\sin t \\) pro \\( t \\in \\langle 0, 2\\pi \\rangle \\) (\\( a, b > 0 \\)) jsou regulární uzavřené prosté omezené křivky. (d) Přidáním třetí konstantní souřadnice \\( z = Z(t) \\) z každé křivky v rovině dostaneme křivku v trojrozměrném prostoru. Pokud \\( Z(t) = z_0 \\), křivky leží v rovině a říkáme jim rovinné křivky. Příkladem křivky, která není rovinná, je šroubovice. Parametrizace \\( x = r \\cos t, y = r \\sin t, z = \\frac{h}{2\\pi}t , t \\in \\langle 0, 20\\pi \\rangle \\) (\\( r, h > 0 \\)) určuje 10 \"závitů\" pravotočivé šroubovice s poloměrem r a stoupáním h na jeden závit. (e) V případě omezeného otevřeného intervalu I, křivka \\( \\gamma \\) může být omezená, ale i neomezená. Například pro \\( x = \\cotg t, y = 0, t \\in (0, \\pi) \\) je \\( \\gamma \\) celá osa x v rovině. A obráceně, pro \\( I = (-\\infty, \\infty) \\) křivka může být neomezená, ale i omezená. Například pro \\( x = \\arccotg t, y = 0 \\) je \\( \\gamma \\) úsečka v rovině bez svých koncových bodů \\( [0, 0] \\) a \\( [\\pi, 0] \\). (f) Na Obr. 7.21 křivky \\( \\gamma_1, \\gamma_2, \\gamma_4, \\gamma_5 \\) jsou regulární (hladké), \\( \\gamma_3 \\) je po částech regulární. Křivky \\( \\gamma_1, \\gamma_3, \\gamma_4 \\) jsou otevřené, křivky \\( \\gamma_2 \\) a \\( \\gamma_5 \\) jsou uzavřené. Křivky \\( \\gamma_1, \\gamma_2, \\gamma_3 \\) jsou prosté (neprotínající se), \\( \\gamma_4 \\) a \\( \\gamma_5 \\) nejsou prosté, protínají se, mají jeden dvojnásobný bod. Všechny uvedené křivky jsou omezené.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "7E. Křivky",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Derivace \"funkce zadané parametricky\" Předpokládejme, že část křivky \\( \\gamma \\) zadané parametricky rovnicemi \\( x = X(t), y = Y(t), t \\in I \\) je grafem nějaké funkce \\( y = f(x), x \\in J \\), tj. \\( Y(t) = f(X(t)), t \\in I \\). V tomto případě budeme stručně říkat, že funkce \\( y = f(x) \\) je zadána parametricky. Jak určit její derivace? Pomocí pravidla o derivování složené funkce snadno odvodíme derivaci funkce \\( y = f(x) \\). Z rovnosti \\( Y(t) = f(X(t)) \\) derivováním podle t dostáváme \\( \\frac{dY}{dt}(t) = \\frac{df}{dx}(X(t)) \\cdot \\frac{dX}{dt}(t) \\), odkud za předpokladu \\( X'(t) \\neq 0 \\) dostáváme \\( f'(x) \\equiv \\frac{df}{dx}(X(t)) = \\frac{dY}{dt}(t) \\cdot \\frac{dX}{dt}(t) \\equiv \\frac{Y'(t)}{X'(t)} \\).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "7E. Křivky",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro výpočet druhé derivace znovu derivujeme rovnost podle proměnné t, argument (t) u funkcí \\( X(t), Y(t) \\) budeme vynechávat \\( \\frac{d^2Y}{dt^2} = \\frac{d}{dt} \\left( \\frac{df}{dx}(X) \\cdot \\frac{dX}{dt} \\right) = \\frac{d^2f}{dx^2}(X) \\cdot \\left( \\frac{dX}{dt} \\right)^2 + \\frac{df}{dx}(X) \\cdot \\frac{d^2X}{dt^2} \\).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Věta 7.45",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Necht’ \\( X(t), Y(t) \\) jsou funkce třídy \\( C^2 \\) na intervalu I přičemž \\( X'(t) \\neq 0 \\) pro všechna \\( t \\in I \\). Necht’ \\( y = f(x) \\) je funkce \"daná parametricky\" rovnicí \\( Y(t) = f(X(t)) \\). Potom její první a druhá derivace jsou dány vztahy \\( f'(x) \\equiv \\frac{df}{dx}(X(t)) = \\frac{Y'(t)}{X'(t)} \\), \\( f''(x) \\equiv \\frac{d^2f}{dx^2}(X(t)) = \\frac{Y''(t) \\cdot X'(t) - Y'(t) \\cdot X''(t)}{(X'(t))^3} \\).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "7E. Křivky",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Uvedená věta nám pomocí derivací \\( X(t) \\) a \\( Y(t) \\) umožňuje zjistit, zda funkce \\( f(x) \\) zadaná parametricky v okolí daného bodu je rostoucí nebo klesající, konvexní nebo konkávní. První derivace \\( f' \\) je směrnicí tečny. Druhá derivace \\( f'' \\), jak uvidíme dále, je v případě \\( f'(x) = 0 \\) rovna křivosti \\( \\kappa \\), přičemž \\( \\frac{1}{\\kappa} \\) je poloměr tzv. oskulační kružnice.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "7E. Křivky",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vraťme se k obecným křivkám, které nemusí být grafem nějaké funkce. Místo směrnice tečné přímky ke křivce \\( \\gamma \\) v bodě \\( [x_0, y_0] = [X(t_0), Y(t_0)] \\) tečnu křivky určuje tečný vektor \\( (u, v) = (X'(t_0), Y'(t_0)) \\). Z parametrických rovnic přímky \\( x = x_0 + u(t - t_0), y = y_0 + v(t - t_0) \\) procházející bodem \\( [x_0, y_0] \\) a směrovým vektorem \\( (u, v) \\) dostáváme rovnice tečny:",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Věta 7.46",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď \\( [X(t_0), Y(t_0)] \\) regulárním bodem křivky \\( \\gamma \\). Potom vektor \\( (X'(t_0), Y'(t_0)) \\) je tečný vektor křivky \\( \\gamma \\) v bodě \\( [X(t_0), Y(t_0)] \\) a rovnice \\( x = X(t_0) + (t - t_0) \\cdot X'(t_0), y = Y(t_0) + (t - t_0) \\cdot Y'(t_0), t \\in \\mathbb{R} \\) jsou parametrické rovnice tečny ke křivce \\( \\gamma \\) v bodě \\( [X(t_0), Y(t_0)] \\).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "7E. Křivky",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pokud \\( X'(t_0) \\neq 0 \\) a \\( Y'(t_0) \\neq 0 \\), potom rovnici tečné přímky lze přepsat v úsekovém tvaru \\( \\frac{x - X(t_0)}{X'(t_0)} = \\frac{y - Y(t_0)}{Y'(t_0)} \\). Vektor \\( (-Y'(t_0), X'(t_0)) \\) je normálový vektor křivky \\( \\gamma \\) v bodě \\( [X(t_0), Y(t_0)] \\).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 7.47",
+      "tema": "křivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Každý nenulový násobek tečného vektoru je opět tečným vektorem, podobně nenulový násobek normálového vektoru je normálovým vektorem křivky. (b) V trojrozměrném prostoru je situace složitější. Tečným vektorem v regulárním bodě je vektor \\( (X'(t_0), Y'(t_0), Z'(t_0)) \\), kolmých směrů je však nekonečně mnoho, proto normálový vektor ke křivce v \\( \\mathbb{R}^3 \\) není definován. Místo toho lze definovat normálovou rovinu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Křivost křivky",
+      "tema": "krivost_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pomocí druhé derivace lze spočítat křivost \\( \\kappa \\) rovinné křivky v daném bodě. Křivost křivky je převrácená hodnota poloměru \\( r \\) tzv. oskulační kružnice. Všechny kružnice se středem na přímce kolmé k tečně křivky a procházející daným bodem se dané křivky dotýkají. Oskulační kružnice se křivky nejen \"dotýká\", ale má s ní stejnou i \"druhou derivaci\", tj. nejlépe se ke křivce v okolí bodu \"přimyká\".",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 7.48",
+      "tema": "krivost_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Necht’ \\([X(t_0), Y(t_0)]\\) je regulárním bodem křivky \\( \\gamma \\) a funkce \\( X(t), Y(t) \\) mají spojité druhé derivace. Potom její křivost \\( \\kappa \\) a poloměr oskulační kružnice \\( r \\) v tomto bodě je: \\[ \\kappa = \\frac{|X'(t_0) \\cdot Y''(t_0) - X''(t_0) \\cdot Y'(t_0)|}{\\left( (X'(t_0))^2 + (Y'(t_0))^2 \\right)^{3/2}} , \\quad r = \\frac{1}{\\kappa} = \\frac{\\left( (X'(t_0))^2 + (Y'(t_0))^2 \\right)^{3/2}}{|X'(t_0) \\cdot Y''(t_0) - X''(t_0) \\cdot Y'(t_0)|} .\\]",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 7.49",
+      "tema": "krivost_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Křivost vyjadřuje \"velikost\" odchylky křivky od přímky – tečny ke křivce v daném bodě.\\n(b) Křivost i poloměr oskulační kružnice jsou čísla kladná, přesněji \\( r \\in (0, \\infty) \\), \\( \\kappa \\in (0, \\infty) \\), hodnoty \\( r = \\infty \\), \\( \\kappa = 0 \\) nastanou v případě přímky, případně \"přímé\" části křivky nebo inflexního bodu.\\n(c) Velikost výrazu \\( k = X'(t) \\cdot Y''(t) - X''(t) \\cdot Y'(t) \\) závisí na parametrizaci křivky.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7.50 (a)",
+      "tema": "krivost_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Ověřme odvozené vzorce tím, že spočítáme křivost kružnice zadané parametricky rovnicemi \\( x = r \\cos t, y = r \\sin t, t \\in \\langle 0, 2\\pi \\rangle \\). Vzorec pro křivost dává: \\[ \\kappa = \\frac{|X'(t) \\cdot Y''(t) - X''(t) \\cdot Y'(t)|}{((X'(t))^2 + (Y'(t))^2)^{3/2}} = \\frac{|-r \\sin t \\cdot (-r \\sin t) + r \\cos t \\cdot r \\cos t|}{((-r \\sin t)^2 + (r \\cos t)^2)^{3/2}} = \\frac{r^2}{r^3} = \\frac{1}{r} .\\]",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7.50 (b)",
+      "tema": "krivost_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Ověřme vzorec ještě pro kružnici zadanou explicitně. Horní část kružnice je grafem funkce \\( y = \\sqrt{r^2 - x^2} \\) pro \\( x \\in \\langle -r, r \\rangle \\). Spočítejme derivace pro \\( x \\in (-r, r) \\): \\[ f'(x) = -\\frac{x}{\\sqrt{r^2 - x^2}} , \\quad f''(x) = -\\frac{r^2}{(r^2 - x^2)^{3/2}} .\\] Po dosazení: \\[ \\kappa = \\frac{|f''(x)|}{[1 + (f'(x))^2]^{3/2}} = \\frac{r^2}{(r^2 - x^2)^{3/2}} \\cdot \\left( 1 + \\frac{x^2}{r^2 - x^2} \\right)^{3/2} = \\frac{r^2}{(r^2 - x^2)^{3/2}} \\cdot \\frac{r^3}{(r^2 - x^2)^{3/2}} = \\frac{1}{r} .\\]",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7.50 (c)",
+      "tema": "krivost_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejme dále křivost paraboly \\( y = px^2 \\). Derivace jsou: \\[ f'(x) = 2px , \\quad f''(x) = 2p .\\] Křivost pro obecné \\( x \\) a speciálně pro \\( x = 0 \\) ve vrcholu je: \\[ \\kappa(x) = \\frac{2p}{(1 + (2px)^2)^{3/2}} , \\quad \\kappa(0) = 2p , \\] poloměr oskulační kružnice v počátku je proto \\( r = \\frac{1}{2p} .\\]",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7.50 (d)",
+      "tema": "krivost_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejme ještě křivost elipsy \\( \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 \\) v obecném bodě \\([x, y]\\) a poloměr oskulační kružnice ve vrcholech elipsy \\([\\pm a, 0]\\) a \\([0, \\pm b]\\). Pro elipsu lze vzít parametrické vyjádření: \\[ x = a \\cos t , \\quad y = b \\sin t , \\quad t \\in \\langle 0, 2\\pi) .\\] Dosazením derivací do vzorce pro křivost dostáváme: \\[ \\kappa = \\frac{|X' \\cdot Y'' - X'' \\cdot Y'|}{((X')^2 + (Y')^2)^{3/2}} = \\frac{|ab \\sin^2 t + ab \\cos^2 t|}{[(a \\sin t)^2 + (b \\cos t)^2]^{3/2}} = \\frac{ab}{[(a \\sin t)^2 + (b \\cos t)^2]^{3/2}} .\\]",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7.50 (e)",
+      "tema": "krivost_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Horní část elipsy \\( \\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1 \\) je grafem funkce \\( y = \\frac{b}{a} \\sqrt{a^2 - x^2} \\). Spočítejme derivace: \\[ f'(x) = -\\frac{b}{a} \\cdot \\frac{x}{\\sqrt{a^2 - x^2}} , \\quad f''(x) = -\\frac{ab}{(a^2 - x^2)^{3/2}} .\\] A dosadíme do vzorce pro křivost: \\[ \\kappa = \\frac{|f''(x)|}{[1 + (f'(x))^2]^{3/2}} = \\frac{a^4 b}{(a^4 - a^2 x^2 + b^2 x^2)^{3/2}} .\\] Speciálně pro \\( x = 0 \\) dostáváme \\( \\kappa = \\frac{b}{a^2} \\), tj. poloměr oskulační kružnice ve vrcholu \\([0, b]\\) je také \\( r = \\frac{a^2}{b} .\\]",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7.50 (f)",
+      "tema": "krivost_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Na závěr spočítejme ještě křivost hyperboly otevřené nahoru a dolů \\( \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = -1 \\) obecně a poloměr oskulační kružnice ve vrcholu \\([0, b]\\). Parametrické vyjádření horní části hyperboly je: \\[ x = a \\sinh t , \\quad y = b \\cosh t , \\quad t \\in (-\\infty, \\infty) ,\\] kde hyperbolické funkce, viz kap. 4, jsou: \\( \\sinh t = \\frac{1}{2}(e^t - e^{-t}) \\) a \\( \\cosh t = \\frac{1}{2}(e^t + e^{-t}) .\\] Dosazením derivací \\( \\sinh'(t) = \\cosh(t) , \\sinh''(t) = \\sinh(t) , \\cosh'(t) = \\sinh(t) , \\cosh''(t) = \\cosh(t) \\) do vzorce s využitím rovnosti \\( \\cosh^2(t) - \\sinh^2(t) = 1 \\) dostáváme: \\[ \\kappa = \\frac{|X' \\cdot Y'' - X'' \\cdot Y'|}{((X')^2 + (Y')^2)^{3/2}} = \\frac{|ab \\cosh^2(t) - ab \\sinh^2(t)|}{[(a \\cosh(t))^2 + (b \\sinh(t))^2]^{3/2}} = \\frac{ab}{[(a \\cosh(t))^2 + (b \\sinh(t))^2]^{3/2}} .\\] Pro \\( x = 0 \\) dostáváme \\( \\kappa = \\frac{b}{a^2} \\), ve vrcholu \\([0, b]\\) poloměr oskulační kružnice je \\( r = \\frac{a^2}{b} .\\]",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_26_LimitaASpojitost_LimitaASpojitostFunkce_Francu.pdf",
+  "hlavni_tema": "Limita a spojitost funkce",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.4",
+      "tema": "limita_funkce_epsilon_delta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $f(x)$ funkce definovaná v nějakém okolí bodu $x_0$ (v bodě $x_0$ nemusí být definovaná), například na množině $M = (x_0 - \\Delta, x_0 + \\Delta) \\setminus \\{x_0\\}$ pro nějaké $\\Delta > 0$. Řekneme, že funkce $f(x)$ má v bodě $x_0$ limitu $A$, pokud pro každé $\\varepsilon > 0$ existuje $\\delta > 0$, že pro každé $x \\in M$ splňující $0 < |x - x_0| < \\delta$ platí $|f(x) - A| < \\varepsilon$, zapsáno pomocí symbolů: $$\\forall \\varepsilon > 0 \\; \\exists \\delta > 0 \\; \\forall x \\in M \\text{ splňující } 0 < |x - x_0| < \\delta \\text{ platí } |f(x) - A| < \\varepsilon.$$ Limitu funkce $f(x)$ v bodě $x_0$ rovnou číslu $A$ zapisujeme $\\lim_{x \\to x_0} f(x) = A$. Řekneme, že funkce $f(x)$ má v bodě $x_0$ limitu, pokud existuje číslo $A$, že $\\lim_{x \\to x_0} f(x) = A$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.6",
+      "tema": "okoli_bodu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Otevřený interval $V = (l, p)$ nazveme okolím bodu $x_0$, pokud $x_0$ je vnitřním bodem $V$, tj. $l < x_0 < p$. Speciálně pro $r > 0$ interval $(x_0 - r, x_0 + r)$ nazveme $r$-okolí bodu $x_0$. Množinu všech okolí bodu $x_0$ budeme označovat $\\mathcal{O}(x_0)$. Pro úplnost zavedeme ještě levé a pravé okolí, které budeme potřebovat později: Pro každé $l < x_0 < p$ je interval $(l, x_0)$ levým okolím a $(x_0, p)$ pravým okolím bodu $x_0$. Okolí bodu $x_0$ bez bodu $x_0$ se nazývá ryzí, také redukované nebo prstencové okolí.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.8",
+      "tema": "limita_funkce_pomoci_okoli",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $f(x)$ funkce definovaná v nějakém ryzím okolí bodu $x_0$. Řekneme, že funkce $f(x)$ má v bodě $x_0$ limitu $A$, jestliže: Pro každé okolí $U$ limity $A$ existuje okolí $V$ bodu $x_0$, že každé $x \\in V \\setminus \\{x_0\\}$ platí $f(x) \\in U$. Zapsáno pomocí symbolů $\\forall$ a $\\exists$: $$\\forall U \\in \\mathcal{O}(A) \\; \\exists V \\in \\mathcal{O}(x_0) \\; \\forall x \\in V \\setminus \\{x_0\\} \\text{ platí } f(x) \\in U.$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 5.9",
+      "tema": "jednoznacnost_limity",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Limita (pokud existuje) je určena jednoznačně. Tvrzení o jednoznačnosti platí nejen pro limity funkce v bodě ale i pro jednostranné limity, nevlastní limity a limity v nevlastních bodech, které zavedeme později.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "dukaz",
+      "oznaceni": "Důkaz Věty 5.9",
+      "tema": "jednoznacnost_limity",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Tvrzení dokážeme sporem. Kdyby funkce $f(x)$ měla v bodě $x_0$ dvě různé limity $A_1$ a $A_2$, potom pro libovolné $\\varepsilon > 0$ existuje $\\delta$-okolí bodu $x_0$, že hodnoty funkce $f(x)$ na tomto okolí leží jak v $\\varepsilon$-okolí limity $A_1$ tak i v $\\varepsilon$-okolí limity $A_2$. Zvolíme-li však $\\varepsilon > 0$ menší než $\\frac{1}{2}|A_1 - A_2|$, docházíme ke sporu: hodnoty nemohou současně ležet v $\\varepsilon$-okolí bodu $A_1$ i v $\\varepsilon$-okolí bodu $A_2$, protože tato okolí mají prázdný průnik. Pomocí následující nerovnosti také dojdeme ke sporu: $$|A_1 - A_2| = |A_1 - f(x) + f(x) - A_2| \\le |A_1 - f(x)| + |f(x) - A_2| < \\varepsilon + \\varepsilon = 2\\varepsilon < |A_1 - A_2|.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.11",
+      "tema": "funkce_spojita",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řekneme, že funkce $f(x)$ je spojitá v bodě $x_0$, jestliže platí tyto tři podmínky:\\n(a) funkce $f(x)$ je definovaná v nějakém okolí bodu $x_0$,\\n(b) existuje limita funkce $f(x)$ v bodě $x_0$, tj. existuje $\\lim_{x \\to x_0} f(x)$,\\n(c) a tato limita se rovná funkční hodnotě, tj. $\\lim_{x \\to x_0} f(x) = f(x_0)$.\\nDále řekneme, že funkce $f(x)$ je spojitá v otevřeném intervalu $I$, pokud je spojitá v každém bodě intervalu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.14",
+      "tema": "jednostranne_limity_a_spojitost",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $f(x)$ funkce definovaná v levém (pravém) ryzím okolí bodu $x_0$. Řekneme, že funkce $f(x)$ má limitu $A$ v bodě $a$ zleva (zprava), pokud $\\forall U\\text{-okolí bodu } A \\; \\exists V\\text{-levé (pravé) ryzí okolí bodu } x_0$, že $\\forall x \\in V$, platí $f(x) \\in U$. Bud' $f(x)$ funkce definovaná v levém (pravém) okolí bodu $x_0$ včetně bodu $x_0$. Řekneme, že funkce $f(x)$ je v bodě $x_0$ spojitá zleva (zprava), pokud $\\forall U\\text{-okolí bodu } f(x_0) \\; \\exists V\\text{-levé (pravé) okolí bodu } x_0$, že $\\forall x \\in V$ platí $f(x) \\in U$. Řekneme, že funkce je spojitá na uzavřeném intervalu $I = [a, b]$, jestliže ve vnitřních bodech intervalu je spojitá (oboustranně) a v koncových bodech $a$ a $b$ je spojitá jednostranně: v bodě $a$ spojitá zprava a v bodě $b$ spojitá zleva.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 5.15",
+      "tema": "vztah_jednostrannych_a_oboustrannych_limit",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Pokud existuje limita (oboustranná), existují i obě limity jednostranné a jsou si rovny.\\n(b) Pokud jsou jednostranné limity různé, potom (oboustranná) limita neexistuje. Pokud obě jednostranné limity existují a jsou stejné, existuje i limita oboustranná a rovná se jednostranným limitám.\\n(c) Podobně, je-li funkce spojitá zleva i zprava, je spojitá.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

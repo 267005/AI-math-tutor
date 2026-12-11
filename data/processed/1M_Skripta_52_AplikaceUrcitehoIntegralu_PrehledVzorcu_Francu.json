@@ -1,0 +1,179 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_52_AplikaceUrcitehoIntegralu_PrehledVzorcu_Francu.pdf",
+  "hlavni_tema": "aplikace_urciteho_integralu_prehled_vzorce",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "útvary_v_rovině",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Podle tvaru rovinné oblasti množinu $\\Omega$ můžeme popsat třemi způsoby: množina omezená grafy funkcí $z = f(x)$, grafy funkcí $x = g(z)$ a uzavřenou křivkou $\\gamma$, viz Obr. 10.41.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.56",
+      "tema": "plochý_obsah_těžiště_moment_setrvačnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť plošná oblast $\\Omega \\in \\mathbb{R}^2$ je omezena funkcí $y = f_h(x)$ shora, funkcí $y = f_d(x)$ zdola, přímkou $x = a$ zleva a přímkou $x = b$ zprava, $f_d \\le f_h$. Potom plošný obsah $P$, souřadnice těžiště $x_T = M_x/P$ a moment setrvačnosti $J_y$ v $\\mathbb{R}^3$ vzhledem k ose $y$ jsou $$P = \\int_a^b [f_h(x) - f_d(x)] \\mathrm{d}x, \\quad M_x = \\int_a^b x[f_h(x) - f_d(x)] \\mathrm{d}x, \\quad J_y = \\int_a^b x^2[f_h(x) - f_d(x)] \\mathrm{d}x.$$ Nechť plošná oblast $\\Omega$ je omezena funkcí $x = f_l(y)$ zleva, funkcí $x = f_p(y)$ zprava, přímkou $y = c$ zdola a přímkou $y = d$ shora, $f_l \\le f_p, y \\in (c, d)$. Potom plošný obsah $P$, souřadnice těžiště $y_T = M_y/P$ a moment setrvačnosti $J_x$ vzhledem k ose $x$ jsou $$P = \\int_c^d [g_p(y) - g_l(y)] \\mathrm{d}y, \\quad M_y = \\int_c^d y[g_p(y) - g_l(y)] \\mathrm{d}y, \\quad J_x = \\int_c^d y^2[g_p(y) - g_l(y)] \\mathrm{d}y.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.57",
+      "tema": "uzavřená_křivka_plocha_těžiště",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\Omega$ je oblast v rovině omezený uzavřenou neprotínající se křivkou $\\gamma$ danou parametricky $x = X(t)$, $y = Y(t)$, $t \\in (\\alpha, \\beta)$, která \"obtáčí\" plochu ve směru pohybu hodinových ručiček. Potom plošný obsah $P$ je: $$P = \\int_\\alpha^\\beta Y(t) X'(t) \\mathrm{d}t, \\quad P = -\\int_\\alpha^\\beta X(t) Y'(t) \\mathrm{d}t.$$ Souřadnice těžiště $x_T = M_x/P$, $y_T = M_y/P$, kde $$M_x = \\int_\\alpha^\\beta X(t)Y(t)X'(t) \\mathrm{d}t, \\quad M_y = -\\int_\\alpha^\\beta X(t)Y(t)Y'(t) \\mathrm{d}t.$$ Moment setrvačnosti $J_x$ vzhledem k ose $x$ a $J_y$ vzhledem k ose $y$: $$J_x = -\\int_\\alpha^\\beta X(t)Y^2(t)Y'(t) \\mathrm{d}t, \\quad J_y = \\int_\\alpha^\\beta X^2(t)Y(t)X'(t) \\mathrm{d}t.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 10.58",
+      "tema": "vlastnosti_vzorců_podgraf",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) V případě podgrafu nezáporné funkce $f(x)$, tj. oblasti omezené zdola osou $x$, položíme $f_h(x) = f(x)$ a $f_d(x) = 0$. (b) Popis pomocí omezující uzavřené křivky umožňuje počítat i případ, kdy hranice oblasti není grafem funkce. (c) Vysvětlení záporných znamének u derivací. (d) Důkaz rovnosti obou vyjádření plošného obsahu $P$ pomocí integrace per partes.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.59",
+      "tema": "křivky_v_rovině_parametricky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť křivka $\\gamma$ v rovině je dána parametricky $x = X(t)$, $y = Y(t)$, $t \\in \\langle \\alpha, \\beta \\rangle$. Potom délka $\\ell$, souřadnice $x_T = M_x/\\ell$, $y_T = M_y/\\ell$ těžiště $T = [x_T, y_T]$ jsou dány vzorci $$\\ell = \\int_\\alpha^\\beta 1 \\mathrm{d}\\ell, \\quad M_x = \\int_\\alpha^\\beta X(t) \\mathrm{d}\\ell, \\quad M_y = \\int_\\alpha^\\beta Y(t) \\mathrm{d}\\ell, \\quad \\text{kde } \\mathrm{d}\\ell = \\sqrt{(X'(t))^2 + (Y'(t))^2} \\mathrm{d}t.$$ Moment setrvačnosti $J_x, J_y, J_z$: $$J_x = \\int_\\alpha^\\beta Y^2(t) \\mathrm{d}\\ell, \\quad J_y = \\int_\\alpha^\\beta X^2(t) \\mathrm{d}\\ell, \\quad J_z = \\int_\\alpha^\\beta (X^2(t) + Y^2(t)) \\mathrm{d}\\ell.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.60",
+      "tema": "křivky_v_rovině_graf_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť křivka $\\gamma$ v rovině je grafem funkce $y = f(x)$, $x \\in \\langle a, b \\rangle$. Potom délka $\\ell$, souřadnice těžiště $T = [x_T, y_T]$ jsou dáno vzorci $$\\ell = \\int_a^b 1 \\mathrm{d}\\ell, \\quad M_x = \\int_a^b x \\mathrm{d}\\ell, \\quad M_y = \\int_a^b f(x) \\mathrm{d}\\ell, \\quad \\text{kde } \\mathrm{d}\\ell = \\sqrt{1 + (f'(x))^2} \\mathrm{d}x.$$ Momenty setrvačnosti jsou $$J_x = \\int_a^b f^2(x) \\mathrm{d}\\ell, \\quad J_y = \\int_a^b x^2 \\mathrm{d}\\ell, \\quad J_z = \\int_a^b (x^2 + f^2(x)) \\mathrm{d}\\ell.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.61",
+      "tema": "křivky_v_prostoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť křivka $\\gamma$ v $\\mathbb{R}^3$ je dána parametricky $x = X(t)$, $y = Y(t)$, $z = Z(t)$, $t \\in \\langle \\alpha, \\beta \\rangle$. Potom délka $\\ell$, souřadnice těžiště $x_T = M_x/\\ell$, $y_T = M_y/\\ell$, $z_T = M_z/\\ell$ jsou $$\\ell = \\int_\\alpha^\\beta \\mathrm{d}\\ell, \\quad M_x = \\int_\\alpha^\\beta X(t)\\mathrm{d}\\ell, \\quad M_y = \\int_\\alpha^\\beta Y(t)\\mathrm{d}\\ell, \\quad M_z = \\int_\\alpha^\\beta Z(t)\\mathrm{d}\\ell,$$ kde $\\mathrm{d}\\ell = \\sqrt{(X'(t))^2 + (Y'(t))^2 + (Z'(t))^2} \\mathrm{d}t$. Momenty setrvačnosti $J_x, J_y, J_z$ jsou $$J_x = \\int_\\alpha^\\beta (Y^2(t)+Z^2(t))\\mathrm{d}\\ell, \\quad J_y = \\int_\\alpha^\\beta (X^2(t)+Z^2(t))\\mathrm{d}\\ell, \\quad J_z = \\int_\\alpha^\\beta (X^2(t)+Y^2(t))\\mathrm{d}\\ell.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.62",
+      "tema": "rotační_tělesa_osa_x",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť těleso $\\Omega$ je omezeno grafem kladné spojité funkce $z = f(x)$ na intervalu $(a, b)$ rotujícím okolo osy $x$. Jeho objem $V$, těžiště $T = [x_T, 0, 0]$ ($x_T = M_x/V$) a moment setrvačnosti $J_x$ jsou dány vzorci $$V = \\pi \\int_a^b f^2(x) \\mathrm{d}x, \\quad M_x = \\pi \\int_a^b x f^2(x) \\mathrm{d}x, \\quad J_x = \\frac{\\pi}{2} \\int_a^b f^4(x) \\mathrm{d}x.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.63",
+      "tema": "rotační_tělesa_funkce_xgz",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť těleso $\\Omega$ je omezené rovinou $x = 0$, grafem funkce $x = g(z)$ rotujícím okolo osy $x$ pro $z \\in \\langle c, d \\rangle$ ($0 \\le c < d$) a válcovými plochami s osou symetrie $x$ a poloměry $r = c$ a $r = d$. Potom jeho objem $V$ a moment setrvačnosti $J_x$ je $$V = 2\\pi \\int_c^d z g(z) \\mathrm{d}z, \\quad J_x = 2\\pi \\int_c^d g^3(z) \\mathrm{d}z.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.64",
+      "tema": "rotační_tělesa_křivka_gamma",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\gamma = \\{[X(t), Z(t)] \\in \\mathbb{R}^2, t \\in \\langle \\alpha, \\beta \\rangle\\}$, kde $Z(t) \\ge 0$, je uzavřená neprotínající se křivka v rovině $y = 0$ obtáčející profil $G$ ve směru pohybu hodinových ručiček. Objem $V$, těžiště a moment setrvačnosti $J_z$ jsou dáno vzorci $$V = \\pi \\int_\\alpha^\\beta Z^2(t)X'(t)\\mathrm{d}t, \\quad V = -2\\pi \\int_\\alpha^\\beta Z(t)X(t)Z'(t)\\mathrm{d}t,$$ $$M_x = \\pi \\int_\\alpha^\\beta X(t)Z^2(t)X'(t)\\mathrm{d}t, \\quad M_x = -\\pi \\int_\\alpha^\\beta X^2(t)Z(t)Z'(t)\\mathrm{d}t,$$ $$J_x = \\frac{\\pi}{2} \\int_\\alpha^\\beta Z^4(t)X'(t)\\mathrm{d}t, \\quad J_x = -2\\pi \\int_\\alpha^\\beta X(t)Z^3(t)Z'(t)\\mathrm{d}t.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.66",
+      "tema": "rotační_tělesa_osa_z",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\Omega$ je těleso omezené rovinou $z = 0$ zdola, grafem funkce $z = f(x)$ rotujícím okolo osy $z$ pro $x \\in \\langle a, b \\rangle$ ($0 \\le a < b$) shora a válcovými plochami s osou symetrie $z$ a poloměry $r = a, r = b$. Potom objem $V$ a moment setrvačnosti $J_z$ je $$V = 2\\pi \\int_a^b x f(x) \\mathrm{d}x, \\quad J_z = 2\\pi \\int_a^b x^3 f(x) \\mathrm{d}x.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.67",
+      "tema": "rotační_tělesa_osa_z_funkce_xgz",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\Omega$ je těleso omezené grafem funkce $x = g(z)$ ($g(z) \\ge 0, z \\in \\langle c, d \\rangle, c < d$) rotujícím okolo osy $z$, rovinou $z = c$ zdola a rovinou $z = d$ shora. Potom jeho objem $V$, těžiště $T = [0, 0, z_T]$ ($z_T = M_z/V$) a moment setrvačnosti $J_z$ vzhledem k ose $z$ jsou dány vzorci $$V = \\pi \\int_c^d g^2(z)\\mathrm{d}z, \\quad M_z = \\pi \\int_c^d z g^2(z)\\mathrm{d}z, \\quad J_z = \\frac{\\pi}{2} \\int_c^d g^4(z)\\mathrm{d}z.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.68",
+      "tema": "rotační_tělesa_osa_z_křivka_gamma",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\gamma = \\{[x, z], x = X(t), z = Z(t), t \\in \\langle \\alpha, \\beta \\rangle\\}$ ($X(t) \\ge 0$) je neprotínající se křivka v rovině $y = 0$ obtáčející profil $G$ ve směru pohybu hodinových ručiček a $\\Omega$ těleso omezené křivkou $\\gamma$ rotující okolo osy $z$. Potom objem $V$, těžiště $T = [0, 0, z_T]$ ($z_T = M_z/V$) a moment setrvačnosti $J_z$ jsou dány vzorci $$V = \\pi \\int_\\alpha^\\beta X^2(t)Z'(t)\\mathrm{d}t, \\quad M_z = \\pi \\int_\\alpha^\\beta Z(t)X^2(t)Z'(t)\\mathrm{d}t, \\quad J_z = \\frac{\\pi}{2} \\int_c^d X^4(t)Z'(t)\\mathrm{d}t.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.69",
+      "tema": "rotační_plochy_osa_x",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\Gamma$ je plocha, která vznikla rotací okolo osy $x$ grafu kladné spojité funkce $z = f(x)$ na intervalu $x \\in \\langle a, b \\rangle$. Její plošný obsah $S$, těžiště $T = [x_T, 0, 0]$ ($x_T = M_x/S$) a moment setrvačnosti $J_x$ vzhledem k ose $x$ jsou $$S = 2\\pi \\int_a^b f(x)\\mathrm{d}\\ell, \\quad M_x = 2\\pi \\int_a^b x f(x)\\mathrm{d}\\ell, \\quad J_x = 2\\pi \\int_a^b f^3(x)\\mathrm{d}\\ell,$$ kde $\\mathrm{d}\\ell = \\sqrt{1 + (f'(x))^2}\\mathrm{d}x$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.70",
+      "tema": "rotační_plochy_osa_x_funkce_gz",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\Gamma$ je plocha, která vznikla rotací okolo osy $x$ grafu spojité funkce $z = f(x)$ na intervalu $z \\in \\langle c, d \\rangle$ ($0 \\le c < d$). Její plošný obsah $S$, těžiště $T = [x_T, 0, 0]$ ($x_T = M_x/S$) a moment setrvačnosti $J_x$ jsou $$S = 2\\pi \\int_c^d z\\mathrm{d}\\ell, \\quad M_x = 2\\pi \\int_c^d z g(z)\\mathrm{d}\\ell, \\quad J_x = 2\\pi \\int_c^d z^3 \\mathrm{d}\\ell,$$ kde $\\mathrm{d}\\ell = \\sqrt{1 + (g'(z))^2}\\mathrm{d}z$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.71",
+      "tema": "rotační_plochy_osa_x_křivka",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\Gamma$ je plocha, která vznikla rotací okolo osy $x$ křivky $\\gamma$ dané parametricky $x = X(t), z = Z(t)$ na intervalu $t \\in (\\alpha, \\beta)$. Její plošný obsah $S$, těžiště $T = [x_T, 0, 0]$ ($x_T = M_x/S$) a moment setrvačnosti $J_x$ jsou $$S = 2\\pi \\int_\\alpha^\\beta Z(t)\\mathrm{d}\\ell, \\quad M_x = 2\\pi \\int_\\alpha^\\beta X(t)Z(t)\\mathrm{d}\\ell, \\quad J_x = 2\\pi \\int_\\alpha^\\beta Z^3(x)\\mathrm{d}\\ell,$$ kde $\\mathrm{d}\\ell = \\sqrt{(X'(t))^2 + (Z'(t))^2}\\mathrm{d}t$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.72",
+      "tema": "rotační_plochy_osa_z",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\Gamma$ je plocha, která vznikla rotací okolo osy $z$ grafu spojité funkce $z = f(x)$ na intervalu $x \\in \\langle a, b \\rangle$ ($0 \\le a < b$). Její plošný obsah $S$, těžiště $T = [0, 0, z_T]$ ($z_T = M_z/S$) a moment setrvačnosti $J_z$ jsou $$S = 2\\pi \\int_a^b x\\mathrm{d}\\ell, \\quad M_z = 2\\pi \\int_a^b x f(x)\\mathrm{d}\\ell, \\quad J_z = 2\\pi \\int_a^b x^3 \\mathrm{d}\\ell,$$ kde $\\mathrm{d}\\ell = \\sqrt{1 + (f'(x))^2}\\mathrm{d}x$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.73",
+      "tema": "rotační_plochy_osa_z_funkce_xgz",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\Gamma$ je plocha, která vznikla rotací okolo osy $z$ grafu nezáporné funkce $x = g(z)$ na intervalu $x \\in \\langle c, d \\rangle$ ($c < d$). Její plošný obsah $S$, těžiště $T = [0, 0, z_T]$ ($z_T = M_z/S$) a moment setrvačnosti $J_z$ jsou $$S = 2\\pi \\int_c^d g(z)\\mathrm{d}\\ell, \\quad M_z = 2\\pi \\int_c^d z g(z)\\mathrm{d}\\ell, \\quad J_z = 2\\pi \\int_c^d g^3(z)\\mathrm{d}\\ell,$$ kde $\\mathrm{d}\\ell = \\sqrt{1 + (g'(z))^2}\\mathrm{d}z$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.74",
+      "tema": "rotační_plochy_osa_z_křivka",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\Gamma$ je plocha, která vznikla rotací kolem osy $z$ křivky $\\gamma$ dané parametricky $x = X(t), z = Z(t)$ na intervalu $t \\in (\\alpha, \\beta)$ ($X(t) \\ge 0$). Její plošný obsah $S$, těžiště $T = [0, 0, z_T]$ ($z_T = M_z/S$) a moment setrvačnosti $J_z$ jsou $$S = 2\\pi \\int_\\alpha^\\beta X(t)\\mathrm{d}\\ell, \\quad M_z = 2\\pi \\int_\\alpha^\\beta X(t)Z(t)\\mathrm{d}\\ell, \\quad J_z = 2\\pi \\int_\\alpha^\\beta X^3(x)\\mathrm{d}\\ell,$$ kde $\\mathrm{d}\\ell = \\sqrt{(X'(t))^2 + (Z'(t))^2}\\mathrm{d}t$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

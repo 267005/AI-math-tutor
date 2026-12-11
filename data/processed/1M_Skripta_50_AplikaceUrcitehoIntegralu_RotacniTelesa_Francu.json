@@ -1,0 +1,116 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_50_AplikaceUrcitehoIntegralu_RotacniTelesa_Francu.pdf",
+  "hlavni_tema": "aplikace_urciteho_integralu_rotacni_teleso",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "rotacni_teleso",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určitý integrál lze využít také k výpočtu tzv. rotačních těles. Začneme tělesem omezeným grafem funkce $z = f(x)$ rotujícím okolo osy $x$. Jde o tělesa v prostoru se souřadnicemi $x, y, z$, kde $z$ je svislá souřadnice.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.32",
+      "tema": "objem_rotacniho_teleso",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Objem tělesa omezeného grafem nezáporné spojité funkce $z = f(x)$ rotujícím okolo osy $x$, rovinou $x = a$ zleva a rovinou $x = b$ je dán vzorcem $$V = \\pi \\int_{a}^{b} f^2(x)\\,dx.$$ V případě tělesa omezeného rovinami $x = X(\\alpha)$, $x = X(\\beta)$ a rotující křivkou $\\gamma$ danou vztahem $\\gamma = \\{[X(t), Z(t)] \\in \\mathbb{R}^2 \\mid t \\in \\langle \\alpha, \\beta \\rangle\\}$, s rostoucí funkcí $X(t)$ a nezápornou funkcí $Z(t)$ je objem $$V = \\pi \\int_{\\alpha}^{\\beta} Z^2(t)X'(t)\\,dt.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.33",
+      "tema": "teziste_rotacniho_teleso",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Těžiště tělesa omezeného grafem nezáporné spojité funkce $z = f(x)$ rotujícím okolo osy $x$, rovinou $x = a$ zleva a rovinou $x = b$ je $T = [x_T, 0, 0]$, kde $$x_T = \\frac{M_x}{V}, \\quad \\text{přičemž } M_x = \\pi \\int_{a}^{b} x f^2(x)\\,dx.$$ V případě tělesa omezeného rotující křivkou $\\gamma$ jako v předešlé větě, moment $M_x$ je $$M_x = \\pi \\int_{\\alpha}^{\\beta} X(t)Z^2(t)X'(t)\\,dt.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.34",
+      "tema": "moment_setrvacnosti_rotacniho_teleso",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Moment setrvačnosti $J_x$ vzhledem k ose $x$ tělesa omezeného grafem nezáporné spojité funkce $z = f(x)$ rotujícím okolo osy $x$, rovinou $x = a$ zleva a rovinou $x = b$ a tělesa omezeného rotujícím grafem křivky $\\gamma$ stejně jako ve Větě 10.33 jsou dány vzorci: $$J_x = \\frac{\\pi}{2} \\int_{a}^{b} f^4(x)\\,dx, \\quad J_x = \\frac{\\pi}{2} \\int_{\\alpha}^{\\beta} Z^4(t)X'(t)\\,dt.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.35",
+      "tema": "objem_teziste_moment_valec",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete objem a souřadnice těžiště válce o poloměru $R$ a výšce $h$. Určete také jeho moment setrvačnosti vzhledem k ose $x$.",
+      "postup_latex": "Válec o poloměru $R$ a výšce $h$ získáme rotací funkce $f(x) = R$ okolo osy $x$ na intervalu $I = \\langle 0, h \\rangle$. Objem je $V = \\pi \\int_{0}^{h} R^2\\,dx = \\pi R^2 h$. Moment $M_x = \\pi \\int_{0}^{h} x R^2\\,dx = \\frac{\\pi}{2} R^2 h^2$. Moment setrvačnosti $J_x = \\frac{\\pi}{2} \\int_{0}^{h} R^4\\,dx = \\frac{1}{2} R^2 V$.",
+      "vysledek_latex": "V = \\pi R^2 h, \\quad T = [\\frac{1}{2}h, 0, 0], \\quad J_x = \\frac{1}{2}R^2 V"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.36",
+      "tema": "objem_teziste_moment_kuzel",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete objem a těžiště kuželu o poloměru $R$ a výšce $h$. Určete také jeho moment setrvačnosti vzhledem k ose $x$.",
+      "postup_latex": "Kužel o poloměru $R$ a výšce $h$ získáme rotací funkce $f(x) = xR/h$ na intervalu $I = \\langle 0, h \\rangle$. Objem je $V = \\pi \\int_{0}^{h} \\left(\\frac{xR}{h}\\right)^2 dx = \\frac{\\pi R^2 h}{3}$. Moment $M_x = \\pi \\int_{0}^{h} x \\left(\\frac{Rx}{h}\\right)^2 dx = \\frac{\\pi R^2 h^2}{4}$. Moment setrvačnosti $J_x = \\frac{\\pi}{2} \\int_{0}^{h} \\left(\\frac{Rx}{h}\\right)^4 dx = \\frac{3}{10}R^2 V$.",
+      "vysledek_latex": "V = \\frac{\\pi R^2 h}{3}, \\quad T = [\\frac{3}{4}h, 0, 0], \\quad J_x = \\frac{3}{10}R^2 V"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.37",
+      "tema": "objem_teziste_moment_polokoule",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete objem a těžiště polokoule o poloměru $R$. Určete také její moment setrvačnosti vzhledem k její ose.",
+      "postup_latex": "Polokouli získáme rotací funkce $f(x) = \\sqrt{R^2 - x^2}$ na intervalu $\\langle 0, R \\rangle$. Objem $V = \\pi \\int_{0}^{R} (R^2 - x^2)\\,dx = \\frac{2}{3}\\pi R^3$. Moment $M_x = \\pi \\int_{0}^{R} x(R^2 - x^2)\\,dx = \\frac{\\pi R^4}{4}$. Moment setrvačnosti $J_x = \\frac{\\pi}{2} \\int_{0}^{R} (R^4 - 2R^2 x^2 + x^4)\\,dx = \\frac{2}{5}R^2 V$.",
+      "vysledek_latex": "V = \\frac{2}{3}\\pi R^3, \\quad T = [\\frac{3}{8}R, 0, 0], \\quad J_x = \\frac{2}{5}R^2 V"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.38",
+      "tema": "objem_teziste_moment_kosinusoida",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete objem a těžiště tělesa omezeného rovinou $x = 0$ a grafem funkce $z = \\cos x$ rotujícím okolo osy $x$. Určete také jeho moment setrvačnosti vzhledem k ose $x$.",
+      "postup_latex": "Těleso je omezeno grafem funkce $\\cos x$ na intervalu $\\langle 0, \\frac{\\pi}{2})$. Objem $V = \\pi \\int_{0}^{\\pi/2} \\cos^2 x\\,dx = \\frac{\\pi^2}{4}$. Moment $M_x = \\pi \\int_{0}^{\\pi/2} x \\cos^2 x\\,dx = \\frac{\\pi^3}{16} - \\frac{\\pi}{4}$. Moment setrvačnosti $J_x = \\frac{\\pi}{2} \\int_{0}^{\\pi/2} \\cos^4(x)\\,dx = \\frac{3}{8}V$.",
+      "vysledek_latex": "V = \\frac{\\pi^2}{4}, \\quad T = [\\frac{\\pi}{4} - \\frac{1}{\\pi}, 0, 0], \\quad J_x = \\frac{3}{8}V"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.39",
+      "tema": "objem_moment_anuloid",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete objem anuloidu (také torus) a jeho moment setrvačnosti.",
+      "postup_latex": "Anuloid vznikne rotací kruhu o poloměru $r$ se středem vo vzdálenosti $R$ od osy $x$. Objem spočítáme rozdílem integrálů horní a dolní půlkružnice: $V = \\pi \\int_{-r}^{r} \\left[(R+\\sqrt{r^2-x^2})^2 - (R-\\sqrt{r^2-x^2})^2\\right]dx = 2\\pi^2 R r^2$. Moment setrvačnosti $J_x = (R^2 + \\frac{3}{4}r^2)V$.",
+      "vysledek_latex": "V = 2\\pi^2 R r^2, \\quad J_x = (R^2 + \\frac{3}{4}r^2)V"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.40",
+      "tema": "objem_moment_rotace_osa_z",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\Omega$ je těleso omezené rovinou $z = 0$, grafem nezáporné funkce $z = f(x)$ rotující okolo osy $z$ a válcovou plochou. Jeho objem a moment setrvačnosti vzhledem k ose $z$ jsou $$V = 2\\pi \\int_{a}^{b} x f(x)\\,dx, \\quad J_z = 2\\pi \\int_{a}^{b} x^3 f(x)\\,dx.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.42",
+      "tema": "objem_moment_teziste_paraboloid",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete objem tělesa omezeného rovinou $z = h$ a rotačním paraboloidem $z = x^2 + y^2$. Spočítejte jeho moment setrvačnosti vzhledem k ose $z$. Spočítejte jeho těžiště. Do jaké výšky $h$ bude těleso ležící na rovině $z = 0$ ve „stabilní“ poloze?",
+      "postup_latex": "Objem $V = 2\\pi \\int_{0}^{\\sqrt{h}} x(h - x^2)\\,dx = \\frac{\\pi}{2}h^2$. Moment setrvačnosti $J_z = 2\\pi \\int_{0}^{\\sqrt{h}} x^3 (h - x^{1/2})\\,dx = \\frac{\\pi h^3}{6}$. Souřadnice těžiště $z_T = \\frac{2}{3}h$.",
+      "vysledek_latex": "V = \\frac{\\pi}{2}h^2, \\quad J_z = \\frac{\\pi h^3}{6}, \\quad T = [0, 0, \\frac{2}{3}h], \\quad h < \\frac{3}{4}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.43",
+      "tema": "objem_moment_anuloid_osa_z",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete objem anuloidu $\\Omega$, který vznikne rotací kruhu $(x - R)^2 + z^2 \\le r^2$ okolo osy $z$. Spočítejte také jeho moment setrvačnosti vzhledem k ose $z$.",
+      "postup_latex": "Pomocí parametrizace kružnice a vzorce (10.30) dostáváme objem a moment setrvačnosti rotací kolem osy $z$.",
+      "vysledek_latex": "V = 2\\pi^2 R r^2, \\quad J_z = 2\\pi^2 R^3 r^2 + \\frac{3}{4}\\pi^2 R r^4"
+    }
+  ]
+}

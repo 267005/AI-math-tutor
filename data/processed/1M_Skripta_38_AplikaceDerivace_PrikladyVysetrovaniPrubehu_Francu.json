@@ -1,0 +1,71 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_38_AplikaceDerivace_PrikladyVysetrovaniPrubehu_Francu.pdf",
+  "hlavni_tema": "aplikace_derivace",
+  "bloky": [
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7.35",
+      "tema": "vysetrovani_prubehu_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyšetřete průběh funkce $f(x) = \\frac{2}{x} + \\frac{x}{2}$.",
+      "postup_latex": "1. Definiční obor: $\\mathcal{D}(f) = (-\\infty, 0) \\cup (0, \\infty)$.\\n2. Lichost: Funkce je lichá.\\n3. Nulové body: Nemá nulové body.\\n4. Asymptoty bez směrnice: $x = 0$.\\n5. Asymptoty se směrnicí: $y = \\frac{x}{2}$.\\n6. První derivace: $f'(x) = \\frac{-4 + x^2}{2x^2}$, lokální maximum v $[-2, -2]$, lokální minimum v $[2, 2]$.\\n7. Druhá derivace: $f''(x) = \\frac{4}{x^3}$, konkávní na $(-\\infty, 0)$, konvexní na $(0, \\infty)$.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7.36",
+      "tema": "vysetrovani_prubehu_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyšetřete průběh funkce $f(x) = \\frac{x^2}{1+x^2}$.",
+      "postup_latex": "1. Definiční obor: $\\mathcal{D}(f) = \\mathbb{R}$.\\n2. Sudost: Funkce je sudá.\\n3. Nulové body: $x = 0$.\\n4. Asymptoty bez směrnice: Nemá.\\n5. Asymptoty se směrnicí: $y = 1$.\\n6. První derivace: $f'(x) = \\frac{2x}{(1+x^2)^2}$, absolutní minimum v $[0, 0]$.\\n7. Druhá derivace: $f''(x) = \\frac{2(1-3x^2)}{(1+x^2)^3}$, inflexní body $\\left[-\\frac{1}{\\sqrt{3}}, \\frac{1}{4}, -\\frac{3}{8}\\sqrt{3}\\right]$ a $\\left[\\frac{1}{\\sqrt{3}}, \\frac{1}{4}, \\frac{3}{8}\\sqrt{3}\\right]$.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7.37",
+      "tema": "vysetrovani_prubehu_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyšetřete průběh funkce $f(x) = \\frac{2x}{1+x^2}$.",
+      "postup_latex": "1. Definiční obor: $\\mathcal{D}(f) = \\mathbb{R}$.\\n2. Lichost: Funkce je lichá.\\n3. Nulové body: $x = 0$.\\n4. Asymptoty bez směrnice: Nemá.\\n5. Asymptoty se směrnicí: $y = 0$.\\n6. První derivace: $f'(x) = \\frac{2(1-x^2)}{(1+x^2)^2}$, lokální minimum $f(-1) = -1$, lokální maximum $f(1) = 1$.\\n7. Druhá derivace: $f''(x) = \\frac{4x(x^2-3)}{(1+x^2)^3}$, inflexní body $\\left[-\\sqrt{3}, -\\frac{\\sqrt{3}}{2}, -\\frac{1}{4}\\right]$, $[0, 0, 2]$, $\\left[\\sqrt{3}, \\frac{\\sqrt{3}}{2}, -\\frac{1}{4}\\right]$.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7.38",
+      "tema": "vysetrovani_prubehu_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyšetřete průběh funkce $f(x) = e^{\\frac{1}{x}}$.",
+      "postup_latex": "1. Definiční obor: $\\mathcal{D}(f) = (-\\infty, 0) \\cup (0, \\infty)$.\\n2. Vlastnosti: Není lichá, sudá ani periodická.\\n3. Nulové body: Nemá.\\n4. Asymptoty bez směrnice: $x = 0$ zprava.\\n5. Asymptoty se směrnicí: $y = 1$.\\n6. První derivace: $f'(x) = -\\frac{e^{1/x}}{x^2}$, klesající na obou intervalech.\\n7. Druhá derivace: $f''(x) = e^{1/x} \\frac{1+2x}{x^4}$, inflexní bod $\\left[-\\frac{1}{2}, e^{-2}, -4e^{-2}\\right]$.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7.39",
+      "tema": "vysetrovani_prubehu_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyšetřete průběh funkce $f(x) = 2 \\cos x - \\sin(2x)$.",
+      "postup_latex": "1. Definiční obor: $\\mathcal{D}(f) = \\mathbb{R}$.\\n2. Periodunita: Periodická s periodou $2\\pi$.\\n3. Nulové body: $x = -\\frac{\\pi}{2}$ a $x = \\frac{\\pi}{2}$.\\n4. Asymptoty: Nemá.\\n6. První derivace: $f'(x) = 2(2\\sin^2 x - \\sin x - 1)$, lokální maximum v $-\\frac{\\pi}{6}$, minimum v $-\\frac{5\\pi}{6}$.\\n7. Druhá derivace: $f''(x) = 2\\cos x(4\\sin x - 1)$, čtyři inflexní body.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7.40",
+      "tema": "krivka",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buďte $X(t)$ a $Y(t)$ dvě funkce definované a spojité na intervalu $I$, který může být otevřený nebo uzavřený, omezený i neomezený, případně celé $\\mathbb{R}$. Křivkou v rovině nazveme množinu $\\gamma$ určenou vztahy $\\gamma = \\{[x, y] \\in \\mathbb{R}^2 \\mid x = X(t), y = Y(t), t \\in I\\}$ a $\\mathcal{P} = \\{x = X(t), y = Y(t), t \\in I\\}$ nazveme parametrizací $\\mathcal{P}$ křivky $\\gamma$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 7.41",
+      "tema": "krivka",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Křivky budeme označovat řeckým písmenem $\\gamma$. Užívá se také symbol $k$ nebo $K$ nebo $C$.\\n(b) Stručně můžeme říci, že křivka je spojitým obrazem intervalu, tj. křivka je obor hodnot (obraz) spojitého zobrazení $t \\in I \\mapsto [X(t), Y(t)] \\in \\mathbb{R}^2$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

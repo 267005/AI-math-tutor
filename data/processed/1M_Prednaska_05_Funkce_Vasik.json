@@ -1,0 +1,224 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_05_Funkce_Vasik.pdf",
+  "hlavni_tema": "funkce",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.1",
+      "tema": "funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $f$ je předpis, který každému $x \\in \\mathbb{R}$ přiřadí nejvýše jedno $y \\in \\mathbb{R}$. Píšeme $f : \\mathbb{R} \\to \\mathbb{R}, y = f(x)$ \n $x$ ... nezávislá proměnná (argument) \n $y$ ... závislá proměnná \n $f$ ... funkční předpis.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.2",
+      "tema": "funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Množina $D_f = \\{x \\in \\mathbb{R}; \\text{ existuje } y \\in \\mathbb{R}, y = f(x)\\}$ se nazývá definiční obor $f$. \n Množina $H_f = \\{y \\in \\mathbb{R}; \\text{ existuje } x \\in \\mathbb{R}, y = f(x)\\}$ se nazývá obor hodnot $f$. \n Množina $G_f = \\{[x, y] \\in \\mathbb{R}^2; y = f(x)\\}$ se nazývá graf funkce $f$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 5.1",
+      "tema": "funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce může být zadána: tabulkou funkčních hodnot, analyticky (pomocí vzorečku) $y=f(x)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5.1",
+      "tema": "graf_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nakreslete graf funkce, určete $D_f$ a $H_f$: \n (1) $f(x) = 5$ \n (2) f(x) = x^2 \n (3) f(x) = \\chi(x) = \\begin{cases} 1 & \\text{pro } x \\in \\mathbb{Q} \\\\ 0 & \\text{pro } x \\in \\mathbb{I} \\end{cases} \n (4) $f(x) = 1 - x$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 5.2",
+      "tema": "graf_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "- Rovnoběžky s osou $y$ protínají graf funkce nejvýše v 1 bodě. \n - Nakreslení grafu funkce pomocí MAPLE.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5.2",
+      "tema": "definicni_obor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete $D_f$: \n (a) $f(x) = \\sqrt{3x - x^3}$ \n (b) $f(x) = (x - z)\\sqrt{\\frac{1+x}{1-x}}$ \n (c) $f(x) = \\sqrt{-x}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "vlastnosti_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $f$ se nazývá: \n Ohraničená právě když ex. $a, b \\in \\mathbb{R}$, $a \\le f(x) \\le b \\; \\forall x \\in D_f$ (ohraničená zdola, shora) \n sudá právě když platí: $x \\in D_f \\Rightarrow (-x) \\in D_f \\land f(-x) = +f(x)$ \n lichá právě když platí: $x \\in D_f \\Rightarrow (-x) \\in D_f \\land f(-x) = -f(x)$ \n $f$ je sudá $\\Leftrightarrow$ graf obsahuje s každým bodem $[x, y]$ i bod $[-x, y]$ $\\Rightarrow$ graf je symetrický podle osy $y$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5.3",
+      "tema": "suda_licha_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozhodněte o sudosti (lichosti) funkcí: \n (1) $f(x) = 2x^2 + 17$ \n (2) $f(x) = \\frac{5x}{|x|}$ \n (3) $f(x) = \\ln \\frac{1+x}{1-x}$ \n (4) $f(x) = 2^x$ \n Sudé funkce: $x^{2n}, |x|, \\cos x, \\dots$ \n Liché funkce: $x^{2n+1}, \\sin x, \\dots$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.3",
+      "tema": "periodicka_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f \\in \\mathbb{R}, p > 0$. Řekneme, že funkce $f$ je periodická s periodou $p$ právě když $x \\in D_f \\Rightarrow x + p \\in D_f \\land f(x + p) = f(x)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5.4",
+      "tema": "periodicka_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$\\sin x, \\cos x$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.4",
+      "tema": "monotonie_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řekneme, že $f$ je rostoucí na intervalu $\\mathcal{J}$ právě když platí: $\\mathcal{J} \\subseteq D_f$ a pro $x_1, x_2 \\in \\mathcal{J}, x_1 < x_2 \\Rightarrow f(x_1) < f(x_2)$. \n Analogicky definujeme funkce klesající, nerostoucí, neklesající.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5.5",
+      "tema": "monotonie_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) $f(x) = x^2$ rost. na $\\langle 0, \\infty)$ kles. na $(-\\infty, 0\\rangle$ \n $f(x) = [4]$ neklesající na $(-\\infty, \\infty)$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.5",
+      "tema": "slozena_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Budiž $f, \\varphi$ funkce a nechť $H_\\varphi \\subseteq D_f$. Pak funkce $F(x) = f[\\varphi(x)]$ se nazývá složená funkce s vnitřní složkou $\\varphi$ a vnější složkou $f$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5.6",
+      "tema": "slozena_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) \n $\\varphi(x) = x^2, H_\\varphi = \\langle 0, \\infty)$ \n $f(u) = \\sin u, D_f = \\mathbb{R}$ \n $f[\\varphi(x)] = \\sin x^2$ \n (2) \n $\\varphi(x) = -x^2, H_\\varphi = (-\\infty, 0\\rangle$ \n $f(u) = \\sqrt{u}, D_f = \\langle 0, \\infty)$ \n $f[\\varphi(x)] = \\sqrt{-x^2}$, není definována",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5.7",
+      "tema": "slozena_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Najděte $f\\{f[f(x)]\\}$, je-li $f(x) = \\frac{1}{1-x}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 5.3",
+      "tema": "slozena_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Proces skládání lze opakovat a vytvářet tak funkce vícenásobné. Např. $f(x) = \\left(\\log \\sqrt{\\sin x}\\right)^2$, nejvnitřnější složka je $\\sin x$, dále $\\sqrt{x}, \\log x, x^2$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.6",
+      "tema": "prosta_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $f$ se nazývá prostá platí-li $x_1, x_2 \\in D_f, x_1 \\neq x_2 \\Rightarrow f(x_1) \\neq f(x_2)$. \n $y = x^2$ není prostá. Graf prosté funkce: rovnoběžky s osou $x$ jej protínají nejvýše v jednom bodě.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.7",
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť je daná prostá funkce $f : \\mathbb{R} \\to \\mathbb{R}$. Funkce $g : \\mathbb{R} \\to \\mathbb{R}$ se nazývá inverzní funkcí k funkci $f$ právě když platí: \n $y = f(x) \\Leftrightarrow x = g(y)$. Inverzní funkci $g$ značíme $f^{-1} (\\neq \\frac{1}{f})$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 5.4",
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $f$ přiřazuje hodnotě $x \\in D_f$ hodnotu $y = f(x) \\in H_f$. Inverzní funkce $f^{-1}$ přiřazuje hodnotě $y \\in D_f$ opět původní hodnotu $x$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5.8",
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$y = x^2, y = \\sqrt{x}$, udělat tabulky funkčních hodnot. Inverzní funkce \"prohodí\" oba řádky tabulky.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 5.5",
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Inverzní funkce $f^{-1}$ není definována, pokud původní funkce $f$ není prostá. Pak by totiž existovaly $x_1 \\neq x_2 \\in D_f, f(x_1) = f(x_2) = y$. Inverzní funkce $f^{-1}$ by $f^{-1}(y) = x_1 \\land f^{-1}(y) = x_2$ - tedy $f^{-1}$ by přiřadila jedné hodnotě $y$ dvě různé funkční hodnoty $x_1 \\neq x_2$ ... spor s tím, že $x = f^{-1}$ je funkce.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 5.6",
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Sestrojení grafu inverzní funkce. Ze vztahu $y = f(x)$ vypočteme $x$ jako funkci $y$, tj. $x = f^{-1}(y)$. Abychom mohli zakreslit grafy funkcí $f$ a $f^{-1}$ do stejného souřadnicového systému, tak v zápisu $x = f^{-1}(y)$ prohodíme $x$ a $y$ a máme funkci $y = f^{-1}(x)$, která má opět $x$ jako nezávisle proměnnou.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 5.1",
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) Inverzní funkce k prosté funkci je prostá. \n (2) $D_{f^{-1}} = H_f, H_{f^{-1}} = D_f$. \n (3) Graf funkce $y = f^{-1}(x)$ je symetrický s grafem funkce $y = f(x)$ podél přímky $y = x$. \n (4) $(f^{-1})^{-1} = f$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": null,
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete intervaly, kde je funkce $f(x)$ prostá a na těchto intervalech k ní určete funkci inverzní. Nakreslete grafy funkcí $f, f^{-1}$. \n $f(x) = 3x$ \n $f(x) = x^2$ není prostá",
+      "postup_latex": null,
+      "vysledek_latex": "\\left[\\frac{x}{3}\\right]"
+    }
+  ]
+}

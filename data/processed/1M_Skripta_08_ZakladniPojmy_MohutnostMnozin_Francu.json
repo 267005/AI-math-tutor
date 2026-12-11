@@ -1,0 +1,80 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_08_ZakladniPojmy_MohutnostMnozin_Francu.pdf",
+  "hlavni_tema": "Mohutnost mnozin",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.65",
+      "tema": "mohutnost_mnozin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Re^k neme, ŵe mnoűina $A$ m&aacute; stejnou nebo menš&iacute; mohutnost neŵ mnoűina $B$, pokud existuje prost&eacute; zobrazen&iacute;, kter&eacute; kaųd&eacute;mu prvku z $A$ přiřad&iacute; jeden prvek z $B$. (Prost&eacute; znamen&aacute;, ŵe rţzn&yacute;m prvkţm mnoűiny $A$ přiřad&iacute; rţzn&eacute; prvky mnoűiny $B$).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.65",
+      "tema": "mohutnost_mnozin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Re^k neme, ŵe mnoűiny $A$ a $B$ maj&iacute; stejnou mohutnost, pokud existuje prost&eacute; zobrazen&iacute; z $A$ do $B$ a tak&eacute; existuje prost&eacute; zobrazen&iacute; z $B$ do $A$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.65",
+      "tema": "mohutnost_mnozin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Re^k neme, ŵe mnoűina $A$ m&aacute; menš&iacute; mohutnost neŵ mnoűina $B$, pokud existuje prost&eacute; zobrazen&iacute; z $A$ do $B$, ale neexistuje prost&eacute; zobrazen&iacute; z $B$ do $A$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 1.66",
+      "tema": "mohutnost_mnozin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Plat&iacute;: Mnoűiny $A$, $B$ maj&iacute; stejnou mohutnost, pokud existuje bijektivn&iacute;, tj. vz&aacute;jemnē jednoznač- n&eacute; zobrazen&iacute; z $A$ do $B$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.67",
+      "tema": "spocetne_mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nekoneč- n&eacute; mnoűiny, kter&eacute; maj&iacute; stejnou mohutnost jako mnoűina přirozen&yacute;ch č&&#xed;sel $\\mathbb{N}$, se naz&yv&aacute;j&iacute; spočetn&eacute;.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.68",
+      "tema": "spocetne_mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Podmnoűina spočetn&eacute; mnoűiny je nejv&yacute;še spočetn&aacute;, tj. koneč- n&aacute; nebo spočetn&aacute;. Mnoűina je nespočetn&aacute;, pokud obsahuje nespočetnou podmnoűinu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.69",
+      "tema": "nespocetne_mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Interval re&aacute;ln&yacute;ch č&&#xed;sel $\\langle 0, 1)$ je nespočetn&aacute; mnoűina.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "dukaz",
+      "oznaceni": "Důkaz",
+      "tema": "nespocetne_mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Předpokl&aacute;dejme opak, tj. ŵe interval $\\langle 0, 1)$ je spočetn&aacute; mnoűina...",
+      "postup_latex": "Sestrojme nyn&iacute; č&&#xed;slo $b = 0.b_1b_2b_3b_4 \\dots b_n \\dots$ takto: je-li č&&#xed;slice $a_{ii} = 1$, klademe $b_i = 2$, je-li $a_{ii} \\neq 1$, klademe $b_i = 1$.",
+      "vysledek_latex": null
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_02_Mikulacek.pdf",
+  "hlavni_tema": "Matice a determinanty",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "definice_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Matici $\\mathbf{A}$ typu $(m, n)$ zapisujeme ve tvaru $$\\mathbf{A} = \\begin{pmatrix} a_{11} & \\cdots & a_{1n} \\\\ \\vdots & \\ddots & \\vdots \\\\ a_{m1} & \\cdots & a_{mn} \\end{pmatrix}$$ nebo jednoduchým zápisem $\\mathbf{A} = (a_{ij})$, kde $a_{ij}$ je prvek na $i$-tém řádku a $j$-tém sloupci.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "vyznacne_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Význačné matice: (a) čtvercová matice: $m = n$, typ $(m, m)$, (b) obdélníková matice: $m \\neq n$, typ $(m, n)$, (c) nulová matice: všechny prvky nulové, značení $\\mathbf{0}$, (d) jednotková matice: čtvercová, kde na hlavní diagonále jsou $1$ a ostatní prvky jsou $0$, značení $\\mathbf{E}$, (e) trojúhelníková matice: pod hlavní diagonálou jsou samé nuly (horní trojúhelníková), nad hlavní diagonálou samé nuly (dolní trojúhelníková), (f) rovnost matic: jsou stejného typu a mají stejné prvky, píšeme $\\mathbf{A} = \\mathbf{B}$, (g) řádkový vektor: matice typu $(1, n)$, (h) sloupcový vektor: matice typu $(m, 1)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "operace_s_maticemi",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Operace s maticemi: (a) transponování matic $\\mathbf{A} = (a_{ij})$ typu $(m, n)$, matice $\\mathbf{A}^T = (a_{ji})$ typu $(n, m)$, platí $(\\mathbf{A}^T)^T = \\mathbf{A}$, (b) násobení matic číslem $c \\in X$, tedy $c\\mathbf{A}$, (c) sčítání a odčítání matic $\\mathbf{A} \\pm \\mathbf{B}$ pro matice stejného typu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "nasobeni_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Matici $\\mathbf{A} = (a_{ik})$ typu $(m, p)$ a matici $\\mathbf{B} = (b_{kj})$ typu $(p, n)$ lze násobit mezi sebou. Součinem těchto matic je matice $\\mathbf{C} = (c_{ij})$ typu $(m, n)$ s prvky $$c_{ij} := \\sum_{k=1}^p a_{ik}b_{kj} = a_{i1}b_{1j} + a_{i2}b_{2j} + \\dots + a_{ip}b_{pj}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "hodnost_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Matice $\\mathbf{A} = (a_{ij})$ typu $(m, n)$ se sklápí z $m$ řádků. Lineární kombinací řádků nazveme vektor $c_1\\mathbf{r}_1 + c_2\\mathbf{r}_2 + \\dots + c_m\\mathbf{r}_m$. Hodnost matice $\\mathbf{A}$ je počet lineárně nezávislých řádků. Značí se $h(\\mathbf{A})$. Elementární řádkové úpravy nemění hodnost matice.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "operace_s_maticemi",
+      "metodicky_pokyn": "Spočtěte (AB)^T - 2C a BCA - A^T C^T",
+      "obsah_latex": "Jsou dány matice $\\mathbf{A} = \\begin{pmatrix} 1 & 2 & 1 & -2 \\\\ 0 & 1 & -1 & 3 \\\\ 2 & 0 & 3 & -1 \\end{pmatrix}$, $\\mathbf{B} = \\begin{pmatrix} 2 & -1 & 3 \\\\ 0 & 2 & 1 \\\\ 2 & -1 & 2 \\\\ 1 & 0 & 1 \\end{pmatrix}$, $\\mathbf{C} = \\begin{pmatrix} -2 & 1 & 1 \\\\ 2 & 2 & 0 \\\\ 1 & 0 & 3 \\end{pmatrix}$. Spočítejte $(\\mathbf{AB})^T - 2\\mathbf{C}$ a $\\mathbf{BCA} - \\mathbf{A}^T\\mathbf{C}^T$.",
+      "postup_latex": "\\mathbf{AB} = \\begin{pmatrix} 2 & 2 & 5 \\\\ 1 & 3 & 2 \\\\ 9 & -5 & 11 \\end{pmatrix}, \\quad (\\mathbf{AB})^T - 2\\mathbf{C} = \\begin{pmatrix} 6 & -1 & 7 \\\\ -2 & -1 & -5 \\\\ 3 & 2 & 5 \\end{pmatrix}",
+      "vysledek_latex": "\\begin{pmatrix} 6 & -1 & 7 \\\\ -2 & -1 & -5 \\\\ 3 & 2 & 5 \\end{pmatrix}, \\text{ druhá operace nelze spočítat}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "hodnost_matice",
+      "metodicky_pokyn": "Spočtěte hodnost dané matice",
+      "obsah_latex": "$$\\mathbf{A} = \\begin{pmatrix} 2 & 4 & 6 & -8 & 0 \\\\ 3 & 7 & -2 & -1 & 5 \\\\ 10 & 22 & 8 & -18 & 10 \\end{pmatrix}$$",
+      "postup_latex": "Úprava na schodovitý tvar pomocí elementárních řádkových úprav.",
+      "vysledek_latex": "h(\\mathbf{A}) = 2"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3",
+      "tema": "hodnost_matice",
+      "metodicky_pokyn": "Spočtěte hodnost dané matice",
+      "obsah_latex": "$$\\mathbf{B} = \\begin{pmatrix} 1 & -1 & 5 & -1 \\\\ 1 & 1 & -2 & 3 \\\\ 3 & -1 & 8 & 1 \\\\ 1 & 3 & -9 & 7 \\end{pmatrix}$$",
+      "postup_latex": "Úprava na schodovitý tvar.",
+      "vysledek_latex": "h(\\mathbf{B}) = 2"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4",
+      "tema": "hodnost_matice",
+      "metodicky_pokyn": "Spočtěte hodnost dané matice",
+      "obsah_latex": "$$\\mathbf{C} = \\begin{pmatrix} -1 & 2 \\\\ 3 & -6 \\\\ 4 & 1 \\end{pmatrix}$$",
+      "postup_latex": "Úprava na schodovitý tvar.",
+      "vysledek_latex": "h(\\mathbf{C}) = 2"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5",
+      "tema": "hodnost_matice",
+      "metodicky_pokyn": "Spočtěte hodnost dané matice",
+      "obsah_latex": "$$\\mathbf{D} = \\begin{pmatrix} 2 & 1 & 3 & -1 \\\\ 3 & -1 & 2 & 0 \\\\ 4 & -3 & 1 & 1 \\\\ 3 & 4 & 7 & -3 \\end{pmatrix}$$",
+      "postup_latex": "Úprava na schodovitý tvar.",
+      "vysledek_latex": "h(\\mathbf{D}) = 2"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 6",
+      "tema": "mocnina_matice",
+      "metodicky_pokyn": "Vypočtěte A^2, A^3 pro danou matici",
+      "obsah_latex": "$$\\mathbf{A} = \\begin{pmatrix} 3 & 4 \\\\ -2 & 1 \\end{pmatrix}$$",
+      "postup_latex": "\\mathbf{A}^2 = \\mathbf{A}\\mathbf{A}, \\quad \\mathbf{A}^3 = \\mathbf{A}^2\\mathbf{A}",
+      "vysledek_latex": "\\mathbf{A}^2 = \\begin{pmatrix} 1 & 16 \\\\ -8 & -7 \\end{pmatrix}, \\quad \\mathbf{A}^3 = \\begin{pmatrix} -29 & 20 \\\\ -10 & -39 \\end{pmatrix}"
+    }
+  ]
+}

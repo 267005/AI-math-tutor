@@ -1,0 +1,161 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_10_Posloupnosti_Vasik.pdf",
+  "hlavni_tema": "posloupnosti",
+  "bloky": [
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.1",
+      "tema": "nerovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rešte nerovnici $|x - 5| < 3$.",
+      "postup_latex": "ad. I. $x \\in (-\\infty, 5): -(x - 5) < 3, -x + 5 < 3, x > 2$ \\\\ ad. II. $x \\in (5, \\infty): x - 5 < 3, x < 8$",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 10.1",
+      "tema": "nerovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nerovnice $|x - a| < b$ má řešení $x \\in (b - a, b + a)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 10.1",
+      "tema": "posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Posloupností rozumíme takovou funkci, pro niž platí $D_f = \\mathbb{N}$. Tedy $f: \\mathbb{N} \\to \\mathbb{R}$, $f(n) = a_n$, značíme $f_n \\dots$ člen posloupnosti $\\{a_n \\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.2",
+      "tema": "posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Napište příklady posloupností:",
+      "postup_latex": null,
+      "vysledek_latex": "\\left\\{\\frac{1}{n}\\right\\}, \\{n^2\\}, \\{(-1)^{n-1}\\}, \\left\\{\\left(1+\\frac{1}{n}\\right)^n\\right\":"
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 10.2",
+      "tema": "posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "U posloupností $\\{a_n\\}$ umíme najít 6. člen dosazením $n = 6$, obecně umíme najít $n$-tý člen dosazením libovolného konečného $n$. Jediný problém: chování posloupnosti pro $n \\to \\infty \\dots$ limita posloupnosti.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 10.2",
+      "tema": "limita_posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řekneme, že posloupnost $\\{a_n\\}$ má limitu $a \\in \\mathbb{R}$ a píšeme $\\lim_{n\\to\\infty} a_n = a$, $a_n \\to a$ právě když ke každému $\\mathbb{E} \\in \\mathbb{R}$, $\\mathbb{E} > 0$ existuje index $n_0 \\in \\mathbb{N}$, že pro $n \\ge n_0$ platí $|a_n - a| < \\mathbb{E}$. Posloupnost, která má limitu $a \\in \\mathbb{R}$ se nazývá konvergentní. Podmínka $|a_n - a| < \\mathbb{E}$ znamená, že $a_n \\in (a - \\mathbb{E}, a + \\mathbb{E})$. Tedy členy posloupnosti ležící od jistého indexu $n_0$ v pásu $(a - \\mathbb{E}, a + \\mathbb{E})$. Na příklad vlevo je $n_0 = 3$. Čím je $\\mathbb{E}$ menší, tím je $n_0$ větší.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 10.3",
+      "tema": "nevlastni_limita_posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řekneme, že posloupnost $\\{a_n\\}$ má nevlastní limitu $\\infty$, $\\lim a_n = \\infty$ právě když $\\forall h \\in \\mathbb{R}$ existuje $n_0 \\in \\mathbb{N}$ že pro $n \\ge n_0$ platí $a_n > h$. Podobně definujeme nevlastní limitu $-\\infty$ ($a_n < h$).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "limita_posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Posloupnost $a_n$: \\\\ $\\lim a_n = a \\in \\mathbb{R} \\dots$ konvergentní \\\\ $\\lim a_n = \\pm\\infty \\dots$ divergentní (konverguje k $\\pm\\infty$) \\\\ $\\lim a_n$ neexistuje $\\dots$ oscilující",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady",
+      "tema": "posloupnosti",
+      "metodicky_pokyn": "Důležité umět!",
+      "obsah_latex": "Uveďte příklady posloupností.",
+      "postup_latex": null,
+      "vysledek_latex": "(a) \\left\\{\\frac{1}{n}\\right\\}, \\left\\{1+\\frac{1}{n}\\right\\}, \\left\\{\\frac{(-1)^n}{n}\\right\\} \\\\ (b) \\{n\\}, \\{-n\\}, \\{n^2\\}, \\left\\{\\left(\\frac{n}{2}\\right)\\right\\} \\\\ (c) \\{(-1)^{n-1}\\}"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.1",
+      "tema": "vlastnosti_limit_posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) Libovolná posloupnost má nejvýše jednu limitu \\\\ (2) Každá konvergentní posloupnost je ohraničená \\\\ (3) Součin nulové a ohraničené posloupnosti je ohraničená posloupnost, tj. je-li $\\lim a_n = 0$, $\\{b_n\\}$ je ohraničená, pak $\\lim(a_n \\cdot b_n) = 0$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.3",
+      "tema": "vypocet_limit_posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočtěte limity posloupností:",
+      "postup_latex": null,
+      "vysledek_latex": "(1) \\{n^2 + 2n - 5\\} \\to \\infty \\\\ (2) \\lim \\frac{2n}{n-1} = \\lim \\frac{2}{1 - \\frac{1}{n}} = 2 \\\\ (3) \\lim \\frac{n^2}{n+2} = \\infty \\\\ (4) \\lim \\frac{n^2+1}{n^3+5n-7} = 0 \\\\ (5) \\lim \\frac{1+(-1)^n}{2} \\text{ neexistuje} \\\\ (6) \\lim \\frac{n+(-1)^n}{n-(-1)^n} = 1 \\\\ (7) \\lim 5^{\\frac{1}{n}} = 1"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 10.4",
+      "tema": "vlastnosti_limit_posloupnosti",
+      "metodicky_pokyn": "Udělejte příklady posloupností",
+      "obsah_latex": "Udělejte příklady posloupností, pro něž $\\lim a_n = \\lim b_n = \\infty$, ale $\\lim(a_n \\cdot b_n)$: \\\\ (a) $+\\infty$, (b) $-\\infty$, (c) $a \\in \\mathbb{R}$, (d) neexistuje",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 10.5",
+      "tema": "vlastnosti_limit_posloupnosti",
+      "metodicky_pokyn": "Udělejte příklady posloupností",
+      "obsah_latex": "Udělejte příklady posloupností, pro něž $\\lim a_n = 0$, $\\lim b_n = \\infty$, ale $\\lim(a_n \\cdot b_n)$: \\\\ (a) $+\\infty$, (b) $0$, (c) $a \\in \\mathbb{R}$, (d) neexistuje",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.2",
+      "tema": "veta_o_trech_posloupnostech",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(O 3 posloupnostech). Buďte $\\{a_n\\}$, $\\{b_n\\}$, $\\{c_n\\}$ posloupnosti a nechť od jistého indexu $n_0$ počínaje platí $a_n \\le b_n \\le c_n$. Platí-li $\\lim a_n = \\lim c_n = a$, pak platí i $\\lim b_n = a$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.6",
+      "tema": "veta_o_trech_posloupnostech",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočtěte $\\lim \\frac{n^n}{n!}$.",
+      "postup_latex": "$\\frac{n^n}{n^{n-1}} < \\frac{n^n}{n!} < n^n \\Rightarrow \\lim a_n = \\infty$ \\\\ $\\left[ n! = n \\cdot (n-1) \\cdot (n-2) \\dots 2 \\cdot 1 \\\\ n! < n \\cdot n \\cdot n \\dots n = n^{n-1} \\\\ \\text{Tedy } n! < n^{n-1} \\Rightarrow \\frac{1}{n^{n-1}} < \\frac{1}{n!} \\right]$ \\\\ (Za D.ú.) $\\lim \\frac{2^n}{n!} = 0$",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.3",
+      "tema": "eulerovo_cislo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Platí: Posloupnost $\\left(1 + \\frac{1}{n}\\right)^n$ je konvergentní. Definujeme $e = \\lim \\left(1 + \\frac{1}{n}\\right)^n$ (Eulerova konstanta, $e = 2,71828\\dots$). Jde o transcendentní číslo (není kořen žádné algebraické rovnice s celými koeficienty).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 10.3",
+      "tema": "vypocet_limit_posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\"Výpočet\" limity na kalkulačce: dosadím $n = 10, n = 100, n = 1000, \\dots$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

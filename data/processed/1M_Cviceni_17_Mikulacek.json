@@ -1,0 +1,188 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_17_Mikulacek.pdf",
+  "hlavni_tema": "Průběh funkce",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "monotonnost_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $f(x)$ je spojitá na intervalu $I$ a má derivaci $f'(x)$ v $(a, b)$. Platí: (a) $f'(x) > 0$ v intervalu $(a, b)$, pak funkce $f(x)$ je rostoucí na $I$, (b) $f'(x) < 0$ v intervalu $(a, b)$, pak funkce $f(x)$ je klesající na $I$, (c) $f'(x) ≥ 0$ v intervalu $(a, b)$, pak funkce $f(x)$ je neklesající na $I$, (d) $f'(x) ≤ 0$ v intervalu $(a, b)$, pak funkce $f(x)$ je nerostoucí na $I$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "extremy_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f(x)$ funkce na množině $D$. Řekneme, že funkce $f(x)$ (a) má na množině $D$ globální maximum $M$, jestliže existuje $x_0 ∈ D$ tak, že $f(x_0) = M$ a nerovnost $f(x) ≤ M$ platí pro všechna $x ∈ D$, (b) má na množině $D$ globální minimum $M$, jestliže existuje $x_0 ∈ D$ tak, že $f(x_0) = M$ a nerovnost $f(x) ≥ M$ platí pro všechna $x ∈ D$, (c) má v bodě $x_0$ lokální maximum $m$, jestliže existuje okolí $O$ bodu $x_0$ tak, že nerovnost $f(x) ≤ f(x_0) = m$ platí pro všechna $x ∈ O ∩ D$, (d) má v bodě $x_0$ lokální minimum $m$, jestliže existuje okolí $O$ bodu $x_0$ tak, že nerovnost $f(x) ≥ f(x_0) = m$ platí pro všechna $x ∈ O ∩ D$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "lokalni_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Jestliže spojitá funkce $f(x)$ má ve vnitřním bodě $x_0$ množiny $D$ maximum nebo minimum a má v tomto bodě derivaci $f'(x_0)$, potom tato derivace je nulová. Pokud derivace $f'(x_0)$ je ve vnitřním bodě $x_0$ intervalu různá od nuly, potom funkce $f(x)$ je v okolí $x_0$ rostoucí nebo klesající a proto nemá v tomto bodě žádný extrém. Body, ve kterých je derivace $f'(x)$ nulová, nazýváme stacionárními body.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "konkavnost_konvexnost",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je funkce spojitá na $I$ mající v $(a, b)$ druhou derivaci. Potom platí: (a) $f''(x_0) ≥ 0$ na intervalu $I$, potom $f(x)$ je na $I$ konvexní, (b) $f''(x_0) ≣ 0$ na intervalu $I$, potom $f(x)$ je na $I$ konkávní. Jestliže druhá derivace $f''(x)$ v bodě $x_0$ mění znaménko, $x_0$ je inflexním bodem funkce $f(x)$. Pokud druhá derivace funkce existuje, v inflexním bodě je nulová.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "asymptoty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je funkce definovaná na okolí nekonečna $(c, −−−)$ (resp. na okolí minus nekonečna $(-−, c)$). Potom přímku $y = kx + q$ nazveme asymptotou se směrnicí funkce $f(x)$ pro $x → −$ (resp. pro $x → -−$), jestliže $\\lim_{x \to −} (f(x) - (kx + q)) = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "lokalni_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Najděte lokální extrémy funkce $f(x) = x^3 \\sqrt[3]{(x-1)^2}$ pro $\\langle -2, 2 \\rangle$.",
+      "postup_latex": "f'(x) = 3x^2 \\sqrt[3]{(x-1)^2} + x^3 \\frac{2}{3} (x-1)^{-\\frac{1}{3}} = \\frac{11x^3 - 9x^2}{3\\sqrt[3]{x-1}}",
+      "vysledek_latex": "ostré lokální maximum: x = \\frac{9}{11}, ostré lokální minimum: x = 1"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "globalni_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete globální extrémy funkce $f(x) = x^2 - 2x + 5$ na intervalu $\\langle -2, 4 \\rangle$.",
+      "postup_latex": "f'(x) = 2x - 2, f'(x) = 0 \\text{ pro } x = 1",
+      "vysledek_latex": "globální minimum: pro x = 1 je f(1) = 4, globální maximum: pro x = -2 a pro x = 4 je f(x) = 13"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 3",
+      "tema": "globalni_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete globální extrémy funkce $f(x) = x^3 + 3x^2 - 9x - 3$ na intervalu $\\langle -4, 4 \\rangle$.",
+      "postup_latex": "f'(x) = 3x^2 + 6x - 9 = 3(x+3)(x-1), f''(x) = 6x + 6",
+      "vysledek_latex": "globální minimum: pro x = 1 je f(1) = -8, globální maximum: pro x = 4 je f(4) = 73"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4",
+      "tema": "lokalni_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete lokální extrémy funkce $f(x) = \\sqrt[3]{(x^4 - 1)^2}$ na intervalu $(-\\infty, \\infty)$.",
+      "postup_latex": "f'(x) = \\frac{8}{3} \\frac{x^3}{\\sqrt[3]{(x^4-1)^2}}",
+      "vysledek_latex": "ostré lokální maximum: x = 0, ostré lokální minimum: x = -1, x = 1"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 5",
+      "tema": "lokalni_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Najděte lokální extrémy funkce $f(x) = x \\ln^2 x$.",
+      "postup_latex": "f'(x) = \\ln x(\\ln x + 2)",
+      "vysledek_latex": "ostré lokální maximum: x = e^{-2}, ostré lokální minimum: x = 1"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 6",
+      "tema": "extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte extrémy funkce $f(x) = \\sin^3 x + \\cos^3 x$ pro $\\langle 0, 2\\pi \\rangle$.",
+      "postup_latex": "f'(x) = 3 \\sin x \\cos x(\\sin x - \\cos x)",
+      "vysledek_latex": "ostré lokální maximum: x = \\frac{\\pi}{2}, x = \\frac{5\\pi}{4}; ostré lokální minimum: x = \\frac{\\pi}{4}, x = \\pi, x = \\frac{3\\pi}{2}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 7",
+      "tema": "extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte extrémy funkce $f(x) = x e^{\\frac{1}{x}}$.",
+      "postup_latex": "f'(x) = e^{\\frac{1}{x}} (1 - \\frac{1}{x})",
+      "vysledek_latex": "ostré lokální minimum: x = 1"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 8",
+      "tema": "globalni_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete globální extrémy funkce $f(x) = x^x$ pro $(0, \\infty)$.",
+      "postup_latex": "f(x) = e^{x \\ln x}, f'(x) = x^x(\\ln x + 1)",
+      "vysledek_latex": "globální minimum: pro x = e^{-1}, globální maximum funkce nemá"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 9",
+      "tema": "inflexni_body",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte konkávnost, konvexnost a inflexní body funkce $y = x^4 - 2x^3 + 1$.",
+      "postup_latex": "f'(x) = 4x^3 - 6x^2, f''(x) = 12x^2 - 12x",
+      "vysledek_latex": "inflexní body: x = 0, x = 1"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 10",
+      "tema": "inflexni_body",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte konkávnost, konvexnost a inflexní body funkce $y = e^{-x^2}$.",
+      "postup_latex": "f'(x) = -2x e^{-x^2}, f''(x) = 2e^{-x^2}(2x^2 - 1)",
+      "vysledek_latex": "inflexní body: x = \\frac{1}{\\sqrt{2}}, x = -\\frac{1}{\\sqrt{2}}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 11",
+      "tema": "inflexni_body",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte konkávnost, konvexnost a inflexní body funkce $y = x^5 - 5x^3 + 4x$.",
+      "postup_latex": "f'(x) = 5x^4 - 15x^2 + 4, f''(x) = 20x^3 - 30x",
+      "vysledek_latex": "inflexní body: x = 0, x = \\pm \\sqrt{\\frac{3}{2}}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 12",
+      "tema": "asymptoty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Najděte asymptoty funkce $f(x) = \\frac{(x-1)^3}{(x+1)^2}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 13",
+      "tema": "asymptoty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Najděte asymptoty funkce $f(x) = \\sqrt[3]{x^3 + 4x^2}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 12",
+      "tema": "asymptoty_grafu_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte asymptoty grafu funkce $f(x) = \\frac{(x-1)^3}{(x+1)^2}$.",
+      "postup_latex": "Asymptota bez směrnice: $x = -1$. Asymptota se směrnicí: $k = \\lim_{x\\to\\infty} \\frac{f(x)}{x} = \\lim_{x\\to\\infty} \\frac{(x-1)^3}{x(x+1)^2} = 1$, $q = \\lim_{x\\to\\infty} (f(x) - kx) = \\lim_{x\\to\\infty} \\left( \\frac{(x-1)^3}{(x+1)^2} - x \\right) = -5$.",
+      "vysledek_latex": "y = x - 5"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 13",
+      "tema": "asymptoty_grafu_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte asymptoty grafu funkce $f(x) = \\sqrt[3]{x^3+4x^2}$.",
+      "postup_latex": "$k = \\lim_{x\\to\\infty} \\frac{f(x)}{x} = \\lim_{x\\to\\infty} \\frac{\\sqrt[3]{x^3+4x^2}}{x} = 1$. Pro výpočet $q$ použijeme vzorec $a-b = \\frac{a^3-b^3}{a^2+ab+b^2}$ a úpravu na $\\lim_{x\\to\\infty} \\left(\\sqrt[3]{x^3+4x^2} - x\\right) = \\frac{4}{3}$.",
+      "vysledek_latex": "y = x + \\frac{4}{3}"
+    }
+  ]
+}

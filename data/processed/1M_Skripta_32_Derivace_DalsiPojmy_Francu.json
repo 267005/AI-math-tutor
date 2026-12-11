@@ -1,0 +1,98 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_32_Derivace_DalsiPojmy_Francu.pdf",
+  "hlavni_tema": "derivace_diferencial_vety_o_stredni_hodnote",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Podle definice je derivace funkce $f(x)$ v bodě $x_0$ směrnice tečny ke grafu funkce v bodě $x_0$. Toho lze využít pro napsání rovnice tečny:",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.23",
+      "tema": "rovnice_tecny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $f(x)$ má v bodě $x_0$ derivaci $f'(x_0)$. Potom tečna ke grafu funkce $f(x)$ v bodě $[x_0, f(x_0)]$ má rovnici $$y = f(x_0) + f'(x_0)(x - x_0), x \\in \\mathbb{R}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 6.24",
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $y = f(x)$ má derivaci v bodě $x_0$. Potom diferenciál $\\text{d}f$ funkce $f(x)$ v bodě $x_0$ je zobrazení, které přírůstku $\\text{d}x$ proměnné $x$ přiřadí přírůstek hodnoty $\\text{d}y$ na tečně: $$\\text{d}f : \\text{d}x \\mapsto \\text{d}y = f'(x_0) \\cdot \\text{d}x \\quad \\text{přesněji} \\quad (\\text{d}f)(x_0) \\text{d}x = f'(x_0) \\cdot \\text{d}x .$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 6.25",
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Diferenciál udává, o kolik se přibližně změní hodnota funkce $f(x)$, změníme-li proměnnou $x$ o $\\text{d}x$, tj. $\\text{d}f(x) \\doteq \\Delta f(x) \\equiv f(x + \\text{d}x) - f(x)$. Například je-li $f(x) = \\sin x$, potom $\\text{d}f(x) \\doteq \\sin(x + \\text{d}x) - \\sin x$. \\newline (b) Často se diferenciál píše ve tvaru $\\text{d}f(x_0) = f'(x_0) \\cdot \\text{d}x$, tj. bez proměnné $\\text{d}x$ na levé straně. V matematice se malý přírůstek místo $\\text{d}x$ obvykle označuje $h$: $$\\text{d}f(x_0)h = f'(x_0) \\cdot h .$$ \\newline (c) Spočítejme například diferenciál funkce $f(x) = \\sin x$ v bodě $x_0 = \\frac{\\pi}{6}$ obecně a pro $\\text{d}x = \\frac{1}{10}$: $$\\text{d}f\\left(\\frac{\\pi}{6}\\right) = \\sin'\\left(\\frac{\\pi}{6}\\right)\\text{d}x = \\cos\\left(\\frac{\\pi}{6}\\right) \\cdot \\text{d}x = \\frac{\\sqrt{3}}{2} \\cdot \\text{d}x , \\quad \\text{d}f\\left(\\frac{\\pi}{6}, \\frac{1}{10}\\right) = \\frac{\\sqrt{3}}{2} \\cdot \\frac{1}{10} = \\frac{\\sqrt{3}}{20} \\doteq 0.0866 .$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 6.26",
+      "tema": "druhy_diferencial",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Diferenciál $\\text{d}^2 f$ funkce $f(x)$ v bodě $x_0$ je zobrazení, které přírůstku $\\text{d}x$ proměnné $x$ přiřadí číslo: $$\\text{d}^2 f : \\text{d}x \\mapsto \\text{d}y = f''(x_0) \\cdot (\\text{d}x)^2, \\quad \\text{tj.} \\quad \\text{d}^2 f(x_0)(\\text{d}x) = f''(x_0) \\cdot (\\text{d}x)^2 .$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 6.27",
+      "tema": "druhy_diferencial",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Naproti prvnímu diferenciálu, druhý diferenciál nelze přímo geometricky popsat. Později pomocí prvního, druhého a dalších diferenciálů zkonstruujeme tzv. Taylorův polynom, který v okolí bodu $x_0$ bude aproximovat hodnoty funkce $f(x)$. \\newline (b) Spočítejme druhý diferenciál funkce $f(x) = \\sin x$ v bodě $a = \\frac{\\pi}{6}$ obecně a pro $\\text{d}x = 0.1$: $$\\text{d}^2 f\\left(\\frac{\\pi}{6}\\right) \\equiv \\sin''\\left(\\frac{\\pi}{6}\\right) \\cdot (\\text{d}x)^2 = -\\sin\\left(\\frac{\\pi}{6}\\right) \\cdot (\\text{d}x)^2 = -\\frac{1}{2} \\cdot (\\text{d}x)^2, \\quad \\text{d}^2 f\\left(\\frac{\\pi}{6}\\right) \\cdot 0.1^2 = -0.005 .$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 6.28",
+      "tema": "diferencial_k-teho_radu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $f(x)$ má v bodě $x_0$ $k$-tou derivaci. Diferenciál $k$-tého řádu $\\text{d}^k f$ funkce $f(x)$ v bodě $x_0$ je zobrazení, které přírůstku $\\text{d}x$ přiřadí: $$\\text{d}^k f(x_0) : \\text{d}x \\mapsto \\text{d}y = f^{(k)}(x_0) \\cdot (\\text{d}x)^k, \\quad \\text{tj.} \\quad \\text{d}^k f(x_0) \\text{d}x = f^{(k)}(x_0) \\cdot (\\text{d}x)^k .$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.29",
+      "tema": "rolleova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je funkce spojitá na intervalu $\\langle a, b \\rangle$, která má derivaci v každém bodě $x \\in (a, b)$, a navíc platí $f(a) = f(b)$. Potom existuje alespoň jedno číslo $c \\in (a, b)$ takové, že $f'(c) = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.30",
+      "tema": "lagrangeova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je funkce spojitá na intervalu $\\langle a, b \\rangle$, která má derivaci v každém bodě $x$ intervalu $(a, b)$. Potom existuje alespoň jedno číslo $c \\in (a, b)$ takové, že $$f(b) - f(a) = f'(c) \\cdot (b - a) .$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 6.31",
+      "tema": "vety_o_stredni_hodnote",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Tvrzení Rolleovy věty lze charakterizovat také slovy: V intervalu $(a, b)$ existuje bod, ve kterém je tečna ke grafu funkce rovnoběžná s osou $x$. Langrangeova věta o střední hodnotě zase tvrdí, že v intervalu $(a, b)$ existuje bod, ve kterém je tečna ke grafu funkce rovnoběžná se spojnicí bodů $[a, f(a)]$ a $[b, f(b)]$. \\newline (b) Naznačme myšlenku důkazu Rolleovy věty. Pro konstantní funkci tvrzení splňuje každý bod intervalu. Pokud funkce $f(x)$ není konstantní na celém intervalu $(a, b)$, alespoň v jednom vnitřním bodě nabývá své maximum nebo minimum. \\newline (c) Nechť funkce $f(x)$ splňuje předpoklady Lagrangeovy věty o střední hodnotě. Položme $$f^*(x) = f(x) - \\frac{f(b) - f(a)}{b - a}(x - a) .$$ Snadno lze ověřit, že platí $f^*(b) = f^*(a) = f(a)$. Z Rolleovy věty plyne existence $c \\in (a, b)$ splňující $0 = (f^*)'(c) = f'(c) - \\frac{f(b) - f(a)}{b - a}$, odkud plyne tvrzení. \\newline (d) Pozor, bez předpokladu, že funkce má derivaci v každém bodě intervalu $(a, b)$, věta neplatí: například funkce $f(x) = |x|-1$ na intervalu $\\langle-1, 1\\rangle$ splňuje $f(-1) = f(1) = 0$, ale v žádném bodě $c \\in (a, b)$ neplatí $f'(c) = 0$. \\newline (e) Věta o střední hodnotě je užitečná v řadě aplikací. Jejím důsledkem je tvrzení, že pokud $f'(x) > 0$ v intervalu $(a, b)$, potom je v tomto intervalu rostoucí.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

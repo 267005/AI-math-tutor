@@ -1,0 +1,98 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_15_LinearniAlgebra_VlastniCislaAVektory_Francu.pdf",
+  "hlavni_tema": "vlastni_cisla_a_vektory",
+  "bloky": [
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.83",
+      "tema": "soustava_linearnich_rovnic",
+      "metodicky_pokyn": "Pomocí inverzní matice vyjádřete řešení soustavy n lineárních rovnic pro n neznámých",
+      "obsah_latex": "A \\cdot x = b",
+      "postup_latex": "Za předpokladu, že matice soustavy \\mathbf{A} je regulární, existuje matice inverzní \\mathbf{A}^{-1}. Vynásobením obou stran rovnice zleva maticí \\mathbf{A}^{-1} dostáváme \\mathbf{A}^{-1} \\cdot \\mathbf{A} \\cdot x = \\mathbf{A}^{-1} \\cdot b. Protože \\mathbf{A}^{-1} \\cdot \\mathbf{A} \\cdot x = \\mathbf{E} \\cdot x = x",
+      "vysledek_latex": "x = \\mathbf{A}^{-1} \\cdot b"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.84",
+      "tema": "maticove_rovnice",
+      "metodicky_pokyn": "Řešte rovnice s neznámou maticí X. Za jakých předpokladů pro matice řešení X existuje?",
+      "obsah_latex": "(a) \\mathbf{A} \\mathbf{X} = \\mathbf{B}, \\quad (b) \\mathbf{X} \\mathbf{A} = \\mathbf{B}, \\quad (c) \\mathbf{A} \\mathbf{X} \\mathbf{B} + \\mathbf{C} = \\mathbf{D}, \\quad (d) \\mathbf{A}^{-1} \\mathbf{X} \\mathbf{B}^{\\mathrm{T}} = \\mathbf{C}",
+      "postup_latex": "Předpokládáme, že matice jsou typu n \\times n. Pokud matice \\mathbf{A} je regulární, existuje inverzní matice \\mathbf{A}^{-1}: (a) První rovnici vynásobíme maticí \\mathbf{A}^{-1} zleva a dostáváme \\mathbf{X} = \\mathbf{A}^{-1} \\mathbf{B}. (b) Druhou rovnici násobíme maticí \\mathbf{A}^{-1} zprava a dostáváme \\mathbf{X} = \\mathbf{B} \\mathbf{A}^{-1}. (c) Pokud navíc \\mathbf{B} je regulární, po odečtení matice \\mathbf{C} rovnici (c) násobíme inverzní maticí \\mathbf{A}^{-1} zleva a inverzní maticí \\mathbf{B}^{-1} zprava. Dostáváme tak řešení \\mathbf{X} = \\mathbf{A}^{-1} (\\mathbf{D} - \\mathbf{C}) \\mathbf{B}^{-1}. (d) Pokud navíc \\mathbf{B} je regulární, rovnici (d) násobíme maticí \\mathbf{A} zleva a maticí (\\mathbf{B}^{\\mathrm{T}})^{-1} zprava. Dostáváme tak řešení \\mathbf{X} = \\mathbf{A} \\mathbf{C} (\\mathbf{B}^{\\mathrm{T}})^{-1} \\equiv \\mathbf{A} \\mathbf{C} \\mathbf{B}^{-\\mathrm{T}}.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice",
+      "tema": "vlastni_cisla_a_vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď \\mathbf{A} = (a_{ij}) matice. Hledáme čísla \\lambda taková, že soustava rovnic s neznámými v_1, \\dots, v_n \\begin{aligned} a_{11} v_1 + a_{12} v_2 + \\dots + a_{1n} v_n &= \\lambda v_1 \\\\ a_{21} v_1 + a_{22} v_2 + \\dots + a_{2n} v_n &= \\lambda v_2 \\\\ & \\vdots \\\\ a_{n1} v_1 + a_{n2} v_2 + \\dots + a_{nn} v_n &= \\lambda v_n \\end{aligned} má netriviální, tj. nenulové, řešení. Soustavu zapíšeme v maticovém tvaru \\mathbf{A} v = \\lambda v, kde \\mathbf{A} = \\begin{pmatrix} a_{11} & a_{12} & \\dots & a_{1n} \\\\ a_{21} & a_{22} & \\dots & a_{2n} \\\\ \\vdots & \\vdots & & \\vdots \\\\ a_{n1} & a_{n2} & \\dots & a_{nn} \\end{pmatrix}, \\quad v = \\begin{pmatrix} v_1 \\\\ v_2 \\\\ \\vdots \\\\ v_n \\end{pmatrix}.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.85",
+      "tema": "vlastni_cislo_a_vektor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť \\mathbf{A} je čtvercová matice n \\times n reálných čísel. Komplexní číslo \\lambda nazveme \\textbf{vlastním číslem} matice \\mathbf{A}, jestliže soustava rovnic \\mathbf{A}v = \\lambda v má nenulové řešení v. Nenulový vektor v splňující \\mathbf{A}v = \\lambda v nazveme \\textbf{vlastním vektorem} příslušným vlastnímu číslu \\lambda.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "charakteristicky_polynom",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rovnici \\mathbf{A}v = \\lambda v přepíšeme ve tvaru (\\mathbf{A} - \\lambda\\mathbf{E})v = 0. Tato soustava má vždy nulové řešení. Nenulové řešení má jen v případě, kdy matice soustavy \\mathbf{A} - \\lambda\\mathbf{E} je singulární, tj. její determinant je nulový: \\det(\\mathbf{A} - \\lambda\\mathbf{E}) = 0. Matice \\mathbf{A} - \\lambda\\mathbf{E} má tvar \\begin{pmatrix} a_{11} - \\lambda & a_{12} & \\dots & a_{1n} \\\\ a_{21} & a_{22} - \\lambda & \\dots & a_{2n} \\\\ \\vdots & \\vdots & & \\vdots \\\\ a_{n1} & a_{n2} & \\dots & a_{nn} - \\lambda \\end{pmatrix}. Determinant \\det(\\mathbf{A} - \\lambda\\mathbf{E}) se nazývá \\textbf{charakteristický polynom} matice \\mathbf{A} a označuje P(\\lambda).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.86",
+      "tema": "charakteristicky_polynom",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Charakteristický polynom matice \\mathbf{A} typu n \\times n je polynom stupně n P_n(\\lambda) = \\lambda^n - I_1(\\mathbf{A})\\lambda^{n-1} + I_2(\\mathbf{A})\\lambda^{n-2} - I_3(\\mathbf{A})\\lambda^{n-3} + \\dots + (-1)^{n-1} I_{n-1}(\\mathbf{A})\\lambda + (-1)^n I_n(\\mathbf{A}), kde I_k(\\mathbf{A}) je k-tý invariant matice \\mathbf{A}, tj. součet všech hlavních (symetrických podle diagonály) subdeterminantů stupně k.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.87",
+      "tema": "vlastni_cisla_a_vektory",
+      "metodicky_pokyn": "Určete vlastní čísla a příslušné vlastní vektory matice",
+      "obsah_latex": "\\mathbf{A} = \\begin{pmatrix} 1 & 5 \\\\ 1 & -3 \\end{pmatrix}",
+      "postup_latex": "Stopa matice \\mathbf{A} je \\operatorname{Tr}(\\mathbf{A}) = 1 + (-3) = -2 a determinant \\det\\mathbf{A} = -3 - 5 = -8. Charakteristický polynom matice \\mathbf{A} je P(\\lambda) = \\lambda^2 + \\operatorname{Tr}(\\mathbf{A})\\lambda + \\det\\mathbf{A} = \\lambda^2 + 2\\lambda - 8. Diskriminant polynomu je D = 4 + 32 = 36 je kladný, polynom má dva různé kořeny \\lambda_1 = 2, \\lambda_2 = -4. Pro \\lambda_1 = 2 příslušná matice soustavy rovnic (\\mathbf{A} - 2\\mathbf{E})v = 0 pro vlastní vektor v_1 má tvar (\\mathbf{A} - 2\\mathbf{E}) = \\begin{pmatrix} -1 & 5 \\\\ 1 & -5 \\end{pmatrix}. Druhý řádek je násobkem prvního, dostáváme rovnice -1v_1 + 5v_2 = 0, tedy v_1 = \\begin{pmatrix} 5 \\\\ 1 \\end{pmatrix}. Pro \\lambda_2 = -4 matice (\\mathbf{A} + 4\\mathbf{E}) = \\begin{pmatrix} 5 & 5 \\\\ 1 & 1 \\end{pmatrix}, odkud v_2 = \\begin{pmatrix} 1 \\\\ -1 \\end{pmatrix}.",
+      "vysledek_latex": "\\lambda_1 = 2, v_1 = \\begin{pmatrix} 5 \\\\ 1 \\end{pmatrix}; \\quad \\lambda_2 = -4, v_2 = \\begin{pmatrix} 1 \\\\ -1 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.88",
+      "tema": "vlastni_cisla_a_vektory",
+      "metodicky_pokyn": "Určete vlastní čísla a příslušné vlastní vektory matice",
+      "obsah_latex": "\\mathbf{A} = \\begin{pmatrix} 3 & -4 \\\\ 2 & -1 \\end{pmatrix}",
+      "postup_latex": "Stopa \\operatorname{Tr}(\\mathbf{A}) = 2 a determinant \\det\\mathbf{A} = 5. Charakteristický polynom P(\\lambda) = \\lambda^2 - 2\\lambda + 5. Diskriminant D = 2^2 - 4 \\cdot 5 = -16, kořeny \\lambda_{1,2} = 1 \\pm 2i. Pro \\lambda_1 = 1 - 2i matice (\\mathbf{A} - (1 - 2i)\\mathbf{E}) = \\begin{pmatrix} 2+2i & -4 \\\\ 2 & -2+2i \\end{pmatrix} \\sim \\begin{pmatrix} 1+i & -2 \\\\ 1 & -1+i \\end{pmatrix}. Dostáváme vektor v_1 = \\begin{pmatrix} 1-i \\\\ 1 \\end{pmatrix}. Pro \\lambda_2 = 1+2i je v_2 = \\begin{pmatrix} 1+i \\\\ 1 \\end{pmatrix}.",
+      "vysledek_latex": "\\lambda_{1,2} = 1 \\pm 2i, v_1 = \\begin{pmatrix} 1-i \\\\ 1 \\end{pmatrix}, v_2 = \\begin{pmatrix} 1+i \\\\ 1 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.89",
+      "tema": "vlastni_cisla_a_vektory",
+      "metodicky_pokyn": "Určete vlastní čísla a příslušné vlastní vektory matice",
+      "obsah_latex": "\\mathbf{A} = \\begin{pmatrix} 2 & -1 \\\\ 1 & 4 \\end{pmatrix}",
+      "postup_latex": "Stopa \\operatorname{Tr}(\\mathbf{A}) = 6, \\det\\mathbf{A} = 9. Charakteristický polynom P(\\lambda) = \\lambda^2 - 6\\lambda + 9, D = 0, dvojnásobný kořen \\lambda_{1,2} = 3. Pro \\lambda = 3 matice soustavy (\\mathbf{A} - 3\\mathbf{E}) = \\begin{pmatrix} -1 & -1 \\\\ 1 & 1 \\end{pmatrix}, dává vlastní vektor v_1 = \\begin{pmatrix} 1 \\\\ -1 \\end{pmatrix}. Protože hodnost matice je 1, hledáme vektor w splňující (\\mathbf{A} - 3\\mathbf{E})w = v_1, což dává w = \\begin{pmatrix} -1 \\\\ 1 \\end{pmatrix}.",
+      "vysledek_latex": "\\lambda_{1,2} = 3, v_1 = \\begin{pmatrix} 1 \\\\ -1 \\end{pmatrix}, w = \\begin{pmatrix} -1 \\\\ 1 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.90",
+      "tema": "vlastni_cisla_a_vektory",
+      "metodicky_pokyn": "Určete vlastní čísla a příslušné vlastní vektory matice",
+      "obsah_latex": "\\mathbf{A} = \\begin{pmatrix} 3 & -1 & 1 \\\\ 1 & 1 & 1 \\\\ 4 & -1 & 4 \\end{pmatrix}",
+      "postup_latex": "Stopa \\operatorname{Tr}(\\mathbf{A}) = 8, druhý invariant I_2(\\mathbf{A}) = 17, \\det(\\mathbf{A}) = 10. Charakteristický polynom P(\\lambda) = \\lambda^3 - 8\\lambda^2 + 17\\lambda - 10. Kořeny jsou \\lambda_1 = 1, \\lambda_2 = 2, \\lambda_3 = 5. Pro \\lambda_1 = 1 dostáváme v_1 = (1, 1, -1)^{\\mathrm{T}}, pro \\lambda_2 = 2 dostáváme v_2 = (1, -2, -3)^{\\mathrm{T}}, pro \\lambda_3 = 5 dostáváme v_3 = (1, 1, 3)^{\\mathrm{T}}.",
+      "vysledek_latex": "\\lambda_1 = 1, v_1 = (1, 1, -1)^{\\mathrm{T}}; \\quad \\lambda_2 = 2, v_2 = (1, -2, -3)^{\\mathrm{T}}; \\quad \\lambda_3 = 5, v_3 = (1, 1, 3)^{\\mathrm{T}}"
+    }
+  ]
+}

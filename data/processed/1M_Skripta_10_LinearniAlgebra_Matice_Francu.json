@@ -1,0 +1,197 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_10_LinearniAlgebra_Matice_Francu.pdf",
+  "hlavni_tema": "linearni_algebra_matice_a_operace",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.1",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $X$ neprázdná množina tzv. skalárů a $m, n$ kladná přirozená čísla. Matice $A = (a_{ij})$ typu $m \\times n$ nad množinou $X$ je schéma složené z $m$ krát $n$ prvků množiny $X$ zapsaných do tabulky s $m$ řádky a $n$ sloupci. Formálně matice $A$ typu $m \\times n$ nad množinou $X$ je zobrazení kartézského součinu \\{1, \\ldots, m\\} \\times \\{1, \\ldots, n\\}$ do množiny $X$. Matici $A$ typu $m \\times n$ budeme zapisovat ve tvaru $$A = \\begin{pmatrix} a_{11} & \\ldots & a_{1n} \\\\ \\vdots & \\ddots & \\vdots \\\\ a_{m1} & \\ldots & a_{mn} \\end{pmatrix},$$ nebo jen krátce $A = (a_{ij})$, kde $a_{ij}$ je prvek na $i$-tém řádku a v $j$-tém sloupci. První index $i$ se přitom nazývá řádkový index a druhý $j$ sloupcový index. Množinu všech matic typu $m \\times n$ s prvky z množiny $X$ označujeme $X^{m \\times n}$, například $\\mathbb{R}^{m \\times n}$. Množina skalárů $X$ bývá obvykle množina číselná. V dalším budeme předpokládat, že $X$ je množina reálných $\\mathbb{R}$ nebo komplexních $\\mathbb{C}$ čísel s operacemi sčítání a násobení, které splňují obvyklé asociativní, komutativní a distributivní zákony. Nenulovým prvkem lze i dělit. Prvky matic mohou být i komplikovanější objekty, například algebraické výrazy, nebo funkce.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.2",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Matice $A = \\begin{pmatrix} 1 & 7 & 3 \\\\ 2 & 6 & 4 \\end{pmatrix}$ je příkladem matice typu $2 \\times 3$ nad množinou $\\mathbb{N}$. Platí například, že $a_{23} = 4$, protože prvek $a_{23}$ leží ve druhém řádku a třetím sloupci matice $A$, podobně $a_{11} = 1$ a $a_{22} = 6$.",
+      "postup_latex": null,
+      "vysledek_latex": "a_{23} = 4, a_{11} = 1, a_{22} = 6"
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 2.3",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Matice se obvykle označují velkým tučným písmenem např. $\\mathbf{A}, \\mathbf{B}, \\mathbf{C}, \\mathbf{D}$, v maticové rovnici neznámou matici označujeme například $\\mathbf{X}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.4",
+      "tema": "vyznacne_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Je-li $m = n$, matice se nazývá čtvercová, v obecném případě $m \\neq n$ obdélníková. \\\\ (b) Uspořádaná $n$-tice $(a_{11}, a_{22}, \\ldots, a_{nn})$ prvků matice $(a_{ij})$ typu $n \\times n$ se stejným řádkovým a sloupcovým indexem se nazývá hlavní diagonála matice. Vedlejší diagonála je uspořádaná $n$-tice prvků $(a_{1n}, a_{2(n-1)}, \\ldots, a_{(n-1)2}, a_{n1})$. \\\\ (c) Nulová matice $0$ je matice, jejíž všechny prvky jsou nuly. \\\\ (d) Jednotková matice $E$ je čtvercová matice, jejíž všechny prvky na hlavní diagonále jsou rovny jedné, ostatní prvky mimo diagonálu jsou nuly. \\\\ (e) Matice $A$ se nazývá trojúhelníková, (přesněji horní trojúhelníková), pokud pod hlavní diagonálou jsou samé nuly, tj. pro každé dva indexy $i > j$ platí $a_{ij} = 0$. Ostatní prvky mohou ale nemusí být nenulové. \\\\ (f) Analogicky dolní trojúhelníková matice má samé nuly nad hlavní diagonálou, tj. $a_{ij} = 0$ pro $i < j$. Ostatní prvky mohou ale nemusí být nenulové. \\\\ (g) Dvě matice $A, B$ se rovnají, pokud jsou stejného typu a mají stejné prvky, tj. pro všechny indexy $i, j$ platí $a_{ij} = b_{ij}$. Pak píšeme $A = B$. \\\\ (h) Matice typu $1 \\times n$ má jen jeden řádek a nazýváme ji také řádkový vektor. Matice typu $m \\times 1$ má jen jeden sloupec a nazýváme ji sloupcový vektor.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 2.5",
+      "tema": "vyznacne_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Uveďme příklad matice jednotkové, nulové, horní a dolní trojúhelníkové: $$\\begin{pmatrix} 1 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 0 \\\\ 0 & 0 & 1 & 0 \\\\ 0 & 0 & 0 & 1 \\end{pmatrix}, \\quad \\begin{pmatrix} 0 & 0 & 0 & 0 \\\\ 0 & 0 & 0 & 0 \\\\ 0 & 0 & 0 & 0 \\\\ 0 & 0 & 0 & 0 \\end{pmatrix}, \\quad \\begin{pmatrix} 1 & 3 & 0 & 1 \\\\ 0 & 1 & 4 & 5 \\\\ 0 & 0 & 2 & 0 \\\\ 0 & 0 & 0 & 7 \\end{pmatrix}, \\quad \\begin{pmatrix} 1 & 0 & 0 & 0 \\\\ 4 & 0 & 0 & 0 \\\\ 2 & 1 & 3 & 0 \\\\ 3 & 1 & 0 & 2 \\end{pmatrix}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.6",
+      "tema": "transponovana_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $A = (a_{ij})$ matice typu $m \\times n$. Matice k ní transponovaná je matice $A^T$ typu $n \\times m$ s prvky $(a_{ji})$, tj. $A^T = (a_{ji})$. Transponování matici „překlopí“ přes hlavní diagonálu, sloupce se mění na řádky a řádky na sloupce.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 2.7",
+      "tema": "transponovana_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Každou matici lze transponovat, z matice typu $m \\times n$ se stane matice typu $n \\times m$. \\\\ (b) Sloupcový vektor se transponováním mění na řádkový a obráceně. \\\\ (c) Dalším transponováním dostaneme původní matici: $(A^T)^T = A$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.8",
+      "tema": "transponovana_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Transponováním matice typu $2 \\times 3$ dostáváme matici typu $3 \\times 2$, například $$A = \\begin{pmatrix} 1 & 3 & 2 \\\\ 4 & 0 & 5 \\end{pmatrix}, \\quad A^T = \\begin{pmatrix} 1 & 4 \\\\ 3 & 0 \\\\ 2 & 5 \\end{pmatrix}.$$",
+      "postup_latex": null,
+      "vysledek_latex": "\\begin{pmatrix} 1 & 4 \\\\ 3 & 0 \\\\ 2 & 5 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.9",
+      "tema": "nasobeni_matice_cislem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Matici $A$ typu $m \\times n$ lze vynásobit číslem (skalárem) $c \\in X$. Výsledkem násobku $cA$ je matice $B = (b_{ij})$ stejného typu $m \\times n$, s prvky $b_{ij} = c \\cdot a_{ij}$. Součin je definován i v opačném pořadí: $B = Ac$ s prvky $(b_{ij}) = (a_{ij} \\cdot c)$. Pokud násobení v množině $X$ je komutativní, platí rovnost $cA = Ac$. Matici $cA$ se říká skalární násobek matice $A$. Skalárem $c$ přitom násobíme každý prvek matice. V případě $c = 1$ se matice nezmění, pro $c = 0$ dostáváme matici nulovou.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.10",
+      "tema": "nasobeni_matice_cislem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Platí $$2 \\cdot \\begin{pmatrix} 1 & 3 & 2 & 4 \\\\ 0 & 1 & 4 & 3 \\end{pmatrix} = \\begin{pmatrix} 2 \\cdot 1 & 2 \\cdot 3 & 2 \\cdot 2 & 2 \\cdot 4 \\\\ 2 \\cdot 0 & 2 \\cdot 1 & 2 \\cdot 4 & 2 \\cdot 3 \\end{pmatrix} = \\begin{pmatrix} 2 & 6 & 4 & 8 \\\\ 0 & 2 & 8 & 6 \\end{pmatrix}.$$",
+      "postup_latex": "2 \\cdot \\begin{pmatrix} 1 & 3 & 2 & 4 \\\\ 0 & 1 & 4 & 3 \\end{pmatrix} = \\begin{pmatrix} 2 \\cdot 1 & 2 \\cdot 3 & 2 \\cdot 2 & 2 \\cdot 4 \\\\ 2 \\cdot 0 & 2 \\cdot 1 & 2 \\cdot 4 & 2 \\cdot 3 \\end{pmatrix}",
+      "vysledek_latex": "\\begin{pmatrix} 2 & 6 & 4 & 8 \\\\ 0 & 2 & 8 & 6 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.11",
+      "tema": "scitani_a_odcitani_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Matice $A, B$ lze sečíst, jen když jsou stejného typu $m \\times n$. Součtem $A + B$ matic $A$ a $B$ je matice $C = (c_{ij})$ stejného typu $m \\times n$, kde $c_{ij} = a_{ij} + b_{ij}$. Matice stejného typu, lze také odčítat. Rozdíl $D = A - B$ je definován jako součet matic, kde druhou matici násobíme číslem $(-1)$: $D = A - B := A + (-1) \\cdot B$, tj. $d_{ij} = a_{ij} - b_{ij}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 2.12",
+      "tema": "scitani_a_odcitani_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pokud matice nemají stejný typ, nelze je sčítat ani odčítat. Při sčítání nebo odčítání matic sčítáme nebo odčítáme všechny odpovídající prvky matic. Matice stejného typu lze sčítat, odčítat a násobit skalárem stejně jako čísla (skaláry).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 2.13",
+      "tema": "scitani_a_odcitani_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Matici typu $2 \\times 3$ můžeme sečíst nebo odečíst jen s maticí typu $2 \\times 3$: $$\\begin{pmatrix} 1 & 3 & 2 \\\\ 0 & 1 & 4 \\end{pmatrix} + \\begin{pmatrix} 5 & 2 & 4 \\\\ 2 & 5 & 3 \\end{pmatrix} = \\begin{pmatrix} 1+5 & 3+2 & 2+4 \\\\ 0+2 & 1+5 & 4+3 \\end{pmatrix} = \\begin{pmatrix} 6 & 5 & 6 \\\\ 2 & 6 & 7 \\end{pmatrix},$$ $$\\begin{pmatrix} 6 & 5 & 6 \\\\ 2 & 6 & 1 \\end{pmatrix} - \\begin{pmatrix} 1 & 4 & 2 \\\\ 0 & 3 & 4 \\end{pmatrix} = \\begin{pmatrix} 6-1 & 5-4 & 6-2 \\\\ 2-0 & 6-3 & 1-4 \\end{pmatrix} = \\begin{pmatrix} 5 & 1 & 4 \\\\ 2 & 3 & -3 \\end{pmatrix}.$$",
+      "postup_latex": null,
+      "vysledek_latex": "\\begin{pmatrix} 6 & 5 & 6 \\\\ 2 & 6 & 7 \\end{pmatrix}, \\quad \\begin{pmatrix} 5 & 1 & 4 \\\\ 2 & 3 & -3 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.14",
+      "tema": "nasobeni_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' matice $A = (a_{ik})$ typu $m \\times p$ a matice $B = (b_{kj})$ typu $p \\times n$. Potom součinem $A \\cdot B$ matic $A$ a $B$ je matice $C = (c_{ij})$ typu $m \\times n$ s prvky $$c_{ij} := \\sum_{k=1}^p a_{ik}b_{kj} = a_{i1}b_{1j} + a_{i2}b_{2j} + \\ldots + a_{ip}b_{pj}.$$ Jako při násobení čísel i při násobení matic se často symbol $\\cdot$ vynechává a píše se jen $AB$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 2.15",
+      "tema": "nasobeni_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Dvě matice $A, B$ lze násobit, jen když typy matic na sebe navazují v následujícím smyslu: počet sloupců první matice se rovná počtu řádků druhé matice. Důvodem je definice součinu matic: pro prvek $c_{ij}$ násobíme odpovídající prvky $i$-tého řádku a prvků $j$-tého sloupce a tyto součiny sečteme. Symbolicky pro typy matic platí: $(m \\times p) \\cdot (p \\times n) = m \\times n$. \\\\ (b) Pozor, operace násobení matic není komutativní, tj. pořadí matic nelze měnit.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.16",
+      "tema": "nasobeni_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete součin $A \\cdot B$ a součin $B \\cdot A$, kde $A = \\begin{pmatrix} 1 & 0 & 3 \\\\ 2 & 1 & 1 \\end{pmatrix}$ a $B = \\begin{pmatrix} 1 & 3 \\\\ 2 & 0 \\\\ 1 & 2 \\end{pmatrix}$.",
+      "postup_latex": "A \\cdot B = \\begin{pmatrix} 1 & 0 & 3 \\\\ 2 & 1 & 1 \\end{pmatrix} \\cdot \\begin{pmatrix} 1 & 3 \\\\ 2 & 0 \\\\ 1 & 2 \\end{pmatrix} = \\begin{pmatrix} 1 \\cdot 1 + 0 \\cdot 2 + 3 \\cdot 1 & 1 \\cdot 3 + 0 \\cdot 0 + 3 \\cdot 2 \\\\ 2 \\cdot 1 + 1 \\cdot 2 + 1 \\cdot 1 & 2 \\cdot 3 + 1 \\cdot 0 + 1 \\cdot 2 \\end{pmatrix} = \\begin{pmatrix} 4 & 9 \\\\ 5 & 8 \\end{pmatrix} \\\\ B \\cdot A = \\begin{pmatrix} 1 & 3 \\\\ 2 & 0 \\\\ 1 & 2 \\end{pmatrix} \\cdot \\begin{pmatrix} 1 & 0 & 3 \\\\ 2 & 1 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 \\cdot 1 + 3 \\cdot 2 & 1 \\cdot 0 + 3 \\cdot 1 & 1 \\cdot 3 + 3 \\cdot 1 \\\\ 2 \\cdot 1 + 0 \\cdot 2 & 2 \\cdot 0 + 0 \\cdot 1 & 2 \\cdot 3 + 0 \\cdot 1 \\\\ 1 \\cdot 1 + 2 \\cdot 2 & 1 \\cdot 0 + 2 \\cdot 1 & 1 \\cdot 3 + 2 \\cdot 1 \\end{pmatrix} = \\begin{pmatrix} 7 & 3 & 6 \\\\ 2 & 0 & 6 \\\\ 5 & 2 & 5 \\end{pmatrix}",
+      "vysledek_latex": "A \\cdot B = \\begin{pmatrix} 4 & 9 \\\\ 5 & 8 \\end{pmatrix}, \\quad B \\cdot A = \\begin{pmatrix} 7 & 3 & 6 \\\\ 2 & 0 & 6 \\\\ 5 & 2 & 5 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.17",
+      "tema": "vlastnosti_maticovych_operaci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pokud typy matic operaci umožňují, operace sčítání, násobení, skalárního násobku matic splňuje asociativní zákon: $$(A + B) + C = A + (B + C), \\quad (A \\cdot B) \\cdot C = A \\cdot (B \\cdot C), \\quad (c \\cdot d) \\cdot A = c \\cdot (d \\cdot A).$$ Operace sčítání matic i skalárního násobku jsou komutativní, násobení matic komutativní není: $$A + B = B + A, \\quad c \\cdot A = A \\cdot c, \\quad [A \\cdot B \\neq B \\cdot A].$$ Operace sčítání je s oběma operacemi násobení spojena distributivními zákony: $$A \\cdot (B + C) = A \\cdot B + A \\cdot C, \\quad (A + B) \\cdot C = A \\cdot C + B \\cdot C, $$ $$c \\cdot (A + B) = c \\cdot A + c \\cdot B, \\quad (c + d) \\cdot A = c \\cdot A + d \\cdot A.$$ Jednotková matice $E$ se chová jako jednička a nulová matice $0$ jako nula: $$A \\cdot E = E \\cdot A = A, \\quad A \\cdot 0 = 0 \\cdot A = 0.$$ Pro transponování součtu a násobku matic platí $(A + B)^T = A^T + B^T$ a $(c \\cdot A)^T = c \\cdot A^T$. Pozor, při transponování součinu se mění pořadí transponovaných matic $(A \\cdot B)^T = B^T \\cdot A^T$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.18",
+      "tema": "linearni_kombinace_radku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $A = (a_{ij})$ matice typu $m \\times n$ s prvky $a_{ij} \\in X$. Matice $A$ se skládá z $m$ řádků $r_1, r_2, \\ldots, r_m$ délky $n$: $r_i = (a_{i1}, a_{i2}, \\ldots, a_{in})$. Pro $c_1, c_2, \\ldots, c_m \\in X$ lineární kombinací řádků nazveme vektor $$c_1 r_1 + c_2 r_2 + \\ldots + c_m r_m := (c_1 a_{11} + \\ldots + c_m a_{m1}, \\ldots, c_1 a_{1n} + \\ldots + c_m a_{mn}).$$ Pokud řádek $r_1$ můžeme vyjádřit jako lineární kombinaci řádků $r_2, \\ldots, r_m$, tj. existují čísla $c_2, \\ldots, c_n$, že $r_1 = c_2 r_2 + \\ldots + c_m r_m$, řekneme, že řádek $r_1$ je závislý na řádcích $r_2, \\ldots, r_m$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.19",
+      "tema": "linearni_kombinace_radku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řádek $r_1 = (-4, 4, 5, 1)$ je závislý na řádcích $r_2 = (1, 3, 2, 4)$, $r_3 = (2, 0, 1, 2)$, $r_4 = (0, -2, 4, -1)$, protože existují čísla $c_2 = 2, c_3 = -3, c_4 = 1$, že $r_1 = 2r_2 - 3r_3 + r_4$.",
+      "postup_latex": "r_1 = 2r_2 - 3r_3 + r_4",
+      "vysledek_latex": "r_1 = (-4, 4, 5, 1)"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.20",
+      "tema": "linearni_nezavislost_radku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řádky $r_1, r_2, \\ldots, r_m$ matice $A$ nazveme lineárně nezávislé, pokud jediná jejich lineární kombinace, která dává nulový vektor $0 = (0, \\ldots, 0)$, je kombinace nulová, tj. $$c_1 r_1 + c_2 r_2 + \\ldots + c_m r_m = 0 \\implies c_1 = c_2 = \\ldots = c_m = 0.$$ Pokud existuje nenulová kombinace řádků, která dává nulový vektor, řádky nazveme závislé.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 2.21",
+      "tema": "linearni_nezavislost_radku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Ve výrazech lineární kombinace, lineárně nezávislé i lineárně závislé řádky nebo vektory slovo lineární často vynecháváme. \\\\ (b) Přesvědčme se, že implikace definuje nezávislé řádky. Kdyby alespoň jedno z $c_i$ bylo nenulové, například $c_1 \\neq 0$, potom z rovnosti $c_1 r_1 + c_2 r_2 + \\ldots + c_m r_m = 0$ plyne $$r_1 = -\\frac{1}{c_1}(c_2 r_2 + \\ldots + c_m r_m),$$ tj. řádek $r_1$ lze vyjádřit jako lineární kombinace řádků $r_2, \\ldots, r_m$ a je tedy na nich závislý. Jestliže v rovnosti žádné $c_i$ není nenulové, potom řádky $r_i$ jsou nezávislé.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

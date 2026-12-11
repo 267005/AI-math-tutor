@@ -1,0 +1,116 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_05_ZakladniPojmy_ZakladniCiselneMnoziny_Francu.pdf",
+  "hlavni_tema": "zakladni_ciselne_mnoziny_a_relace",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.37",
+      "tema": "uzporadana_dvojice_a_kartezsky_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Uspořádaná dvojice prvků $a, b$ je dvojice prvků, kdy záleží na pořadí, zapisujeme $[a, b]$. Proto $[a, b]$ a $[b, a]$ jsou různé dvojice. Obecně uspořádaná $n$-tice je soubor $n$ prvků, ve kterém je určeno, který prvek je první, druhý, $\\dots$ $n$-tý, zapisujeme $[a_1, a_2, a_3, \\dots, a_n]$. Prvky v $n$-tici se mohou opakovat.\\n(b) Kartézský součin množin $A$ a $B$ je množina všech uspořádaných dvojic $[a, b]$: $A \\times B = \\{ [a, b] \\mid a \\in A, b \\in B \\}$.\\n(c) Podobně zavedeme kartézský součin $n$ množin $A_1, A_2, \\dots, A_n$: $A_1 \\times A_2 \\cdot \\dots \\times A_n := \\{ [a_1, \\dots, a_n] \\mid a_1 \\in A_1, a_2 \\in A_2, \\dots, a_n \\in A_n \\}$. Jestliže množina $A_i$ má $k_i$ prvků, potom jejich kartézský součin má $k_1 k_2 \\dots k_n$ prvků.\\n(d) Kartézský součin je asociativní: $(A \\times B) \\times C = A \\times (B \\times C)$.\\n(e) Kartézský součin však není komutativní, obecně rovnost $A \\times B = B \\times A$ neplatí. Místo $A \\times A$ píšeme $A^2$, místo $A \\times A \\times A \\times B \\times C \\times C$ můžeme psát $A^3 \\times B \\times C^2$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.38",
+      "tema": "mnozina_prirozenych_cisel",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Množinu přirozených čísel označujeme $\\mathbb{N} := \\{1, 2, 3, 4, 5, 6, 7, \\dots \\}$, její prvky označujeme obvykle písmeny $m, n, i, j, k, l$, lze užít i jiná písmena. Množina $\\mathbb{N}$ je uspořádaná: pro každá dvě různá čísla $m, n$ platí bud' $m < n$ nebo $n < m$. Operace sčítání $m + n$ i násobení $m \\cdot n$ (zkráceně $mn$) jsou definovány pro každá $m, n \\in \\mathbb{N}$. Operace odčítání $m - n$ je definována jen tehdy, pokud $m > n$. Operace dělení $m : n$ je definována pokud $m$ je dělitelné $n$, tj. existuje $k \\in \\mathbb{N}$, že $m = n \\cdot k$. Formální matematická definice přirozených čísel je založena na tzv. Peanových axiomech:\\n(a) Existuje číslo $1$.\\n(b) Každé přirozené číslo $n$ má následníka označeného $n + 1$.\\n(c) Neexistuje přirozené číslo, jehož následníkem by bylo číslo $1$.\\n(d) Různá přirozená čísla mají různé následníky: pokud $n \\neq m$, pak $n + 1 \\neq m + 1$.\\n(e) Nechť nějakou vlastnost $V$ splňuje číslo 1 a nechť pro každé číslo $n$ platí: jestliže číslo $n$ splňuje vlastnost $V$, pak vlastnost $V$ splňuje i následník $n + 1$. Potom vlastnost $V$ splňují všechna přirozená čísla.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.39",
+      "tema": "mnozina_celych_cisel",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Množinu celých čísel $\\mathbb{Z}$ dostaneme přidáním nuly a čísel opačných k přirozeným číslům:\\n$$\\mathbb{Z} := \\{1, 2, 3, \\dots \\} \\cup \\{0 \\} \\cup \\{-1, -2, -3, \\dots \\} = \\{0, 1, -1, 2, -2, 3, -3, \\dots \\},$$ její prvky opět označujeme obvykle písmeny $m, n, i, j, k, l$. Množina $\\mathbb{Z}$ je také uspořádaná: $m > n$ jestliže $m - n > 0$, tj. $m - n \\in \\mathbb{N}$. Operace sčítání $m + n$, odčítání $m - n$ i násobení $mn$ jsou definovány pro všechny dvojice celých čísel. Operace dělení $m : n$ je definována pouze pro $n \\neq 0$ a jen tehdy, jestliže $m$ je dělitelné $n$, tj. existuje celé číslo $k \\in \\mathbb{Z}$, že $m = n \\cdot k$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.40",
+      "tema": "mnozina_racionalnich_cisel",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Množinu racionálních čísel označujeme $\\mathbb{Q}$. Je to množina zlomků (podílů) celých čísel s nenulovým jmenovatelem (dělitelem). Pro jednoznačnost vyjádření racionálního čísla požadujeme, aby jmenovatel zlomku $\\frac{m}{n}$ byl přirozené číslo $n \\in \\mathbb{N}$, čitatel celé číslo $m \\in \\mathbb{Z}$ a čísla $m, n$ byla nesoudělná, tj. jejich největší společný dělitel $D(m, n)$ byl $1$:\\n$$\\mathbb{Q} := \\left\\{ \\frac{m}{n} \\mid m \\in \\mathbb{Z} \\text{ a } n \\in \\mathbb{N} \\text{ a } D(m, n) = 1 \\right\\}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.41",
+      "tema": "operace_se_zlomky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro racionální, reálná i komplexní čísla $a, b, c, d$ platí následující pravidla:\\n$$\\frac{a}{b} + \\frac{c}{d} = \\frac{ad + bc}{bd}, \\quad \\frac{a}{b} - \\frac{c}{d} = \\frac{ad - bc}{bd}, \\quad \\frac{a}{b} \\cdot \\frac{c}{d} = \\frac{ac}{bd} \\text{ pro } b \\neq 0, d \\neq 0,$$\\n$$\\frac{\\frac{a}{b}}{\\frac{c}{d}} \\equiv \\frac{a}{b} : \\frac{c}{d} = \\frac{a}{b} \\cdot \\frac{d}{c} = \\frac{ad}{bc} \\text{ pro } b \\neq 0, c \\neq 0, d \\neq 0.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.42",
+      "tema": "mnozina_realnych_cisel_a_intervaly",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Množinu (všech) reálných čísel označujeme symbolem $\\mathbb{R}$, jako u racionálních čísel její prvky obvykle označujeme písmeny $x, y, z, u, v, p, q, r, s, t, a, b, c, d, \\dots$. Pro libovolné $a, b \\in \\mathbb{R}$ splňující $a < b$ definujeme otevřené, uzavřené intervaly\\n$$(a, b) := \\{x \\in \\mathbb{R} : a < x < b\\}, \\quad \\langle a, b \\rangle := \\{x \\in \\mathbb{R} : a \\le x \\le b\\},$$ a polouzavřené (polootevřené) intervaly\\n$$\\langle a, b) := \\{x \\in \\mathbb{R} : a \\le x < b\\}, \\quad (a, b \\rangle := \\{x \\in \\mathbb{R} : a < x \\le b\\}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.43",
+      "tema": "supremum_a_infimum",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $M$ neprázdná omezená podmnožina množiny reálných čísel $\\mathbb{R}$. Potom:\\n(a) Číslo $h$ je horní závora množiny $M$, jestliže $\\forall x \\in M$ platí $x \\le h$.\\n(b) Číslo $s$ je supremum množiny $M$ jestliže $s$ je nejmenší horní závora, $s = \\sup(M)$.\\n(c) Číslo $d$ je dolní závora množiny $M$, jestliže $\\forall x \\in M$ platí $x \\ge d$.\\n(d) Číslo $i$ je infimum množiny $M$, jestliže $i$ je největší dolní závora, píšeme $i = \\inf(M)$.\\n(e) Pokud množina $M$ není omezená shora, nemá horní závoru a položíme $\\sup(M) = \\infty$.\\n(f) Pokud množina $M$ není omezená zdola, nemá dolní závoru a položíme $\\inf(M) = -\\infty$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.46",
+      "tema": "vlastnosti_suprema_a_infima",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Uvažujme libovolné podmnožiny $M, M_1, M_2$ množiny reálných čísel. Potom platí:\\n(a) Každá podmnožina $M$ množiny reálných čísel $\\mathbb{R}$ má svoje supremum a infimum.\\n(b) Jestliže existuje maximum $\\max(M)$ množiny $M$, je to i supremum: $\\sup(M) = \\max(M)$.\\n(c) Jestliže existuje minimum $\\min(M)$, je to i infimum: $\\inf(M) = \\min(M)$.\\n(d) Pro každou neprázdnou $M$ a $x \\in M$ platí $-\\infty \\le \\inf(M) \\le x \\le \\sup(M) \\le \\infty$.\\n(e) Platí $\\sup(M_1 \\cup M_2) = \\sup(\\sup(M_1), \\sup(M_2))$.\\n(f) Platí $\\inf(M_1 \\cup M_2) = \\inf(\\inf(M_1), \\inf(M_2))$.\\nPokud $\\sup(M_i) = \\infty$, potom položíme $\\max(\\sup(M_1), \\sup(M_2)) := \\infty$. Podobně v případě $\\inf(M_i) = -\\infty$ položíme $\\min(\\inf(M_1), \\inf(M_2)) := -\\infty$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.49",
+      "tema": "mnozina_komplexnich_cisel",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Komplexní číslo $z = [x, y]$ lze reprezentovat uspořádanou dvojicí reálných čísel $x, y$, kde první složka $x$ se nazývá reálná část a druhá $y$ je imaginární část komplexního čísla $z$. Zapisujeme ho ve tvaru $z = x + iy$, kde $i$ označuje imaginární jednotku, která splňuje $i^2 = -1$. Množinu komplexních čísel $\\mathbb{C}$ lze ztotožnit s rovinou $\\mathbb{R}^2$. Komplexní číslo a jeho složky obvykle zapisujeme písmeny $z = [x, y] \\equiv x + iy, také w = [u, v] \\equiv u + iv$. Operace sčítání a odčítání jsou definovány po složkách: pro $z_i = [x_i, y_i] \\equiv x_i + iy_i$ položíme\\n$$z_1 + z_2 := [x_1 + x_2, y_1 + y_2] \\equiv (x_1 + x_2) + i(y_1 + y_2),$$\\n$$z_1 - z_2 := [x_1 - x_2, y_1 - y_2] \\equiv (x_1 - x_2) + i(y_1 - y_2).$$\\nZ rovností $i \\cdot 1 = 1 \\cdot i = i$ a $i \\cdot i = -1$ lze snadno odvodit pravidlo pro násobení:\\n$$z_1 \\cdot z_2 := [x_1 x_2 - y_1 y_2, x_1 y_2 + x_2 y_1] \\equiv (x_1 x_2 - y_1 y_2) + i(x_1 y_2 + x_2 y_1).$$\\nČíslo $\\bar{z} := [x, -y] \\equiv x - iy$ se nazývá číslo komplexně sdružené k číslu $z = [x, y]$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.50",
+      "tema": "absolutni_hodnota_cisla",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro záporné číslo (přirozené, celé, racionální i reálné) je absolutní hodnota $|x|$ stejné číslo $x$. Pro záporné číslo $x < 0$ je $|x| = -x$, tj. číslo kladné. Platí vzorec $|x| = \\sqrt{x^2}$, který pro komplexní číslo $z = [x, y]$ podle Pythagorovy věty nutno doplnit na $|z| = \\sqrt{x^2 + y^2}$. Platí také $|z|^2 = z \\cdot \\bar{z}$, kde $\\bar{z} = [x, -y]$ je číslo komplexně sdružené.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.51",
+      "tema": "vlastnosti_operaci_a_absolutni_hodnoty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Operace sčítání a násobení na celých, racionálních, reálných i komplexních číslech $z_i$ jsou asociativní, komutativní:\\n$$(z_1 + z_2) + z_3 = z_1 + (z_2 + z_3), \\quad (z_1 \\cdot z_2) \\cdot z_3 = z_1 \\cdot (z_2 \\cdot z_3), \\quad z_2 + z_1 = z_1 + z_2, \\quad z_2 \\cdot z_1 = z_1 \\cdot z_2$$\\na jsou spojeny distributivním zákonem:\\n$$z_1 \\cdot (z_2 + z_3) = z_1 \\cdot z_2 + z_1 \\cdot z_3, \\quad (z_1 + z_2) \\cdot z_3 = z_1 \\cdot z_3 + z_2 \\cdot z_3.$$\\nPro absolutní hodnotu součinu platí $|x \\cdot y| = |x| \\cdot |y|$. Pro absolutní hodnotu součtu platí tzv. trojúhelníková nerovnost $|x + y| \\le |x| + |y|$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.52",
+      "tema": "binarni_relace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buďte $A, B$ neprázdné množiny, které nemusí být různé. Binární relací $\\mathcal{R}$ mezi množinami $A, B$ nazveme libovolnou podmnožinu $\\mathcal{R}$ kartézského součinu $A \\times B$\\n$$\\mathcal{R} \\subset A \\times B := \\{ [a, b] : a \\in A \\land b \\in B \\}.$$\\nJe-li $A = B$ mluvíme o binární relaci na množině $A$. Binární relace $\\mathcal{R}$ určuje dvě význačné množiny:\\nDefiniční obor relace $\\mathcal{R}$: $\\mathcal{D}(\\mathcal{R}) := \\{a \\in A \\mid \\exists b \\in B : [a, b] \\in \\mathcal{R}\\}$,\\nObor hodnot relace $\\mathcal{R}$: $\\mathcal{H}(\\mathcal{R}) := \\{b \\in B \\mid \\exists a \\in A : [a, b] \\in \\mathcal{R}\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

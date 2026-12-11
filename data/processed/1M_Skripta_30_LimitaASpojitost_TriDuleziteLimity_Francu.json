@@ -1,0 +1,44 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_30_LimitaASpojitost_TriDuleziteLimity_Francu.pdf",
+  "hlavni_tema": "Tri dulezite limity",
+  "bloky": [
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 5.31",
+      "tema": "tri_dulezite_limity",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Platí $$\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1, \\quad \\lim_{x \\to 0} \\frac{e^x - 1}{x} = 1, \\quad \\lim_{x \\to 0} \\frac{\\ln(1 + x)}{x} = 1.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "dukaz",
+      "oznaceni": null,
+      "tema": "dukaz_prvni_limity",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Výpočet první limity je založen na nerovnosti $0 < \\sin x < x < \\operatorname{tg} x$ pro $x \\in \\left(0, \\frac{\\pi}{2}\\right)$. Převrácené hodnoty dávají $\\operatorname{cotg} x = \\frac{\\cos x}{\\sin x} < \\frac{1}{x} < \\frac{1}{\\sin x}$. Vynásobíme-li nerovnost výrazem $\\sin x$, dostáváme $\\cos x < \\frac{\\sin x}{x} < 1$, odkud plyne dokazovaná limita pro $x \\to 0$ zprava, protože pro $x \\to 0$ platí $\\cos x \\to 1$. Protože funkce $x, \\sin x, \\operatorname{tg} x$ jsou funkce liché, opačné nerovnosti platí pro $x$ jdoucí k nule zleva, čímž je dokázána oboustranná limita.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "dukaz",
+      "oznaceni": null,
+      "tema": "dukaz_druhe_limity",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Eulerovo číslo $e$ je dáno jako limita posloupnosti $\\left(1 + \\frac{1}{n}\\right)^n$ pro $n \\to \\infty$. Pro každé $n$ platí $$\\left(1 + \\frac{1}{n}\\right)^n < e < \\left(1 + \\frac{1}{n-1}\\right)^n.$$ Pro $x_n = \\frac{1}{n}$ umocníme výrazy na $x_n$-tou, tj. uděláme z nich $n$-té odmocniny: $$1 + \\frac{1}{n} < e^{x_n} < 1 + \\frac{1}{n-1}.$$ Nyní stačí odečíst jedničku a podělit kladným $x_n$, tj. násobit $n$. Dostáváme: $$1 < \\frac{e^{x_n} - 1}{x_n} < \\frac{n}{n - 1} = 1 + \\frac{1}{n - 1} \\longrightarrow 1.$$ Pro $n \\to \\infty$ platí $x_n = \\frac{1}{n} \\to 0$, čímž je limita dokázána pro $x_n = \\frac{1}{n} \\to 0^+$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "dukaz",
+      "oznaceni": null,
+      "tema": "dukaz_treti_limity",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Tuto limitu lze snadno převést na druhou. Protože $\\ln x$ je funkce inverzní k funkci $e^x$, platí $\\ln(1 + x) = y$ právě když $e^y = 1 + x$. Rovnost platí pro $x, y$ v okolí nuly, přičemž $x \\to 0$ právě když $y \\to 0$. Přepíšeme-li výraz v třetí limitě pomocí $y$, dostáváme výraz v druhé limitě: $$\\lim_{x \\to 0} \\frac{\\ln(1 + x)}{x} = \\lim_{y \\to 0} \\frac{y}{e^y - 1} = \\lim_{y \\to 0} \\left(\\frac{e^y - 1}{y}\\right)^{-1} = 1.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

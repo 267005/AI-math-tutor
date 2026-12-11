@@ -1,0 +1,152 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_46_UrcityIntegral_VypocetUrcitehoIntegralu_Francu.pdf",
+  "hlavni_tema": "vypocet_urciteho_integralu",
+  "bloky": [
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.18",
+      "tema": "urcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte integrál kvadratické funkce $\\int_{0}^{6} x(6-x) \\, dx$.",
+      "postup_latex": "\\int_{0}^{6} x(6-x) \\, dx = \\int_{0}^{6} (6x-x^2) \\, dx = \\left[ 6 \\frac{x^2}{2} - \\frac{x^3}{3} \\right]_{0}^{6} = 3 \\cdot 6^2 - \\frac{6^3}{3} = 108 - 72 = 36",
+      "vysledek_latex": "36"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.19",
+      "tema": "urcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte integrál z funkce $\\int_{0}^{\\pi} \\sin x \\, dx$.",
+      "postup_latex": "F(x) = -\\cos x, \\quad \\int_{0}^{\\pi} \\sin x \\, dx = [-\\cos x]_{0}^{\\pi} = -\\cos \\pi - (-\\cos 0) = -(-1) - (-1) = 1 + 1 = 2",
+      "vysledek_latex": "2"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 9.20",
+      "tema": "vlastnosti_urciteho_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro určité integrály (za předpokladu, že integrály existují) platí:\\n(a) Integrál je lineární v integrované funkci pro funkce $f(x), g(x)$ na intervalu pro $a < b$:\\n$$\\int_{a}^{b} c f(x) \\, dx = c \\int_{a}^{b} f(x) \\, dx, \\quad \\int_{a}^{b} [f(x) + g(x)] \\, dx = \\int_{a}^{b} f(x) \\, dx + \\int_{a}^{b} g(x) \\, dx$$\\n(b) Integrál je aditivní vzhledem k integračnímu oboru: pro $a < c < b$ platí\\n$$\\int_{a}^{b} f(x) \\, dx = \\int_{a}^{c} f(x) \\, dx + \\int_{c}^{b} f(x) \\, dx$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 9.21",
+      "tema": "licha_suda_funkce_integrar",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro určitý integrál přes symetrický interval $(-d, d)$, kde $0 < d \\le \\infty$ (za předpokladu, že integrál existuje) platí:\\n(a) Jestliže funkce $f(x)$ je sudá, tj. $f(-x) = f(x)$ pro všechna $x \\in (-d, d)$, potom platí:\\n$$\\int_{-d}^{d} f(x) \\, dx = 2 \\int_{0}^{d} f(x) \\, dx \\quad (9.10)$$\\n(b) Jestliže funkce $f(x)$ je lichá, tj. $f(-x) = -f(x)$, a $\\int_{0}^{d} f(x) \\neq \\pm \\infty$, potom\\n$$\\int_{-d}^{d} f(x) \\, dx = 0 \\quad (9.11)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.22",
+      "tema": "licha_suda_funkce_integrar",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte integrál (i) $\\int_{-\\pi}^{\\pi} \\sin x \\, dx$ (ii) $\\int_{-\\pi}^{\\pi} |\\sin x| \\, dx$.",
+      "postup_latex": "(i) Funkce $f(x) = \\sin x$ je lichá na $\\mathbb{R}$, integrál je proto nulový.\\n(ii) Funkce $f(x) = |\\sin x|$ je sudá, integrál je dvojnásobek integrálu přes $\\langle 0, \\pi \\rangle$: $\\int_{-\\pi}^{\\pi} |\\sin x| \\, dx = 2 \\int_{0}^{\\pi} \\sin x \\, dx = 2 [-\\cos x]_{0}^{\\pi} = 2(-\\cos \\pi - (-\\cos 0)) = 2(1 + 1) = 4$.",
+      "vysledek_latex": "(i) $0$, (ii) $4$"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 9.23",
+      "tema": "per_partes_urcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro určité integrály platí:\\n$$\\int_{a}^{b} u'(x) v(x) \\, dx = u(b) v(b) - u(a) v(a) - \\int_{a}^{b} u(x) v'(x) \\, dx \\quad (9.12)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.24",
+      "tema": "per_partes_urcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte integrál $\\int_{0}^{\\pi} x \\cos\\left(\\frac{x}{2}\\right) \\, dx$.",
+      "postup_latex": "Použijeme per partes: $u'(x) = \\cos\\left(\\frac{x}{2}\\right), u(x) = 2 \\sin\\left(\\frac{x}{2}\\right), v(x) = x, v'(x) = 1$. Výsledek je $\\left[ 2x \\sin\\left(\\frac{x}{2}\\right) \\right]_{0}^{\\pi} - \\int_{0}^{\\pi} 2 \\sin\\left(\\frac{x}{2}\\right) \\, dx = 2\\pi - 4$.",
+      "vysledek_latex": "2\\pi - 4"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.25",
+      "tema": "per_partes_urcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte integrál $\\int_{0}^{3} x e^{4x} \\, dx$.",
+      "postup_latex": "Per partes: $u'(x) = e^{4x}, u(x) = \\frac{1}{4}e^{4x}, v(x) = x, v'(x) = 1$. Výsledek: $\\left[ \\frac{x}{4} e^{4x} \\right]_{0}^{3} - \\int_{0}^{3} \\frac{1}{4}e^{4x} \\, dx = \\frac{3}{4}e^{12} - \\frac{1}{16}e^{12} + \\frac{1}{16} = \\frac{1}{16} + \\frac{11}{16}e^{12}$.",
+      "vysledek_latex": "\\frac{1}{16} + \\frac{11}{16}e^{12}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.26",
+      "tema": "per_partes_urcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte integrál $\\int_{0}^{2} x^2 \\sin(\\pi x) \\, dx$.",
+      "postup_latex": "Dvojí integrace per partes dává $\\left[ -\\frac{x^2 \\cos(\\pi x)}{\\pi} \\right]_{0}^{2} + \\int_{0}^{2} 2x \\frac{\\cos(\\pi x)}{\\pi} \\, dx = -\\frac{4}{\\pi} + 0 + \\left[ 2x \\frac{\\sin(\\pi x)}{\\pi^2} \\right]_{0}^{2} - \\int_{0}^{2} 2 \\frac{\\sin(\\pi x)}{\\pi^2} \\, dx = -\\frac{4}{\\pi}$.",
+      "vysledek_latex": "-\\frac{4}{\\pi}"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 9.27",
+      "tema": "substituce_urcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $g(x)$ diferencovatelná funkce definovaná na intervalu $(a, b)$ s hodnotami v $(A, B)$, kde $A = g(a), B = g(b)$, a $f(t)$ funkce definovaná na $(A, B)$ s primitivní funkcí $F(t)$. Potom platí\\n$$\\int_{a}^{b} f(g(x)) \\cdot g'(x) \\, dx = \\int_{A}^{B} f(t) \\, dt$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 9.28",
+      "tema": "obracene_meze",
+      "metodicky_pokyn": null,
+      "obsah_latex": "V případě $A > B$ bereme stejný integrál s prohozenými mezemi $(B, A)$ a opačným znaménkem:\\n$$\\int_{B}^{A} f(x) \\, dx = -\\int_{A}^{B} f(x) \\, dx$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.30",
+      "tema": "substituce_urcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte: (i) $\\int_{0}^{d} x e^{-x^2} \\, dx$, (ii) $\\int_{-d}^{d} x e^{-x^2} \\, dx$, (iii) $\\int_{0}^{\\pi/2} \\sin^3 x \\cos x \\, dx$.",
+      "postup_latex": "(i) Substituce $t = -x^2$, meze $0 \\to 0, d \\to -d^2$, výsledek $\\frac{1}{2} \\left( 1 - e^{-d^2} \\right)$.\\n(ii) Funkce je lichá na symetrickém intervalu, integrál je $0$.\\n(iii) Substituce $\\sin x = t$, meze $0 \\to 0, \\pi/2 \\to 1$, integrál $\\int_{0}^{1} t^3 \\, dt = \\frac{1}{4}$.",
+      "vysledek_latex": "(i) $\\frac{1}{2}(1 - e^{-d^2})$, (ii) $0$, (iii) $\\frac{1}{4}$"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 9.31",
+      "tema": "substituce_urcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je spojitá funkce na $(a, b)$. Nechť funkce $\\phi(t)$ zobrazuje $(\\alpha, \\beta)$ na $(a, b)$ a je prostá s derivací $\\phi'(t)$. Potom\\n$$\\int_{a}^{b} f(x) \\, dx = \\int_{\\alpha}^{\\beta} f(\\phi(t)) \\phi'(t) \\, dt$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.33",
+      "tema": "substituce_urcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte: $\\int_{-1}^{1} \\sqrt{1 - x^2} \\, dx$",
+      "postup_latex": "Substituce $x = \\sin t$, $dx = \\cos t \\, dt$, meze $-1 \\to -\\pi/2, 1 \\to \\pi/2$. Výsledek je $\\frac{\\pi}{2}$ (plošný obsah horní poloviny kruhu).",
+      "vysledek_latex": "\\frac{\\pi}{2}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 9.34",
+      "tema": "zobecneny_newtonuv_integrat",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je spojitá funkce na otevřeném intervalu $(a, b)$ a $F(x)$ je k ní primitivní funkce. Nechť existují jednostranné limity $F(x)$ v bodě $a$ zprava a $b$ zleva. Potom Newtonův integrál funkce $f(x)$ je\\n$$\\int_{a}^{b} f(x) \\, dx = \\lim_{x \\to b^-} F(x) - \\lim_{x \\to a^+} F(x)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.36",
+      "tema": "zobecneny_newtonuv_integrat",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte integrál (Varovný příklad) $\\int_{-1}^{1} \\frac{1}{x^2} \\, dx$.",
+      "postup_latex": "Funkce $f(x) = \\frac{1}{x^2}$ není definovaná v nule. Interval musíme rozdělit na dva nevlastní integrály: $\\int_{-1}^{0} \\frac{1}{x^2} \\, dx + \\int_{0}^{1} \\frac{1}{x^2} \\, dx = \\left[ -\\frac{1}{x} \\right]_{-1}^{0} + \\left[ -\\frac{1}{x} \\right]_{0}^{1} = \\infty - 1 - 1 - (-\\infty) = \\infty$.",
+      "vysledek_latex": "\\infty"
+    }
+  ]
+}

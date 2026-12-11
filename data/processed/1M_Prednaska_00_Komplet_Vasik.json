@@ -1,0 +1,512 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_00_Komplet_Vasik.pdf",
+  "hlavni_tema": "matematika_fsi_vut",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.1",
+      "tema": "vyroková_logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Výrok je libovolné tvrzení ve tvaru oznamovací věty, o jehož obsahu má smysl rozhodnout, zda je pravdivé nebo nepravdivé. Je-li výrok $A$ pravdivý, píšeme $p(A) = 1$, je-li nepravdivý, píšeme $p(A) = 0$. Symboly $0, 1$ nazýváme logické hodnoty.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.2",
+      "tema": "vyroková_logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Výroková forma je tvrzení obsahující proměnné, z něhož se stane výrok po dosazení konstant za proměnné.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.1",
+      "tema": "vyroková_logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "x + y > \\sqrt{z}, a \\parallel b, \\text{vesnicí } A \\text{ teče potok } B",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.2",
+      "tema": "vyroková_logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Znegujte výrok: \\text{Všichni živí lidé jsou menší než } 230\\text{cm}. Dokažte, že následující výroky jsou ekvivalentní: (a) $(A \\land B)' \\Leftrightarrow (A' \\lor B')$. (b) $(A \\lor B)' \\Leftrightarrow (A' \\land B')$. (c) $(A \\to B)' \\Leftrightarrow (A \\land B')$. (d) \\neg(\\neg A) \\Leftrightarrow A \\text{ (zákon dvojité negace)}.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.3",
+      "tema": "vyroková_logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dokažte (a) následující výroky jsou ekvivalentní: $(A \\Rightarrow B), (B' \\Rightarrow A')$. (b) následující výroky jsou ekvivalentní: $(A \\Leftrightarrow B), (A' \\Rightarrow B) \\land (B \\Rightarrow A)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 1.1",
+      "tema": "vyroková_logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$A \\Rightarrow B$ implikace; $A$ se nazývá postačující podmínka pro $B$, $B$ nutná podmínka pro $A$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 1.2",
+      "tema": "vyroková_logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$0 \\Rightarrow A$ je vždy pravdivý. Tedy z nepravdy odvodíme cokoli. Např. \"Je-li $1 + 1 = 3$, pak všichni studenti sedící zde dostanou za 1\" je pravdivý výrok.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.5",
+      "tema": "matematicke_dukazy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dokažte nepřímým důkazem: $\\forall n \\in \\mathbb{N} : n^2 \\text{ sudé } \\Rightarrow n \\text{ sudé}$",
+      "postup_latex": "(n \\text{ sudé})' \\Rightarrow (n^2 \\text{ sudé})' \\text{ tj. } n \\text{ liché } \\Rightarrow n^2 \\text{ liché}. n \\text{ liché } \\Rightarrow n = 2m + 1 \\Rightarrow n^2 = 4m^2 + 4m + 1 = 2(2m^2 + 2m) + 1 = 2K + 1 \\Rightarrow n^2 \\text{ liché}.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.6",
+      "tema": "matematicke_dukazy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dokažte matematickou indukcí $1 + 2 + 3 + ... + n = \\frac{n}{2}(n + 1)$",
+      "postup_latex": "V(1) : 1 = \\frac{1}{2}(1 + 1) \\text{ platí}. V(K) : 1 + 2 + ... + K = \\frac{K}{2}(K + 1). 1 + 2 + ... + K + (K + 1) = \\frac{K}{2}(K + 1) + (K + 1) = (K + 1)[\\frac{K}{2} + 1] = \\frac{K+1}{2}(K+2).",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.7",
+      "tema": "matematicke_dukazy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dokažte přímým důkazem $\\forall n \\in \\mathbb{N} : 2/n \\Rightarrow 2/n^2$",
+      "postup_latex": "2/n \\Rightarrow n = 2m \\Rightarrow n^2 = 4m^2 \\Rightarrow n^2 = 2 \\cdot 2m^2 \\Rightarrow 2/n^2.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.8",
+      "tema": "matematicke_dukazy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dokažte, že číslo $\\sqrt{2}$ není racionální.",
+      "postup_latex": "Předpokládejme, že $\\sqrt{2}$ je racionální číslo a dojdeme ke sporu. Tedy $\\sqrt{2} = \\frac{p}{q}$, kde $p, q$ jsou nesoudělná čísla. $2 = \\frac{p^2}{q^2} \\Rightarrow 2q^2 = p^2 \\Rightarrow p^2 \\text{ je sudé } \\Rightarrow p \\text{ je sudé}$, tedy $p = 2K$. Tedy $2q^2 = (2K)^2 = 4K^2 \\Rightarrow q^2 = 2K^2 \\Rightarrow q^2 \\text{ je sudé, } q \\text{ je sudé}$.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.1",
+      "tema": "matematicke_dukazy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Euklides) Existuje nekonečně mnoho prvočísel.",
+      "postup_latex": "Předpokládejme, že $p_1, ..., p_n$ jsou všechna prvočísla a uvažujme číslo $p = p_1 \\cdot p_2 ... \\cdot p_n + 1$. Pak $p$ není prvočíslo, neboť není mezi $p_1, ..., p_n$. Tedy $p$ musí mít prvočíselný dělitel, např. $p_i$. Pak $p_i \\mid p$ a $p_i \\mid (p_1...p_n) \\Rightarrow p_i \\mid (p - p_1...p_n) \\Rightarrow p_i \\mid 1$, spor.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.1",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Maticí typu $m/n$ rozumíme obdélníkové schéma $A = \\begin{pmatrix} A_{11} & A_{12} & \\dots & A_{1n} \\\\ A_{21} & A_{22} & \\dots & A_{2n} \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ A_{m1} & A_{m2} & \\dots & A_{mn} \\end{pmatrix}$. $a_{ij}$ ...prvky matice $A$; $i, j$ ...indexy. Píšeme $A = (a_{ij})$ a říkáme, že matice $A$ typu $(m/n)$ má $m$ řádků a $n$ sloupců.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.2",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) rovnosti matic: $A, B$ jsou téhož typu a $a_{ij} = b_{ij}$ \\newline (b) součtu matic $A, B$ téhož typu: $C = A + B$, $c_{ij} = a_{ij} + b_{ij}$ \\newline (c) součin čísla a matice: $B = c \\cdot A$, $b_{ij} = c \\cdot a_{ij}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.3",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A = (a_{ij})$ je matice typu $m/n$. Transponovanou maticí k matici rozumíme matici $A^T$ typu $n/m$, která má prvky $a_{ji}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.4",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A = (a_{ij})$ je matice typu $m/n$, $B = (b_{ij})$ je typu $n/p$. Součinem $A \\cdot B$ rozumíme matici $C$ typu $m/p$, $c_{ij} = a_{i1}b_{1j} + a_{i2}b_{2j} + ... + a_{in}b_{nj}$. Podmínka: počet sloupců matice $A$ = počet řádků matice $B$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.1",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(vlastnosti součtu matic) (1) $A + B = B + A$ (2) $A + 0 = 0 + A = A$ (3) $A + (-A) = (-A) + A = 0$ (4) $A + (B + C) = (A + B) + C$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.2",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(vlastnosti součinu matic) (1) $A \\cdot E = E \\cdot A = A$ (2) $A \\cdot 0 = 0 \\cdot A = 0$ (3) $A \\cdot (B + C) = A \\cdot B + A \\cdot C$ (4) $(A \\cdot B)^T = B^T \\cdot A^T$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.5",
+      "tema": "determinanty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Permutací $n$ prvků rozumíme každou uspořádanou $n$-tici utvořenou z těchto prvků.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.3",
+      "tema": "determinanty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Počet permutací z $n$ prvků je $n!$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.6",
+      "tema": "determinanty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $(p_1, ..., p_n)$ je nějaká permutace čísel $1, 2, ..., n$. Řekneme, že čísla $p_i, p_j$, kde $i < j$, tvoří v této permutaci inverzi, je-li $p_i > p_j$. Má-li permutace $(p_1, ..., p_n)$ lichý počet inverzí, potom o ní říkáme, že je liché.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.7",
+      "tema": "determinanty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A$ je čtvercová matice řádu $n$. Nechť $(p_1, ..., p_n)$ je libovolná permutace čísel $(1, ..., n)$. Tvoříme součin $a_{1p_1}a_{2p_2}...a_{np_n}$ a vynásobíme jej číslem $(-1)$, je-li tato permutace lichá. Je-li sudá, tak ponecháme součin beze změny. Součet všech takovýchto součinů $(n!)$ se nazývá determinantem matice $A$, značíme $|A|$ nebo $\\det(A)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 2.3",
+      "tema": "determinanty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Sarusovo pravidlo pro výpočet determinantu $|A|$ pro $n = 1, n = 2, n = 3$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.8",
+      "tema": "determinanty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A = (a_{ij})$ je čtvercová matice řádu $n$. Označíme $A_{kl}$ čtvercovou matici stupně $(n-1)$ vzniklou z $A$ vynecháním $k$-tého řádu a $l$-tého stupně.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.4",
+      "tema": "determinanty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Výpočet determinantu rozvojem dle $k$-tého řádku). Nechť $A$ je čtvercová matice řádu $n$. Pak $|A| = a_{k1} \\cdot |A_{k1}| \\cdot (-1)^{k+1} + a_{k2} \\cdot |A_{k2}| \\cdot (-1)^{k+2} + ... + a_{kn} \\cdot |A_{kn}| \\cdot (-1)^{k+n}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.5",
+      "tema": "determinanty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Vlastnosti determinantů) (a) $|A| = |A^T|$ (b) Je-li v matici $A$ 2 řádky stejné, $|A| = 0$ (c) Vynásobením řádku číslem $C$ se determinant vynásobí $C$ (d) Přičtením násobku řádku k jinému se determinant nemění (e) Výměnou dvou řádků se změni znaménko (f) Platí i pro sloupce (g) $|A \\cdot B| = |A| \\cdot |B|$ (h) Determinant trojúhelníkové matice = součinu prvků na hlavní diagonále.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.9",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Čtvercová matice $A$ se nazývá regulární, je-li $|A| \\neq 0$. Je-li $|A| = 0$, tak se $A$ nazývá singulární.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.10",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A, B$ jsou čtvercové matice řádu $n$. Řekneme, že $B$ je inverzní maticí k matici $A$, jestliže $A \\cdot B = B \\cdot A = E$. Značíme $B = A^{-1}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.6",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Vlastnosti inverzní matice) (1) $A$ je regulární $\\Leftrightarrow$ existuje $A^{-1}$ (2) $(A^{-1})^{-1} = A$ (3) $(A \\cdot B)^{-1} = B^{-1} \\cdot A^{-1}$ (4) $|A^{-1}| = |A|^{-1}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.7",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Praktický výpočet inverzní matice pomocí determinantů) Nechť $|A| \\neq 0$. Pak $A^{-1} = \\frac{1}{|A|} \\cdot A^*$, kde $A^*$ je adjungovaná matice.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.1",
+      "tema": "soustavy_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Systém $m$ lineárních rovnic o $n$ neznámých. Matici $A$ nazýváme maticí soustavy, vektor $x$ vektorem neznámých, vektor $b$ vektorem pravých stran, matici $\\bar{A}$ rozšířenou maticí.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.1",
+      "tema": "soustavy_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Řešení soustavy rovnic pomocí inverzní matice) Nechť $A \\cdot x^T = b^T$ je soustava, kde $m = n$ a $|A| \\neq 0$. Pak $X^T = A^{-1} \\cdot b^T$.",
+      "postup_latex": "Vynásobíme celou rovnost zleva maticí $A^{-1}$.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.2",
+      "tema": "soustavy_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Cramerovo pravidlo) Nechť je dán systém rovnic, kde $m = n$, $|A| \\neq 0$. Pak systém má právě jedno řešení $X_1 = \\frac{|D_1|}{|A|}, x_2 = \\frac{|D_2|}{|A|}, ..., X_n = \\frac{|D_n|}{|A|}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.2",
+      "tema": "vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$n$-rozměrným vektorem rozumíme uspořádanou $n$-tici čísel $\\vec{u} = (u_1, ..., u_n)$. Sčítání a násobení skalárem po složkách.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.3",
+      "tema": "vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Lineární kombinace vektorů: $\\vec{v} = C_1\\vec{u}_1 + ... + C_u\\vec{u}_u$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.4",
+      "tema": "vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vektory jsou lineárně závislé, pokud lze jeden z nich vyjádřit jako lineární kombinaci ostatních. V opačném případě jsou lineárně nezávislé.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.5",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Hodností matice $A$ rozumíme maximální počet lineárně nezávislých řádků této matice. Značíme $h(A)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.6",
+      "tema": "soustavy_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Frobenius) Nechť $n$ je počet neznámých. (a) $h(A) \\neq h(\\bar{A}) \\Rightarrow$ žádné řešení (b) $h(A) = h(\\bar{A}) = n \\Rightarrow$ jediné řešení (c) $h(A) = h(\\bar{A}) < n \\Rightarrow$ nekonečně mnoho řešení.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.1",
+      "tema": "analyticka_geometrie",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$n$-rozměrným eukleidovským prostorem $E_n$ rozumíme množinu bodů se vzdáleností $d(A, B) := \\sqrt{(a_1 - b_1)^2 + ... + (a_n - b_n)^2}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.3",
+      "tema": "vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vektorovým součinem $\\vec{u} \\times \\vec{v}$ vektorů $\\vec{u} = (u_1, u_2, u_3), \\vec{v} = (v_1, v_2, v_3)$ rozumíme determinant $\\begin{vmatrix} \\vec{i} & \\vec{j} & \\vec{h} \\\\ u_1 & u_2 & u_3 \\\\ v_1 & v_2 & v_3 \\end{vmatrix}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.1",
+      "tema": "funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $f$ je předpis, který každému $x \\in \\mathbb{R}$ přiřadí nejvýše jedno $y \\in \\mathbb{R}$. Píšeme $f : \\mathbb{R} \\to \\mathbb{R}, y = f(x)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.2",
+      "tema": "funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Definiční obor $D_f$, obor hodnot $H_f$ a graf funkce $G_f = \\{[x, y] \\in \\mathbb{R}^2; y = f(x)\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.6",
+      "tema": "funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $f$ se nazývá prostá, platí-li $x_1, x_2 \\in D_f, x_1 \\neq x_2 \\Rightarrow f(x_1) \\neq f(x_2)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 8.1",
+      "tema": "polynomy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Polynom je funkce tvaru $P(x) = a_nx^n + a_{n-1}x^{n-1} + ... + a_1x + a_0, a_n \\neq 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.1",
+      "tema": "polynomy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Základní věta algebry). Každý polynom stupně $n \\ge 1$ má alespoň jeden kořen.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 9.1",
+      "tema": "racionalni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Racionálně lomená funkce $R(x) = \\frac{P(x)}{Q(x)}$. Je ryze lomená, je-li $\\text{st}P(x) < \\text{st}Q(x)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 10.1",
+      "tema": "posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Posloupností rozumíme takovou funkci, pro niž platí $D_f = \\mathbb{N}$, tj. $f : \\mathbb{N} \\to \\mathbb{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 10.2",
+      "tema": "posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Posloupnost $\\{a_n\\}$ má limitu $a \\in \\mathbb{R}$, píšeme $\\lim_{n \\to \\infty} a_n = a$, právě když ke každému $\\varepsilon > 0$ existuje $n_0 \\in \\mathbb{N}$ tak, že pro $n \\ge n_0$ platí $|a_n - a| < \\varepsilon$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 11.2",
+      "tema": "limita_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $f(x)$ má v bodě $x_0 \\in \\mathbb{R}^*$ limitu $a \\in \\mathbb{R}^*$, $\\lim_{x \\to x_0} f(x) = a$, právě když ke každému okolí $O(a)$ existuje ryzí okolí $O(x_0)$ tak, že pro všechna $x \\in O(x_0)$ je $f(x) \\in O(a)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 12.1",
+      "tema": "derivace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Existuje-li vlastní limita $\\lim_{x \\to x_0} \\frac{f(x) - f(x_0)}{x - x_0}$, nazýváme tuto limitu derivací funkce $f$ v bodě $x_0$ a značíme $f'(x_0)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 13.1",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(L'Hospitalovo pravidlo). Nechť $\\lim_{x \\to x_0} f(x) = \\lim_{x \\to x_0} g(x) = 0$ nebo $\\lim_{x \\to x_0} |g(x)| = \\infty$. Pak $\\lim \\frac{f(x)}{g(x)} = \\lim \\frac{f'(x)}{g'(x)}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 16.1",
+      "tema": "tayloruv_polynom",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Taylorova věta). Vyjadřuje rozvoj funkce $f(x)$ pomocí Taylorova polynomu a zbytku $R_{n+1}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 18.1",
+      "tema": "neurcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $F$ je na $\\j$ primitivní funkcí k funkci $f$, jestliže $F'(x) = f(x)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 18.5",
+      "tema": "neurcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Metoda per partes): $\\int u'(x)v(x)dx = u(x)v(x) - \\int u(x)v'(x)dx$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 20.1",
+      "tema": "urcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Riemannův integrál funkce $f$ na $\\langle a, b \\rangle$, značíme $\\int_a^b f(x)dx$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 20.2",
+      "tema": "urcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Leibniz-Newtonova formule). $\\int_a^b f(x)dx = F(b) - F(a)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

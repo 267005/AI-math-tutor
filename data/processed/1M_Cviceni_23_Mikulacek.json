@@ -1,0 +1,152 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_23_Mikulacek.pdf",
+  "hlavni_tema": "Urcity integral",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "urcity_integral_konstrukce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť je dána funkce $y = f(x)$, která je spojitá (ohraničená) v uzavřeném intervalu $\\langle a, b \\rangle$. 1. Rozdělíme interval $\\langle a, b \\rangle$ body $x_1 < x_2 < \\dots < x_{n-1}$ na $n$ podintervalů $\\Delta x_1, \\Delta x_2, \\dots, \\Delta x_n$, které nemusí mít stejnou délku. Toto dělení označíme $d$. 2. Protože funkce $f(x)$ je spojitá na $\\langle a, b \\rangle$, nabývá v něm své maximální hodnoty $M$ a minimální hodnoty $m$. Funkce $f(x)$ je ovšem spojitá také v každém podintervalu $\\Delta x_i$ a nabývá v něm své maximální hodnoty $M_i$ a minimální hodnoty $m_i$ pro $i = 1, 2, \\dots, n-1$ a platí $m \\le m_i \\le M_i \\le M$. 3. Sestrojíme k zavedenému dělení $d$ horní integrální součet $S(d) = \\sum_{i=1}^n M_i \\Delta x_i$ a dolní integrální součet $s(d) = \\sum_{i=1}^n m_i \\Delta x_i$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": null,
+      "tema": "horni_a_dolni_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Zavedeme horní integrál z funkce $f(x)$ na intervalu $\\langle a, b \\rangle$ jako infimum množiny všech horních součtů při všech možných děleních $d$: $\\inf_d S(d) = \\int_a^{\\overline{b}} f(x)\\,dx$ a dolní integrál z funkce $f(x)$ na intervalu $\\langle a, b \\rangle$ jako infimum množiny všech horních součtů [pozn.: v textu je horních, správně dolních] při všech možných děleních $d$: $\\inf_d s(d) = \\int_{\\underline{a}}^b f(x)\\,dx$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": null,
+      "tema": "riemannuv_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Je-li $\\int_{\\underline{a}}^b f(x)\\,dx = \\int_a^{\\overline{b}} f(x)\\,dx$, pak společné hodnotě těchto integrálů říkáme integrál z funkce $f(x)$ v intervalu $\\langle a, b \\rangle$ a o funkci $f(x)$ říkáme, že je v $\\langle a, b \\rangle$ integrovatelná ve smyslu Riemannovy definice.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": null,
+      "tema": "vlastnosti_urciteho_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Je-li $f(x)$ integrovatelná v $\\langle a, b \\rangle$ a je-li $a < c < b$, pak funkce $f(x)$ je integrovatelná v $\\langle a, c \\rangle$ a v $\\langle c, b \\rangle$ a platí $\\int_a^b f(x)\\,dx = \\int_a^c f(x)\\,dx + \\int_c^b f(x)\\,dx$. Pro $b < a$ je integrál definovaný jako $\\int_a^b f(x)\\,dx = -\\int_b^a f(x)\\,dx$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": null,
+      "tema": "newtonova_leibnizova_formule",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Je-li funkce $f(x)$ spojitá v $\\langle a, b \\rangle$ a je-li $F(x)$ libovolná funkce k ní primitivní v $\\langle a, b \\rangle$ a spojitá v $\\langle a, b \\rangle$, pak $\\int_a^b f(x)\\,dx = [F(x)]_a^b = F(b) - F(a)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": null,
+      "tema": "metoda_per_partes",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$\\int_a^b u(x)v'(x)\\,dx = [u(x)v(x)]_a^b - \\int_a^b u'(x)v(x)\\,dx$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": null,
+      "tema": "metoda_substituce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$\\int_\\alpha^\\beta f(u(x))u'(x)\\,dx = \\int_a^b f(t)\\,dt$, kde $a = u(\\alpha)$, $b = u(\\beta)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1a",
+      "tema": "urcity_integral",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "\\int_0^1 \\frac{e^x}{1+e^x}\\,dx",
+      "postup_latex": "[\\ln|1+e^x|_0^1 = \\ln|1+e^1| - \\ln|1+e^0| = \\ln|1+e| - \\ln|2|",
+      "vysledek_latex": "\\ln\\left|\\frac{1+e}{2}\\right|"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1b",
+      "tema": "urcity_integral",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "\\int_0^5 \\frac{\\cos^4 x - \\sin^4 x}{\\cos^2 x - \\sin^2 x}\\,dx",
+      "postup_latex": "= \\int_0^5 (\\cos^2 x + \\sin^2 x)\\,dx = \\int_0^5 1\\,dx = [x]_0^5",
+      "vysledek_latex": "5"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2a",
+      "tema": "metoda_per_partes",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "\\int_0^1 x^2 \\sin 2x\\,dx",
+      "postup_latex": "u=x^2, v'=\\sin 2x; u'=2x, v=-\\frac{\\cos 2x}{2} \\implies \\left[-\\frac{x^2 \\cos 2x}{2}\\right]_0^1 + \\int_0^1 x \\cos 2x\\,dx",
+      "vysledek_latex": "-\\frac{\\cos 2}{2} + \\frac{\\sin 2}{2} + \\frac{\\cos 2}{4} + \\frac{1}{4}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2b",
+      "tema": "metoda_per_partes",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "\\int_0^1 x \\operatorname{arctg} x\\,dx",
+      "postup_latex": "u=\\operatorname{arctg} x, v'=x; u'=\\frac{1}{x^2+1}, v=\\frac{x^2}{2} \\implies \\left[\\frac{x^2 \\operatorname{arctg} x}{2}\\right]_0^1 - \\frac{1}{2}\\int_0^1 \\frac{x^2}{x^2+1}\\,dx",
+      "vysledek_latex": "\\frac{\\pi}{4} - \\frac{1}{2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2c",
+      "tema": "metoda_per_partes",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "\\int_0^{e^\\pi} \\cos(\\ln x)\\,dx",
+      "postup_latex": "Dvojnásobné použití per partes.",
+      "vysledek_latex": "-\\frac{e^\\pi}{2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3a",
+      "tema": "metoda_substituce",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "\\int_0^{\\pi/4} \\frac{2 \\sin^3 x}{2 + \\cos^2 x}\\,dx",
+      "postup_latex": "\\cos x = t, -\\sin x\\,dx = dt",
+      "vysledek_latex": "\\sqrt{2} - \\frac{6}{\\sqrt{2}}\\operatorname{arctg}\\frac{1}{2} - 2 + \\frac{6}{\\sqrt{2}}\\operatorname{arctg}\\frac{1}{\\sqrt{2}}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3b",
+      "tema": "metoda_substituce",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "\\int_0^{\\pi/4} \\sin^4 x \\cos^3 x\\,dx",
+      "postup_latex": "\\sin x = t, \\cos x\\,dx = dt",
+      "vysledek_latex": "\\frac{1}{5}\\cdot\\frac{1}{4\\sqrt{2}} - \\frac{1}{7}\\cdot\\frac{1}{8\\sqrt{2}}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3c",
+      "tema": "metoda_substituce",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "\\int_3^8 \\frac{1}{(2+x)\\sqrt{1+x}}\\,dx",
+      "postup_latex": "1+x = t^2, dx = 2t\\,dt",
+      "vysledek_latex": "2 \\operatorname{arctg} 3 - 2 \\operatorname{arctg} 2"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3d",
+      "tema": "metoda_substituce",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "\\int_2^5 \\frac{x-1}{\\sqrt{4x-2}}\\,dx",
+      "postup_latex": "4x-2 = t^2, 4\\,dx = 2t\\,dt",
+      "vysledek_latex": "\\frac{3\\sqrt{2}}{2}"
+    }
+  ]
+}

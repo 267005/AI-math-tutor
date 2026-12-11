@@ -1,0 +1,71 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_48_UrcityIntegral_PlochyVRovine_Francu.pdf",
+  "hlavni_tema": "Aplikace určitého integrálu",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Věta 10.1",
+      "tema": "plosny_obsah_oblasti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $\\Omega$ množina bodů v rovině omezená grafem funkce $y = f_d(x)$ zdola, grafem funkce $y = f_h(x)$ shora, přímkou $x = a$ zleva a přímkou $x = b$ zprava, přičemž $f_d(x)$ a $f_h(x)$ jsou funkce definované a spojité na intervalu $\\langle a, b \\rangle$, $(a < b)$, a splňují nerovnost $A \\leq f_d(x) \\leq f_h(x) \\leq B$. Potom plošný obsah $P$ oblasti $\\Omega$ je dán integrálem $$P = \\int_{a}^{b} [f_h(x) - f_d(x)] \\, dx .$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Věta 10.2",
+      "tema": "souradnice_teziste",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Uvažujme oblast $\\Omega$ omezenou na intervalu $(a, b)$ funkcí $y = f_h(x)$ shora a funkcí $y = f_d(x)$ zdola. Potom její těžiště $T$ má $x$-ovou souřadnici $$x_T = \\frac{M_x}{P} , \\text{ kde } M_x = \\int_{a}^{b} x[f_h(x) - f_d(x)] \\, dx , P = \\int_{a}^{b} [f_h(x) - f_d(x)] \\, dx .$$ Nechť oblast $\\Omega$ je také omezena na intervalu $(c, d)$ funkcí $x = \\phi_l(y)$ zleva a funkcí $x = \\phi_p(y)$ zprava. Potom její souřadnice těžiště je $$y_T = \\frac{M_y}{P} , \\text{ kde } M_y = \\int_{c}^{d} y[\\phi_p(y) - \\phi_l(y)] \\, dy , P = \\int_{c}^{d} [\\phi_p(y) - \\phi_l(y)] \\, dy .$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.3",
+      "tema": "plosny_obsah_a_teziste_trojuhelniku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete plošný obsah trojúhelníku s vrcholy $A = [0, 0], B = [6, 0], C = [0, 3]$ a souřadnice jeho těžiště.",
+      "postup_latex": "Trojúhelník je na intervalu $(0, 6)$ omezen zdola $y = 0$ a shora $y = 3 - x/2$. Obsah $P = \\int_{0}^{6} (3 - x/2) \\, dx = [3x - x^2/4]_0^6 = 18 - 9 = 9$. Moment $M_x = \\int_{0}^{6} x(3 - x/2) \\, dx = [3x^2/2 - x^3/6]_0^6 = 54 - 36 = 18$. Pro $y_T$ vyjádřeno v $y \\in (0, 3)$ s $x \\in (0, 6-2y)$, $M_y = \\int_{0}^{3} y(6-2y) \\, dy = 9$.",
+      "vysledek_latex": "P = 9, T = [2, 1]"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.4",
+      "tema": "plosny_obsah_a_teziste_ctvrtkruhu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete plošný obsah čtvrtkruhu o poloměru $R$ a souřadnice jeho těžiště.",
+      "postup_latex": "Substituce $x = R \\sin t$. $P = \\int_{0}^{R} \\sqrt{R^2 - x^2} \\, dx = \\pi R^2 / 4$. $M_x = \\int_{0}^{R} x \\sqrt{R^2 - x^2} \\, dx = R^3/3$.",
+      "vysledek_latex": "T = [\\frac{4R}{3\\pi}, \\frac{4R}{3\\pi}]"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.6",
+      "tema": "plosny_obsah_a_teziste_parabolicke_usece",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete plošný obsah oblasti omezené parabolou $y = x^2$ a přímkou $y = 2x + 3$. Určete také souřadnici $x_T$ jejího těžiště.",
+      "postup_latex": "Průsečíky $x^2 = 2x + 3 \\implies x_1 = -1, x_2 = 3$. $P = \\int_{-1}^{3} (2x + 3 - x^2) \\, dx = 32/3$. $M_x = \\int_{-1}^{3} x(2x + 3 - x^2) \\, dx = 32/3$.",
+      "vysledek_latex": "P = 32/3, x_T = 1"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Věta 10.9",
+      "tema": "moment_setrvacnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Moment setrvačnosti $J$ rovinné oblasti $\\Omega$ a moment setrvačnosti $J_d$ desky tvaru $\\Omega$ tloušťky $t$ a hustoty $\\rho$ vzhledem k ose $y$ je dán vzorcem $$J = \\int_{a}^{b} x^2[f_h(x) - f_d(x)] \\, dx , J_d = \\int_{a}^{b} x^2[f_h(x) - f_d(x)]t\\rho \\, dx .$$ Moment setrvačnosti vzhledem k ose $x = x_0$ rovnoběžné s osou $y$ je $$J = \\int_{a}^{b} (x - x_0)^2[f_h(x) - f_d(x)] \\, dx .$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Věta 10.13",
+      "tema": "steinerova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Moment setrvačnosti $J_{x_0}$ oblasti $\\Omega$ vzhledem k ose rotace $x = x_0$ je roven součtu momentu setrvačnosti $J$ vzhledem k ose $x = 0$, která prochází těžištěm a plošnému obsahu $P$ násobenému druhou mocninou vzdálenosti osy $x = x_0$ od osy $y$, tj. $x = 0$: $$J_{x_0} = J + P x_0^2 .$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

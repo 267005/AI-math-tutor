@@ -1,0 +1,71 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_25v2_Mikulacek.pdf",
+  "hlavni_tema": "aplikace_urciteho_integralu",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "aplikace_urciteho_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Prehled vzorcu pro plosny obsah, delku krivky, objem a povrch plaste pro explicitni rovnice ($y = f(x)$), parametricke rovnice ($x = \\varphi(t), y = \\psi(t)$) a polarni souradnice ($\\varrho = \\varrho(\\varphi)$).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Príklad 1",
+      "tema": "objem_rotacniho_teleso",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Urcete objem telesa, ktere vznikne rotaci plochy $A$ kolem osy $x$. Plocha $A$ je ohraničena křivkami $xy = 4$, $x = 1$, $x = 4$, $y = 0$.",
+      "postup_latex": "V_x = \\pi \\int_{1}^{4} \\left(\\frac{4}{x}\\right)^2 dx = 16\\pi \\left[-\\frac{1}{x}\\right]_{1}^{4}",
+      "vysledek_latex": "12\\pi"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Príklad 2",
+      "tema": "objem_rotacniho_teleso",
+      "metodicky_pokyn": "Pomocí průsečíků zadaných křivek zjistíme meze integrálu.",
+      "obsah_latex": "Urcete objem telesa, ktere vznikne rotaci plochy $A$ kolem osy $x$. Plocha $A$ je ohraničena křivkami $y = -x^2+1$, $y = -2x^2+2$.",
+      "postup_latex": "-x^2+1 = -2x^2+2 \\Rightarrow x_{1,2} = \\pm 1; V_x = \\pi \\int_{-1}^{1} \\left((-2x^2+2)^2 - (-x^2+1)^2\\right) dx",
+      "vysledek_latex": "\\frac{6\\pi}{5}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Príklad 3",
+      "tema": "objem_rotacniho_teleso",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Urcete objem telesa, ktere vznikne rotaci plochy $A$ kolem osy $y$. Plocha $A$ je ohraničena křivkami $y^2 = 4-x$, $x = 0$.",
+      "postup_latex": "V_y = \\pi \\int_{-2}^{2} (4-y^2)^2 dy = \\pi \\left[\\frac{y^5}{5} - 8\\frac{y^3}{3} + 16y\\right]_{-2}^{2}",
+      "vysledek_latex": "\\frac{512}{15}\\pi"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Príklad 4",
+      "tema": "objem_rotacniho_teleso",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Urcete objem elipsoidu vznikleho rotaci elipsy dane parametrickymi rovnicemi $x = 4\\cos t$, $y = 2\\sin t$, $t \\in [0, \\pi]$ kolem osy $x$.",
+      "postup_latex": "V_x = \\pi \\int_{0}^{\\pi} 4\\sin^2 t (-4\\sin t) dt = 16\\pi \\int_{0}^{\\pi} \\sin^3 t dt",
+      "vysledek_latex": "\\frac{64}{3}\\pi"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Príklad 5",
+      "tema": "povrch_rotacniho_plaste",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Urcete (a) povrch plaste a (b) celkovy povrch komoleho rotacniho kuzele s polomerem podstav $r_1 = 4\\text{ cm}$, $r_2 = 2\\text{ cm}$ a výškou $v = 3\\text{ cm}$.",
+      "postup_latex": "P_y = 2\\pi \\int_{0}^{3} \\left(-\\frac{2}{3}y + 4\\right) \\sqrt{1 + \\left(-\\frac{2}{3}\\right)^2} dy",
+      "vysledek_latex": "(20 + 6\\sqrt{13})\\pi"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Príklad 6",
+      "tema": "povrch_rotacniho_plaste",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Urcete povrch rotacniho telesa, ktere vznikne rotaci krivky $x = t^2$, $y = \\frac{t}{3}(t^2-3)$, $t \\in \\langle 0, \\sqrt{3} \\rangle$ kolem osy $x$.",
+      "postup_latex": "\\varphi(t) = t^2 \\Rightarrow \\varphi'(t) = 2t, \\psi(t) = \\frac{t^3}{3}-t \\Rightarrow \\psi'(t) = t^2-1; P_x = 2\\pi \\int_{0}^{\\sqrt{3}} \\left(\\frac{t^3}{3}-t\\right) \\sqrt{(t^2+1)^2} dt",
+      "vysledek_latex": "-3\\pi"
+    }
+  ]
+}

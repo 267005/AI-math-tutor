@@ -1,0 +1,116 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_02_ZakladniPojmy_VyrokovaLogika_Francu.pdf",
+  "hlavni_tema": "vyrokova_logika",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.1",
+      "tema": "vyrok",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Výrok je sdělení (obvykle oznamovací věta), o němž má smysl uvažovat, zda je pravdivé nebo nepravdivé. Buď $A$ výrok. Je-li $A$ pravdivý, zapisujeme tuto skutečnost pravdivostní funkcí $p(A) = 1$, je-li $A$ nepravdivý, píšeme $p(A) = 0$. Symboly $0, 1$ se nazývají pravdivostní hodnoty výroku.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 1.2",
+      "tema": "pravdivost_vyroku",
+      "metodicky_pokyn": "Určete pravdivost následujících výroků",
+      "obsah_latex": "(a) $A := \\text{„}\\frac{\\sqrt{2}}{2} = \\frac{1}{\\sqrt{2}}\\text{.“} \\quad (b) \\text{ $B :=$ „Číslo 51 je prvočíslo.“}",
+      "postup_latex": "Pro (a): $\\frac{\\sqrt{2}}{2} = \\frac{\\sqrt{2}}{\\sqrt{2}\\sqrt{2}} = \\frac{1}{\\sqrt{2}}$. Pro (b): $51 = 3 \\cdot 17$.",
+      "vysledek_latex": "(a) Pravdivý ($p(A) = 1$), (b) Nepravdivý ($p(B) = 0$)"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.3",
+      "tema": "logicke_spojky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $A$ výrok. Negací výroku $A$ nazveme výrok $\\neg A$, který má opačnou pravdivostní hodnotu, tj. $\\neg A$ je nepravdivý, pokud výrok $A$ je pravdivý a $\\neg A$ je pravdivý, pokud $A$ je nepravdivý.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.4",
+      "tema": "obmencena_implikace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Obměněná implikace $\\neg B \\Rightarrow \\neg A$ je ekvivalentní původní implikaci $A \\Rightarrow B$. Obrácená implikace $B \\Rightarrow A$ není ekvivalentní implikaci $A \\Rightarrow B$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "dukaz",
+      "oznaceni": "Důkaz",
+      "tema": "obmencena_implikace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Tvrzení snadno ověříme pomocí tabulky pravdivostních hodnot výroků.",
+      "postup_latex": "$$ \\begin{array}{c|c|c|c|c} p(A) & p(B) & p(A \\Rightarrow B) & p(\\neg B \\Rightarrow \\neg A) & p(B \\Rightarrow A) \\\\ \\hline 1 & 1 & 1 & 1 & 1 \\\\ 1 & 0 & 0 & 0 & 1 \\\\ 0 & 1 & 1 & 1 & 0 \\\\ 0 & 0 & 1 & 1 & 1 \\end{array} $$",
+      "vysledek_latex": "Třetí a čtvrtý sloupec je stejný, pátý se od nich liší, tvrzení proto platí."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.6",
+      "tema": "pravdivost_slozeneho_vyroku",
+      "metodicky_pokyn": "Určete pravdivostní hodnotu výroku",
+      "obsah_latex": "$(2 \\cdot 3 = 6) \\lor (3 \\cdot 4 = 11) \\Rightarrow (2 < 1)$",
+      "postup_latex": "Označme $A$ jako „$2 \\cdot 3 = 6$“, $B$ jako „$3 \\cdot 4 = 11$“ a $C$ jako „$2 < 1$“. Zřejmě $p(A) = 1$, $p(B) = 0$ a $p(C) = 0$. Odtud plyne $p((2 \\cdot 3 = 6) \\lor (3 \\cdot 4 = 11) \\Rightarrow (2 < 1)) = (\\text{pravda} \\lor \\text{nepravda}) \\Rightarrow \\text{nepravda} = \\text{pravda} \\Rightarrow \\text{nepravda} = \\text{nepravda}$.",
+      "vysledek_latex": "Nepravdivý"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.7",
+      "tema": "vyrokova_forma",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Výroková forma je tvrzení obsahující proměnné, z něhož se po dosazení konstant za proměnné stane výrok. Výrokovou formu $A$ s proměnnou $x$ označujeme $A(x)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.9",
+      "tema": "kvantifikatory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A(x)$ je výroková forma s proměnnou $x$ z oboru proměnnosti $M$. Potom: Obecný kvantifikátor $\\forall$ (čteme Pro každé) spojuje výroky $A(x)$ pro $x \\in M$ konjunkcemi. Existenční kvantifikátor $\\exists$ (čteme Existuje) spojuje výroky $A(x)$ pro $x \\in M$ disjunkcemi.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.13",
+      "tema": "negace_vyroku_s_kvantifikatory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $A(x)$ výroková forma s proměnnou $x \\in X$. Potom platí: (a) negací výroku „$\\forall x \\in X$ platí $A(x)$“ je výrok „$\\exists x \\in X$, že platí $\\neg A(x)$“, (b) negací výroku „$\\exists x \\in X$, že platí $A(x)$“ je výrok „$\\forall x \\in X$ platí $\\neg A(x)$“.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.17",
+      "tema": "tautologie",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Výroková forma, jejíž proměnnými jsou výroky, se nazývá tautologie, pokud po dosazení libovolné kombinace pravdivostních hodnot výroků za proměnné dostáváme pravdivý výrok. Naopak, výroková forma, která je vždy nepravdivá, se nazývá kontradikce.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.19",
+      "tema": "tautologie_prehled",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Následující výrokové formy jsou tautologie: (a) $(A \\Rightarrow B) \\iff (\\neg B \\Rightarrow \\neg A)$, (b) $(A \\iff B) \\iff ((A \\Rightarrow B) \\land (B \\Rightarrow A))$, (c) $((A \\Rightarrow B) \\land (B \\Rightarrow C)) \\Rightarrow (A \\Rightarrow C)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.21",
+      "tema": "negace_slozenych_vyroku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Platí následující vztahy pro negace složených výroků: (a) $\\neg(\\neg A) = A$, (b) $\\neg(A \\land B) = \\neg A \\lor \\neg B$, (c) $\\neg(A \\lor B) = \\neg A \\land \\neg B$, (d) $\\neg(A \\Rightarrow B) = A \\land \\neg B$, (e) $\\neg(A \\iff B) = (A \\lor B) \\land (\\neg A \\lor \\neg B) = (A \\land \\neg B) \\lor (\\neg A \\land B)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

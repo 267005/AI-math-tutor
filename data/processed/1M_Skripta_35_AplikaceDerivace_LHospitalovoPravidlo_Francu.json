@@ -1,0 +1,125 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_35_AplikaceDerivace_LHospitalovoPravidlo_Francu.pdf",
+  "hlavni_tema": "L'Hospitalovo pravidlo a užití Taylorova polynomu",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "neurcite_vyrazy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "V praxi často potřebujeme určit limitu výrazů, které vzniknou operacemi nebo složením několika spojitých funkcí. Problém nastává, pokud tyto limity 'jdou proti sobě', například $\\infty - \\infty$, $0 \\cdot \\infty$, $\\frac{0}{0}$, $\\frac{\\infty}{\\infty}$, v těchto případech mluvíme o limitách neurčitých výrazů. Výpočet limity neurčitých výrazů ve tvaru podílu lze často určit pomocí derivace užitím tvrzení, které se nazývá L'Hospitalovo pravidlo.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 7.8",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(L'Hospitalovo pravidlo pro limity typu $\\frac{0}{0}$) Nechť funkce $f(x)$ a $g(x)$ mají konečné derivace v pravém redukovaném okolí $(x_0, x_0 + \\Delta)$ bodu $x_0$ a nulové limity v bodě $x_0$ zprava, tj. $\\lim_{x \\to x_0^+} f(x) = 0$ a $\\lim_{x \\to x_0^+} g(x) = 0$. Nechť existuje limita podílu derivací $\\lim_{x \\to x_0^+} \\frac{f'(x)}{g'(x)}$ konečná nebo nekonečná. Potom existuje i limita podílu funkcí a obě limity se rovnají, tj. $$\\lim_{x \\to x_0^+} \\frac{f(x)}{g(x)} = \\lim_{x \\to x_0^+} \\frac{f'(x)}{g'(x)}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "dukaz",
+      "oznaceni": null,
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Naznačme důkaz věty pro případ $x \\to x_0^+$. Protože obě funkce mají nulové limity zprava v bodě $x_0$, můžeme jejich hodnoty v $x_0$ předeﬁnovat tak, že jsou spojité v bodě $x_0$ zprava, přičemž $f(x_0) = 0$ a $g(x_0) = 0$. Z existence limity podílu derivací plyne, že v jistém pravém ryzím okolí $(x_0, x)$ podíl je definován, a proto i jmenovatel $g'(x) \\neq 0$. Pomocí Věty o střední hodnotě pro funkce $f(x)$ a $g(x)$ na intervalu $(x_0, x)$ platí $$\\frac{f(x)}{g(x)} = \\frac{f(x) - f(x_0)}{g(x) - g(x_0)} = \\frac{f'(c_1)(x - x_0)}{g'(c_2)(x - x_0)} = \\frac{f'(c_1)}{g'(c_2)}$$ pro vhodné $c_1, c_2 \\in (x_0, x)$. Přejdeme-li k limitě $x \\to x_0$, obě čísla $c_i \\in (x_0, x)$ konvergují k $x_0$, odkud plyne naše tvrzení.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 7.9",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(L'Hospitalovo pravidlo pro limity typu $\\frac{\\infty}{\\infty}$) Nechť funkce $f(x)$ a $g(x)$ mají konečné derivace v pravém ryzím okolí bodu $x_0$ a $f(x)$ a $g(x)$ nekonečnou limitu v bodě $x_0$ zprava, tj. $\\lim_{x \\to x_0^+} |f(x)| = \\infty$ a $\\lim_{x \\to x_0^+} |g(x)| = \\infty$. Nechť existuje limita podílu derivací $\\lim_{x \\to x_0^+} \\frac{f'(x)}{g'(x)}$ konečná nebo nekonečná. Potom existuje i limita podílu funkcí a obě limity se rovnají, tj. $$\\lim_{x \\to x_0} \\frac{f(x)}{g(x)} = \\lim_{x \\to x_0} \\frac{f'(x)}{g'(x)}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 7.11 (a)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": "Použijte l'Hospitalovo pravidlo",
+      "obsah_latex": "Pomocí l'Hospitalova pravidla můžeme ověřit známé limity $\\frac{\\sin x}{x}$, $\\frac{e^x-1}{x}$, $\\frac{\\ln(1+x)}{x}$ v nule.",
+      "postup_latex": "$$\\lim_{x \\to 0} \\frac{\\sin x}{x} = \\left[\\frac{0}{0}\\right] = \\lim_{x \\to 0} \\frac{\\cos x}{1} = \\frac{1}{1} = 1$$\n$$\\lim_{x \\to 0} \\frac{e^x - 1}{x} = \\left[\\frac{0}{0}\\right] = \\lim_{x \\to 0} \\frac{e^x}{1} = \\frac{1}{1} = 1$$\n$$\\lim_{x \\to 0} \\frac{\\ln(1 + x)}{x} = \\left[\\frac{0}{0}\\right] = \\lim_{x \\to 0} \\frac{\\frac{1}{1+x}}{1} = \\frac{1}{1} = 1$$",
+      "vysledek_latex": "1"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 7.11 (b)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": "Aplikujte l'Hospitalovo pravidlo dvakrát",
+      "obsah_latex": "Spočtěte limitu: $$\\lim_{x \\to 0} \\frac{1 - \\cos x}{x^2}$$",
+      "postup_latex": "$$\\lim_{x \\to 0} \\frac{1 - \\cos x}{x^2} = \\left[\\frac{0}{0}\\right] = \\lim_{x \\to 0} \\frac{0 + \\sin x}{2x} = \\left[\\frac{0}{0}\\right] = \\lim_{x \\to 0} \\frac{\\cos x}{2} = \\frac{1}{2}$$",
+      "vysledek_latex": "\\frac{1}{2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 7.11 (c)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": "Aplikujte l'Hospitalovo pravidlo třikrát",
+      "obsah_latex": "Spočtěte limitu: $$\\lim_{x \\to \\infty} \\frac{e^x}{x^3}$$",
+      "postup_latex": "$$\\lim_{x \\to \\infty} \\frac{e^x}{x^3} = \\left[\\frac{\\infty}{\\infty}\\right] = \\lim_{x \\to \\infty} \\frac{e^x}{3x^2} = \\left[\\frac{\\infty}{\\infty}\\right] = \\lim_{x \\to \\infty} \\frac{e^x}{6x} = \\left[\\frac{\\infty}{\\infty}\\right] = \\lim_{x \\to \\infty} \\frac{e^x}{6} = \\infty$$",
+      "vysledek_latex": "\\infty"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 7.11 (e)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": "Převeďte součin na podíl",
+      "obsah_latex": "Spočtěte limitu: $$\\lim_{x \\to 0^+} (x \\cdot \\ln x)$$",
+      "postup_latex": "$$\\lim_{x \\to 0^+} x \\cdot \\ln x = \\lim_{x \\to 0^+} \\frac{\\ln x}{\\frac{1}{x}} = \\left[\\frac{-\\infty}{\\infty}\\right] = \\lim_{x \\to 0^+} \\frac{\\frac{1}{x}}{-\\frac{1}{x^2}} = \\lim_{x \\to 0^+} (-x) = 0$$",
+      "vysledek_latex": "0"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 7.11 (f)",
+      "tema": "lhospitalovo_pravidlo",
+      "metodicky_pokyn": "Převeďte na exponenciální funkci",
+      "obsah_latex": "Spočtěte limitu: $$\\lim_{x \\to \\infty} \\left(1 + \\frac{1}{x}\\right)^x$$",
+      "postup_latex": "$$\\left(1 + \\frac{1}{x}\\right)^x = e^{x \\cdot \\ln(1 + \\frac{1}{x})}$$ Substitucí $t = \\frac{1}{x}$: $$\\lim_{t \\to 0^+} \\frac{\\ln(1 + t)}{t} = \\left[\\frac{0}{0}\\right] = \\lim_{t \\to 0^+} \\frac{\\frac{1}{1+t}}{1} = 1$$",
+      "vysledek_latex": "e"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7.13",
+      "tema": "orad_maly_o",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buďte $f(x)$ a $g(x)$ funkce definované v okolí bodu $x_0$, přičemž $g(x) \\neq 0$ pro $x \\neq x_0$. Řekneme, že funkce $f(x)$ je v okolí bodu $x_0$ řádu malé o funkce $g(x)$, píšeme $f(x) = o(g(x))$, pokud limita podílu obou funkcí existuje a je nulová, tj. $$f(x) = o(g(x)) \\quad \\text{jestliže} \\quad \\lim_{x \\to x_0} \\frac{f(x)}{g(x)} = 0.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 7.15 (a)",
+      "tema": "tayloruv_polynom",
+      "metodicky_pokyn": "Použijte Taylorův polynom",
+      "obsah_latex": "Spočtěte limitu pomocí Taylorova polynomu: $$\\lim_{x \\to 0} \\frac{1 - \\cos x}{x^2}$$",
+      "postup_latex": "$$\\lim_{x \\to 0} \\frac{1 - \\left(1 - \\frac{1}{2}x^2 + o(x^2)\\right)}{x^2} = \\lim_{x \\to 0} \\frac{\\frac{1}{2}x^2 - o(x^2)}{x^2} = \\lim_{x \\to 0} \\left(\\frac{1}{2} - o(1)\\right) = \\frac{1}{2}$$",
+      "vysledek_latex": "\\frac{1}{2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 7.15 (b)",
+      "tema": "tayloruv_polynom",
+      "metodicky_pokyn": "Použijte Taylorův polynom",
+      "obsah_latex": "Spočtěte limitu pomocí Taylorova polynomu: $$\\lim_{x \\to 0} \\frac{x - \\sin x}{x^3}$$",
+      "postup_latex": "$$\\lim_{x \\to 0} \\frac{x - \\left(x - \\frac{1}{6}x^3 + o(x^3)\\right)}{x^3} = \\lim_{x \\to 0} \\frac{\\frac{1}{6}x^3 - o(x^3)}{x^3} = \\lim_{x \\to 0} \\left(\\frac{1}{6} - o(1)\\right) = \\frac{1}{6}$$",
+      "vysledek_latex": "\\frac{1}{6}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 7.15 (c)",
+      "tema": "tayloruv_polynom",
+      "metodicky_pokyn": "Použijte Taylorův polynom",
+      "obsah_latex": "Spočtěte limitu pomocí Taylorova polynomu: $$\\lim_{x \\to 0} \\frac{e^x + e^{-x} - 2}{x^2}$$",
+      "postup_latex": "$$\\lim_{x \\to 0} \\frac{\\left(1 + x + \\frac{1}{2}x^2 + o(x^2)\\right) + \\left(1 - x + \\frac{1}{2}x^2 + o(x^2)\\right) - 2}{x^2} = \\lim_{x \\to 0} \\frac{x^2 + o(x^2)}{x^2} = 1$$",
+      "vysledek_latex": "1"
+    }
+  ]
+}

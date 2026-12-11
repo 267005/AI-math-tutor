@@ -1,0 +1,12 @@
+streamlit
+openai
+sympy
+antlr4-python3-runtime
+chromadb
+pysqlite3-binary
+numpy
+scipy
+matplotlib
+pillow
+pydantic
+python-dotenv

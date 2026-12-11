@@ -1,0 +1,215 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_01_Mikulacek.pdf",
+  "hlavni_tema": "Matematika I - Opakování ze střední školy",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Lineární rovnice",
+      "tema": "linearni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Lineární rovnice v jedné neznámé je každá rovnice, která se dá zapsat ve tvaru $$ax + b = 0,$$ kde $x$ je neznámá, $a, b$ jsou reálná čísla a $a \\neq 0$. Řešením lineární rovnice je $$x = -\\frac{b}{a}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "linearni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rešte rovnici $$2x + 3 = 11$$",
+      "postup_latex": "Odčteme 3 od obou stran: $2x = 8$. Vydělíme obě strany číslem 2: $x = 4$.",
+      "vysledek_latex": "x = 4"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "linearni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Otec je třikrát starší než jeho syn. Za 12 let bude mít otec přesně dvojnásobný věk syna. Určete věk syna.",
+      "postup_latex": "Označme věk syna jako $x$. Potom věk otce je $3x$. Za 12 let: $$3x + 12 = 2(x + 12)$$ $$3x + 12 = 2x + 24 \\implies x = 12$$",
+      "vysledek_latex": "\\text{Syn má 12 let a otec má } 3 \\cdot 12 = 36 \\text{ let.}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Kvadratická rovnice",
+      "tema": "kvadraticke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Kvadratická rovnice je každá rovnice, která se dá zapsat ve tvaru $$ax^2 + bx + c = 0,$$ kde $a, b, c \\in \\mathbb{R}$, přičemž $a \\neq 0$. Řešení pomocí diskriminantu: Pro diskriminant platí $$D = b^2 - 4ac.$$ Řešení kvadratické rovnice určuje vzorec $$x_{1,2} = \\frac{-b \\pm \\sqrt{D}}{2a}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "kvadraticke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Reš kvadratickou rovnici $$x^2 - 5x + 6 = 0.$$",
+      "postup_latex": "a = 1, b = -5, c = 6. $$D = (-5)^2 - 4 \\cdot 1 \\cdot 6 = 25 - 24 = 1$$ $$x_{1,2} = \\frac{-(-5) \\pm \\sqrt{1}}{2 \\cdot 1} = \\frac{5 \\pm 1}{2}$$",
+      "vysledek_latex": "x_1 = 2, x_2 = 3"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "kvadraticke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Obdélník má délku o $3\\text{ cm}$ větší než je jeho šířka. Obsah obdélníku je $54\\text{ cm}^2$. Určete rozměry obdélníku.",
+      "postup_latex": "Označme šířku jako $x$, délka je $x + 3$. Potom $$x(x + 3) = 54 \\implies x^2 + 3x - 54 = 0.$$ Pro $a = 1, b = 3, c = -54$ dostáváme $D = 3^2 - 4 \\cdot 1 \\cdot (-54) = 225$. $$x_{1,2} = \\frac{-3 \\pm \\sqrt{225}}{2} = \\frac{-3 \\pm 15}{2}$$ tedy $x_1 = 6, x_2 = -9$. Záporné řešení nemá smysl.",
+      "vysledek_latex": "\\text{Rozměry obdélníku jsou } 6\\text{ cm a } 9\\text{ cm.}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3",
+      "tema": "kvadraticke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Reš kvadratickou rovnici $$x^2 + x + 1 = 0.$$",
+      "postup_latex": "a = 1, b = 1, c = 1. $$D = 1^2 - 4 \\cdot 1 \\cdot 1 = 1 - 4 = -3$$ Diskriminant je záporný, proto rovnice nemá reálné řešení. Můžeme však zapsat komplexní řešení: $$x_{1,2} = \\frac{-1 \\pm \\sqrt{-3}}{2} = \\frac{-1 \\pm i\\sqrt{3}}{2}$$",
+      "vysledek_latex": "x_1 = \\frac{-1 + i\\sqrt{3}}{2}, x_2 = \\frac{-1 - i\\sqrt{3}}{2}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Komplexní čísla",
+      "tema": "komplexni_cisla",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Komplexní číslo je výraz ve tvaru $$z = a + bi,$$ kde $a, b \\in \\mathbb{R}$ a $i$ je imaginární jednotka definovaná vztahem $i^2 = -1$. Číslo $a$ se nazývá reálná část $\\text{Re}(z)$ a číslo $b$ imaginární část $\\text{Im}(z)$. Základní operace pro $z_1 = a + bi, z_2 = c + di$: součet $z_1 + z_2 = (a + c) + (b + d)i$, rozdíl $z_1 - z_2 = (a - c) + (b - d)i$, součin $z_1 \\cdot z_2 = (ac - bd) + (ad + bc)i$, podíl $\\frac{z_1}{z_2} = \\frac{(a + bi)(c - di)}{c^2 + d^2}$. Komplexně sdružené číslo: $\\overline{z} = a - bi$. Absolutní hodnota: $|z| = \\sqrt{a^2 + b^2}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad",
+      "tema": "komplexni_cisla",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $z_1 = 3 + 4i$, $z_2 = 1 - 2i$. Spočítejte základní operace a podíl.",
+      "postup_latex": "$$z_1 + z_2 = 4 + 2i, \\quad z_1 - z_2 = 2 + 6i, \\quad z_1 \\cdot z_2 = 11 - 2i$$ $$\\frac{z_1}{z_2} = -1 + 2i, \\quad \\overline{z_1} = 3 - 4i, \\quad |z_1| = 5$$",
+      "vysledek_latex": "z_1 + z_2 = 4 + 2i, \\quad z_1 - z_2 = 2 + 6i, \\quad z_1 \\cdot z_2 = 11 - 2i, \\quad \\frac{z_1}{z_2} = -1 + 2i"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Exponenciální rovnice",
+      "tema": "exponencialni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Exponenciální rovnice je taková rovnice, v níž se neznámá nachází v exponentu. Při řešení se využívají vlastnosti mocnin: $$a^m \\cdot a^n = a^{m+n}, \\quad \\frac{a^m}{a^n} = a^{m-n}, \\quad (a^m)^n = a^{mn}, \\quad a^0 = 1 (a \\neq 0), \\quad a^{-n} = \\frac{1}{a^n}, \\quad \\sqrt[n]{a^m} = a^{\\frac{m}{n}}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "exponencialni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Reš rovnici $$4^{\\sqrt{x+1}} = 64 \\cdot 2^{\\sqrt{x+1}}.$$",
+      "postup_latex": "Podmínky řešitelnosti: $x + 1 \\ge 0 \\implies x \\ge -1$. Převedeme na společný základ: $$(2^2)^{\\sqrt{x+1}} = 2^6 \\cdot 2^{\\sqrt{x+1}} \\implies 2^{2\\sqrt{x+1}} = 2^{6+\\sqrt{x+1}}$$ Porovnáme exponenty: $$2\\sqrt{x+1} = 6 + \\sqrt{x+1} \\implies \\sqrt{x+1} = 6 \\implies x + 1 = 36 \\implies x = 35$$",
+      "vysledek_latex": "x = 35"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "exponencialni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Reš rovnici $$16\\sqrt{2} = 2^{2x-1}.$$",
+      "postup_latex": "$$2^4 \\cdot 2^{1/2} = 2^{2x-1} \\implies 2^{9/2} = 2^{2x-1}$$ Porovnáme exponenty: $$\\frac{9}{2} = 2x - 1 \\implies 2x = \\frac{11}{2} \\implies x = \\frac{11}{4}$$",
+      "vysledek_latex": "x = \\frac{11}{4}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3",
+      "tema": "exponencialni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Reš rovnici $$3^{2x} - 7 \\cdot 3^x + 12 = 0.$$",
+      "postup_latex": "Substituce $y = 3^x$: $$y^2 - 7y + 12 = 0 \\implies y_1 = 3, y_2 = 4$$ Zpětná substituce: $3^x = 3 \\implies x = 1$, nebo $3^x = 4 \\implies x = \\log_3 4$.",
+      "vysledek_latex": "x = 1 \\text{ nebo } x = \\log_3 4"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4",
+      "tema": "exponencialni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Reš rovnici $$e^{2x} = 0.$$",
+      "postup_latex": "Exponenciální funkce $e^t > 0$ pro všechna reálná $t$. Výraz $e^{2x}$ nemůže být nulový.",
+      "vysledek_latex": "\\text{Rovnice nemá řešení v množině reálných ani komplexních čísel.}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Logaritmické rovnice",
+      "tema": "logaritmicke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Logaritmická rovnice je taková rovnice, v níž se neznámá nachází v logaritmu. Základní vlastnosti logaritmů: $$\\log_a 1 = 0, \\quad \\log_a a = 1, \\quad \\log_a(xy) = \\log_a x + \\log_a y, \\quad \\log_a\\left(\\frac{x}{y}\\right) = \\log_a x - \\log_a y, \\quad \\log_a(x^n) = n \\cdot \\log_a x, \\quad \\log_a x = \\frac{\\log_b x}{\\log_b a}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "logaritmicke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Reš rovnici $$\\log_2(x - 1) = 3.$$",
+      "postup_latex": "Podmínka: $x - 1 > 0 \\implies x > 1$. Řešení: $$x - 1 = 2^3 = 8 \\implies x = 9.$$",
+      "vysledek_latex": "x = 9"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "logaritmicke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Reš rovnici $$\\log_5(2x + 3) = \\log_5(x + 9). $$",
+      "postup_latex": "Podmínky: $2x + 3 > 0 \\implies x > -\\frac{3}{2}$, $x + 9 > 0 \\implies x > -9$. Společná podmínka: $x > -\\frac{3}{2}$. Logaritmy mají stejný základ a jsou rovny, proto $$2x + 3 = x + 9 \\implies x = 6.$$",
+      "vysledek_latex": "x = 6"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3",
+      "tema": "logaritmicke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Reš rovnici $$\\ln(x^2) = 2 \\ln x.$$",
+      "postup_latex": "Podmínka: $x > 0$. Platí vzorec $\\ln(x^2) = 2 \\ln x$. Tedy rovnice je totožnost.",
+      "vysledek_latex": "\\text{Každé } x > 0."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4",
+      "tema": "logaritmicke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Reš rovnici $$\\log_{10}(x) + \\log_{10}(x - 9) = 1.$$",
+      "postup_latex": "Podmínky: $x > 0, x - 9 > 0 \\implies x > 9$. Využijeme vlastnost $\\log m + \\log n = \\log(mn)$: $$\\log_{10}(x(x - 9)) = 1 \\implies x(x - 9) = 10$$ $$x^2 - 9x - 10 = 0, \\quad D = (-9)^2 - 4 \\cdot 1 \\cdot (-10) = 121$$ $$x_{1,2} = \\frac{9 \\pm 11}{2} \\implies x_1 = -1, x_2 = 10$$ Platí jen $x = 10$.",
+      "vysledek_latex": "x = 10"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "definicni_obor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete definiční obor v reálném oboru následující funkce: $$f(x) = \\frac{\\sqrt{x^2 - 2x + 4}}{\\ln(x^2 - 4)}$$",
+      "postup_latex": "Určíme podmínky pro odmocninu a jmenovatel s logaritmem.",
+      "vysledek_latex": "x \\in (-\\infty, -\\sqrt{5}) \\cup (-\\sqrt{5}, -2) \\cup (2, \\sqrt{5}) \\cup (\\sqrt{5}, \\infty)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Načrtněte graf následující funkce a určete její vlastnosti: $$f(x) = x^2 - 5x + 6$$",
+      "postup_latex": "Vrchol paraboly, průsečíky s osami.",
+      "vysledek_latex": "V = [2,5; -0,25], \\text{Průsečíky s osou } x: P_1 = [2; 0], P_2 = [3; 0], \\text{Průsečík s osou } y: P = [0; 6]"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4",
+      "tema": "komplexni_cisla",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte podíl dvou následujících komplexních čísel: $$\\frac{z_1}{z_2} = \\frac{3 + 4i}{1 - 2i}$$",
+      "postup_latex": "$$\\frac{3 + 4i}{1 - 2i} = \\frac{3 + 4i}{1 - 2i} \\cdot \\frac{1 + 2i}{1 + 2i} = \\frac{(3 + 4i)(1 + 2i)}{1^2 - (-2)^2} = \\frac{3 + 6i + 4i + 8i^2}{1 + 4} = \\frac{-5 + 10i}{5} = -1 + 2i$$",
+      "vysledek_latex": "-1 + 2i"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5",
+      "tema": "nerovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte následující nerovnici: $$\\log(1 - 2x) \\ge 0$$",
+      "postup_latex": "Podmínka $1 - 2x > 0 \\implies x < \\frac{1}{2}$. Úprava na $\\log(1 - 2x) \\ge \\log(1) \\implies 1 - 2x \\ge 1 \\implies x \\le 0$.",
+      "vysledek_latex": "x \\in (-\\infty; 0\\rangle"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_42_PrimitivniFunkce_IntegraceDalsichTypuFunkci_Francu.pdf",
+  "hlavni_tema": "Integrace dalšich typů funkcí",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "integrace_goniometrickych_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řadu funkcí lze integrovat tím, že vhodnou substitucí je převedeme na funkce racionální, které už integrovat umíme (pokud najdeme kořeny polynomu ve jmenovateli). Uvedeme několik typů funkcí, které lze takto integrovat. Integrace funkcí typu $\\int \\cos^m x \\cdot \\sin^n x \\, dx$. Je to speciální případ funkcí typu $R(\\cos x, \\sin x)$, kde $R(u, v)$ je racionální funkce. Pomocí vztahu $\\sin^2 x + \\cos^2 x = 1$ lze součin převést na typ $\\sin^k x \\cdot \\cos x$ nebo $\\cos^k x \\cdot \\sin x$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.31",
+      "tema": "integrace_goniometrickych_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete primitivní funkci $3 \\int \\sin^3 x \\cos^2 x \\, dx$.",
+      "postup_latex": "Mocnina funkce $\\sin x$ je lichá, zvolíme substituci $\\cos x = t$, $dt = -\\sin x \\, dx$. \\int \\sin^3 x \\cos^2 x \\, dx = \\int (1 - \\cos^2 x)\\cos^2 x \\cdot \\sin x \\, dx = \\int (1 - t^2)t^2 (-dt) = \\int (t^4 - t^2) \\, dt = \\frac{t^5}{5} - \\frac{t^3}{3} + c",
+      "vysledek_latex": "$$\\frac{\\cos^5 x}{5} - \\frac{\\cos^3 x}{3} + c$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.32",
+      "tema": "integrace_goniometrickych_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete primitivní funkci $$\\int \\sin^4 x \\cos^5 x \\, dx$$.",
+      "postup_latex": "Mocnina $\\cos x$ je lichá, zvolíme substituci $\\sin x = t$, $dt = \\cos x \\, dx$. \\int \\sin^4 x \\cos^5 x \\, dx = \\int \\sin^4 x (1-\\sin^2 x)^2 \\cos x \\, dx = \\int t^4(1-t^2)^2 \\, dt = \\int (t^4 - 2t^6 + t^8) \\, dt = \\frac{t^5}{5} - \\frac{2t^7}{7} + \\frac{t^9}{9} + c",
+      "vysledek_latex": "$$\\frac{\\sin^5 x}{5} - \\frac{2\\sin^7 x}{7} + \\frac{\\sin^9 x}{9} + c$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.33",
+      "tema": "integrace_goniometrickych_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete primitivní funkci $$\\int \\sin^2 x \\cos^4 x \\, dx$$.",
+      "postup_latex": "Mocniny obou funkcí jsou sudé. Pomocí vzorců pro dvojnásobný úhel dostáváme poloviční mocniny.",
+      "vysledek_latex": "$$\\frac{x}{16} - \\frac{\\sin(4x)}{64} + \\frac{\\sin^3(2x)}{48} + c$$"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "integrace_racionalnich_funkci_goniometrickych",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Integrace funkcí typu $R(\\cos x, \\sin x)$. Jedná se o funkce, které dostaneme tak, že v racionální funkci $R(u, v)$ nahradíme $u$ funkcí $\\cos x$ a $v$ funkcí $\\sin x$. Ve všech případech lze užít univerzální substituci $z = \\operatorname{tg} \\frac{x}{2}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.34",
+      "tema": "integrace_racionalnich_funkci_goniometrickych",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete primitivní funkci $$\\int \\frac{\\sin x}{\\cos x} \\, dx$$.",
+      "postup_latex": "Příklad řešitelný všemi čtyřmi substitucemi (např. substituce $t = \\cos x$, $dt = -\\sin x \\, dx$).",
+      "vysledek_latex": "$$-\\ln |\\cos x| + c$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.35",
+      "tema": "integrace_racionalnich_funkci_goniometrickych",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete primitivní funkci $$\\int \\frac{1}{\\cos x} \\, dx$$.",
+      "postup_latex": "Racionální funkce $R(u, v) = 1/u$ je lichá v proměnné $u$, použijeme substituci $t = \\sin x$, $dt = \\cos x \\, dx$.",
+      "vysledek_latex": "$$\\ln \\left| \\frac{1 + \\sin x}{\\cos x} \\right| + c$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.36",
+      "tema": "integrace_racionalnich_funkci_goniometrickych",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete primitivní funkci $$\\int \\frac{1 + \\cos^2 x}{\\cos^4 x} \\, dx$$.",
+      "postup_latex": "Funkce splňuje podmínku $R(-u, -v) = R(u, v)$, použijeme substituci $\\operatorname{tg} x = t$.",
+      "vysledek_latex": "$$2 \\operatorname{tg} x + \\frac{\\operatorname{tg}^3 x}{3} + c$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.37",
+      "tema": "integrace_racionalnich_funkci_goniometrickych",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete primitivní funkci $$\\int \\frac{1 - \\sin x + \\cos x}{5 \\cos x \\sin x} \\, dx$$.",
+      "postup_latex": "Funkce nesplňuje žádnou ze speciálních podmínek, nutno užít substituci $\\operatorname{tg} \\frac{x}{2} = t$. Rozkladem na parciální zlomky.",
+      "vysledek_latex": "$$\\frac{2}{5} \\ln \\left| \\frac{\\sin \\frac{x}{2}}{\\cos \\frac{x}{2} + \\sin \\frac{x}{2}} \\right| + c$$"
+    }
+  ]
+}

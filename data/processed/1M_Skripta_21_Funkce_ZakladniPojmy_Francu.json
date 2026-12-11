@@ -1,0 +1,62 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_21_Funkce_ZakladniPojmy_Francu.pdf",
+  "hlavni_tema": "Funkce a jejich vlastnosti",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.3",
+      "tema": "suda_a_licha_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řekněme, že množina $M \\subset \\mathbb{R}$ je symetrická, pokud: $x \\in M$ právě když $-x \\in M$. Funkci $f : \\mathbb{R} \\to \\mathbb{R}$ nazveme sudou, pokud definiční obor $D(f)$ je symetrická množina a platí $f(-x) = f(x)$ pro každé $x \\in D(f)$. Funkci $f : \\mathbb{R} \\to \\mathbb{R}$ nazveme lichou, pokud definiční obor $D(f)$ je symetrická množina a platí $f(-x) = -f(x)$ pro každé $x \\in D(f)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.5",
+      "tema": "periodicka_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť existuje kladné číslo $p$ takové, že (a) definiční obor funkce $f$ je množina ,,periodická“, tj. $x \\in D(f) \\Leftrightarrow x + p \\in D(f)$. (b) platí $f(x + p) = f(x)$ pro všechna $x \\in D(f)$. Potom řekneme, že funkce $f$ je periodická s periodou $p$, zkráceně funkce $f$ je $p$-periodická.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.7",
+      "tema": "omezene_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f$ funkce a $M \\subset D(f)$. Řekněme, že funkce $f$ je (a) zdola omezená na $M$, jestliže existuje $K \\in \\mathbb{R}$ takové, že pro všechna $x \\in M$ je $f(x) \\ge K$. (b) shora omezená na $M$, jestliže existuje $L \\in \\mathbb{R}$ takové, že pro všechna $x \\in M$ je $f(x) \\le L$. (c) omezená na $M$, je-li na $M$ současně zdola omezená i shora omezená. (d) neomezená na $M$, není-li na $M$ omezená zdola nebo shora.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.9",
+      "tema": "rostouci_a_klesajici_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f$ funkce a $I \\subset D(f)$ interval. Řekněme, že funkce $f$ je (a) rostoucí na $I$, jestliže pro každé $x_1, x_2 \\in I$ platí $x_1 < x_2 \\Rightarrow f(x_1) < f(x_2)$, (b) neklesající na $I$, jestliže pro každé $x_1, x_2 \\in I$ platí $x_1 < x_2 \\Rightarrow f(x_1) \\le f(x_2)$, (c) klesající na $I$, jestliže pro každé $x_1, x_2 \\in I$ platí $x_1 < x_2 \\Rightarrow f(x_1) > f(x_2)$, (d) nerostoucí na $I$, jestliže pro každé $x_1, x_2 \\in I$ platí $x_1 < x_2 \\Rightarrow f(x_1) \\ge f(x_2)$, (e) konstantní na $I$, jestliže pro každé $x_1, x_2 \\in I$ platí $f(x_1) = f(x_2)$, (f) monotónní na $I$, jestliže je neklesající na $I$ nebo nerostoucí na $I$, (g) ryze monotónní na $I$, jestliže je rostoucí na $I$ nebo klesající na $I$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.11",
+      "tema": "konvexni_a_konkavni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f$ funkce a $I \\subset D(f)$ interval. Řekněme, že funkce $f$ je na intervalu $I$ (a) konvexní, jestliže pro všechna $x_0, x_1 \\in I$, $x_0 < x_1$ a všechna $t \\in (0, 1)$ platí $f((1-t)x_0 + tx_1) \\le (1-t)f(x_0) + tf(x_1)$, (b) ryze konvexní, jestliže pro všechna $x_0, x_1 \\in I$, $x_0 < x_1$ a všechna $t \\in (0, 1)$ platí $f((1-t)x_0 + tx_1) < (1-t)f(x_0) + tf(x_1)$, (c) konkávní, jestliže pro všechna $x_0, x_1 \\in I$, $x_0 < x_1$ a všechna $t \\in (0, 1)$ platí $f((1-t)x_0 + tx_1) \\ge (1-t)f(x_0) + tf(x_1)$, (d) ryze konkávní, jestliže pro všechna $x_0, x_1 \\in I$, $x_0 < x_1$ a všechna $t \\in (0, 1)$ platí $f((1-t)x_0 + tx_1) > (1-t)f(x_0) + tf(x_1)$, (e) Bod $x = a$ nazveme inflexním bodem funkce $f(x)$, jestliže v levém okolí bodu $a$ je funkce $f(x)$ konvexní a v pravém okolí konkávní, nebo naopak.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.14",
+      "tema": "algebraicke_a_transcendentni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkci $y = f(x)$ nazveme algebraickou, jestliže je určena rovnicí $P(x,y) = 0$, kde $P(x,y)$ je polynom v proměnných $x, y$. Algebraické funkce dělíme na podskupiny: (a) racionální funkce celistvé zvané polynomy, česky mnohočleny... (b) racionální funkce lomené... (c) iracionální funkce... Analytické funkce, které nejsou algebraické, nazýváme transcendentní.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

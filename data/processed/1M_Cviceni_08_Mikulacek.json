@@ -1,0 +1,107 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_08_Mikulacek.pdf",
+  "hlavni_tema": "Základní elementární funkce",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice exponenciální funkce",
+      "tema": "exponencialni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $a$ je kladné reálné číslo různé od 1. Potom funkci $f(x) = a^x$ s definičním oborem $\\mathbb{R}$ a oborem hodnot $(0, \\infty)$ nazveme exponenciální funkce se základem $a$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "exponencialni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vlastnosti exponenciální funkce:\n- nejčastěji se užívá přirozená exponenciální funkce $e^x$ se základem $a = e$\n- funkce $a^x$ je pro každé kladné $a \\neq 0$ omezená zdola a neomezená shora\n  - pro $a > 1$ je rostoucí a pro $0 < a < 1$ klesající na celém $\\mathbb{R}$\n- funkce je na celém $\\mathbb{R}$ ryze konvexní\n- platí následující rovnosti:\n$$a^{x+y} = a^x \\cdot a^y, \\quad a^{x-y} = \\frac{a^x}{a^y}, \\quad (a^x)^y = a^{xy}, \\quad a^{x/y} = \\sqrt[y]{a^x} \\quad (y \\neq 0)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice logaritmické funkce",
+      "tema": "logaritmicka_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $a \\in \\mathbb{R}$, $a > 0$, $a \\neq 1$. Inverzní funkce k funkci $f(x) = a^x$ se nazývá logaritmická funkce o základu $a$. Značíme $f(x) = \\log_a(x)$ nebo bez závorek $f(x) = \\log_a x$. Jsou definovány na intervalu $(0, \\infty)$ s oborem hodnot $(-\\infty, \\infty)$ a platí\n$$\\log_a x = y \\iff x = a^y.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "logaritmicka_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "- přirozený logaritmus má základ $a = e$ a značíme ho $\\ln_x x \\equiv \\log_e x$\n- dekadický logaritmus má základ $a = 10$\n- nechť $a \\in (0, 1) \\cup (1, \\infty)$\n  - logaritmické funkce $f(x) = \\log_a x$ jsou definovány jen pro kladná čísla $x$\n  - pro $a > 1$ jsou to funkce rostoucí a ryze konkávní\n  - pro $0 < a < 1$ jsou to funkce klesající a ryze konvexní\n- významné hodnoty jsou: $\\log_a 1 = 0$, $\\log_a a = 1$, $\\log_a \\left(\\frac{1}{a}\\right) = -1$\n- platí následující rovnosti\n$$\\log_a(xy) = \\log_a x + \\log_a y, \\quad \\log_a\\left(\\frac{x}{y}\\right) = \\log_a x - \\log_a y, \\quad \\log_a(x^p) = p \\cdot \\log_a x$$\n- nechť $a, b \\in (0, 1) \\cup (1, \\infty)$, $a^x = e^{x \\ln a}$, $b^x = e^{x \\ln b}$, pak pro $\\forall x$ platí\n$$\\log_b x = \\frac{\\log_a x \\ln a}{\\ln b}$$\n(upraveno z OCR: $\\log_b x = \\frac{\\log_a x}{\\ln b} \\ln a$)",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice obecné mocninné funkce",
+      "tema": "obecna_mocnina",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $p \\in \\mathbb{R}$. Funkce $f(x) = x^p$ je definována vztahem $x^p = e^{p \\ln(x)}$ pro všechna kladná čísla $x \\in \\mathbb{R}^+ = (0, \\infty)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "obecna_mocnina",
+      "metodicky_pokyn": null,
+      "obsah_latex": "- nechť $p \\in \\mathbb{R}$, obecná mocninná funkce $f(x) = x^p$ má pro $x \\in (0, \\infty)$ vlastnosti:\n  - rostoucí v případě $p > 0$ a klesající v případě $p < 0$\n  - ryze konvexní pro $p > 1$ a pro $p < 0$, pro $0 < p < 1$ je ryze konkávní\n  - $(xy)^p = x^p \\cdot y^p, \\quad \\left(\\frac{x}{y}\\right)^p = \\frac{x^p}{y^p}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": "Sestrojte grafy následujících funkcí",
+      "obsah_latex": "(a) $f(x) = -3^{-x}$\n(b) $f(x) = 3^{x-1} + 2$\n(c) $f(x) = |3^{|x+1|} - 5|$\n(d) $f(x) = \\pi^{x-1}$\n(e) $f(x) = \\left|\\left(\\frac{1}{3}\\right)^{2-x} - 1\\right|$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": "Sestrojte grafy následujících funkcí",
+      "obsah_latex": "(a) $f(x) = \\log x^2$\n(b) $f(x) = \\log(x - 1) + 3$\n(c) $f(x) = |\\log |x||$\n(d) $f(x) = |\\log(3 - x) - 5|\n(e) $f(x) = \\log\\left(\\frac{1}{x}\\right) - 1$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 3",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": "Sestrojte grafy následujících funkcí",
+      "obsah_latex": "(a) $f(x) = (x - 2)^3 - 1$\n(b) $f(x) = |-(x - 2)^5 - 5|\n(c) $f(x) = \\frac{1}{x - 1} + 2$\n(d) $f(x) = (|x|)^{-1} - 1$\n(e) $f(x) = -1 - \\frac{1}{(x + 2)^2}$\n(f) $f(x) = \\sqrt[5]{(x - 1)^3} + 7$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": "Sestrojte grafy následujících funkcí",
+      "obsah_latex": "(a) $f(x) = 2 \\sin x$\n(b) $f(x) = \\sin \\frac{x}{2}$\n(c) $f(x) = \\sin^2 x$\n(d) $f(x) = \\sin |x|$\n(e) $f(x) = 1 + 2 \\sin\\left(x - \\frac{\\pi}{2}\\right)$\n(f) $f(x) = -\\frac{3}{2} \\sin\\left(3x + \\frac{\\pi}{4}\\right)$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 5",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": "Sestrojte grafy následujících funkcí",
+      "obsah_latex": "(a) $f(x) = \\frac{\\pi}{2} - \\arcsin(x - 3)$\n(b) $f(x) = \\operatorname{arctg}(x - 2) - 1$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

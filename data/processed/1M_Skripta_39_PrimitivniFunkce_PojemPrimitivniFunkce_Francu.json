@@ -1,0 +1,44 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_39_PrimitivniFunkce_PojemPrimitivniFunkce_Francu.pdf",
+  "hlavni_tema": "Primitivní funkce",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 8.1",
+      "tema": "primitivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f(x)$ funkce definovaná na intervalu $(a, b)$. Potom funkci $F(x)$ definovanou na stejném intervalu nazveme funkcí primitivní k funkci $f(x)$ na intervalu $(a, b)$, jestliže $F(x)$ má derivaci $F'(x)$ v každém bodě intervalu a platí $F'(x) = f(x), \\quad \\forall x \\in (a, b)$. Skutečnost, že $F(x)$ je primitivní funkcí k funkci $f(x)$ zapisujeme $F(x) = \\int f(x) \\, dx$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.2",
+      "tema": "existence_primitivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Jestliže funkce $f(x)$ je spojitá na intervalu $(a, b)$, potom existuje funkce $F(x)$, která je primitivní k $f(x)$ na stejném intervalu $(a, b)$. Primitivních funkcí k dané spojité funkci je nekonečně mnoho, liší se o aditivní konstantu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.4",
+      "tema": "vlastnosti_primitivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $F(x)$ je primitivní funkce k funkci $f(x)$ na intervalu $I$.\n(a) Jestliže $f(x)$ je kladná na $I$, potom $F(x)$ je rostoucí na $I$.\n(b) Jestliže $f(x)$ je záporná na $I$, potom $F(x)$ je klesající na $I$.\n(c) Jestliže $f(x)$ je rostoucí na $I$, potom $F(x)$ je ryze konvexní na $I$.\n(d) Jestliže $f(x)$ je klesající na $I$, potom $F(x)$ je ryze konkávní na $I$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "zakladni_primitivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro mocninu platí vzorec:\n$$\\int x^p \\, dx = \\frac{x^{p+1}}{p + 1} + c, \\quad x \\in (0, \\infty)$$\nkterý má smysl, pokud $p + 1 \\neq 0$, tj. $p \\neq -1$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

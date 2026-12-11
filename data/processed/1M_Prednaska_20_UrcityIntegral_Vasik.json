@@ -1,0 +1,278 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_20_UrcityIntegral_Vasik.pdf",
+  "hlavni_tema": "Určitý integrál",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "zakladni_uloha_integralniho_poctu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro danou spojitou a nezápornou funkci $f$ na $\\langle a, b \\rangle$ nalézti plošný obsah jejího podgrafu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 20.1",
+      "tema": "riemannuv_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f$ je spojitá nezáporná funkce na $\\langle a, b \\rangle$, $D_n$ libovolná posloupnost dělení intervalu $\\langle a, b \\rangle$ taková, že $\\lim_{n\\to\\infty} \\|D_n\\| = 0$, $V_n$ libovolná posloupnost výběrů reprezentantů. Pak existuje limita $k = \\lim_{n\\to\\infty} R(f, D_n, V_n)$ a tato limita nezávisí na volbě posloupností $D_n$ a $V_n$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 20.1",
+      "tema": "riemannuv_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Číslo $K$ z předchozí věty nazýváme Riemannovým integrálem funkce $f$ na $\\langle a, b \\rangle$, značíme $K = \\int_a^b f(x)\\,dx$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 20.2",
+      "tema": "leibniz-newtonova_formule",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Leibniz-Newtonova formule). Nechť $f$ je spojitá na $\\langle a, b \\rangle$, $F(x)$ primitivní funkce k $f$. Pak platí $\\int_a^b f(x)\\,dx = F(b) - F(a)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 20.1",
+      "tema": "urcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int_{-1}^2 (x^2 + x)\\,dx",
+      "postup_latex": "= \\left[ \\frac{x^3}{3} + \\frac{x^2}{2} \\right]_{-1}^2 = \\left( \\frac{8}{3} + \\frac{4}{3} \\right) - \\left( -\\frac{1}{3} + \\frac{1}{2} \\right)",
+      "vysledek_latex": "\\frac{9}{2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": null,
+      "tema": "urcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int_0^{\\frac{\\pi}{2}} \\cos x\\,dx",
+      "postup_latex": "= [\\sin x]_0^{\\frac{\\pi}{2}} = \\sin \\frac{\\pi}{2} - \\sin 0",
+      "vysledek_latex": "1"
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 20.1",
+      "tema": "vypocet_urciteho_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Postup při výpočtu určitého integrálu $\\int_a^b f(x)\\,dx$: (1) Spocteme neurčitý integrál $F(x) = \\int f(x)\\,dx$. (2) Dosadíme meze do $F(x)$ a odečteme, tj. $\\int_a^b f(x)\\,dx = F(b) - F(a) = [F(x)]_a^b$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 20.3",
+      "tema": "vlastnosti_urciteho_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $a < c < b$. Pak $\\int_a^b f(x)\\,dx = \\int_a^c f(x)\\,dx + \\int_c^b f(x)\\,dx$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 20.2",
+      "tema": "vlastnosti_urciteho_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Klademe $\\int_b^a f(x)\\,dx = -\\int_a^b f(x)\\,dx$. Tedy přehozením mezí změníme znaménko.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 20.3",
+      "tema": "substituce_v_urcitem_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int_a^b f[\\varphi(x)] \\cdot \\varphi'(x)\\,dx = \\int_\\alpha^beta f(t)\\,dt, \\text{ kde } \\varphi(x) = t, \\alpha = \\varphi(a), \\beta = \\varphi(b). \\text{ Tedy u substituce se nemusíme vracet od } t \\text{ zpět k } x\\text{, pokud přepočítáme meze.}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 20.2",
+      "tema": "substituce_v_urcitem_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int_0^1 x \\arctan x\\,dx",
+      "postup_latex": "\\begin{vmatrix} u' = x, & u = \\frac{x^2}{2} \\\\ v = \\arctan x, & v' = \\frac{1}{1+x^2} \\end{vmatrix} = \\left[ \\frac{x^2}{2} \\arctan x \\right]_0^1 - \\frac{1}{2} \\int_0^1 \\frac{x^2}{1+x^2}\\,dx = \\frac{1}{2} \\cdot \\frac{\\pi}{4} - \\frac{1}{2} \\int_0^1 \\frac{(x^2+1)-1}{x^2+1}\\,dx = \\frac{\\pi}{8} - \\frac{1}{2} \\int_0^1 \\left( 1 - \\frac{1}{1+x^2} \\right)\\,dx = \\frac{\\pi}{8} - \\frac{1}{2} [x - \\arctan x]_0^1 = \\frac{\\pi}{8} - \\frac{1}{2} \\left( 1 - \\frac{\\pi}{4} \\right)",
+      "vysledek_latex": "\\frac{\\pi}{4} - \\frac{1}{2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": null,
+      "tema": "substituce_v_urcitem_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int_{\\pi/6}^{\\pi/2} \\frac{(1-\\sin^2 x)\\cos x}{\\sin^2 x}\\,dx",
+      "postup_latex": "\\begin{vmatrix} \\sin x = t \\\\ \\cos x\\,dx = dt \\end{vmatrix} = \\int_{1/2}^1 \\frac{1-t^2}{t^2}\\,dt = \\left[ -\\frac{1}{t} - t \\right]_{1/2}^1 = \\left( -\\frac{1}{1} - 1 \\right) - \\left( -\\frac{1}{\\frac{1}{2}} - \\frac{1}{2} \\right) = -2 - \\left( -\\frac{5}{2} \\right)",
+      "vysledek_latex": "\\frac{1}{2}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": null,
+      "tema": "urcity_integral",
+      "metodicky_pokyn": "D.ú.",
+      "obsah_latex": "\\int_0^{\\pi/2} \\sin^3 x \\cos^2 x\\,dx",
+      "postup_latex": null,
+      "vysledek_latex": "\\frac{1}{3} - \\frac{1}{5}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": null,
+      "tema": "urcity_integral",
+      "metodicky_pokyn": "D.ú.",
+      "obsah_latex": "\\int_{\\ln 2}^{\\ln 3} \\frac{e^x}{e^{2x}-1}\\,dx",
+      "postup_latex": null,
+      "vysledek_latex": "\\frac{1}{2} \\left( \\ln \\frac{1}{2} - \\ln \\frac{1}{3} \\right)"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": null,
+      "tema": "urcity_integral",
+      "metodicky_pokyn": "D.ú.",
+      "obsah_latex": "\\int_1^9 \\frac{dx}{1+\\sqrt{x}}",
+      "postup_latex": null,
+      "vysledek_latex": "4 - 2 \\ln 2"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": null,
+      "tema": "urcity_integral",
+      "metodicky_pokyn": "D.ú.",
+      "obsah_latex": "\\int_4^5 \\frac{\\sqrt{x-4}}{1+\\sqrt{x-4}}\\,dx",
+      "postup_latex": null,
+      "vysledek_latex": "2 \\ln 2 - 1"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "aplikace_urciteho_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Aplikace určitého integrálu: (a) obsah rovinné množiny $P = \\int_a^b f(x)\\,dx$; (a2) $P = \\int_a^b (f(x) - g(x))\\,dx$; (a3) Je-li $f$ dána parametricky rovnicemi $x = \\varphi(t), y = \\psi(t), t \\in \\langle \\alpha, \\beta \\rangle$, tak $P = \\int_\\alpha^\\beta |\\psi(t) \\cdot \\varphi'(t)|\\,dt$. (b) délka křivky $C$, jež je grafem funkce $f(x)$: $L(C) = \\int_a^b \\sqrt{1 + (f'(x))^2}\\,dx$, $L(C) = \\int_\\alpha^\\beta \\sqrt{(\\varphi'(t))^2 + (psi'(t))^2}\\,dt$. (c) objem rotujícího tělesa vzniklého rotací spojité nezáporné funkce $f(x)$ kolem osy $x$: $V = \\pi \\int_a^b f^2(x)\\,dx$, $V = \\pi \\int_\\alpha^\\beta \\psi^2(t)\\varphi'(t)\\,dt$. Při rotaci kolem osy $y$ je $V = 2\\pi \\int_a^b x f(x)\\,dx$. (d) obsah pláště rotujícího tělesa rotací kolem osy $x$: $S = 2\\pi \\int_a^b f(x)\\sqrt{1+(f'(x))^2}\\,dx$, $S = 2\\pi \\int_\\alpha^\\beta \\psi(t)\\sqrt{(\\varphi'(t))^2 + (\\psi'(t))^2}\\,dt$. Rotace kolem osy $y$: $S = 2\\pi \\int_a^b x\\sqrt{1+(f'(x))^2}\\,dx$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 20.4",
+      "tema": "numericky_vypocet_urciteho_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Numerický výpočet určitého integrálu $\\int_a^b f(x)\\,dx$, kde $\\int f(x)\\,dx$ je vyšší funkce nebo výpočet neurčitého integrálu je obtížný problém. Např.: $\\int_{-1}^1 e^{-x^2}\\,dx$ ($\\int e^{-x^2}\\,dx$ je vyšší funkce). Numerická metoda: např. obdélníkové pravidlo. Diskretizace: $a = x_0 < x_1 < \\dots < x_n = b$. V každém intervalu $\\langle x_{i-1}, x_i \\rangle$ vybereme $\\xi_i$ a podgraf funkce $f$ nahradíme polygonem sestrojeným z obdélníků o podstavách $(x_i - x_{i-1})$ a výškách $f(\\xi_i)$. Pro dostatečně velké $n$ dosáhneme požadované přesnosti. Realizace na počítači. Podobně tzv. lichoběžníkové pravidlo, paravolické (Simpsonovo).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Poznámka 20.5",
+      "tema": "vety_o_stredni_hodnote",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Věty o střední hodnotě: (a) Lagrangeova (o střední hodnotě diferenciálního počtu): Nechť $f$ je spojitá funkce na $\\langle a, b \\rangle$ taková, že $f$ má vlastní derivaci v každém bodě intervalu $(a, b)$. Pak existuje takové číslo $c \\in (a, b)$, že $f'(c) = \\frac{f(b)-f(a)}{b-a}$. Tedy existuje alespoň jeden vnitřní bod $c \\in (a, b)$, v němž je tečna $t$ rovnoběžná se sečnou $s$ určenou body $[a, f(a)], [b, f(b)]$. (b) Věta o střední hodnotě integrálního počtu: Nechť $f$ je spojitá na $\\langle a, b \\rangle$. Pak existuje $c \\in \\langle a, b \\rangle$, že $\\int_a^b f(x)\\,dx = f(c) \\cdot (b-a)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 20.6",
+      "tema": "metoda_monte_carlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Metoda Monte Carlo (výpočet $\\int_a^b f(x)\\,dx$). $P = \\int_a^b f(x)\\,dx$ je vyšrafovaná plocha podgrafu funkce $f$. Podgraf vložíme do obdélníku o stranách $r, s$. Jeho plochu známe, $P_{obd} = r \\cdot s$. Generátorem náhodných čísel generujeme souřadnice $x, y$ bodů. $m$ = počet bodů, které padnou do vyšrafované oblasti, $n$ = celkový počet bodů, které padnou do obdélníku $r \\cdot s$. Pak $\\frac{P}{r \\cdot s} = \\frac{m}{n} \\Rightarrow P = \\frac{m}{n} \\cdot (r \\cdot s)$. Tedy $\\int_a^b f(x)\\,dx \\approx \\frac{m}{n} \\cdot (r \\cdot s)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 20.3",
+      "tema": "obsah_mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte obsah množiny omezené křivkou $f(x) = \\sin x, x \\in \\langle 0, \\pi \\rangle$ a přímkou $y = \\frac{1}{2}$. Výpočet průsečíků: $\\sin x = \\frac{1}{2}$. $x_1 = \\frac{\\pi}{6}, x_2 = \\frac{5}{6}\\pi$. Tedy $a = \\frac{\\pi}{6}, b = \\frac{5}{6}\\pi$.",
+      "postup_latex": "P = \\int_{\\frac{\\pi}{6}}^{\\frac{5}{6}\\pi} \\left(\\sin x - \\frac{1}{2}\\right)\\,dx = \\left[ -\\cos x - \\frac{1}{2}x \\right]_{\\frac{\\pi}{6}}^{\\frac{5}{6}\\pi}",
+      "vysledek_latex": "\\sqrt{3} - \\frac{\\pi}{3}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 20.4",
+      "tema": "objem_rotacniho_teleso",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete objem množiny vzniklé rotací funkce $f(x) = \\sin x, x \\in \\langle 0, \\pi \\rangle$ kolem osy $x$.",
+      "postup_latex": "V = \\pi \\int_0^\\pi \\sin^2 x\\,dx = \\pi \\int_0^\\pi \\frac{1-\\cos 2x}{2}\\,dx = \\pi \\left[ x - \\frac{1}{2}\\sin 2x \\right]_0^\\pi",
+      "vysledek_latex": "\\frac{\\pi^2}{2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 20.5",
+      "tema": "obsah_mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete obsah obrazce ohraničeného křivkami $f(x) = x^2, f(x) = \\sqrt{x}$. Průsečíky: $x^2 = \\sqrt{x} \\Rightarrow x^4 = x, x^4 - x = 0, x(x^3-1) = 0 \\Rightarrow x = 0, x = 1, A=[0,0], B=[1,1]$.",
+      "postup_latex": "P = \\int_0^1 (\\sqrt{x} - x^2)\\,dx = \\left[ \\frac{2}{3}x^{\\frac{3}{2}} - \\frac{1}{3}x^3 \\right]_0^1",
+      "vysledek_latex": "\\frac{1}{3}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 20.6",
+      "tema": "objem_a_povrch_teleso",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete objem a povrch tělesa vzniklého rotací asteroidy $x = a \\cos^3 t, y = a \\sin^3 t, t \\in \\langle 0, 2\\pi \\rangle$ kolem osy $x$.",
+      "postup_latex": "\\varphi(t) = a\\cos^3 t, \\psi(t) = a\\sin^3 t, \\varphi'(t) = -3a\\cos^2 t \\sin t, \\psi'(t) = 3a\\sin^2 t \\cos t. \\text{ Symetrie: } V = 2 \\cdot \\pi \\int_0^{\\frac{\\pi}{2}} a^2 \\sin^6 t \\cdot (-3a\\cos^2 t \\sin t)\\,dt = 6\\pi a^3 \\int_0^{\\frac{\\pi}{2}} \\sin^7 t \\cos^2 t\\,dt = \\begin{vmatrix} \\cos t = u \\\\ -\\sin t\\,dt = du \\end{vmatrix} = -6\\pi a^3 \\int_1^0 u^2(1-u^2)^3\\,du = 6\\pi a^3 \\int_0^1 (u^2 - 3u^4 + 3u^6 - u^8)\\,du = 6\\pi a^3 \\left[ \\frac{u^3}{3} - 3\\frac{u^5}{5} + 3\\frac{u^7}{7} - \\frac{u^9}{9} \\right]_0^1 = \\frac{32\\pi a^3}{105}. \\text{ Povrch pomocí symetrie: } S = 2 \\cdot 2\\pi \\int_0^{\\frac{\\pi}{2}} a\\sin^3 t \\sqrt{9a^2\\cos^4 t \\sin^2 t + 9a^2\\sin^4 t \\cos^2 t}\\,dt = 12\\pi a^2 \\int_0^{\\frac{\\pi}{2}} \\sin^4 t \\cos t\\,dt = \\begin{vmatrix} \\sin t = u \\\\ \\cos t\\,dt = du \\end{vmatrix} = 12\\pi a^2 \\int_0^1 u^4\\,du = 12a^2 \\left[ \\frac{u^5}{5} \\right]_0^1",
+      "vysledek_latex": "V = \\frac{32\\pi a^3}{105}, S = \\frac{12\\pi a^2}{5}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 20.7",
+      "tema": "delka_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete délku asteroidy.",
+      "postup_latex": "\\text{Symetrie: } L = 4 \\int_0^{\\frac{\\pi}{2}} \\sqrt{9a^2\\cos^4 t \\sin^2 t + 9a^2\\sin^4 t \\cos^2 t}\\,dt = 12a \\int_0^{\\frac{\\pi}{2}} \\sin t \\cos t\\,dt",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 20.8",
+      "tema": "obsah_mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete obsah obrazce omezeného grafy funkcí $y = \\sin^3 x, y = \\cos^3 x$ a přímkami $x = 0, x = \\frac{\\pi}{4}$.",
+      "postup_latex": "P = \\int_0^{\\frac{\\pi}{4}} (\\cos^3 x - \\sin^3 x)\\,dx = \\int_0^{\\frac{\\pi}{4}} \\cos^3 x\\,dx - \\int_0^{\\frac{\\pi}{4}} \\sin^3 x\\,dx = I_1 - I_2. \\quad I_1 = \\begin{vmatrix} \\sin x = t \\\\ \\cos x\\,dx = dt \\end{vmatrix} = \\int_0^{\\frac{\\sqrt{2}}{2}} (1-t^2)\\,dt = \\left[ t - \\frac{t^3}{3} \\right]_0^{\\frac{\\sqrt{2}}{2}} = \\frac{\\sqrt{2}}{2} - \\frac{\\sqrt{2}}{12}. \\quad I_2 = \\begin{vmatrix} \\cos x = t \\\\ -\\sin x\\,dx = dt \\end{vmatrix} = - \\int_1^{\\frac{\\sqrt{2}}{2}} (1-t^2)\\,dt = \\left[ \\frac{t^3}{3} - t \\right]_1^{\\frac{\\sqrt{2}}{2}} = \\frac{\\sqrt{2}}{12} - \\frac{\\sqrt{2}}{2} - \\frac{1}{3} + 1.",
+      "vysledek_latex": "\\sqrt{2} - \\frac{\\sqrt{2}}{6} - \\frac{2}{3}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 20.9",
+      "tema": "povrch_koule",
+      "metodicky_pokyn": "Odvoďte vzorec",
+      "obsah_latex": "Koule vznikne rotací kružnice $x = r\\cos t, y = r\\sin t, t \\in \\langle 0, \\pi \\rangle$ kolem osy $x$. $\\varphi'(t) = -r\\sin t, \\psi'(t) = r\\cos t$.",
+      "postup_latex": "S = 2\\pi \\int_0^\\pi r\\sin t \\sqrt{r^2\\sin^2 t + r^2\\cos^2 t}\\,dt = 2\\pi r^2 \\int_0^\\pi \\sin t\\,dt = 2\\pi r^2 [-\\cos t]_0^\\pi",
+      "vysledek_latex": "4\\pi r^2"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 20.10",
+      "tema": "obsah_mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete obsah obrazce omezeného parabolami $y = \\frac{x^2-2}{3}, y = x^2 - \\frac{4}{3}x - 6$.",
+      "postup_latex": null,
+      "vysledek_latex": "24"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 20.11",
+      "tema": "objem_teleso",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte objem tělesa o vnějším poloměru $a$, vnitřním poloměru $r$. Kružnici $(x-a)^2 + x^2 = r^2$ necháme rotovat kolem osy $y$. Symetrie dává: necháme rotovat horní půlkružnici a výsledek vynásobíme 2. $y = f(x): y = \\sqrt{r^2 - (x-a)^2}$.",
+      "postup_latex": "V = 2 \\cdot 2\\pi \\int_{a-r}^{a+r} x\\sqrt{r^2 - (x-a)^2}\\,dx = \\begin{vmatrix} x - a = t \\\\ dx = dt \\end{vmatrix} = 4\\pi \\int_{-r}^r (t+a)\\sqrt{r^2 - t^2}\\,dt = \\begin{vmatrix} t = r \\sin u \\\\ dt = r \\cos u\\,du \\end{vmatrix} = 4\\pi \\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}} (r\\sin u + a)\\sqrt{r^2 - r^2\\sin^2 u} \\cdot r\\cos u\\,du = 4\\pi r^2 \\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}} (r\\sin u + a)\\cos^2 u\\,du = 4\\pi r^3 \\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}} \\cos^2 u \\sin u\\,du + 4\\pi r^2 a \\int_{-\\frac{\\pi}{2}}^{\\frac{\\pi}{2}} \\cos^2 u\\,du.",
+      "vysledek_latex": "2\\pi^2 r^2 a"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 20.12",
+      "tema": "povrch_teleso",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte povrch plochy.",
+      "postup_latex": null,
+      "vysledek_latex": "4\\pi^2 a r"
+    }
+  ]
+}

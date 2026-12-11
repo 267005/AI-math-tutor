@@ -1,0 +1,98 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_44_UrcityIntegral_RiemannuvIntegral_Francu.pdf",
+  "hlavni_tema": "Určitý integrál - Riemannův integrál",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 9.1",
+      "tema": "deleni_intervalu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Uvažujme omezený interval $I = \\langle a, b \\rangle$, $a < b$. Dělením intervalu $I$ na $n$ dílů je $(n+1)$-tice bodů $D = (x_0, x_1, x_2, \\dots, x_{n-1}, x_n)$ splňující nerovnosti $a = x_0 < x_1 < x_2 < \\dots < x_{n-1} < x_n = b$. Dělení $D$ intervalu $I$ na $n$ částí určuje $n$ intervalů $I_i = \\langle x_{i-1}, x_i \\rangle$, $i = 1, 2, \\dots, n$. Velikost intervalů $I_i$ označíme $\\Delta x_i = x_i - x_{i-1}$. Norma (jemnost) dělení je maximální délka dílů $I_i$: $\\nu(D_n) = \\max\\{\\Delta x_1, \\Delta x_2, \\dots, \\Delta x_n\\}$. Rovnoměrné dělení dělí interval na $n$ stejně velkých dílů délky $\\Delta x = \\Delta x_i = (b-a)/n$ s dělícími body $x_i = a + i \\cdot \\Delta x \\equiv a + i(b-a)/n$. Množinu všech dělení intervalu $I$ na konečný počet dílů označíme $\\mathcal{D}(I)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.2",
+      "tema": "deleni_intervalu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete dělení intervalu $I = \\langle 1, 5 \\rangle$ na $n = 8$ dílů rovnoměrné i nerovnoměrné.",
+      "postup_latex": "Délka intervalu je $b - a = 5 - 1 = 4$, při rovnoměrném dělení je $\\Delta x = (b-a)/8 = 0.5$, dělící body $x_i = a + i \\Delta x = 1 + i 0.5$, které dávají dělení $D = (1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5)$ s normou $\\nu(D) = 0.5$. Nerovnoměrné dělení je například $D = (1, 1.5, 1.9, 2.7, 3.1, 3.7, 3.9, 4.4, 5)$. Příslušné $\\Delta x_i$ jsou $0.5, 0.4, 0.8, 0.4, 0.6, 0.2, 0.5, 0.6$, jeho norma je $\\nu(D) = \\max(\\Delta x_i) = 0.8$.",
+      "vysledek_latex": "D = (1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5), \\nu(D) = 0.5"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 9.3",
+      "tema": "riemannuv_integrals",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je omezená funkce na omezeném intervalu $I$ a $D \\in \\mathcal{D}(I)$ dělení intervalu $I$. Součty $S_h(f, I, D) = \\sum_{i=1}^n \\sup_{x \\in I_i} f(x) \\cdot \\Delta x_i, \\quad S_d(f, I, D) = \\sum_{i=1}^n \\inf_{x \\in I_i} f(x) \\cdot \\Delta x_i$ nazveme horní a dolní Riemannův součet funkce $f(x)$ na intervalu $I$ při dělení $D$. Infimum horních součtů a supremum dolních součtů přes všechna dělení intervalu $I$ $I_h(f, I) = \\inf_{D \\in \\mathcal{D}(I)} S_h(f, I, D), \\quad I_d(f, I) = \\sup_{D \\in \\mathcal{D}(I)} S_d(f, I, D)$ nazveme horní a dolní integrál funkce $f(x)$ na intervalu $I$. Pokud horní a dolní integrál dávají stejnou hodnotu, řekneme, že Riemannův integrál $\\int_I f(x)\\,dx$ funkce $f(x)$ na intervalu $I$ existuje a je roven jejich společné hodnotě: $I_h(f, I) = I_d(f, I) = \\int_I f(x)\\,dx \\equiv \\int_a^b f(x)\\,dx$. Integrovaná funkce $f(x)$ se nazývá integrand a interval $I$ integrační obor.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 9.4",
+      "tema": "riemannuv_integral_vlastnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Poznámky k vlastnostem dolního a horního integrálu, odhadům a součtům pro omezené funkce.",
+      "postup_latex": "Zahrnuje zápis rovnosti dolního a horního integrálu, nerovnosti pro infima a suprema funkcí na intervalu, odhad $A(b-a) \\le S_d(f, I, D) \\le I_d(f, I) \\le I_h(f, I) \\le S_h(f, I, D) \\le B(b-a)$, a poznámku k integraci na podmožinách či funkcí s kladnými i zápornými hodnotami.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 9.5",
+      "tema": "existence_riemannova_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Omezená funkce $f(x)$ spojitá na omezeném intervalu $I$ má Riemannův integrál. Také omezená po částech spojitá funkce na omezeném intervalu $I$ má Riemannův integrál.",
+      "postup_latex": "Důkaz využívá stejnoměrnou spojitost funkce na uzavřeném intervalu a odhad rozdílu horního a dolního součtu menšího než $\\varepsilon(b-a)$.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.6",
+      "tema": "vypocet_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte integrál z konstantní funkce $f(x) = c$ na $I = \\langle a, b \\rangle$, ($c > 0, a < b$).",
+      "postup_latex": "Pro libovolné dělení intervalu $I$ na $n$ dílů je supremum i infimum rovno $c$. Horní součet je $S_h(f, I, D) = \\sum_{i=1}^n c \\Delta x_i = c(b-a)$.",
+      "vysledek_latex": "\\int_a^b c\\,dx = c(b - a)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.7",
+      "tema": "vypocet_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete integrál z lineární funkce $f(x) = px + q$ na intervalu $I = \\langle a, b \\rangle$, ($p, q > 0, 0 < a < b$).",
+      "postup_latex": "Rovnoměrné dělení $D_n$ na $n$ stejných dílů dává $\\Delta x = (b-a)/n \\equiv h$. Výpočet horního a dolního součtu a přechod k limitě pro $n \\to \\infty$.",
+      "vysledek_latex": "\\int_a^b (px + q)\\,dx = \\left[\\frac{p(a+b)}{2} + q\\right](b - a)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.8",
+      "tema": "dirichletova_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyšetřete integrál nespojité Dirichletovy funkce $D(x)$, která je $D(x) = 1$ pro racionální $x \\in \\mathbb{Q}$ a $D(x) = 0$ pro iracionální $x \\in \\mathbb{R} \\setminus \\mathbb{Q}$.",
+      "postup_latex": "Supremum na každém intervalu $I_i$ je 1, horní součet je $b-a$. Infimum je 0, dolní součet je 0.",
+      "vysledek_latex": "Riemannův integrál z Dirichletovy funkce neexistuje."
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 9.10",
+      "tema": "vlastnosti_riemannova_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Uvažujeme omezený interval $I = \\langle a, b \\rangle$, ($a < b$), funkce omezené na intervalu $I$ a předpokládáme, že všechny integrály existují. Potom platí: (a) Integrál je nezáporný funkcionál, (b) Integrál zachovává uspořádání funkcí, (c) Integrál zachovává násobek integrované funkce, (d) Integrál zachovává součet integrovaných funkcí, (e) Integrál je monotónní vzhledem k integračnímu oboru, (f) Integrál je aditivní vzhledem k integračnímu oboru, (g) Integrál splňuje odhad.",
+      "postup_latex": "Důkazy plynnou z vlastností integrálních součtů.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 9.12",
+      "tema": "pocitani_s_nekonecny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro počítání s nekonečny platí následující pravidla: (i) Součet nekonečna a konečného čísla $c \\in \\mathbb{R}$ je stejné nekonečno, (ii) Součet stejných nekonečen je stejné nekonečno, (iii) Násobek nekonečna kladným číslem je stejné nekonečno a záporným opačné nekonečno, (iv) Součet opačných nekonečen $\\infty - \\infty$ a nulový násobek $0 \\cdot \\infty$ není definován.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

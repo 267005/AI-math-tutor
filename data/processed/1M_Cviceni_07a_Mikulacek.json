@@ -1,0 +1,98 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_07a_Mikulacek.pdf",
+  "hlavni_tema": "Vlastní čísla a vlastní vektory",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice komplexního čísla",
+      "tema": "komplexni_cisla",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Komplexní číslo je výraz tvaru $z = a + bi$, kde $a \\in \\mathbb{R}$ je reálná část, $b \\in \\mathbb{R}$ je imaginární část a $i$ je ryze imaginární jednotka s vlastností $i^2 = -1$ (tj. $i = \\sqrt{-1}$).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice",
+      "tema": "vlastni_cisla_a_vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\mathbf{A} \\in \\mathbb{K}^{n \\times n}$, kde $\\mathbb{K} \\in \\{\\mathbb{R}, \\mathbb{C}\\}$. Číslo $\\lambda \\in \\mathbb{C}$ se nazývá vlastní číslo matice $\\mathbf{A}$ a nenulový vektor $\\mathbf{v} \\in \\mathbb{C}^n$ se nazývá vlastní vektor, pokud platí $\\mathbf{A}\\mathbf{v} = \\lambda\\mathbf{v}$, neboli $(\\mathbf{A} - \\lambda\\mathbf{I})\\mathbf{v} = \\mathbf{0}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Charakteristická rovnice",
+      "tema": "charakteristicka_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nenulové řešení této rovnice existuje právě tehdy, když je matice $(\\mathbf{A} - \\lambda\\mathbf{I})$ singulární, tj. $\\det(\\mathbf{A} - \\lambda\\mathbf{E}) = 0$. Tento vztah se nazývá charakteristická rovnice a polynom $P(\\lambda) = \\det(\\mathbf{A} - \\lambda\\mathbf{E})$ se nazývá charakteristický polynom matice $\\mathbf{A}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Stopa matice",
+      "tema": "stopa_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Stopa matice (angl. trace) je součet prvků na hlavní diagonále matice: $\\operatorname{Tr}(\\mathbf{A}) = \\sum_{i=1}^{n} a_{ii}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (a)",
+      "tema": "vlastni_cisla_a_vektory",
+      "metodicky_pokyn": "Určete charakteristickou rovnici, vlastní hodnoty a vlastní vektory následujících matic",
+      "obsah_latex": "\\mathbf{A} = \\begin{pmatrix} 1 & 2 \\\\ 5 & 4 \\end{pmatrix}",
+      "postup_latex": "\\det \\begin{pmatrix} 1 - \\lambda & 2 \\\\ 5 & 4 - \\lambda \\end{pmatrix} = 0 \\implies \\lambda^2 - 5\\lambda - 6 = 0",
+      "vysledek_latex": "\\lambda_1 = 6, \\lambda_2 = -1, \\mathbf{v}_1 = t(2, 5), \\mathbf{v}_2 = t(-1, 1)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (b)",
+      "tema": "vlastni_cisla_a_vektory",
+      "metodicky_pokyn": "Určete charakteristickou rovnici, vlastní hodnoty a vlastní vektory následujících matic",
+      "obsah_latex": "\\mathbf{B} = \\begin{pmatrix} 0 & 1 \\\\ -1 & 0 \\end{pmatrix}",
+      "postup_latex": "\\det \\begin{pmatrix} -\\lambda & 1 \\\\ -1 & -\\lambda \\end{pmatrix} = 0 \\implies \\lambda^2 + 1 = 0",
+      "vysledek_latex": "\\lambda_1 = i, \\lambda_2 = -i, \\mathbf{v}_1 = t(1, i), \\mathbf{v}_2 = t(1, -i)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (c)",
+      "tema": "vlastni_cisla_a_vektory",
+      "metodicky_pokyn": "Určete charakteristickou rovnici, vlastní hodnoty a vlastní vektory následujících matic",
+      "obsah_latex": "\\mathbf{E} = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}",
+      "postup_latex": "\\det \\begin{pmatrix} 1 - \\lambda & 0 \\\\ 0 & 1 - \\lambda \\end{pmatrix} = 0 \\implies (1 - \\lambda)^2 = 0",
+      "vysledek_latex": "\\lambda = 1 \\text{ (dvojnásobná)}, \\mathbf{v} \\text{ je každý nenulový vektor}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (d)",
+      "tema": "vlastni_cisla_a_vektory",
+      "metodicky_pokyn": "Určete charakteristickou rovnici, vlastní hodnoty a vlastní vektory následujících matic",
+      "obsah_latex": "\\mathbf{C} = \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}",
+      "postup_latex": "\\det \\begin{pmatrix} 1 - \\lambda & 1 \\\\ 0 & 1 - \\lambda \\end{pmatrix} = 0 \\implies (1 - \\lambda)^2 = 0",
+      "vysledek_latex": "\\lambda = 1 \\text{ (dvojnásobná)}, \\mathbf{v} = t(1, 0)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (e)",
+      "tema": "vlastni_cisla_a_vektory",
+      "metodicky_pokyn": "Určete charakteristickou rovnici, vlastní hodnoty a vlastní vektory následujících matic",
+      "obsah_latex": "\\mathbf{D} = \\begin{pmatrix} 2 & -3 & 1 \\\\ 1 & -2 & 1 \\\\ 1 & -3 & 2 \\end{pmatrix}",
+      "postup_latex": "\\det \\begin{pmatrix} 2 - \\lambda & -3 & 1 \\\\ 1 & -2 - \\lambda & 1 \\\\ 1 & -3 & 2 - \\lambda \\end{pmatrix} = 0 \\implies -\\lambda(\\lambda - 1)^2 = 0",
+      "vysledek_latex": "\\lambda_1 = 0, \\lambda_{2,3} = 1, \\mathbf{v}_1 = t(1, 1, 1), \\mathbf{v}_{2,3} = r(3, 1, 0) + s(-1, 0, 1)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (f)",
+      "tema": "vlastni_cisla_a_vektory",
+      "metodicky_pokyn": "Určete charakteristickou rovnici, vlastní hodnoty a vlastní vektory následujících matic",
+      "obsah_latex": "\\mathbf{F} = \\begin{pmatrix} \\cos(\\alpha) & -\\sin(\\alpha) \\\\ \\sin(\\alpha) & \\cos(\\alpha) \\end{pmatrix}",
+      "postup_latex": "\\det \\begin{pmatrix} \\cos(\\alpha) - \\lambda & -\\sin(\\alpha) \\\\ \\sin(\\alpha) & \\cos(\\alpha) - \\lambda \\end{pmatrix} = 0 \\implies \\lambda^2 - 2\\lambda \\cos(\\alpha) + 1 = 0",
+      "vysledek_latex": "\\lambda_{1,2} = \\cos(\\alpha) \\pm \\sqrt{\\cos^2(\\alpha) - 1}"
+    }
+  ]
+}

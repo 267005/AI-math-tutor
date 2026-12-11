@@ -1,0 +1,89 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_15_DiferencialFunkce_Vasik.pdf",
+  "hlavni_tema": "Diferenciál funkce",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 15.1",
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $f$ má derivaci v bodě $X_0$. Diferenciálem $f$ v bodě $X_0$ při přírůstku $h \\in \\mathbb{R}$ nazýváme číslo $df(x_0) = f'(x_0) \\cdot h$. $h$ ... přírůstek nezávisle proměnné $x$, $f(x_0 + h) - f(x_0)$ ... přírůstek funkce příslušný k přírůstku $df(x_0) = f'(x_0) \\cdot h \\implies f'(x_0) = \\frac{df(x_0)}{h} = \\tan \\alpha$. Tedy: $df(x_0)$ je přírůstek funkce naměřený na tečně.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 15.1",
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$df(x_0)$ závisí na dvou proměnných: na $x_0$ a na přírůstku $h$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 15.1",
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f(x) = x$, $f'(x) = 1$, tedy $dx = h$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 15.2",
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Protože $dx = h$, tak máme vzorec $df(x) = f'(x) \\cdot h$ neboli $df(x) = f'(x)dx$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 15.2",
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": "Vypočítejte diferenciál funkce f",
+      "obsah_latex": "(a) $f(x) = \\sin x$",
+      "postup_latex": null,
+      "vysledek_latex": "$df(x) = \\cos x dx$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 15.2",
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": "Vypočítejte diferenciál funkce f",
+      "obsah_latex": "(b) $f(x) = x \\sin 2x$",
+      "postup_latex": null,
+      "vysledek_latex": "$df(x) = (\\sin 2x + 2x \\cos 2x)dx$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 15.2",
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": "Vypočítejte diferenciál funkce f",
+      "obsah_latex": "(c) $f(x) = x^2 + x + 1, x_0 = 2, dx = 0,1$",
+      "postup_latex": "$df(x) = (2x + 1)dx$, dosadíme $x_0 = 2, dx = 0,1 \\implies df(2) = 0,5$",
+      "vysledek_latex": "$df(2) = 0,5$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 15.2",
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": "Vypočítejte diferenciál funkce f",
+      "obsah_latex": "(d) $f(x) = x^3, x_0 = 4$",
+      "postup_latex": "$df(x) = 3x^2dx, df(4) = 3 \\cdot 16dx = 48dx$",
+      "vysledek_latex": "$df(4) = 48dx$"
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 15.3",
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) $df(x) = f'(x)dx \\implies f'(x) = \\frac{df(x)}{dx}$ neboli $y' = \\frac{dy}{dx}$ ... jiné označení derivace\n(2) Platí: $\\lim_{h \\to 0} \\frac{f(x_0+h)-f(x_0)}{df(x_0)} = 1$ takže pro $h$ malé máme $f(x_0+h)-f(x_0) \\doteq df(x_0)$, což lze použít k přibližným výpočtům.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_51_AplikaceUrcitehoIntegralu_RotacniPlochy_Francu.pdf",
+  "hlavni_tema": "Rotacni plochy",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Věta 10.44",
+      "tema": "obsah_rotacni_plochy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Obsah plochy vytvořené grafem nezáporné spojité funkce $z = f(x)$ rotujícím okolo osy $x$ nad intervalem $\\langle a, b \\rangle$ je dán vzorcem $$\\Gamma = 2\\pi \\int_{a}^{b} f(x) \\sqrt{1 + (f'(x))^2} \\, dx .$$ K velikosti povrchu celého rotačního tělesa určeného tímto grafem nutno k obsahu pláště přičíst obsah kruhů omezující rotační těleso rovinou $x = a$ zleva a rovinou $x = b$ zprava: $$\\Gamma = 2\\pi \\int_{a}^{b} f(x) \\sqrt{1 + (f'(x))^2} \\, dx + \\pi f^2(a) + \\pi f^2(b).$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Věta 10.45",
+      "tema": "obsah_rotacni_plochy_parametricky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Obsah plochy vytvořené křivkou $\\gamma$ popsanou $x = X(t), z = Z(t), t \\in \\langle \\alpha, \\beta \\rangle$ rotující okolo osy $x$ je $$S = 2\\pi \\int_{\\alpha}^{\\beta} Z(t) \\sqrt{(X'(t))^2 + (Z'(t))^2} \\, dt.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Věta 10.46",
+      "tema": "teziste_rotacni_plochy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Těžiště plochy určené rotujícím grafem funkce $z = f(x)$, je $T = [M_x/S, 0, 0]$, kde $S$ je obsah plochy a $x$-moment $$M_x = 2\\pi \\int_{a}^{b} x f(x) \\sqrt{1 + (f'(x))^2} \\, dx.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Věta 10.47",
+      "tema": "moment_setrvacnosti_rotacni_plochy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Moment setrvačnosti $J_x$ vzhledem k ose $x$ plochy vytvořené rotujícím grafem funkce $z = f(x)$ je $$J_x = 2\\pi \\int_{a}^{b} f^3(x) \\sqrt{1 + (f'(x))^2} \\, dx.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.48",
+      "tema": "obsah_kuzel",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete plošný obsah pláště kuželu o poloměru $R$ a výšce $h$ a jeho těžiště. Určete také jeho moment setrvačnosti vzhledem k ose $x$.",
+      "postup_latex": "Rotace funkce $f(x) = xR/h$ na $\\langle 0, h \\rangle$. $S = 2\\pi \\int_{0}^{h} \\frac{Rx}{h} \\sqrt{1 + (R/h)^2} \\, dx$. $M_x = 2\\pi \\int_{0}^{h} x \\frac{Rx}{h} \\sqrt{1 + (R/h)^2} \\, dx$. $J_x = 2\\pi \\int_{0}^{h} (Rx/h)^3 \\sqrt{1 + (R/h)^2} \\, dx$.",
+      "vysledek_latex": "$S = \\pi R \\sqrt{h^2 + R^2}$, $T = [\\frac{2}{3}h, 0, 0]$, $J_x = \\frac{1}{2}R^2 S$"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Věta 10.51",
+      "tema": "rotacni_plocha_osa_z",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $\\Gamma$ plocha vytvořená grafem $z = f(x), x \\in \\langle a, b \\rangle, (0 \\le a < b)$ rotující kolem osy $z$. Potom její plošný obsah $S$, těžiště $T = [0, 0, z_T]$ a moment setrvačnosti $J_z$ vzhledem k ose $z$ je dán vzorci $$S = 2\\pi \\int_{a}^{b} x \\sqrt{1 + (f'(x))^2} \\, dx, \\quad M_z = 2\\pi \\int_{a}^{b} x f(x) \\sqrt{1 + (f'(x))^2} \\, dx, \\quad J_z = 2\\pi \\int_{a}^{b} x^3 \\sqrt{1 + (f'(x))^2} \\, dx$$ kde $z_T = M_z/S$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

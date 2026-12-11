@@ -1,0 +1,305 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_04_VektorovyPocet_Vasik.pdf",
+  "hlavni_tema": "vektorovy_pocet_a_analyticka_geometrie",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.1",
+      "tema": "euklidovsky_prostor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$n$-rozměrným eukleidovským prostorem $E_n$ rozumíme množinu bodů $[x_1, ..., x_n]$, $x_i \\in \\mathbb{R}$, přičemž pro každé dva body $A = [a_1, ..., a_n]$, $B = [b_1, ..., b_n]$ definujeme jejich vzdálenost $d(A, B) := \\sqrt{(a_1 - b_1)^2 + ... + (a_n - b_n)^2}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.1",
+      "tema": "vektor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A = [a_1, ..., a_n]$, $B = [b_1, ..., b_n]$. (Algebraickým) vektorem určeným body $A, B$ rozumíme $n$-tici $\\vec{u} = \\vec{AB} = (b_1 - a_1, ..., b_n - a_n)$. $\\vec{u} = \\vec{AB} = B - A$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4.1",
+      "tema": "vektor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$A = [1, 1], B = [2, 2], \\vec{AB} = (1, 1)$ a $C = [4, 4], D = [5, 5], \\vec{CD} = (1, 1)$. Tedy jeden a tentýž algebraický vektor může být určen různými dvojicemi bodů.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4.2",
+      "tema": "operace_s_vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Souřadnice geom. vektoru nezávisí na volbě jeho umístění-dokažte. Nechť $\\vec{u} = (u_1, ..., u_n)$, $\\vec{v} = (v_1, ..., v_n)$, $c \\in \\mathbb{R}$. Definujeme: (1) součet vektorů $\\vec{u} + \\vec{v} = (u_1 + v_1, ..., u_n + v_n)$ (2) součin čísla a vektoru $c \\cdot \\vec{u} = (cu_1, ..., cun)$ (3) nulový vektor $\\vec{o} = (0, ..., 0)$ (4) opačný vektor $-\\vec{u} = (-1) \\cdot \\vec{u}$ (5) skalární součin vektorů $\\vec{u} \\cdot \\vec{v} = u_1v_1 + ... + u_nv_n$ (6) velikost vektoru $|\\vec{u}| = \\sqrt{\\vec{u} \\cdot \\vec{u}} = \\sqrt{u_1^2 + ... + u_n^2}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.2",
+      "tema": "bazove_vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bázovými vektory v $E_3$ rozumíme jednotkové vektory $\\vec{i} = (1, 0, 0)$, $\\vec{j} = (0, 1, 0)$, $\\vec{h} = (0, 0, 1)$. Každý vektor $\\vec{u} = (u_1, u_2, u_3)$ lze pak vyjádřit jako jejich lineární kombinaci $\\vec{u} = u_1 \\vec{i} + u_2 \\vec{j} + u_3 \\vec{h}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.1",
+      "tema": "uhel_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro úhel $\\phi$ dvou nenulových vektorů $\\vec{u}$, $\\vec{v}$ platí $\\cos \\phi = \\frac{\\vec{u} \\cdot \\vec{v}}{|\\vec{u}| \\cdot |\\vec{v}|}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Důsledek 4.1",
+      "tema": "kolmost_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$\\vec{u} \\cdot \\vec{v} = 0 \\iff \\vec{u} \\perp \\vec{v}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4.3",
+      "tema": "kolmost_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$A = [-1, 2, 3], B = [1, 1, 1], C = [0, 0, a]$. Určete $a$ tak, aby $\\vec{AB} \\perp \\vec{AC}$.",
+      "postup_latex": null,
+      "vysledek_latex": "a = 5"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.3",
+      "tema": "vektorovy_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vektorovým součinem $\\vec{u} \\times \\vec{v}$ vektorů $\\vec{u} = (u_1, u_2, u_3)$, $\\vec{v} = (v_1, v_2, v_3)$ rozumíme vektor $\\vec{u} \\times \\vec{v} = \\begin{vmatrix} \\vec{i} & \\vec{j} & \\vec{h} \\\\ u_1 & u_2 & u_3 \\\\ v_1 & v_2 & v_3 \\end{vmatrix}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.2",
+      "tema": "vektorovy_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vlastnosti vektorového součinu: (1) Vektorový součin $\\vec{u} \\times \\vec{v}$ je vektor kolmý na oba vektory $\\vec{u}, \\vec{v}$. (2) $|\\vec{u} \\times \\vec{v}| = |\\vec{u}| \\cdot |\\vec{v}| \\cdot \\sin \\phi$, kde $\\phi$ je úhel vektorů $\\vec{u}, \\vec{v}$. (3) $\\vec{u} \\times \\vec{v} = \\vec{o} \\iff$ vektory $\\vec{u}, \\vec{v}$ jsou kolineární. (4) $|\\vec{u} \\times \\vec{v}|$ je obsah rovnoběžníku o stranách $|\\vec{u}|, |\\vec{v}|$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4.4",
+      "tema": "vektorovy_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vektor $\\vec{e}$ kolmý k vektorům $\\vec{a} = (2, 3, -1)$, $\\vec{b} = (1, -2, 3)$",
+      "postup_latex": null,
+      "vysledek_latex": "\\vec{e} = (7, -7, -7)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4.5",
+      "tema": "vzdalenost_bodu_od_primky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzdálenost bodu $M = [2, -1, 3]$ od přímky $AB$, kde $A = [-1, -2, 1], B = [2, *, *]$",
+      "postup_latex": "Vektory \\vec{AB} a \\vec{AM} doplníme na rovnoběžník ABDM. Podle předchozí věty je jeho plocha P = |\\vec{AB} \\times \\vec{AM}|, na druhé straně, P = |\\vec{AB}| \\cdot v. Odtud v = \\frac{|\\vec{AB} \\times \\vec{AM}|}{|\\vec{AB}|}. Vyjde \\vec{AB} = (3, 4, 5), \\vec{AM} = (3, 1, 2), \\vec{AB} \\times \\vec{AM} = (3, 9, -9), P = |\\vec{AB} \\times \\vec{AM}| = \\sqrt{171}, |\\vec{AB}| = \\sqrt{50}, v = \\frac{3}{10}\\sqrt{38}",
+      "vysledek_latex": "v = \\frac{3}{10}\\sqrt{38}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4.6",
+      "tema": "obsah_trojuhelniku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Odvoďte vzorec pro obsah $\\triangle ABC$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.4",
+      "tema": "smiseny_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Smíšeným součinem vektorů $\\vec{u}, \\vec{v}, \\vec{w} \\in E_3$ rozumíme číslo $\\vec{u} \\cdot (\\vec{v} \\times \\vec{w})$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.3",
+      "tema": "smiseny_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vlastnosti smíšeného součinu: (1) $\\vec{u} \\cdot (\\vec{v} \\times \\vec{w}) = \\begin{vmatrix} u_1 & u_2 & u_3 \\\\ v_1 & v_2 & v_3 \\\\ w_1 & w_2 & w_3 \\end{vmatrix}$ (2) $\\vec{u} \\cdot (\\vec{v} \\times \\vec{w}) = 0 \\iff \\vec{u}, \\vec{v}, \\vec{w}$ jsou komplanární (3) $|\\vec{u} \\cdot (\\vec{v} \\times \\vec{w})|$ udává objem rovnoběžnostěnu jehož 3 hrany jsou určeny vektory $\\vec{u}, \\vec{v}, \\vec{w}$ (4) Objem 4-stěnu určeného vektory $\\vec{u} = \\vec{AB}, \\vec{v} = \\vec{AC}, \\vec{w} = \\vec{AD}$ je $\\frac{1}{6}|\\vec{u} \\cdot (\\vec{v} \\times \\vec{w})|$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4.7",
+      "tema": "objem_rovnobeznostenu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete objem rovnoběžnostěnu sestrojeného z vektorů $(1, -3, 1), (2, 1, -3), (1, 2, 1)$",
+      "postup_latex": null,
+      "vysledek_latex": "25"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "rovina",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rovina je určena 3 body neboli jedním bodem a 2 vektory. $A = [a_1, a_2, a_3]$, $\\vec{u} = (u_1, u_2, u_3)$, $\\vec{v} = (v_1, v_2, v_3)$. Je-li $X = [x, y, z]$ bod roviny, tak vektor $\\vec{AX}$ je lineární kombinací vektorů $\\vec{u}, \\vec{v}$, tj. $\\vec{AX} = t \\cdot \\vec{u} + s \\cdot \\vec{v}$. (1) $X = A + t\\vec{u} + s\\vec{v}$ ...vektorová rovnice roviny. (2) Parametrické rovnice roviny: $x = a_1 + tu_1 + sv_1$, $y = a_2 + tv_2 + sv_2$, $z = a_3 + tu_3 + sv_3$. (3) $ax + by + cz + d = 0$ ...obecná rovnice roviny, $\\vec{n} = (a, b, c)$ ...vektor normály. (4) $\\frac{x}{p} + \\frac{y}{q} + \\frac{z}{g} = 1$ ...úseková rovnice roviny.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4.8",
+      "tema": "rovnice_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) Určete všechny rovnice roviny určené body $A = [1, -1, 2], B = [2, 1, 2], C = [1, 1, 4]$. (2) Bodem $A = [2, 1, -1]$ veďte rovinu kolmou k vektoru $\\vec{u} = (1, -2, 3)$. (3) Převeďte rovnici roviny na param. tvar: $3x - 2y + 6z - 14 = 0$. (4) Převeďte rovnici roviny na param. tvar: $z + 1 = 0$. (5) Určete obecnou rovnici roviny $xy$.",
+      "postup_latex": null,
+      "vysledek_latex": "(1) [2x - y + z - 5 = 0], (2) [x - 2y + 3z + 3(***)], (3) [y = u, z = v, x = (***)], (4) [x = u, y = v, z = -1], (5) [z = 0]"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "primka",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Přímka je určena dvěma body neboli bodem a vektorem. (1) $X = A + t\\vec{u}$ ...vektorová rovnice přímky. (2) Parametrické rovnice přímky: $x = a_1 + tu_1$, $y = a_2 + tu_2$, $z = a_3 + tu_3$. (3) Kanonické rovnice přímky: $\\frac{x - a_1}{u_1} = \\frac{y - a_2}{u_2} = \\frac{z - a_3}{u_3}$. Přímka v $E_3$ jako průsečnice dvou rovin: $a_1x + b_1y + c_1z + d_1 = 0$, $a_2x + b_2y + c_2z + d_2 = 0$. Směrový vektor $\\vec{u} = (a_1, b_1, c_1) \\times (a_2, b_2, c_2)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 4.1",
+      "tema": "primka_v_plane",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Přímka v $E_2$: Parametrické rovnice $x = a_1 + tu_1, y = a_2 + tu_2$. Obecná rovnice $ax + by + c = 0$. Směrnicová rovnice $y = kx + g$, kde $K = \\tan \\phi$ je směrnice.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4.9",
+      "tema": "osy_souradnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Napište parametrické rovnice i obecnou rovnici osy z.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4.10",
+      "tema": "primka",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Převeďte obecné rovnice $x + 4y + 4z - 7 = 0, 4x + 4y + 5z - 11 = 0$ na parametry",
+      "postup_latex": "Směr. vektor $\\vec{u} = (1, 4, 4) \\times (4, 4, 5) = (4, 11, -12)$, zvolíme $x = 0$ a spočítáme souřadnice bodu $A = [0, -\\frac{9}{4}, 4]$ ležícího na přímce.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4.11",
+      "tema": "primka",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Napište parametrické rovnice přímky procházející bodem $M = [4, -5, 7]$ rovnoběžně s přímkou $x = 3 - t, y = 2 + 2t, z = 3$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4.12",
+      "tema": "vzajemna_poloha_primek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Zjistěte vzájemnou polohu přímek $x = 2 + t, y = 1 - 2t, z = 5 + 3t$ a $x = 4, y = 2 - 5u, z = 11u$",
+      "postup_latex": null,
+      "vysledek_latex": "[různoběžky, průsečík [4, -3, 11]]"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4.13",
+      "tema": "uhel_primek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete úhel přímek $x = -3 + t, y = -3 + 2t, z = 4 - 2t$ a $9x + 2y + 2z - 11 = 0, 6x - y + 6z + 8 = 0$",
+      "postup_latex": null,
+      "vysledek_latex": "[\\cos \\phi = \\pm \\frac{4}{21}]"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4.14",
+      "tema": "prusecik_primky_a_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete průsečík přímky $x = -1 + 2t, y = 2 + t, z = 1 - t$ s rovinou $3x - 2y + z - 3 = 0$",
+      "postup_latex": null,
+      "vysledek_latex": "[5, 5, -2]"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4.15",
+      "tema": "rovina_a_primka",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete rovinu procházející přímkou $\\frac{x-1}{3} = \\frac{y-2}{7} = \\frac{z+1}{2}$ rovnoběžně s přímkou $\\frac{x+1}{2} = \\frac{y-3}{5} = \\frac{z-1}{1}$",
+      "postup_latex": null,
+      "vysledek_latex": "[3x - y - z - 2 = 0]"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4.16",
+      "tema": "kolmice_k_primce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bodem $P = [2, 3, 2]$ veďte kolmici k přímce $\\frac{x+1}{-1} = \\frac{y}{2} = \\frac{z-3}{3}$",
+      "postup_latex": null,
+      "vysledek_latex": "[rovina kolmá k přímce a procházející bodem P...x-2y-3z+10 = 0, průsečík této roviny s přímkou je N = [-1, 0, 3]. Výsledek: \\frac{x-2}{-3} = \\frac{y-3}{-3} = \\frac{z-2}{1}]"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4.17",
+      "tema": "rovnice_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete rovnici roviny určené rovnoběžkami $\\frac{x-4}{4} = \\frac{y+1}{1} = \\frac{z-2}{1}$, $\\frac{x-2}{4} = \\frac{y+5}{1} = \\frac{z-5}{1}$",
+      "postup_latex": null,
+      "vysledek_latex": "[x - 2y - 2z - 2 = 0]"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4.18",
+      "tema": "kolmy_prumet",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete kolmý průmět bodu $P = [2, 3, 2]$ na přímku $x = -3+2t, y = -6+t, z = -(***)$",
+      "postup_latex": null,
+      "vysledek_latex": "[1, -4, 5]"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "kuzelosecky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Klasifikace kuželoseček: Kružnice $(x - m)^2 + (y - n)^2 = r^2$. Elipsa $\\frac{(x-m)^2}{a^2} + \\frac{(y-n)^2}{b^2} = 1$. Hyperbola $\\frac{(x-m)^2}{a^2} - \\frac{(y-n)^2}{b^2} = 1$. Parabola $(y - n)^2 = \\pm 2p(x - m)$, $(x - m)^2 = \\pm 2p(y - n)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4.19",
+      "tema": "kuzelosecky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete druh a parametry kuželosečky, načrtněte obrázek: $2y^2 - 11x + 12y + 73 = 0$",
+      "postup_latex": "2(y^2+6y) = 11x-73, 2[(y+3)^2-9] = 11x-73, 2(y+3)^2 = 11x-55, (y+3)^2 = \\frac{11}{2}(x - 5)",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "kvadraticke_plochy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Kvadratické plochy: Kulová plocha $(x-m)^2 + (y-n)^2 + (z-p)^2 = r^2$. Elipsoid $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} + \\frac{z^2}{c^2} = 1$. Hyperboloid (a) jednodílný $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} - \\frac{z^2}{c^2} = 1$ (hyperboloid rotuje kolem vedlejší osy), (b) dvojdílný $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} - \\frac{z^2}{c^2} = -1$ (hyperboloid rotuje kolem hlavní osy). Paraboloid: (a) eliptický $\\frac{x^2}{p} + \\frac{y^2}{g} = 2z$, (b) hyperbolický $\\frac{x^2}{p} - \\frac{y^2}{g} = 2z$. Kužel eliptický $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = z^2$. Válcová plocha: $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ...válec eliptický, $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ ...válec hyperbolický.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

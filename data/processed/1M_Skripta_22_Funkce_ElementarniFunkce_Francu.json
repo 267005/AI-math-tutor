@@ -1,0 +1,170 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_22_Funkce_ElementarniFunkce_Francu.pdf",
+  "hlavni_tema": "elementarni_funkce",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.17",
+      "tema": "exponencialni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $a$ kladné reálné číslo různé od 1. Potom funkci $f(x) = a^x$ s definičním oborem $\\mathbb{R}$, a oborem hodnot $(0,\\infty)$, která vznikne rozšířením funkce (4.1) z racionálních na reálná čísla, nazveme exponenciální funkcí se základem $a$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka",
+      "tema": "exponencialni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Eulerovu konstantu lze definovat jako limitu $e = \\lim_{n\\to\\infty} \\left(1 + \\frac{1}{n}\\right)^n$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.18",
+      "tema": "exponencialni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $a^x$ je pro každé kladné $a \\neq 1$ omezená zdola a neomezená shora. Pro $a > 1$ je rostoucí a pro $0 < a < 1$ klesající na celém $\\mathbb{R}$. V obou případech jsou to funkce na celém $\\mathbb{R}$ ryze konvexní.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.19",
+      "tema": "logaritmicke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Necht' $a \\in \\mathbb{R}$, $a > 0$, $a \\neq 1$. Inverzní funkce k funkci $f(x) = a^x$ se nazývá logaritmická funkce o základu $a$. Značí se $f(x) = \\log_a (x)$ nebo bez závorek jen $\\log_a x$. Jsou definovány na $(0,\\infty)$ s oborem hodnot $(-\\infty,\\infty)$ vztahem $\\log_a x = y \\iff x = a^y$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.20",
+      "tema": "logaritmicke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Necht' $a \\in (0, 1) \\cup (1,\\infty)$. Logaritmické funkce $f(x) = \\log_a x$ jsou definovány jen pro kladná čísla $x$. Pro $a > 1$ jsou to funkce rostoucí a ryze konkávní, pro $0 < a < 1$ jsou to funkce klesající a ryze konvexní.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.21",
+      "tema": "logaritmicke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $a, b \\in (0, 1) \\cup (1,\\infty)$. Potom platí $a^x = e^{x \\ln a}$, $b^x = (a^x)^{\\frac{\\ln b}{\\ln a}}$, $\\forall x \\in \\mathbb{R}$ a $\\log_b x = \\log_a x \\frac{\\ln a}{\\ln b} = \\frac{\\log_a x}{\\log_a b}$, $\\forall x > 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.22",
+      "tema": "mocninne_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Necht' $p \\in \\mathbb{R}$. Funkce $f(x) = x^p$ je definovaná vztahem $x^p = e^{p \\cdot \\ln x}$ pro všechna kladná čísla $x \\in \\mathbb{R}^+ = (0,\\infty)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.23",
+      "tema": "mocninne_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Necht' $p \\in \\mathbb{R}$. Obecná mocninná funkce $f(x) = x^p$ má pro $x \\in (0,\\infty)$ tyto vlastnosti: (a) je rostoucí v případě exponentů $p > 0$ a klesající v případě $p < 0$, (b) funkce je ryze konvexní pro $p > 1$ a pro $p < 0$, a ryze konkávní pro $0 < p < 1$, (c) Platí $(xy)^p = x^p \\cdot y^p$, $(x/y)^p = x^p/y^p.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.24",
+      "tema": "goniometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $k$ jednotková kružnice se středem v počátku $O = [0, 0]$. Potom délka orientovaného oblouku určuje velikost úhlu $x$, svislá souřadnice bodu $B$ je hodnota $\\sin x$ funkce sinus, vodorovná souřadnice $B$ je hodnota $\\cos x$ funkce kosinus, tj. $B = [\\cos x, \\sin x]$. Funkce tangens a kotangens jsou definovány jako podíly $\\operatorname{tg} x = \\frac{\\sin x}{\\cos x}$, $\\operatorname{cotg} x = \\frac{\\cos x}{\\sin x}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.26",
+      "tema": "goniometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Základní vlastnosti goniometrických funkcí: (a) Definiční obory: $D(\\sin x) = (-\\infty,\\infty)$, $D(\\cos x) = (-\\infty,\\infty)$, $D(\\operatorname{tg} x) = \\bigcup_{k \\in \\mathbb{Z}} (-\\frac{\\pi}{2} + k\\pi, \\frac{\\pi}{2} + k\\pi)$, $D(\\operatorname{cotg} x) = \\bigcup_{k \\in \\mathbb{Z}} (k\\pi, k\\pi + \\pi)$. (b) Obory hodnot: $H(\\sin x) = H(\\cos x) = [-1, 1]$, $H(\\operatorname{tg} x) = H(\\operatorname{cotg} x) = (-\\infty,\\infty)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.27",
+      "tema": "goniometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Užitečné vzorce pro goniometrické funkce: (a) $\\cos x = \\sin(x + \\frac{\\pi}{2})$, $\\sin x = \\cos(\\frac{\\pi}{2} - x)$, (b) $\\sin^2 x + \\cos^2 x = 1$, $\\operatorname{tg} x \\cdot \\operatorname{cotg} x = 1$, (c) $\\sin(x \\pm y) = \\sin x \\cos y \\pm \\cos x \\sin y$, $\\cos(x \\pm y) = \\cos x \\cos y \\mp \\sin x \\sin y$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.28",
+      "tema": "cyklometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Inverzní funkce ke goniometrickým funkcím jsou definovány následovně: (a) $\\arcsin x = y$, pokud $\\sin y = x$ a $y \\in [-\\frac{1}{2}\\pi, \\frac{1}{2}\\pi]$, (b) $\\arccos x = y$, pokud $\\cos y = x$ a $y \\in [0, \\pi]$, (c) $\\operatorname{arctg} x = y$, pokud $\\operatorname{tg} y = x$ a $y \\in (-\\frac{1}{2}\\pi, \\frac{1}{2}\\pi)$, (d) $\\operatorname{arccotg} x = y$, pokud $\\operatorname{cotg} y = x$ a $y \\in (0, \\pi)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.29",
+      "tema": "cyklometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vlastnosti cyklometrických funkcí: (a) Definičním oborem funkcí $\\arcsin x$ a $\\arccos x$ je uzavřený interval $[-1, 1]$ a definičním oborem funkcí $\\operatorname{arctg} x$ a $\\operatorname{arccotg} x$ je $\\mathbb{R}$. (b) Obor hodnot: $H(\\arcsin) = [-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$, $H(\\arccos) = [0, \\pi]$, $H(\\operatorname{arctg}) = (-\\frac{\\pi}{2}, \\frac{\\pi}{2})$, $H(\\operatorname{arccotg}) = (0, \\pi)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.30",
+      "tema": "hyperbolicke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce hyperbolický sinus $\\sinh x$ a hyperbolický kosinus $\\cosh x$ jsou definovány pomocí exponenciální funkce: $\\sinh x = \\frac{1}{2}(e^x - e^{-x})$, $\\cosh x = \\frac{1}{2}(e^x + e^{-x})$. Hyperbolický tangens $\\operatorname{tgh} x$ a kotangens $\\operatorname{cotgh} x$ jsou definovány jako $\\operatorname{tgh} x = \\frac{\\sinh x}{\\cosh x}$, $\\operatorname{cotgh} x = \\frac{\\cosh x}{\\sinh x}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4.32",
+      "tema": "hyperbolometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Inverzní funkce k hyperbolickým funkcím jsou definovány následovně: (a) $\\operatorname{argsinh} x = y \\iff \\sinh y = x$, (b) $\\operatorname{argcosh} x = y \\iff \\cosh y = x$, (c) $\\operatorname{argtgh} x = y \\iff \\operatorname{tgh} y = x$, (d) $\\operatorname{argcotgh} x = y \\iff \\operatorname{cotgh} y = x$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.33",
+      "tema": "hyperbolometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vlastnosti hyperbolometrických funkcí: (a) $\\operatorname{argsinh} x = \\ln(x + \\sqrt{x^2 + 1})$ pro $x \\in \\mathbb{R}$, (b) $\\operatorname{argcosh} x = \\ln(x + \\sqrt{x^2 - 1})$ pro $x \\ge 1$, (c) $\\operatorname{argtgh} x = \\frac{1}{2} \\ln\\left(\\frac{1+x}{1-x}\\right)$ pro $x \\in (-1, 1)$, (d) $\\operatorname{argcotgh} x = \\frac{1}{2} \\ln\\left(\\frac{x+1}{x-1}\\right)$ pro $|x| > 1$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.35",
+      "tema": "transformace_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $f(x)$ spojitá funkce s oborem hodnot $H(f) = [A, B]$. Při změně hodnoty funkce (závisle proměnné $y$): (a) $f(x) + D$ posune obor hodnot na $[A+D, B+D]$, (b) $C \\cdot f(x)$ zvětší obor hodnot $C$-krát, (c) $|f(x)|$ mění záporné hodnoty na kladné.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 4.36",
+      "tema": "transformace_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme spojitou funkci $f(x)$ s definičním oborem $D(f) = [a, b]$. Při lineární změně argumentu (nezávisle proměnné $x$) se obor hodnot nemění, mění se definiční obor: (a) $f(x+d)$ posune definiční obor o $-d$, (b) $f(cx)$ zúží definiční obor $c$-krát.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_49_AplikaceUrcitehoItegralu_Krivky_Francu.pdf",
+  "hlavni_tema": "Aplikace urciteho integralu - Krivky",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": null,
+      "tema": "popis_krivky_v_rovine",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Krivku $\\gamma$ v rovinete popisujeme parametricky pomoci spojitych hladkych funkci $X(t), Y(t)$ definovanych na intervalu $I = \\langle \\alpha, \\beta \\rangle$: $$\\gamma = \\{ [x, y] \\in \\mathbb{R}^2 \\mid x = X(t), y = Y(t), t \\in \\langle \\alpha, \\beta \\rangle \\}$$ pripadne jako graf spojite hladke funkce $f(x)$ na intervalu $I = \\langle a, b \\rangle$: $$\\gamma = \\{ [x, y] \\in \\mathbb{R}^2 \\mid y = f(x), x \\in \\langle a, b \\rangle \\}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.14",
+      "tema": "delka_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Necht' krivka $\\gamma$ je zadana parametricky funkcemi $X(t), Y(t)$ nebo jako graf funkce $f(x)$. Potom jejici delka je dana vzorci $$\\ell = \\int_{\\alpha}^{\\beta} \\sqrt{(X'(t))^2 + (Y'(t))^2} \\, dt, \\quad \\ell = \\int_{a}^{b} \\sqrt{1 + (f'(x))^2} \\, dx$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.15",
+      "tema": "teziste_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Souradnice teziste krivky zadane parametricky funkcemi $X(t), Y(t)$ jsou dany vzorci $$T = [x_T, y_T] = \\left[ \\frac{M_x}{\\ell}, \\frac{M_y}{\\ell} \\right], \\quad \\text{kde } M_x = \\int_{\\alpha}^{\\beta} X(t) \\, d\\ell, \\; M_y = \\int_{\\alpha}^{\\beta} Y(t) \\, d\\ell, \\; d\\ell = \\sqrt{(X'(t))^2 + (Y'(t))^2} \\, dt$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.16",
+      "tema": "moment_setrvacnosti_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "V pripade krivky dane parametricky funkcemi $X(t), Y(t)$, moment setrvacnosti $J_y$ vzhledem k ose rotace $y$, $J_x$ vzhledem k ose $x$ a $J_z$ vzhledem ke kolme ose $z$ jsou $$J_y = \\int_{\\alpha}^{\\beta} (X(t))^2 \\, d\\ell, \\quad J_x = \\int_{\\alpha}^{\\beta} (Y(t))^2 \\, d\\ell, \\quad J_z = \\int_{\\alpha}^{\\beta} [(X(t))^2 + (Y(t))^2] \\, d\\ell$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.17",
+      "tema": "delka_teziste_moment_setrvacnosti_kruznice",
+      "metodicky_pokyn": "Spočítejte délku poloviny kružnice o poloměru R, její těžiště a moment setrvačnosti.",
+      "obsah_latex": "Urcete delku poloviny kruznice o polomeru $R$, jejici teziste a moment setrvacnosti.",
+      "postup_latex": "Parametricke vyjadrni prave poloviny je $x = R \\cos t, y = R \\sin t, t \\in \\langle -\\pi/2, \\pi/2 \\rangle$. Delkovy element $d\\ell = R \\, dt$.",
+      "vysledek_latex": "\\ell = \\pi R, \\; T = [\\frac{2R}{\\pi}, 0], \\; J_x = \\frac{\\pi R^3}{2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.18",
+      "tema": "delka_paraboly",
+      "metodicky_pokyn": "Určete délku úseku paraboly.",
+      "obsah_latex": "Urcete delku useku paraboly $y = x^2$ pro $x \\in \\langle -d, d \\rangle$.",
+      "postup_latex": "Vyuzijeme, ze integrand je suda funkce, substituce $2x = t$, pouziti tabulkovy integral.",
+      "vysledek_latex": "\\ell = d \\sqrt{1 + 4d^2} + \\frac{1}{2} \\ln(2d + \\sqrt{1 + 4d^2})"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.19",
+      "tema": "delka_asteroidy",
+      "metodicky_pokyn": "Určete délku asteroidy.",
+      "obsah_latex": "Urcete delku asteroidy s parametrickym vyjadrnim $x = \\cos^3 t, y = \\sin^3 t, t \\in (0, 2\\pi)$.",
+      "postup_latex": "Vzhledem k symetrii staci pocitat jednu ctvrtrinu pro $t \\in (0, \\pi/2)$. Delkovy element $d\\ell = 3 \\cos t \\sin t \\, dt = \\frac{3}{2} \\sin(2t) \\, dt$.",
+      "vysledek_latex": "\\ell = 6"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.20",
+      "tema": "delka_cykloidy",
+      "metodicky_pokyn": "Určete délku jednoho oblouku cykloidy.",
+      "obsah_latex": "Urcete delku jednoho oblouku cykloidy zadane parametricky $x = t - \\sin t, y = 1 - \\cos t, t \\in \\langle 0, 2\\pi \\rangle$.",
+      "postup_latex": "Delkovy element $d\\ell = 2 \\sin(t/2) \\, dt$.",
+      "vysledek_latex": "\\ell = 8"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.21",
+      "tema": "obsah_plochy_teziste_uzavrena_krivka",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Necht' $\\gamma$ je uzavrena neprotinajici se po castech hladka krivka urcena parametricky, ktera obtaci oblast ve smeru hodinovich rucicek. Potom plosny obsah $P$, moment $M_x$ a souradnice $x_T$ jsou dany vzorci $$P = \\int_{\\alpha}^{\\beta} Y(t)X'(t) \\, dt, \\quad M_x = \\int_{\\alpha}^{\\beta} X(t)Y(t)X'(t) \\, dt, \\quad x_T = \\frac{M_x}{P}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.24",
+      "tema": "obsah_plochy_moment_my_teziste",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Necht' $\\gamma$ je uzavrena neprotinajici se po castech hladka krivka dano vztahy $x = X(t), y = Y(t)$, ktera obtaci oblast ve smeru pohybu hodinovich rucicek. Potom obsah plochy, jejici moment $M_y$ a souradnice teziste jsou $$P = -\\int_{\\alpha}^{\\beta} X(t)Y'(t) \\, dt, \\quad M_y = -\\int_{\\alpha}^{\\beta} X(t)Y(t)Y'(t) \\, dt, \\quad y_T = \\frac{M_y}{P}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.26",
+      "tema": "obsah_elipsy",
+      "metodicky_pokyn": "Určete plošný obsah oblasti omezené elipsou.",
+      "obsah_latex": "Urcete plosny obsah oblasti omezene elipsou s poloosami $a, b$: $x^2/a^2 + y^2/b^2 = 1$.",
+      "postup_latex": "Parametricke rovnice $x = -a \\cos t, y = b \\sin t, t \\in \\langle 0, 2\\pi \\rangle$.",
+      "vysledek_latex": "P = \\pi ab"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.27",
+      "tema": "obsah_a_teziste_podgrafu_kosinusu",
+      "metodicky_pokyn": "Určete obsah a těžiště oblasti.",
+      "obsah_latex": "Urcete obsah a teziste oblasti mezi grafem funkce $y = \\cos x$ a osami $x, y$.",
+      "postup_latex": "Vypocet pomoci krivky slozene ze tri casti.",
+      "vysledek_latex": "P = 1, \\; T = [\\frac{\\pi}{2} - 1, \\frac{\\pi}{8}] \\approx [0.571, 0.393]"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 10.28",
+      "tema": "delka_krivky_v_prostoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Necht' krivka $\\gamma$ v prostoru je dana parametricky $X(t), Y(t), Z(t)$. Potom jejici delka je $$l = \\int_{\\alpha}^{\\beta} \\sqrt{(X'(t))^2 + (Y'(t))^2 + (Z'(t))^2} \\, dt$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10.31",
+      "tema": "delka_sroubovice_teziste_moment",
+      "metodicky_pokyn": "Spočítejte délku 10 závitů šroubovice.",
+      "obsah_latex": "Spocitejte delku 10 zavitu sroubovice s osou $z$, polomerem $R$ a stoupanim $2\\pi h$ na jeden zavit. Urcete teziste $T$ a moment $J_z$.",
+      "postup_latex": "Parametrizace $x = R \\cos t, y = R \\sin t, z = ht, t \\in (0, 20\\pi)$. Delkovy element $d\\ell = \\sqrt{R^2 + h^2} \\, dt$.",
+      "vysledek_latex": "\\ell = 20\\pi \\sqrt{R^2 + h^2}, \\; T = [0, 0, 10h\\pi], \\; J_z = 20\\pi R^2 \\sqrt{R^2 + h^2}"
+    }
+  ]
+}

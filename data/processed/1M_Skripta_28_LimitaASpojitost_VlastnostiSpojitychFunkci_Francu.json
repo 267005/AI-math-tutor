@@ -1,0 +1,98 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_28_LimitaASpojitost_VlastnostiSpojitychFunkci_Francu.pdf",
+  "hlavni_tema": "Limita a spojitost",
+  "bloky": [
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 5.18",
+      "tema": "urcovani_spojitosti_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Určování spojitosti funkce) Obvyklé operace zachovávají spojitost funkcí:\\n(a) Násobek, součet a součin funkcí spojitých v bodě (resp. na intervalu) je funkce spojitá v bodě (resp. na intervalu).\\n(b) Podíl funkcí spojitých v bodě (resp. na intervalu) je funkce spojitá, pokud funkce ve jmenovateli je různá od nuly v bodě (resp. na intervalu).\\n(c) Složením spojitých funkcí dostaneme funkci spojitou, pokud složená funkce je definovaná, tj. obor hodnot vnitřní funkce je částí definičního oboru vnější funkce.\\nPodrobněji: je-li $g(x)$ spojitá na intervalu $\\mathcal{D}(g) = (a, b)$ s oborem hodnot $\\mathcal{H}(g) = (c, d)$ a $f(y)$ spojitá na $\\mathcal{D}(g) = (A, B)$, přičemž $(c, d) \\subset (A, B)$, tj. $\\mathcal{H}(g) \\subset \\mathcal{D}(f)$, potom složená funkce $f(g(x))$ je spojitá na $(a, b)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 5.19",
+      "tema": "vlastnosti_spojitych_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f(x)$ funkce spojitá na intervalu $I = \\langle a, b \\rangle$, viz Obr. 5.10.\\n(a) Potom funkce $f(x)$ nabývá všech hodnot mezi $f(a) = A$ a $f(b) = B$, tj.\\n$\\forall C \\ge \\langle A, B \\rangle$ (resp. $\\forall C \\in \\langle B, A \\rangle$) existuje alespoň jedno $c \\in \\langle a, b \\rangle$ takové, že $f(c) = C$.\\n(b) Speciálně, pokud hodnoty funkce v koncích intervalu mají opačná znaménka,\\ntj. $f(a) \\cdot f(b) < 0$, potom rovnice $f(x) = 0$ má alespoň jedno řešení,\\ntj. existuje alespoň jedno $c \\in (a, b)$ takové, že $f(c) = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "dukaz",
+      "oznaceni": null,
+      "tema": "vlastnosti_spojitych_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Náznak důkazu druhého tvrzení. Nechť $f(a) < 0 < f(b)$. Označme $M$ množinu všech čísel $s \\in I$ takových, že $f(x) < 0$ pro každé $x \\in \\langle a, s \\rangle$. Protože $f(a) < 0$, množina $M$ obsahuje alespoň bod $a$. Jako každá neprázdná množina i množina $M$ má své suprémum, které označíme $c$. Protože $f(b) > 0$, platí $c < b$.\\nJaká je hodnota $f(c)$? Kdyby $f(c) > 0$, potom pro $\\varepsilon \\in (0, f(c))$ existuje $\\delta$-okolí, ve kterém je také $f(x) > 0$. To je ve sporu s tím, že $f(x) < 0$ pro každé $x < c$.\\nNa druhé straně, kdyby $f(c) < 0$, potom opět díky spojitosti by bylo $f(x) < 0$ i v nějakém pravém okolí bodu $c$, což opět není možné. Proto $f(c) = 0$.\\nPřípad $f(a) > 0 > f(b)$ lze dokázat podobně, nebo situaci převést na předchozí případ pomocí funkce $f^*(x) = -f(x)$.\\nPrvní tvrzení plyne z druhého. Buď $C$ mezi hodnotami $f(a)$ a $f(b)$. Potom posunutá funkce $f^*(x) = f(x) - C$ splňuje podmínku $f^*(a) \\cdot f^*(b) < 0$ a druhé tvrzení dává existenci $c$ takového, že $f^*(c) = f(c) - C = 0$, odkud plyne $f(c) = C$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": null,
+      "tema": "vlastnosti_spojitych_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Obě tvrzení jsou názorná, viz Obr. 5.10. Druhé z nich se využívá při hledání řešení nelineární rovnice $f(x) = 0$, protože podmínka $f(a) \\cdot f(b) < 0$ zaručuje existenci kořene spojité funkce $f(x)$ v intervalu $(a, b)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 5.20",
+      "tema": "omezenost_a_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Omezenost a existence absolutních extrémů)\\nBuď $f(x)$ funkce spojitá na uzavřeném omezeném intervalu $I = \\langle a, b \\rangle$. Potom\\n(a) funkce $f(x)$ je omezená shora i zdola, tj. existují reálná čísla $K < L$ taková, že\\n$$K < f(x) < L \\quad \\forall x \\in I$$\\n(b) funkce $f(x)$ na intervalu $I$ nabývá svého minima i maxima, tj. existují čísla $c, d \\in I$ taková, že\\n$$f(c) = \\min_{x \\in I} f(x), \\quad f(d) = \\max_{x \\in I} f(x), \\quad \\text{tj. } f(c) \\le f(x) \\le f(d), \\quad \\forall x_\\in I$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 5.21",
+      "tema": "omezenost_a_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Pozor, podmínku omezenosti intervalu $I$ nelze vynechat, bez ní tvrzení neplatí. Například funkce $f(x) = x$ je spojitá na $(-\\infty, \\infty)$, ale není omezená a nemá maximum ani minimum. Funkce $f(x) = \\operatorname{arctg} x$ na $(-\\infty, \\infty)$ je sice omezená, ale nemá minimum ani maximum.\\n(b) Také podmínku uzavřenosti intervalu $I$ nelze vynechat. Například funkce $\\operatorname{tg} x$ je spojitá na omezeném intervalu $(-\\frac{\\pi}{2}, \\frac{\\pi}{2})$ ale není zde omezená, nemá ani minimum ani maximum.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "dukaz",
+      "oznaceni": null,
+      "tema": "omezenost_a_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Naznačme důkaz existence maxima. Využijeme přitom tvrzení: Každá posloupnost v uzavřeném omezeném intervalu $I$ obsahuje konvergentní podposloupnost s limitou v $I$.\\nTvrzení lze snadno dokázat pomocí půlení intervalu $I$, protože vždy v jedné polovině intervalu zůstává nekonečně mnoho hodnot.\\nDůkaz. Označme $M$ obraz zobrazení $f$, tj. množinu všech hodnot funkce $f(x)$ na intervalu $I$. Množina $M$ je neprázdná a má proto své suprémum $m$, které je konečné číslo, pokud množina je shora omezená, nebo nekonečno, pokud množina je neomezená.\\nZ definice suprema existuje posloupnost $\\{x_n\\}$ taková, že $\\lim_{n \\to \\infty} f(x_n) = m$. Díky výše uvedenému tvrzení posloupnost $\\{x_n\\}$ obsahuje podposloupnost $\\{x_{n_k}\\}$ konvergující k nějakému $x^* \\in I$. Díky spojitosti funkce $f(x)$ z $x_{n_k} \\to x^*$ plyne $f(x_{n_k}) \\to f(x^*)$. Ale limitou $f(x_n)$ a proto i $f(x_{n_k})$ je supremum $m$. Platí tedy $f(x^*) = m$. Čímž jsme dokázali, že supremum $m$ je konečné a $f(x^*) = m$ je maximum $f(x)$ na intervalu $I$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.22",
+      "tema": "okoli_nekonecna",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(okolí nekonečna) Libovolný interval $(K, \\infty)$, kde $K > 0$, nazveme okolím nekonečna, resp. $K$-okolím nekonečna. Množinu všech okolí nekonečna označíme $\\mathcal{O}(\\infty)$.\\nPodobně libovolný interval $(-\\infty, -K)$ nazveme okolím minus nekonečna, případně $K$-okolím minus nekonečna. Množinu všech těchto okolí označíme $\\mathcal{O}(-\\infty)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 5.23",
+      "tema": "okoli_nekonecna",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) V případě $r$-okolí bodů jsme požadovali vždy kladný poloměr $r > 0$, hlavní význam měla malá $r$.\\n(b) V případě okolí nekonečna požadavek $K > 0$ není nutný. V definici mají hlavní význam velká $K$, připustíme-li $K$ záporná, význam definice se nezmění: například pro $K = -10$ pokud $f(x)$ leží v okolí $(10, \\infty)$, leží i ve větším okolí $(-10, \\infty)$.\\n(c) Vždy předpokládáme, že funkce $f(x)$ je definovaná v okolí bodu $x_0$, případně v levém nebo pravém okolí.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.24",
+      "tema": "nevlastni_limity",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Nevlastní limity) Obr. 5.11.\\nNechť funkce $f(x)$ je definovaná v ryzím okolí bodu $x_0$. Potom\\n$$\\lim_{x \\to x_0} f(x) = \\infty \\iff \\forall K > 0 \\; \\exists \\delta > 0 \\; \\forall x \\neq x_0, \\, |x - x_0| < \\delta \\text{ platí } f(x) > K,$$\\n$$\\iff \\forall U \\in \\mathcal{O}(\\infty) \\; \\exists V \\in \\mathcal{O}(x_0), \\, \\forall x \\in V \\; x \\neq x_0 \\text{ platí } f(x) \\in U.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

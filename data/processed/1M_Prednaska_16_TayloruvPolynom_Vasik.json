@@ -1,0 +1,80 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_16_TayloruvPolynom_Vasik.pdf",
+  "hlavni_tema": "Diferenciál funkce a Taylorův polynom",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 16.1",
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $y = f(x)$ má v bodě $a$ spojitou derivaci (tj. existuje $f'(a)$). Diferenciálem funkce $f(x)$ v bodě $a$ při přírůstku $h \\in \\mathbb{R}$ nazýváme číslo $df(a)(h) = f'(a)h$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 16.2",
+      "tema": "diferencial_vyssiho_radu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $y = f(x)$ má v bodě $a$ spojité derivace až do řádu $n$ včetně (tj. existují $f'(a), f''(a), ..., f^{(n)}(a)$). Diferenciálem řádu $n$ funkce $f(x)$ v bodě $a$ při přírůstku $h \\in \\mathbb{R}$ nazýváme číslo $d^n f(a)(h) = f^{(n)}(a)h^n$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 16.1",
+      "tema": "diferencial_apresimace",
+      "metodicky_pokyn": "Pomocí diferenciálu spočtěte přibližně \\arctan 0,97.",
+      "obsah_latex": "Pomocí diferenciálu spočtěte přibližně $\\arctan 0,97$.",
+      "postup_latex": "Zvolíme vhodnou funkci $f(x)$ a vhodný bod $a$, ve kterém se snadno počítá funkční hodnota a je dostatečně blízko bodu $0,97$. Uvažujme tedy $f(x) = \\arctan x$ a $a = 1$. Vypočteme si přírůstek $h = x - a = 0,97 - 1 = -0,03$. Chceme tedy spočítat $f(0,97)$. Vypočteme nejprve diferenciál $df(1)(-0,03)$ pomocí vztahu následovně: $f'(x) = \\frac{1}{1+x^2}$, $f'(1) = \\frac{1}{2}$, $df(1)(-0,03) = \\frac{1}{2}(-0,03)$. Nyní stačí jen přičíst funkční hodnotu v bodě $a = 1$ a získáme $f(0,97) \\doteq f(1) + df(1)(-0,03) = \\frac{\\pi}{4} - \\frac{0,03}{2}$",
+      "vysledek_latex": "\\doteq 0,77"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 16.2",
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": "Vypočítejte diferenciál funkce $f(x) = \\sin x$.",
+      "obsah_latex": "Vypočítejte diferenciál funkce $f(x) = \\sin x$.",
+      "postup_latex": "Vzhledem k tomu, že nebyl zadán ani bod $a$, ani přírůstek $h$, bude výpočet naprosto obecný. $f'(x) = \\cos x$,",
+      "vysledek_latex": "df(x) = f'(x)dx = \\cos x dx"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 16.1",
+      "tema": "taylorova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Taylorova věta). Nechť má funkce $f(x)$ v intervalu $\\langle a, a+h \\rangle$ (resp. v $\\langle a+h, a \\rangle$ pro $h$ záporné) spojité derivace až do řádu $n$ včetně a v $(a, a+h)$ (resp. $(a+h, a)$) spojitou derivaci $(n+1)$-řádu. Pak $f(a+h) = f(a) + \\frac{f'(a)}{1!}h + \\frac{f''(a)}{2!}h^2 + ... + \\frac{f^{(n)}(a)}{n!}h^n + R_{n+1}$, kde tzv. Taylorův zbytek $R_{n+1}$ lze zapsat například v Lagrangeově tvaru $R_{n+1} = \\frac{f^{(n+1)}(a+\\vartheta h)}{(n+1)!}h^{n+1}$, kde $0 < \\vartheta < 1$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 16.3",
+      "tema": "tayloruv_polynom",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Taylorovým polynomem stupně $n$ v bodě $a$ nazýváme polynom $T_n(x) = f(a) + \\frac{f'(a)}{1!}(x-a) + \\frac{f''(a)}{2!}(x-a)^2 + ... + \\frac{f^{(n)}(a)}{n!}(x-a)^n$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 16.3",
+      "tema": "maclaurinuv_polynom",
+      "metodicky_pokyn": "Napište Maclaurinův polynom stupně $n = 4$ funkce $e^x$.",
+      "obsah_latex": "Napište Maclaurinův polynom stupně $n = 4$ funkce $e^x$.",
+      "postup_latex": "Je třeba si určit funkční hodnotu v bodě $0$ a první 4 derivace a jejich hodnoty v bodě $0$. $f(0) = e^0 = 1$, $f'(x) = e^x \\Rightarrow f'(0) = e^0 = 1$, $f''(x) = e^x \\Rightarrow f''(0) = e^0 = 1$, $f'''(x) = e^x \\Rightarrow f'''(0) = e^0 = 1$, $f^{(4)}(x) = e^x \\Rightarrow f^{(4)}(0) = e^0 = 1$. Získané hodnoty dosadíme do vztahu.",
+      "vysledek_latex": "e^x \\approx M_4(x) = 1 + \\frac{1}{1!}x + \\frac{1}{2!}x^2 + \\frac{1}{3!}x^3 + \\frac{1}{4!}x^4 = 1 + \\frac{x}{1!} + \\frac{x^2}{2!} + \\frac{x^3}{3!} + \\frac{x^4}{4!}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 16.4",
+      "tema": "tayloruv_polynom_odhad_chyby",
+      "metodicky_pokyn": "Nahraďte funkci $y = \\cos x$ v okolí počátku (např. v intervalu $\\langle -0,1; 0,1 \\rangle$) polynomem čtvrtého stupně a odhadněte chybu.",
+      "obsah_latex": "Nahraďte funkci $y = \\cos x$ v okolí počátku (např. v intervalu $\\langle -0,1; 0,1 \\rangle$) polynomem čtvrtého stupně a odhadněte chybu.",
+      "postup_latex": "Je třeba si určit funkční hodnotu v bodě $0$, prvních 5 derivací. $f(0) = \\cos 0 = 1$, $f'(x) = -\\sin x \\Rightarrow f'(0) = -\\sin 0 = 0$, $f''(x) = -\\cos x \\Rightarrow f''(0) = -\\cos 0 = -1$, $f'''(x) = \\sin x \\Rightarrow f'''(0) = \\sin 0 = 0$, $f^{(4)}(x) = \\cos x \\Rightarrow f^{(4)}(0) = \\cos 0 = 1$, $f^{(5)}(x) = -\\sin x$. Tedy $\\cos x \\approx 1 - \\frac{x^2}{2!} + \\frac{x^4}{4!} + R_5$. Nyní se zabývejme odhadem chyby $R_5$, kterou lze pomocí vztahu zapsat ve tvaru $R_5 = \\frac{-\\sin(\\vartheta x)}{5!}x^5$, kde $0 < \\vartheta < 1$. Vzhledem k tomu, že $-1 \\le \\sin x \\le 1$, bude pro všechna $x$ z intervalu $\\langle -0,1; 0,1 \\rangle$ platit",
+      "vysledek_latex": "|R_5| \\le \\frac{0,1^5}{5!} = \\frac{1}{12000000}"
+    }
+  ]
+}

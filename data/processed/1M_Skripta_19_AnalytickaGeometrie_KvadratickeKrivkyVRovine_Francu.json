@@ -1,0 +1,134 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_19_AnalytickaGeometrie_KvadratickeKrivkyVRovine_Francu.pdf",
+  "hlavni_tema": "kvadraticke_krivky",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.49",
+      "tema": "parabola",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud’ $d$ přímka a $F$ bod v rovině, který na přímce $d$ neleží. Množina všech bodů, jejichž vzdálenost od přímky $d$ se rovná jejich vzdálenosti od bodu $F$, se nazývá parabola určená řídicí přímkou $d$ a ohniskem $F$. Přímka kolmá na řídicí přímku $d$ procházející ohniskem $F$ je osa $o$ paraboly. Průsečík $V$ paraboly a její osy $o$ se nazývá vrchol paraboly. Vzdálenost $p$ ohniska $F$ od přímky $d$ je tzv. parametr paraboly.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.50",
+      "tema": "parabola",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Paraboly s \"vodorovnou\" osou symetrie $x$ a parametrem $p > 0$ mají rovnice $$2px = y^2, \\quad 2px = -y^2, \\quad 2p(x - m) = (y - n)^2, \\quad 2p(x - m) = -(y - n)^2.$$ První dvě mají vrchol v počátku, třetí a čtvrtá v bodě $[m, n]$. První a třetí parabola je otevřena vpravo, druhá a čtvrtá je otevřena vlevo. Paraboly se \"svislou\" osou symetrie a parametrem $p > 0$ mají rovnice $$2py = x^2, \\quad 2py = -x^2, \\quad 2p(y - n) = (x - m)^2, \\quad 2p(y - n) = -(x - m)^2.$$ První dvě mají vrchol v počátku, třetí a čtvrtá v bodě $[m, n]$. První a třetí parabola je otevřena nahoru, druhá a čtvrtá je otevřena dolů.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.51",
+      "tema": "kruznice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud’ $S = [m, n]$ bod v rovině a $r > 0$. Množina všech bodů, jejichž vzdálenost od středu $S$ je rovna $r$, je kružnice se středem $S$ a poloměrem $r$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.52",
+      "tema": "kruznice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rovnice kružnice se středem v počátku, resp. se středem v bodě $S = [m, n]$, jsou $$x^2 + y^2 = r^2, \\quad \\text{resp.} \\quad (x - m)^2 + (y - n)^2 = r^2.$$ Rovnice $x^2 + y^2 \\le r^2$ určuje kruh včetně hraniční kružnice, $x^2 + y^2 < r^2$ vnitřek kruhu. Parametrické rovnice těchto kružnic jsou například $$x = r \\cos t, y = r \\sin t, t \\in \\langle 0, 2\\pi), \\quad \\text{resp.} \\quad x = m + r \\cos t, y = n + r \\sin t, t \\in \\langle 0, 2\\pi).$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.53",
+      "tema": "elipsa",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $E, F$ jsou dva různé body v rovině vzdálené od sebe $2e$ a parametry $a, e$ splňují $a > e > 0$. Množina všech bodů $P$, jejichž součet vzdáleností od bodů $E$ a $F$ je roven $2a$, tj. $|EP| + |FP| = 2a$, se nazývá elipsa.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.55",
+      "tema": "elipsa",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Elipsa se středem v počátku, resp. v bodě $S = [m, n]$, s poloosami $a, b$ s osami symetrie rovnoběžnými se souřadnicovými osami je popsána tzv. středovou rovnicí elipsy $$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1, \\quad \\text{resp.} \\quad \\frac{(x - m)^2}{a^2} + \\frac{(y - n)^2}{b^2} = 1.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.57",
+      "tema": "hyperbola",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $E, F$ jsou dva různé body v rovině a $a > 0$ číslo menší než polovina vzdálenosti bodů $E, F$. Potom množina všech bodů, jejichž rozdíl vzdáleností od bodů $E$ a $F$ je $2a$, tj. $||EP| - |FP|| = 2a$, je hyperbola.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.59",
+      "tema": "hyperbola",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Hyperbola v základní poloze (tj. se středem v počátku a s ohnisky $[-e, 0], [e, 0]$ na ose $x$ s větvemi \"otevřenými\" vlevo a vpravo), s poloosami $a, b > 0$ a excentricitou $e = \\sqrt{a^2 + b^2}$, resp. posunutá hyperbola se středem $S = [m, n]$, jsou popsány tzv. středovou rovnicí hyperboly $$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1, \\quad \\text{resp.} \\quad \\frac{(x - m)^2}{a^2} - \\frac{(y - n)^2}{b^2} = 1.$$ V případě hlavní osy $y$ s ohnisky $[0, -e]$ a $[0, e]$, tj. větvemi \"otevřenými\" dolů a nahoru je hyperbola popsána rovnicí $$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = -1, \\quad \\text{resp.} \\quad \\frac{(x - m)^2}{a^2} - \\frac{(y - n)^2}{b^2} = -1.$$ V obou případech asymptoty hyperbol jsou dány rovnicemi $$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 0, \\quad \\text{resp.} \\quad \\frac{(x - m)^2}{a^2} - \\frac{(y - n)^2}{b^2} = 0.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.61",
+      "tema": "hyperbola",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rovnice $xy = c^2$ popisuje \"pootočenou\" hyperbolu s asymptotami $x = 0$ a $y = 0$, která má větve v prvním a třetím kvadrantu a vrcholy $[c, c]$ a $[-c, -c]$. Rovnice $xy = -c^2$ popisuje hyperbolu s větvemi ve druhém a čtvrtém kvadrantu, vrcholy $[-c, c], [c, -c]$ a stejnými asymptotami $x = 0$ a $y = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.62",
+      "tema": "podobnost",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dvě množiny v rovině nazveme shodné, pokud posunutím, otočením (rotací) a případně zrcadlením (podle přímky) lze převést jednu na druhou. Dvě množiny v rovině nazveme podobné, pokud rovnoměrným zvětšením (zmenšením), posunutím, otočením (rotací) a případně zrcadlením (podle přímky) lze jednu převést na druhou.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.64",
+      "tema": "kuzelosecky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro kuželosečky platí: (a) Všechny kružnice jsou si podobné. (b) Všechny paraboly jsou si podobné. (c) Elipsy si nejsou podobné, liší se poměrem $a : b$ hlavní a vedlejší poloosy. (d) Hyperboly nejsou si podobné, liší se poměrem $a : b$ hlavní a vedlejší poloosy.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.67",
+      "tema": "transformace_krivky",
+      "metodicky_pokyn": "Otočením o vhodný úhel se lze zbavit členu Bxy.",
+      "obsah_latex": "Nechť $B \\neq 0$. Otočením o úhel $\\phi = \\frac{1}{2} \\operatorname{arctg} \\frac{B}{C - A}$ se v obecné kvadratické rovnici zbavíme členu s $xy$.",
+      "postup_latex": "B^* = 2(A - C) \\sin\\phi \\cos\\phi + B(\\cos^2\\phi - \\sin^2\\phi) = (A - C)\\sin(2\\phi) + B\\cos(2\\phi). \\operatorname{tg}(2\\phi) = \\frac{B}{C - A}.",
+      "vysledek_latex": "\\phi = \\frac{1}{2} \\operatorname{arctg} \\left(\\frac{B}{C - A}\\right)"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.69",
+      "tema": "diskuze_kvadraticke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dostáváme následující případy pro $Ax^2 + Cy^2 = q$: (a) Dva kladné kvadratické členy ($A, C > 0$): elipsa/kružnice pro $q > 0$, jednobodová pro $q = 0$, prázdná pro $q < 0$. (b) Opačná znaménka $Ax^2 - Cy^2 = q$: hyperbola pro $q \\neq 0$, dvojice různoběžek pro $q = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.71",
+      "tema": "kvadraticke_krivky",
+      "metodicky_pokyn": "Doplněním na čtverce určete typ křivky",
+      "obsah_latex": "Jakou křivku určuje rovnice (a) $4x^2 - 4xy + 8x = q$, (b) $x^2 - 4xy + 8y^2 + 6x + 4y = q$?",
+      "postup_latex": "(a) $4x^2 - 4xy + 8x = (2x - y + 2)^2 - y^2 + 4y - 4 = (2x - y + 2)^2 - (2y - 2)^2$. V kosoúhlých souřadnicích dostáváme $u^2 - v^2 = q$. \\newline (b) $x^2 - 4xy + 8y^2 + 6x + 4y = (x - 2y + 3)^2 + (2y + 2)^2 - 25$. Dostáváme $u^2 + v^2 = q + 25$.",
+      "vysledek_latex": "(a) Hyperbola pro $q \\neq 0$, dvojice různoběžek pro $q = 0. \\quad (b) Elipsa/kružnice pro $q > -25$, bod pro $q = -25$, prázdná množina pro $q < -25$."
+    }
+  ]
+}

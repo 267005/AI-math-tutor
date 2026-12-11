@@ -1,0 +1,800 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_ZakladniPojmy_Prokop.pdf",
+  "hlavni_tema": "Opakování učiva ze Střední školy",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 1",
+      "tema": "mocniny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $r, s \\in \\mathbb{R}$, resp. $r, s \\in \\mathbb{Z}$ a $a, b \\in \\mathbb{R}^+$, resp. $a, b \\in \\mathbb{R} \\setminus \\{0\\}$. Pak platí $$a^0 = 1, \\quad (a^r)^s = a^{r \\cdot s}$$ $$a^{-r} = \\frac{1}{a^r}, \\ a \\neq 0, \\quad (ab)^r = a^r b^r$$ $$a^r a^s = a^{r+s}, \\quad \\left(\\frac{a}{b}\\right)^r = \\frac{a^r}{b^r}, \\ b \\neq 0$$ $$\\frac{a^r}{a^s} = a^{r-s}, \\ a \\neq 0, \\quad \\left(\\frac{a}{b}\\right)^{-1} = \\frac{b}{a}, \\ a \\neq 0 \\neq b$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "upravy_mocnin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Upravte následující výrazy: (i) Pro $x \\neq 0 \\neq y$ upravte: $\\frac{-18x^2y^6}{-6x^2y^3}$, (ii) $2^{11-12} + \\frac{1}{2}$, (iii) Pro $x, y, z \\neq 0$ upravte: $\\frac{8x^5}{y^4z^2} \\frac{3y^7z^2}{x^3}$.",
+      "postup_latex": "(i) $\\frac{-18x^2y^6}{-6x^2y^3} = 3y^2$. (ii) $2^{11-12} + \\frac{1}{2} = 2^{-1} + \\frac{1}{2} = \\frac{1}{2} + \\frac{1}{2} = 1$. (iii) $\\frac{8x^5}{y^4z^2} \\frac{3y^7z^2}{x^3} = 24a^2y^3$.",
+      "vysledek_latex": "(i) $3y^2$, (ii) $1$, (iii) $24a^2y^3$"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 2",
+      "tema": "odmocniny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $m, n \\in \\mathbb{N}$ a $a \\ge 0$. Pak platí $$\\sqrt[n]{a} = a^{\\frac{1}{n}}$$ $$\\sqrt[n]{a} \\sqrt[n]{b} = \\sqrt[n]{ab}, \\ a \\ge 0 \\land b \\ge 0$$ $$\\frac{\\sqrt[n]{a}}{\\sqrt[n]{b}} = \\sqrt[n]{\\frac{a}{b}}, \\ a \\ge 0 \\land b > 0$$ $$(\\sqrt[n]{a})^m = \\sqrt[n]{a^m} = a^{\\frac{m}{n}}, \\ a \\ge 0$$ $$\\sqrt[m]{\\sqrt[n]{a}} = \\sqrt[mn]{a}, \\ a \\ge 0$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "upravy_odmocnin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Zjednodušte následující výrazy: (i) $\\sqrt{27\\sqrt{3}}$, (ii) $(\\sqrt[6]{4})^3$, (iii) $\\sqrt[3]{16\\sqrt{2}}$.",
+      "postup_latex": "(i) $\\sqrt{27\\sqrt{3}} = \\sqrt{3^3 \\cdot 3} = \\sqrt{3^4} = 3^2 = 9$. (ii) $(\\sqrt[6]{4})^3 = \\sqrt[6]{4^3} = 4^{\\frac{3}{6}} = 4^{\\frac{1}{2}} = \\sqrt{4} = 2$. (iii) $\\sqrt[3]{16\\sqrt{2}} = \\sqrt[3]{2^4 \\cdot 2^{\\frac{1}{2}}} = \\sqrt[3]{2^{\\frac{9}{2}}} = 2^{\\frac{9}{6}} = 2^{\\frac{3}{2}} = 2\\sqrt{2}$.",
+      "vysledek_latex": "(i) $9$, (ii) $2$, (iii) $2\\sqrt{2}$"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 3",
+      "tema": "rozklady_mnohoclenu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $a, b \\in \\mathbb{R}$. Pak platí $$(a \\pm b)^2 = a^2 \\pm 2ab + b^2$$ $$(a \\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3$$ $$a^2 - b^2 = (a - b)(a + b)$$ $$a^3 - b^3 = (a - b)(a^2 + ab + b^2)$$ $$a^3 + b^3 = (a + b)(a - ab + b^2)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1",
+      "tema": "absolutni_hodnota",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $a \\in \\mathbb{R}$, pak absolutní hodnotu z čísla $a$ definujeme jako $$|a| := \\begin{cases} a & \\text{pro } a \\ge 0, \\\\ -a & \\text{pro } a < 0. \\end{cases}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 4",
+      "tema": "vlastnosti_absolutni_hodnoty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $a, b \\in \\mathbb{R}$ a $n \\in \\mathbb{N}$. Pak platí $$|a| = \\max\\{a, -a\\}, \\quad |ab| = |a||b|$$ $$|a| = |-a|, \\quad |a^n| = |a|^n$$ $$a \\le |a|, \\quad \\left|\\frac{a}{b}\\right| = \\frac{|a|}{|b|}$$ $$|a| = \\sqrt{a^2}, \\quad |a + b| \\le |a| + |b|$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2",
+      "tema": "linearni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Lineární rovnici o jedné neznámé $x \\in \\mathbb{R}$, nazýváme každou rovnici ve tvaru $$ax + b = 0,$$ kde $a \\in \\mathbb{R} \\setminus \\{0\\}$ a $b \\in \\mathbb{R}$. Tato rovnice má jedno řešení (kořen) $x_1$, které lze explicitně vyjádřit jako $$x_1 = -\\frac{b}{a}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3",
+      "tema": "linearni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte následující rovnice: (i) $2x - 5 = \\frac{x+2}{2}$, (ii) $\\frac{2(x-1)}{11} - \\frac{x-3}{2} = 9 - \\frac{5(x+1)}{8}$, (iii) $\\frac{2x+5}{3x-6} = 0$.",
+      "postup_latex": "(i) $2x - 5 = \\frac{x+2}{2} \\Rightarrow 4x - 10 = x + 2 \\Rightarrow 3x = 12 \\Rightarrow x = 4$. (ii) $\\frac{2(x-1)}{11} - \\frac{x-3}{2} = 9 - \\frac{5(x+1)}{8} \\Rightarrow 16(x-1) - 44(x-3) = 792 - 55(x+1) \\Rightarrow -28x + 116 = 737 - 55x \\Rightarrow x = \\frac{621}{27} = 23$. (iii) Podmínka $3x - 6 \\neq 0 \\Rightarrow x \\neq 2$. Čitatel $2x + 5 = 0 \\Rightarrow x = -\\frac{5}{2}$.",
+      "vysledek_latex": "(i) $x = 4$, (ii) $x = 23$, (iii) $x = -\\frac{5}{2}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4",
+      "tema": "chyby_ve_vypoctu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte chybu v následujících příkladech: (i) $x = y \\implies x^2 = xy \\implies x^2 - y^2 = xy - y^2 \\implies (x+y)(x-y) = y(x-y) \\implies x+y = y \\implies 2y = y \\implies 2 = 1$. (ii) $(x+1)(x-3) = x+1 \\implies x-3 = 1 \\implies x = 4$.",
+      "postup_latex": "(i) Dělení nulou, protože $x = y$, výraz $(x-y)$ je roven nule. (ii) Dělení výrazem $(x+1)$, pro $x = -1$ dělíme nulou a ztrácíme jedno řešení.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5",
+      "tema": "parametricke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte parametrickou rovnici $p(2-p)x = 4p$, kde $p$ je parametr. (ii) Nalezněte všechna $a$ pro která má rovnice $\\frac{x}{x-a} = a+1$ alespoň jeden záporný kořen.",
+      "postup_latex": "(i) Vyjádříme $x = \\frac{4p}{p(2-p)}$. Diskutujeme pro $p = 0$ ($x \\in \\mathbb{R}$), $p = 2$ (nemá řešení) a $p \\in \\mathbb{R} \\setminus \\{0, 2\\}$ ($x = \\frac{4}{2-p}$). (ii) Úpravou dostaneme $ax = a(a+1)$. Pro $a = 0$ platí $x \\in \\mathbb{R}$, pro $a \\neq 0$ dostáváme $x = a+1 < 0 \\implies a < -1$.",
+      "vysledek_latex": "Pro $p=0$: $x \\in \\mathbb{R}$, pro $p=2$: $x \\in \\emptyset$, pro $p \\in \\mathbb{R} \\setminus \\{0,2\\}$: $x = \\frac{4}{2-p}$. Pro druhý příklad: $a \\in \\{0\\} \\cup (-\\infty, -1)$."
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3",
+      "tema": "kvadraticka_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $a \\in \\mathbb{R} \\setminus \\{0\\}$ a $b, c \\in \\mathbb{R}$. Pak rovnici ve tvaru $$ax^2 + bx + c = 0,$$ nazýváme kvadratickou rovnicí. Kořeny lze vypočítat pomocí formule $$x_{1,2} = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}.$$ Diskriminant $D := b^2 - 4ac$. Pro $D > 0$ dva různé kořeny, pro $D = 0$ jeden dvojnásobný kořen, pro $D < 0$ žádný kořen v $\\mathbb{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 6",
+      "tema": "kvadraticke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte následující rovnice: (i) $x^2 - 4 = 0$, (ii) $2x^2 - 4x + 3 = 0$, (iii) $(2x^2 - 3x + 4)(4x^2 + 17x + 4) = 0$, (iv) $\\frac{3t}{2t-1} + 1 = 2\\frac{2t-1}{t}$.",
+      "postup_latex": "(i) Rozkladem $(x-2)(x+2) = 0$. (ii) Pomocí diskriminantu $D = -32$. (iii) Rozdělením na dvě kvadratické rovnice. (iv) Substitucí $y = \\frac{t}{2t-1}$, řešením kvadratické rovnice a zpětnou substitucí.",
+      "vysledek_latex": "(i) $x_{1,2} = \\pm 2$, (ii) $x_{1,2} = 1 \\pm i\\sqrt{2}$ (v $\\mathbb{C}$), (iii) $x_{1,2} = \\frac{3 \\pm i\\sqrt{23}}{4}, x_3 = -\\frac{1}{4}, x_4 = -4$, (iv) $t_1 = \\frac{1}{3}, t_2 = 2$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7",
+      "tema": "rovnice_vyssiho_stupne",
+      "metodicky_pokyn": null,
+      "obsah_latex": "V oboru reálných čísel vyřešte rovnice: (i) $x^4 - 16 = 0$, (ii) $x^4 + 2x^2 + 1 = 0$.",
+      "postup_latex": "(i) Úpravou na $(x^2-4)(x^2+4) = (x-2)(x+2)(x^2+4) = 0$. (ii) Substitucí $y = x^2$ dostaneme $(y+1)^2 = 0$, tedy $(x^2+1)^2 = 0$.",
+      "vysledek_latex": "(i) $x_{1,2} = \\pm 2$, (ii) Nemá řešení v oboru reálných čísel"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8",
+      "tema": "rovnice_s_absolutni_hodnotou",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řešte následující rovnice: (i) $|2x-7| + |x-2| = 3$, (ii) $3 + 4|x-2| = 5x$.",
+      "postup_latex": "(i) Nulové body $x = 2, x = \\frac{7}{2}$, řešení na intervalech. (ii) Nulový bod $x = 2$, řešení na intervalech.",
+      "vysledek_latex": "(i) $x \\in \\{2, 4\\}$, (ii) $x = \\frac{11}{9}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9",
+      "tema": "iraconalni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řešte následující rovnice: (i) $\\sqrt{x+16} = x+4$, (ii) $x-4 = \\sqrt{2x}$, (iii) $\\sqrt{x+1} + \\sqrt{x+2} = \\sqrt{4x+5}$.",
+      "postup_latex": "(i) Umocněním a kontrolou podmínek získáme kořeny. (ii) Umocněním a zkouškou. (iii) Podmínky a umocnění.",
+      "vysledek_latex": "(i) $x = 0$, (ii) $x = 2$, (iii) [V textu neuvedeno konečné řešení na konci]"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10 (i)",
+      "tema": "soustavy_linearnich_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$ \\begin{aligned} x + y - z &= -1, \\\\ 4x - 3y + 2z &= 16, \\\\ 2x - 2y - 3z &= 5. \\end{aligned} $$",
+      "postup_latex": "Volíme metodu substituční. Z první rovnice vyjádříme $x = z - y - 1$ a dosadíme do druhé a třetí rovnice.",
+      "vysledek_latex": "$$ \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ -2 \\\\ 1 \\end{pmatrix} $$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10 (ii)",
+      "tema": "soustavy_linearnich_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$ \\begin{aligned} 2x + y - z &= -2, \\\\ x - 2y - z &= -9, \\\\ x - 4y + z &= 1. \\end{aligned} $$",
+      "postup_latex": "Použijeme sčítací metodu, vynásobením první rovnice $(-1)$ a přičtením k druhé, následně analogicky vylučujeme proměnné.",
+      "vysledek_latex": "Soustava nemá řešení ($0 = -22$)."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10 (iii)",
+      "tema": "soustavy_linearnich_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$ \\begin{aligned} x - 2y - z &= 8, \\\\ 2x - 3y + z &= 23, \\\\ 4x - 5y + 5z &= 53. \\end{aligned} $$",
+      "postup_latex": "Použijeme substituční metodu, zavedeme parametr $z = A \\in \\mathbb{R}$.",
+      "vysledek_latex": "$$ \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} -5A + 22 \\\\ 7 - 3A \\\\ A \\end{pmatrix}, \\quad A \\in \\mathbb{R} $$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 11 (i)",
+      "tema": "nerovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$(3n - 5)^2 + (4n - 3)^2 \\ge (5n - 4)^2$$",
+      "postup_latex": "Umocněním a úpravou získáme $-7n + 9 \\ge 0$.",
+      "vysledek_latex": "$n \\in \\left(-\\infty, \\frac{9}{7}\\right]$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 11 (ii)",
+      "tema": "nerovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$2 - \\frac{x+2}{3} > x - \\frac{x+3}{3}$$",
+      "postup_latex": "Vynásobením třemi a úpravou získáme $7 > 3x$.",
+      "vysledek_latex": "$x \\in \\left(-\\infty, \\frac{7}{3}\\right)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 11 (iii)",
+      "tema": "nerovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$(4-x)x > 24 - x^2$$",
+      "postup_latex": "Roznásobením a úpravou dostaneme $4x > 24$.",
+      "vysledek_latex": "$x \\in (6, +\\infty)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 11 (iv)",
+      "tema": "racionalni_lomené_nerovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\frac{x^2 + x - 6}{2x - 1} \\ge 0$$",
+      "postup_latex": "Určíme definiční obor $x \\neq \\frac{1}{2}$, nulové body čitatele jsou $x_1 = -3, x_2 = 2$. Pomocí tabulky znamének určíme intervaly.",
+      "vysledek_latex": "$x \\in \\left[-3, \\frac{1}{2}\\right) \\cup \\left[2, +\\infty\\right)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 11 (v)",
+      "tema": "kvadraticke_nerovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$5x^2 - 3x - 36 > 0$$",
+      "postup_latex": "Nalezneme nulové body pomocí diskriminantu $x_1 = 3, x_2 = -\\frac{12}{5}$.",
+      "vysledek_latex": "$x \\in \\left(-\\infty, -\\frac{12}{5}\\right) \\cup (3, +\\infty)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 12 (i)",
+      "tema": "soustavy_nerovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$ \\begin{aligned} 2x - 7 &\\le 0, \\\\ 3x + 1 &> 0. \\end{aligned} $$",
+      "postup_latex": "Vyřešíme obě nerovnice zvlášť a uděláme jejich průnik.",
+      "vysledek_latex": "$x \\in \\left(-\\frac{1}{3}, \\frac{7}{2}\\right]$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 12 (ii)",
+      "tema": "soustavy_nerovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$ \\begin{aligned} 2x - 7 &\\ge 0, \\\\ 3x + 1 &< 0. \\end{aligned} $$",
+      "postup_latex": "Vyřešíme obě nerovnice zvlášť a uděláme jejich průnik.",
+      "vysledek_latex": "$x \\in \\emptyset$"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4",
+      "tema": "logaritmus",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Logaritmus se základem $a$, kde $a > 0$ a zároveň $a \\neq 1$, značíme jako $y = \\log_a(x)$ a definujeme jej jako $y = \\log_a(x) \\iff x = a^y$. Definiční obor je $D(\\log_a(x)) = \\mathbb{R}^+ = (0, +\\infty)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5",
+      "tema": "prirozeny_logaritmus",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Přirozený logaritmus je logaritmus se základem $a = e$, značíme jej $y = \\ln(x) = \\log_e(x)$ právě tehdy, když $x = e^y$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 6",
+      "tema": "vlastnosti_logaritmu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $a, b, M, N > 0$ a zároveň $a \\neq 1 \\neq b$ a $r \\in \\mathbb{R}$. Pak platí např. $\\log_a(MN) = \\log_a(M) + \\log_a(N)$ nebo $a^r = e^{r \\ln(a)}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 13 (i)",
+      "tema": "logaritmicke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\log_5(x + 6) + \\log_5(x + 2) = 1$$",
+      "postup_latex": "Určíme podmínku $x > -2$. Použijeme vlastnost logaritmů pro součet a převedeme na kvadratickou rovnici.",
+      "vysledek_latex": "$x = -1$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 13 (ii)",
+      "tema": "exponencialni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$5^{x-2} = 3^{3x+2}$$",
+      "postup_latex": "Zalogujeme obě strany přirozeným logaritmem a vyjádříme $x$.",
+      "vysledek_latex": "$x = \\frac{2(\\ln(3) + \\ln(5))}{\\ln(5) - 3\\ln(3)}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 13 (iii)",
+      "tema": "logaritmicke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\log\\left(\\frac{1}{x^2}\\right) + \\log\\left(\\frac{1}{x}\\right) + \\log(x) + \\log(x^2) + \\log(x^3) = 6$$",
+      "postup_latex": "Podmínka $x > 0$. Pomocí vlastností logaritmů zjednodušíme levou stranu na $3\\log(x) = 6$.",
+      "vysledek_latex": "$x = 100$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 13 (iv)",
+      "tema": "logaritmicke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$1 + \\log(x^3) = \\frac{20}{\\log(x^2)}$$",
+      "postup_latex": "Podmínky $x > 0$ a $x \\neq 1$. Substituce $y = \\log(x)$, vyřešíme kvadratickou rovnici pro $y$.",
+      "vysledek_latex": "$x_1 = 10^{-2}, x_2 = 10^{\\frac{5}{3}}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 13 (v)",
+      "tema": "exponencialni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$2^{2x} + 2^{x+2} - 12 = 0$$",
+      "postup_latex": "Upravíme na tvar s mocninami $2^x$ a aplikujeme logaritmus se základem 2.",
+      "vysledek_latex": "$x = \\frac{\\log_2(12) - 2}{3}$"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 6",
+      "tema": "goniometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme jednotkovou kružnici (kružnici s poloměrem $r = 1$) se středem v počátku (střed v bodě $[0;0]$) a nechť bod $[x,y]$ je bod odpovídající úhlu $\\theta$ měřenému v radiánech od kladné osy $x$. Pak jsou goniometrické funkce definovány \\begin{align*}\\sin(\\theta) &:= y, \\\\\\cos(\\theta) &:= x, \\\\\\tan(\\theta) &:= \\frac{\\sin(\\theta)}{\\cos(\\theta)} = \\frac{y}{x}, \\quad x \\neq 0 \\neq \\cos(\\theta), \\\\\\cot(\\theta) &:= \\frac{\\cos(\\theta)}{\\sin(\\theta)} = \\frac{x}{y}, \\quad y \\neq 0 \\neq \\sin(\\theta).\\end{align*} Kde $\\pi$ radiánů $= 180^\\circ$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 7",
+      "tema": "goniometricke_identity",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\theta \\in \\mathbb{R}$. Pak platí $$\\sin^2(\\theta) + \\cos^2(\\theta) = 1.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka",
+      "tema": "goniometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Často se můžeme setkat s dalšími goniometrickými funkcemi, které jsou odvozené z goniometrických funkcí v Definici 6. Jsou používané především v zahraničních materiálech: \\begin{itemize}\\item sekans: $\\operatorname{sec}(\\theta) := \\frac{1}{\\cos(\\theta)}$, \\item kosekans: $\\operatorname{cosec}(\\theta) := \\frac{1}{\\sin(\\theta)}$, \\item sinus versus: $\\operatorname{versin}(\\theta) := 1 - \\sin(\\theta)$, \\item kosinus versus: $\\operatorname{vercosin}(\\theta) := 1 + \\cos(\\theta)$. \\end{itemize}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Návod 3",
+      "tema": "goniometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(i) V první řadě musíme znát pět čísel, resp. jejich vzájemný vztah (které je větší/menší), jedná se o čísla $$0 < \\frac{1}{2} < \\frac{\\sqrt{2}}{2} < \\frac{\\sqrt{3}}{2} < 1.$$(ii) Dále uvažujme jednotkovou kružnici, kde na ose $x$ budou hodnoty $\\cos(x)$ a na ose $y$ budou hodnoty $\\sin(x)$.(iii) Nyní na této kružnici vyznačíme všechny násobky úhlů $\\frac{\\pi}{6}$ a $\\frac{\\pi}{4}$ v radiánech.(iv) Nyní k jednotlivým hodnotám úhlů $\\left(\\frac{\\pi}{6}, \\frac{\\pi}{4}, \\frac{\\pi}{3}, \\dots\\right)$ přiřadíme hodnoty z bodu (i) a to podle velikosti průmětu na jednotlivé osy ($\\cos(x)$, resp. $\\sin(x)$).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 8",
+      "tema": "goniometricke_identity",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(i) $\\sin(a \\pm b) = \\sin(a)\\cos(b) \\pm \\sin(b)\\cos(a)$, \\newline (ii) $\\cos(a \\pm b) = \\cos(a)\\cos(b) \\mp \\sin(a)\\sin(b)$, \\newline (iii) $\\tan(a \\pm b) = \\frac{\\tan(a) \\pm \\tan(b)}{1 \\mp \\tan(a)\\tan(b)}$, \\newline (iv) $\\sin(a) \\pm \\sin(b) = 2 \\sin\\left(\\frac{a \\pm b}{2}\\right) \\cos\\left(\\frac{a \\mp b}{2}\\right)$, \\newline (v) $\\cos(a) + \\cos(b) = 2 \\cos\\left(\\frac{a + b}{2}\\right) \\cos\\left(\\frac{a - b}{2}\\right)$, \\newline (vi) $\\cos(a) - \\cos(b) = -2 \\sin\\left(\\frac{a + b}{2}\\right) \\sin\\left(\\frac{a - b}{2}\\right)$, \\newline (vii) $\\sin(a)\\sin(b) = \\frac{1}{2}(\\cos(a - b) - \\cos(a + b))$, \\newline (viii) $\\cos(a)\\cos(b) = \\frac{1}{2}(\\cos(a - b) + \\cos(a + b))$, \\newline (ix) $\\sin(a)\\cos(b) = \\frac{1}{2}(\\sin(a - b) + \\sin(a + b))$, \\newline (x) $\\sin^2(a) = \\frac{1}{2}(1 - \\cos(2a))$, \\newline (xi) $\\cos^2(a) = \\frac{1}{2}(1 + \\cos(2a))$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 14",
+      "tema": "goniometricke_rovnice",
+      "metodicky_pokyn": "Vyřešte následující rovnice",
+      "obsah_latex": "(i) $\\cos^2(x) - \\sin(x) = 1$, \\newline (ii) $\\cos^2(x) - \\sin^2(x) + \\cos(x) = 0$, \\newline (iii) $2\\sin^2(x) - 3\\sin(x) + 1 = 0$.",
+      "postup_latex": "(i) Úprava pomocí $\\cos^2(x) = 1 - \\sin^2(x)$, rozklad $\\sin(x)(\\sin(x) + 1) = 0$. \\newline (ii) Substituce $\\cos(x) = a$, řešení kvadratické rovnice $2a^2 + a - 1 = 0$. \\newline (iii) Rozklad na součin $(2\\sin(x) - 1)(\\sin(x) - 1) = 0$.",
+      "vysledek_latex": "(i) $x \\in \\left\\{\\frac{3\\pi}{2} + 2\\pi k \\mid k \\in \\mathbb{Z}\\right\\} \\cup \\{k\\pi \\mid k \\in \\mathbb{Z}\\}, \\newline (ii) x \\in \\{\\pi + 2\\pi k \\mid k \\in \\mathbb{Z}\\} \\cup \\left\\{\\pm \\frac{\\pi}{3} + 2\\pi k \\mid k \\in \\mathbb{Z}\\}, \\newline (iii) x \\in \\left\\{\\frac{5\\pi}{6} + 2\\pi k \\mid k \\in \\mathbb{Z}\\right\\} \\cup \\left\\{\\frac{\\pi}{6} + 2\\pi k \\mid k \\in \\mathbb{Z}\\right\\} \\cup \\left\\{\\frac{\\pi}{2} + 2\\pi k \\mid k \\in \\mathbb{Z}\\right\\}$"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7",
+      "tema": "vyrokova_logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Výrok $A$ je sdělení o kterém má smysl uvažovat jestli je pravdivé, tj. $P(A) = 1$ nebo nepravdivé, tj. $P(A) = 0$. Základní logické operace jsou negace ($\\neg$), konjunkce ($\\wedge$), disjunkce ($\\vee$), implikace ($\\Rightarrow$) a ekvivalence ($\\Leftrightarrow$).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 15",
+      "tema": "vyrokova_logika",
+      "metodicky_pokyn": "Dokažte pravdivost následujících výroků pomocí pravdivostních tabulek",
+      "obsah_latex": "(i) $(A \\Rightarrow B) \\Leftrightarrow (\\neg B \\Rightarrow \\neg A)$, \\newline (ii) $(A \\vee B) \\Leftrightarrow (\\neg A \\Rightarrow B)$, \\newline (iii) $(A \\wedge B) \\Leftrightarrow \\neg(A \\Rightarrow \\neg B)$, \\newline (iv) $(A \\Leftrightarrow B) \\Leftrightarrow ((A \\Rightarrow B) \\wedge (B \\Rightarrow A))$, \\newline (v) $\\neg(A \\Rightarrow B) \\Leftrightarrow A \\wedge \\neg B$, \\newline (vi) Znegujte výrok: Pokud bude hezky a budu-li mít čas, půjdu si zaběhat.",
+      "postup_latex": "Sestavení pravdivostní tabulky a porovnání shodnosti sloupců.",
+      "vysledek_latex": "(vi) Jestliže bude hezky a budu mít čas, pak si nepůjdu zaběhat."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 16",
+      "tema": "kvantifikatory",
+      "metodicky_pokyn": "Znegujte následující výroky",
+      "obsah_latex": "(i) $(\\forall x \\in \\mathbb{R})(x^2 \\ge 0)$, \\newline (ii) $(\\exists n \\in \\mathbb{Z})(n^2 = 2)$.",
+      "postup_latex": "Použití pravidel pro negování kvantifikátorů ($\\neg \\forall \\Leftrightarrow \\exists$, $\\neg \\exists \\Leftrightarrow \\forall$).",
+      "vysledek_latex": "(i) $(\\exists x \\in \\mathbb{R})(x^2 < 0)$, \\newline (ii) $(\\forall n \\in \\mathbb{Z})(n^2 \\neq 2)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 17",
+      "tema": "dukazy",
+      "metodicky_pokyn": "Dokažte následující tvrzení",
+      "obsah_latex": "(i) $0,\\bar{9} = 1$, \\newline (ii) $\\sqrt{2}$ je iracionální číslo, \\newline (iii) Zenónův paradox je chybný, \\newline (iv) Pro všechna sudá $a \\in \\mathbb{N}$ a lichá $b \\in \\mathbb{N}$ platí $a \\cdot b$ je liché číslo.",
+      "postup_latex": "(i) Označení $x = 0,\\bar{9}$ a rovnice $10x = 9 + x$. \\newline (ii) Důkaz sporem za předpokladu $\\sqrt{2} = \\frac{a}{b}$. \\newline (iii) Součet konvergentní řady. \\newline (iv) Zápis $a = 2k$ a $b = 2k + 1$.",
+      "vysledek_latex": "Tvrzení byla dokázána."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 18",
+      "tema": "matematicka_indukce",
+      "metodicky_pokyn": "Dokažte pomocí matematické indukce",
+      "obsah_latex": "Pro každé $n \\in \\mathbb{N}$ platí $$\\sum_{j=1}^{n} j = \\frac{n(n+1)}{2}.$$",
+      "postup_latex": "(i) Ověření pro $n = 2$. \\newline (ii) Předpoklad platnosti pro obecné $n$. \\newline (iii) Krok pro $n + 1$ a úprava na tvar $\\frac{(n+1)(n+2)}{2}$.",
+      "vysledek_latex": "Rovnost platí pro všechna $n \\in \\mathbb{N}$."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 19",
+      "tema": "matematicka_indukce",
+      "metodicky_pokyn": "Dokažte, že platí součet čtverců",
+      "obsah_latex": "Dokažte, že platí $\\sum_{j=1}^{n} j^2 = \\frac{n(n+1)(2n+1)}{6}$.",
+      "postup_latex": "Důkaz provedeme matematickou indukcí. (i) Pro $n = 2$ platí $1+4 = 5 = \\frac{2(2+1)(4+1)}{6}$. (ii) Předpokládáme platnost pro $n$. (iii) Ukážeme platnost pro $n+1$, úpravou levé a pravé strany dostaneme shodný výraz $\\frac{2n^3+9n^2+13n+6}{6}$.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 8",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Množina $A$ je soubor různých objektů takových, že ani jeden z nich není množina $A$ samotná.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 9",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A$ a $B$ jsou nějaké množiny. Množinu všech prvků, které jsou obsaženy buď v množině $A$ nebo v množině $B$ nebo v obou množinách, nazýváme sjednocením množin $A$ a $B$, které značíme $A \\cup B = \\{x \\mid x \\in A \\lor x \\in B\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 10",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A$ a $B$ jsou nějaké množiny. Množinu všech prvků, které jsou obsaženy jak v množině $A$ tak i v množině $B$, nazýváme průnikem množin $A$ a $B$, který značíme $A \\cap B = \\{x \\mid x \\in A \\land x \\in B\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 11",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A$ a $B$ jsou nějaké množiny. Množinu všech prvků, které jsou obsaženy v množině $A$, ale nejsou obsaženy v množině $B$, nazýváme rozdílem množin $A$ a $B$, který značíme $A \\setminus B = \\{x \\mid x \\in A \\land x \\notin B\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 12",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A$ a $B$ jsou nějaké množiny. Množinu $A$ nazýváme podmnožinou množiny $B$, jestliže platí $A \\subseteq B = \\{x \\mid x \\in A \\Rightarrow x \\in B\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 13",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A$ a $B$ jsou nějaké množiny. Množina $A$ je rovna množině $B$, jestliže platí $A \\subseteq B \\land B \\subseteq A$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 20",
+      "tema": "mnoziny",
+      "metodicky_pokyn": "Operace s množinami",
+      "obsah_latex": "Nechť $A = \\{1, 2, 3, 4, 5\\}$ a $B = \\{4, 5, 6, 7\\}$. Vyjádřete $A \\cup B$, $A \\cap B$, $A \\setminus B$, $B \\setminus A$, $|A|$ a $|B|$. A navíc vyšetřete jestli platí jedna z následujících formulí $A \\subseteq B$, $B \\subseteq A$ a $A = B$.",
+      "postup_latex": null,
+      "vysledek_latex": "(i) $A \\cup B = \\{1, 2, 3, 4, 5, 6, 7\\}$, (ii) $A \\cap B = \\{4, 5\\}$, (iii) $A \\setminus B = \\{1, 2, 3\\}$, (iv) $B \\setminus A = \\{6, 7\\}$, (v) $|A| = 5$, (vi) $|B| = 4$"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 14",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Potenční množinu nebo také množinu všech podmnožin, množiny $A$, budeme značit symbolem $\\mathcal{P}(A)$. Nebo také $2^A$ resp. $2^{|A|}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 21",
+      "tema": "mnoziny",
+      "metodicky_pokyn": "Potenční množina",
+      "obsah_latex": "Určete kolik prvků má potenční množina, množiny $A = \\{1, 2, 3\\}$ a příslušnou potenční množinu vypište.",
+      "postup_latex": "Počet prvků je $2^{|A|} = 2^3 = 8$.",
+      "vysledek_latex": "\\{\\emptyset, \\{1\\}, \\{2\\}, \\{3\\}, \\{1, 2\\}, \\{1, 3\\}, \\{2, 3\\}, \\{1, 2, 3\\}\\}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "upravy_algebraickych_vyrazu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Úpravy algebraických výrazů (1)",
+      "postup_latex": null,
+      "vysledek_latex": "$\\frac{x-1}{x}$, pro $x \\neq 0, x \\neq -1, x \\neq 3$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "upravy_algebraickych_vyrazu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Úpravy algebraických výrazů (2)",
+      "postup_latex": null,
+      "vysledek_latex": "$b-a$, pro $a \\neq 0 \\wedge b \\neq 0 \\wedge a \\neq b$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(3)",
+      "tema": "upravy_algebraickych_vyrazu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Úpravy algebraických výrazů (3)",
+      "postup_latex": null,
+      "vysledek_latex": "$1$ pro $x \\in (-\\infty, -2) \\cup (-2, 3)$ ; $-1$ pro $x \\in (3, +\\infty)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "linearni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Lineární rovnice (1)",
+      "postup_latex": null,
+      "vysledek_latex": "$x = -9$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "linearni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Lineární rovnice (2)",
+      "postup_latex": null,
+      "vysledek_latex": "$x = 6$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(3)",
+      "tema": "linearni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Lineární rovnice (3)",
+      "postup_latex": null,
+      "vysledek_latex": "$x = -\\frac{9}{2}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "kvadraticke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Kvadratické rovnice (1)",
+      "postup_latex": null,
+      "vysledek_latex": "$x_1 = 1, x_2 = -5$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "kvadraticke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Kvadratické rovnice (2)",
+      "postup_latex": null,
+      "vysledek_latex": "$x_{1,2} = 3$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(3)",
+      "tema": "kvadraticke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Kvadratické rovnice (3)",
+      "postup_latex": null,
+      "vysledek_latex": "na $\\mathbb{R}$ nemá řešení, na $\\mathbb{C}$ rovnici řeší $x_1 = \\frac{2+i\\sqrt{12}}{5}, x_2 = \\frac{2-i\\sqrt{12}}{5}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "rovnice_s_absolutni_hodnotou",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rovnice s absolutní hodnotou (1)",
+      "postup_latex": null,
+      "vysledek_latex": "$x_{1,2} = \\pm 3$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "rovnice_s_absolutni_hodnotou",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rovnice s absolutní hodnotou (2)",
+      "postup_latex": null,
+      "vysledek_latex": "$x_1 = -2, x_2 = 8$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(3)",
+      "tema": "rovnice_s_absolutni_hodnotou",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rovnice s absolutní hodnotou (3)",
+      "postup_latex": null,
+      "vysledek_latex": "$x_1 = 2, x_2 = 8$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "iracionalni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Iracionální rovnice (1)",
+      "postup_latex": null,
+      "vysledek_latex": "$x = 8$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "iracionalni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Iracionální rovnice (2)",
+      "postup_latex": null,
+      "vysledek_latex": "$x = 4$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(3)",
+      "tema": "iracionalni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Iracionální rovnice (3)",
+      "postup_latex": null,
+      "vysledek_latex": "$x_1 = 4, x_2 = 8$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "soustavy_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Soustavy rovnic (1)",
+      "postup_latex": null,
+      "vysledek_latex": "$\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 3 \\\\ 2 \\end{pmatrix}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "soustavy_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Soustavy rovnic (2)",
+      "postup_latex": null,
+      "vysledek_latex": "$\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ -6 \\end{pmatrix}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(3)",
+      "tema": "soustavy_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Soustavy rovnic (3)",
+      "postup_latex": null,
+      "vysledek_latex": "$\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 21 \\\\ 1 \\end{pmatrix}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "nerovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nerovnice (1)",
+      "postup_latex": null,
+      "vysledek_latex": "$x \\in (\\frac{7}{6}, +\\infty)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "nerovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nerovnice (2)",
+      "postup_latex": null,
+      "vysledek_latex": "$x \\in (-\\infty, -\\frac{16}{5})$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(3)",
+      "tema": "nerovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nerovnice (3)",
+      "postup_latex": null,
+      "vysledek_latex": "$x \\in (27, +\\infty)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "logaritmicke_a_exponencialni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Logaritmické a exponenciální rovnice (1)",
+      "postup_latex": null,
+      "vysledek_latex": "$x_1 = 1, x_2 = 2$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "logaritmicke_a_exponencialni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Logaritmické a exponenciální rovnice (2)",
+      "postup_latex": null,
+      "vysledek_latex": "$x = \\frac{5}{28}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(3)",
+      "tema": "logaritmicke_a_exponencialni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Logaritmické a exponenciální rovnice (3)",
+      "postup_latex": null,
+      "vysledek_latex": "$x = 3$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "goniometricke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Goniometrické rovnice (1)",
+      "postup_latex": null,
+      "vysledek_latex": "$x \\in \\left\\{\\frac{2}{3}\\pi + k\\pi \\mid k \\in \\mathbb{Z}\\right\\} \\cup \\left\\{\\frac{5}{6}\\pi + k\\pi \\mid k \\in \\mathbb{Z}\\right\\}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "goniometricke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Goniometrické rovnice (2)",
+      "postup_latex": null,
+      "vysledek_latex": "$x \\in \\left\\{\\frac{\\pi}{3} + k\\pi \\mid k \\in \\mathbb{Z}\\right\\}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(3)",
+      "tema": "goniometricke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Goniometrické rovnice (3)",
+      "postup_latex": null,
+      "vysledek_latex": "$x \\in \\left\\{\\frac{\\pi}{3} + 2k\\pi \\mid k \\in \\mathbb{Z}\\right\\} \\cup \\left\\{\\frac{5}{3}\\pi + 2k\\pi \\mid k \\in \\mathbb{Z}\\right\\}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Logika (1)",
+      "postup_latex": null,
+      "vysledek_latex": "Jestliže se vám podařilo dokázat zadaný problém, poznáte to."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "matematicka_indukce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Matematická indukce (1)",
+      "postup_latex": null,
+      "vysledek_latex": "Jestliže se vám podařilo dokázat zadaný problém (ať už za pomoci matematické indukce nebo jinak), poznáte to."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "dukazy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Důkazy (1)",
+      "postup_latex": null,
+      "vysledek_latex": "Jestliže se vám podařilo dokázat zadaný problém (ať už za pomoci matematické indukce nebo jinak), poznáte to."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "opakovan_uciva_stredni_skoly",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Opakování učiva střední školy (1)",
+      "postup_latex": null,
+      "vysledek_latex": "$x = 9/4$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "opakovan_uciva_stredni_skoly",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Opakování učiva střední školy (2)",
+      "postup_latex": null,
+      "vysledek_latex": "$x = \\frac{b+d}{a-c}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(3)",
+      "tema": "opakovan_uciva_stredni_skoly",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Opakování učiva střední školy (3)",
+      "postup_latex": null,
+      "vysledek_latex": "$x = \\frac{a+1}{a-1}$"
+    }
+  ]
+}

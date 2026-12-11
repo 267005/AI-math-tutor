@@ -1,0 +1,170 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_04_Mikulacek.pdf",
+  "hlavni_tema": "Matice a determinanty - soustavy rovnic, inverzní matice",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Soustava lineárních rovnic",
+      "tema": "soustavy_linearnich_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Soustava\n$$a_{11}x_1 + a_{12}x_2 + \\dots + a_{1n}x_n = b_1,$$\n$$a_{21}x_1 + a_{22}x_2 + \\dots + a_{2n}x_n = b_2,$$\n$$\\vdots$$\n$$a_{m1}x_1 + a_{m2}x_2 + \\dots + a_{mn}x_n = b_m,$$\nse nazývá soustava $m$ lineárních rovnic o $n$ neznámých. Číslo $a_{ij} \\in \\mathbb{R}$ se nazývá koeficient v $i$-té rovnici u $j$-té neznámé. Číslo $b_i \\in \\mathbb{R}$ se nazývá pravá strana nebo absolutní člen $i$-té rovnice.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Maticový zápis soustav lineárních rovnic",
+      "tema": "maticovy_zapis_slr",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Matice $\\mathbf{A} = (a_{ij})$ typu $(m, n)$ se nazývá matice soustavy. Koeficienty $b_i$ tvoří sloupcový vektor pravých stran $\\mathbf{b}$ typu $(m, 1)$ a neznámé $x_j$ sloupcový vektor neznámých $\\mathbf{x}$ typu $(n, 1)$:\n$$\\mathbf{A} = \\begin{pmatrix} a_{11} & a_{12} & \\dots & a_{1n} \\\\ a_{21} & a_{22} & \\dots & a_{2n} \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ a_{m1} & a_{m2} & \\dots & a_{mn} \\end{pmatrix}, \\quad \\mathbf{b} = \\begin{pmatrix} b_1 \\\\ b_2 \\\\ \\vdots \\\\ b_m \\end{pmatrix}, \\quad \\mathbf{x} = \\begin{pmatrix} x_1 \\\\ x_2 \\\\ \\vdots \\\\ x_n \\end{pmatrix}.$$\nVýše uvedenou soustavu lze zapsat v maticovém tvaru\n$$\\mathbf{A}\\mathbf{x} = \\mathbf{b}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Rozšířená matice soustavy",
+      "tema": "rozsirena_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozšířenou maticí soustavy nazýváme matici $\\mathbf{A}$ rozšířenou o vektor $\\mathbf{b}$ oddělený svislou čarou\n$$\\left(\\begin{array}{cccc|c} a_{11} & a_{12} & \\dots & a_{1n} & b_1 \\\\ a_{21} & a_{22} & \\dots & a_{2n} & b_2 \\\\ \\vdots & \\vdots & \\dots & \\vdots & \\vdots \\\\ a_{m1} & a_{m2} & \\dots & a_{mn} & b_m \\end{array}\\right).$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Řešení soustavy",
+      "tema": "reseni_slr",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Sloupcový vektor $\\mathbf{x} = (x_1, x_2, \\dots, x_n)^\\mathrm{T}$ nazýváme řešením soustavy, pokud po dosazení konkrétních hodnot za proměnné $x_1, x_2, \\dots, x_n$ dostaneme ve všech rovnicích soustavy rovnost.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Frobeniova věta",
+      "tema": "frobeniova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme soustavu $m$ lineárních rovnic o $n$ neznámých zapsaných v maticovém tvaru $\\mathbf{A}\\mathbf{x} = \\mathbf{b}$ s maticí soustavy $\\mathbf{A}$ a rozšířenou maticí $\\mathbf{A}|\\mathbf{b}$, potom platí:\n(a) jestliže $h(\\mathbf{A}) < h(\\mathbf{A}|\\mathbf{b})$, soustava nemá řešení,\n(b) jestliže $h(\\mathbf{A}) = h(\\mathbf{A}|\\mathbf{b}) = n$, soustava má právě jedno řešení,\n(c) $h(\\mathbf{A}) = h(\\mathbf{A}|\\mathbf{b}) < n$, soustava má právě nekonečně mnoho řešení, které všechny lze zapsat pomocí $n - h(\\mathbf{A})$ parametrů.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Gaussova eliminační metoda",
+      "tema": "gaussova_eliminacni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Využívá ekvivalentních úprav, při kterých se množina řešení (sloupcový vektor $\\mathbf{x}$) nemění. Mezi ekvivalentní úpravy patří:\n(a) změna pořadí rovnic odpovídá změně pořadí řádků rozšířené matice,\n(b) násobení rovnice nenulovým číslem odpovídá násobení řádku rozšířené matice tímto číslem,\n(c) přičtením násobku rovnice k jiné rovnici odpovídá přičtení stejného násobku odpovídajícího řádku,\n(d) rovnici se samými nulami lze vynechat stejně jako vynechat nulový řádek.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Cramerovo pravidlo",
+      "tema": "cramerovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť je dána soustava $n$ lineárních rovnic o $n$ neznámých $\\mathbf{A}\\mathbf{x} = \\mathbf{b}$, jejíž matice soustavy $\\mathbf{A}$ má nenulový determinant $\\det(\\mathbf{A}) \\neq 0$. Potom má soustava jediné řešení $(x_1, x_2, \\dots, x_n)$, přičemž\n$$x_1 = \\frac{|\\mathbf{A}_1|}{|\\mathbf{A}|}, \\quad x_2 = \\frac{|\\mathbf{A}_2|}{|\\mathbf{A}|}, \\quad \\dots, \\quad x_n = \\frac{|\\mathbf{A}_n|}{|\\mathbf{A}|},$$\nkde matice $\\mathbf{A}_j$ vznikla z matice $\\mathbf{A}$ nahrazením $j$-tého sloupce $\\mathbf{s}_j$ sloupcem pravých stran $\\mathbf{b}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Homogenní soustavy lineárních rovnic",
+      "tema": "homogenni_soustavy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Speciální případ SLR, kde na pravé straně je nulový vektor, tedy $\\mathbf{b} = (0, 0, \\dots, 0)^\\mathrm{T}$. Jelikož rozšířená matice soustavy vznikla z matice $\\mathbf{A}$ přidáním sloupce se samými nulami, je zřejmě $h(\\mathbf{A}) = h(\\mathbf{A}|\\mathbf{b})$ a dle Frobeniovy věty má soustava vždy řešení, které je nulové $\\mathbf{x}_0 = (0, 0, \\dots, 0)^\\mathrm{T}$. Homogenní SLR má buď jediné nulové řešení nebo má nekonečně mnoho řešení, které lze zapsat s jedním nebo více parametry.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "determinanty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete determinanty následující matice.\n$$\\mathbf{A} = \\begin{pmatrix} 0 & 2 & -1 & 3 \\\\ 2 & 9 & 22 & 35 \\\\ 1 & 2 & 1 & 0 \\\\ 3 & 1 & -1 & 2 \\end{pmatrix}$$",
+      "postup_latex": "Využití úprav determinantů a rozvoje.",
+      "vysledek_latex": "-785"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2 (a)",
+      "tema": "gaussova_eliminacni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte soustavu lineárních rovnic pomocí Gaussovy eliminační metody:\n$$x + 3y + z = 5$$\n$$3x + 2y - 4z = 8$$\n$$5y + 3z = 1$$",
+      "postup_latex": "Převedení na schodovitý tvar pomocí řádkových úprav.",
+      "vysledek_latex": "x = 6, y = -1, z = 2"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2 (b)",
+      "tema": "gaussova_eliminacni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte soustavu lineárních rovnic pomocí Gaussovy eliminační metody:\n$$x - y = 2$$\n$$-x + y = 1$$",
+      "postup_latex": "$h(\\mathbf{A}) \\neq h(\\mathbf{A}|\\mathbf{b})$",
+      "vysledek_latex": "soustava nemá řešení"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2 (c)",
+      "tema": "gaussova_eliminacni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte soustavu lineárních rovnic pomocí Gaussovy eliminační metody:\n$$x - 8y = 3$$\n$$2x + y = 1$$\n$$4x + 7y = -4$$",
+      "postup_latex": "$h(\\mathbf{A}) \\neq h(\\mathbf{A}|\\mathbf{b})$",
+      "vysledek_latex": "soustava nemá řešení"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2 (d)",
+      "tema": "gaussova_eliminacni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte soustavu lineárních rovnic pomocí Gaussovy eliminační metody:\n$$2x + 2y + 2z = 4$$\n$$x + y + z = 2$$",
+      "postup_latex": "$h(\\mathbf{A}) = h(\\mathbf{A}|\\mathbf{b}) < n$, 2 parametry $y = p, z = q$",
+      "vysledek_latex": "x = 2 - p - q, y = p, z = q"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2 (e)",
+      "tema": "gaussova_eliminacni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte soustavu lineárních rovnic pomocí Gaussovy eliminační metody:\n$$x + 3y - 2z + u = 0$$\n$$2x + 5y - 3z + 3u = 0$$\n$$x + 2z - 2u = 9$$\n$$2x - y + 4z + 9u = 3$$",
+      "postup_latex": "Ekvivalentní úpravy rozšířené matice.",
+      "vysledek_latex": "x = 1, y = 2, z = 3, u = -1"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2 (f)",
+      "tema": "gaussova_eliminacni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte soustavu lineárních rovnic pomocí Gaussovy eliminační metody:\n$$x_1 + x_2 + x_3 + x_4 = 5$$\n$$x_1 + 2x_2 + 3x_3 + 2x_4 = 11$$\n$$x_1 + 3x_2 + 5x_3 + 3x_4 = 17$$\n$$2x_1 + 3x_2 + 4x_3 + 3x_4 = 16$$",
+      "postup_latex": "$h(\\mathbf{A}) = h(\\mathbf{A}|\\mathbf{b}) < n$, 2 parametry $x_3 = r, x_4 = s$",
+      "vysledek_latex": "x_1 = -1 + r, x_2 = 6 - 2r - s, x_3 = r, x_4 = s"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (a)",
+      "tema": "cramerovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte soustavu lineárních rovnic pomocí Cramerova pravidla:\n$$2x - 3y = 4$$\n$$5x + 7y = -9$$",
+      "postup_latex": "Výpočet determinantů $|\\mathbf{A}|, |\\mathbf{A}_1|, |\\mathbf{A}_2|$.",
+      "vysledek_latex": "x = \\frac{1}{29}, y = -\\frac{38}{29}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (b)",
+      "tema": "cramerovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte soustavu lineárních rovnic pomocí Cramerova pravidla:\n$$x - 2y + 3z = -4$$\n$$5x + 6y - 7z = 3$$\n$$-3x + 5y - 9z = -1$$",
+      "postup_latex": "Výpočet determinantů matic.",
+      "vysledek_latex": "x = -\\frac{71}{22}, y = \\frac{286}{22}, z = \\frac{185}{22}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Jordanovou eliminací určete inverzní matici k následující matici.\n$$\\mathbf{A} = \\begin{pmatrix} 1 & 3 & 3 \\\\ 3 & 10 & 8 \\\\ 3 & 8 & 11 \\end{pmatrix}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

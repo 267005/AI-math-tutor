@@ -1,0 +1,170 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_40_PrimitivniFunkce_MetodyVypoctuPrimitivniFunkce_Francu.pdf",
+  "hlavni_tema": "metody_vypoctu_primitivnich_funkci",
+  "bloky": [
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.4",
+      "tema": "vlastnosti_primitivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $F(x)$ je primitivní funkce k funkci $f(x)$ na intervalu $I$. $ (a) \text{Jestliže } f(x) \text{ je kladná na } I, \text{potom } F(x) \text{ je rostoucí na } I. $ (b) \text{Jestliže } f(x) \text{ je záporná na } I, \text{potom } F(x) \text{ je klesající na } I. $ (c) \text{Jestliže } f(x) \text{ je rostoucí na } I, \text{potom } F(x) \text{ je ryze konvexní na } I. $ (d) \text{Jestliže } f(x) \text{ je klesající na } I, \text{potom } F(x) \text{ je ryze konkávní na } I.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.5",
+      "tema": "linearita_primitivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Primitivní funkce součtu funkcí je součet primitivních funkcí a primitivní funkce násobku funkce je násobek primitivní funkce, tj. $$\\int (f(x) + g(x)) \\, \\mathrm{d}x = \\int f(x) \\, \\mathrm{d}x + \\int g(x) \\, \\mathrm{d}x, \\quad \\int (c \\cdot f(x)) \\, \\mathrm{d}x = c \\cdot \\int f(x) \\, \\mathrm{d}x,$$ přičemž pokud existují integrály vpravo, existuje i integrál vlevo a platí rovnost. Obě vlastnosti lze zapsat do jednoho vztahu $$\\int [a \\cdot f(x) + b \\cdot g(x)] \\, \\mathrm{d}x = a \\cdot \\int f(x) \\, \\mathrm{d}x + b \\cdot \\int g(x) \\, \\mathrm{d}x$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 8.6",
+      "tema": "linearita_primitivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Za primitivní funkci se přidává konstanta. Při výpočtu primitivní funkce součtu dvou funkcí však přidáváme za výsledek jen jednu konstantu $c$, protože součet dvou $c_1 + c_2$, i více konstant, je opět konstanta, např. $$\\int [2 \\sin x + 3 \\cos x] \\, \\mathrm{d}x = -2 \\cos x + c_1 + 3 \\sin x + c_2 = -2 \\cos x + 3 \\sin x + c$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.7",
+      "tema": "linearni_substituce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $F(\\xi)$ je primitivní funkce k funkci $f(\\xi)$ na intervalu $I = (\\alpha, \\beta)$, přičemž $a \\neq 0$. Potom $$\\int f(ax + b) \\, \\mathrm{d}x = \\frac{1}{a} F(ax + b) + c, \\quad x \\in I^*,$$ kde $I^*$ je interval s koncovými body $(\\alpha - b)/a, (\\beta - b)/a$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.8",
+      "tema": "integrace_podilu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f(x)$ diferencovatelná funkce nenulová na intervalu $I$. Potom $$\\int \\frac{f'(x)}{f(x)} \\, \\mathrm{d}x = \\ln(|f(x)|) + c, \\quad x \\in I$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.9",
+      "tema": "per_partes",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buďte $u(x)$ a $v(x)$ funkce mající spojitou derivaci na intervalu $I$. Potom platí $$\\int u'(x) \\cdot v(x) \\, \\mathrm{d}x = u(x) \\cdot v(x) - \\int u(x) \\cdot v'(x) \\, \\mathrm{d}x, \\quad x \\in I$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.11 (a)",
+      "tema": "per_partes",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Integrujte logaritmickou funkci $\\int \\ln(x) \\, \\mathrm{d}x$.",
+      "postup_latex": "Připsáním jedničky $\\ln(x) = 1 \\cdot \\ln(x)$ integrací po častech dostáváme: $\\int 1 \\cdot \\ln(x) \\, \\mathrm{d}x = \\begin{bmatrix} u' = 1 & u = x \\\\ v = \\ln(x) & v' = 1/x \\end{bmatrix} = x \\cdot \\ln(x) - \\int x \\cdot \\frac{1}{x} \\, \\mathrm{d}x$",
+      "vysledek_latex": "$x(\\ln x - 1) + c, \\quad x \\in (0, \\infty)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.12 (i)",
+      "tema": "per_partes",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Integrujte funkci $\\int x \\cdot \\sin x \\, \\mathrm{d}x$.",
+      "postup_latex": "Metoda integrace po častech dává: $\\begin{bmatrix} u'(x) = \\sin x & u(x) = -\\cos x \\\\ v(x) = x & v'(x) = 1 \\end{bmatrix}$",
+      "vysledek_latex": "$-x \\cos x + \\sin x + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.12 (ii)",
+      "tema": "per_partes",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Integrujte funkci $\\int x \\cos \\left(\\frac{x}{3}\\right) \\, \\mathrm{d}x$.",
+      "postup_latex": "Protože $\\int \\cos \\frac{x}{3} \\, \\mathrm{d}x = \\sin \\frac{x}{3} : \\frac{1}{3} = 3 \\sin \\frac{x}{3}$, integrace po častech dává: $\\begin{bmatrix} u' = \\cos \\frac{x}{3} & u = 3 \\sin \\frac{x}{3} \\\\ v = x & v' = 1 \\end{bmatrix}$",
+      "vysledek_latex": "$3x \\sin \\frac{x}{3} + 9 \\cos \\frac{x}{3} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.12 (iii)",
+      "tema": "per_partes",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Integrujte funkci $\\int (x^2 + 5x - 1) \\cdot \\sin(2x - 3) \\, \\mathrm{d}x$.",
+      "postup_latex": "V tomto případě bude nutno provést integraci po častech dvakrát.",
+      "vysledek_latex": "-\\frac{2x^2 - 10x + 3}{4} \\cos(2x - 3) + \\frac{2x + 5}{4} \\sin(2x - 3) + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.13 (i)",
+      "tema": "per_partes",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Integrujte funkci $\\int \\cos^2 x \\, \\mathrm{d}x$.",
+      "postup_latex": "Integrand je součin dvou funkcí $\\cos x$, jednu integrujeme a druhou derivujeme. Získáme rovnici $I = \\sin x \\cdot \\cos x + x - I$.",
+      "vysledek_latex": "\\frac{1}{2}(x + \\sin x \\cdot \\cos x) + c, \\quad x \\in (-\\infty, \\infty)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.13 (ii)",
+      "tema": "per_partes",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Integrujte funkci $\\int \\sin^2 x \\, \\mathrm{d}x$.",
+      "postup_latex": "Integrand je součin dvou funkcí $\\sin x$, jednu integrujeme a druhou derivujeme. Získáme rovnici $I = -\\sin x \\cdot \\cos x + x - I$.",
+      "vysledek_latex": "\\frac{1}{2}(x - \\sin x \\cdot \\cos x) + c, \\quad x \\in (-\\infty, \\infty)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.14 (i)",
+      "tema": "per_partes",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Integrujte funkci $\\int e^x \\cos x \\, \\mathrm{d}x$.",
+      "postup_latex": "Dvojí integrace po častech dává $I = e^x(\\cos x + \\sin x) - I$.",
+      "vysledek_latex": "\\frac{1}{2} e^x(\\cos x + \\sin x) + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.15 (i)",
+      "tema": "per_partes",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte primitivní funkci $\\int \\sqrt{1 + x^2} \\, \\mathrm{d}x$.",
+      "postup_latex": "Integrand nejprve upravíme a první člen integrujeme po častech.",
+      "vysledek_latex": "\\frac{1}{2} \\ln(x + \\sqrt{1 + x^2}) + \\frac{1}{2} x \\sqrt{1 + x^2} + c, \\quad x \\in (-\\infty, \\infty)"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.16",
+      "tema": "substituce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $g(x)$ diferencovatelná funkce definovaná na intervalu $(a, b)$ s hodnotami v $(A, B)$ a $f(t)$ funkce definovaná na intervalu $(A, B)$ s primitivní funkcí $F(t)$ na $(A, B)$. Potom platí $$\\int f(g(x)) \\cdot g'(x) \\, \\mathrm{d}x = F(g(x)) + c, \\quad x \\in (a, b)$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.18",
+      "tema": "substituce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete primitivní funkci $\\int x e^{-x^2} \\, \\mathrm{d}x$.",
+      "postup_latex": "Využijeme substituci $g(x) = -x^2$, odkud $-2x \\, \\mathrm{d}x = \\mathrm{d}t$, tj. $x \\, \\mathrm{d}x = -\\mathrm{d}t/2$.",
+      "vysledek_latex": "-\\frac{1}{2} e^{-x^2} + c"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 8.19",
+      "tema": "substituce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je spojitá funkce definovaná na intervalu $(a, b)$ a nechť $\\phi(t)$ je funkce $\\phi : t \\in (\\alpha, \\beta) \\mapsto x = \\phi(t) \\in (a, b)$ spojitá a prostá mající na intervalu $(\\alpha, \\beta)$ spojitou derivaci $\\phi'(t)$. Označme $t = \\psi(x)$ funkce inverzní k funkci $x = \\phi(t)$. Potom platí $$\\int f(x) \\, \\mathrm{d}x = H(\\psi(x)) + c, \\quad x \\in (a, b),$$ kde funkce $H(t)$ je funkce primitivní k funkci $f(\\phi(t)) \\cdot \\phi'(t)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8.21",
+      "tema": "substituce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte primitivní funkci $\\int \\sqrt{1 - x^2} \\, \\mathrm{d}x$.",
+      "postup_latex": "Využijeme substituci $x = \\sin t$ pro $t \\in (-\\pi/2, \\pi/2)$.",
+      "vysledek_latex": "\\frac{1}{2} \\arcsin x + \\frac{1}{2} x \\sqrt{1 - x^2} + c, \\quad x \\in (-1, 1)"
+    }
+  ]
+}

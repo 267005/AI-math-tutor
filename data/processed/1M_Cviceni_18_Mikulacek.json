@@ -1,0 +1,80 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_18_Mikulacek.pdf",
+  "hlavni_tema": "Průběh funkce",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "prubeh_funkce_postup",
+      "metodicky_pokyn": null,
+      "obsah_latex": "1. Určíme definiční obor funkce, nulové body funkce a intervaly, na nichž je funkce kladná a záporná. \n 2. Ověříme sudost, lichost a případnou periodicitu funkce. \n 3. Určení bodů nespojitosti, jednostranných limit funkce v těchto bodech a intervaly spojitosti. \n 4. Určení první derivace a stacionárních bodů. Určení intervalů, kde je první derivace kladná a záporná. Díky tomu zjistíme lokální extrémy a intervaly, kde je funkce rostoucí a klesající. \n 5. Určení druhé derivace a inflexních bodů. Určení intervalů, kde je druhá derivace kladná a záporná. Následné určení intervalů, na kterých je funkce konvexní a konkávní. \n 6. Nalezení asymptot funkce. \n 7. Nakreslení kompletního grafu funkce.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte průběh funkce $f(x) = x^2 \\\tagdot\\ 2^{-x}$.",
+      "postup_latex": "1. $D(f) = \\mathbb{R}$, nulové body: $x = 0$, funkce je kladná na celém $\\mathbb{R}$. \n 2. $f(-x) = (-x)^2 \\cdot 2^{-(-x)} = x^2 \\cdot 2^x \\Rightarrow$ funkce není sudá, $-f(x) = -x^2 \\cdot 2^{-x} \\Rightarrow$ funkce není lichá, funkce není periodická. \n 3. Funkce je spojitá na celém $\\mathbb{R}$. \n 4. $f'(x) = 2x \\cdot 2^{-x} + x^2 \\cdot \\ln 2 \\cdot 2^{-x} \\cdot (-1) = 2^{-x}x(2 - x \\ln 2) = -2^{-x}x \\ln 2 \\left(x - \\frac{2}{\\ln 2}\\right)$, stacionární body: $x = 0, x = \\frac{2}{\\ln 2} \\approx 2{,}88$. \n Lokální minimum: $f(0) = 0$, lokální maximum: $f\\left(\\frac{2}{\\ln 2}\\right) \\doteq 1{,}13$, funkce je klesající na $(-\\infty, 0) \\cup \\left(\\frac{2}{\\ln 2}, \\infty\\right)$, funkce je rostoucí na $\\left(0, \\frac{2}{\\ln 2}\\right)$. \n 5. $f''(x) = (-1) \\cdot \\ln 2 \\cdot 2^{-x} \\cdot (2x - \\ln 2 \\cdot x^2) + 2^{-x} \\cdot (2 - 2x \\ln 2) = 2^{-x}\\left(x^2 \\ln^2 2 - 4x \\ln 2 + 2\\right)$, inflexní body: $x = \\frac{2 - \\sqrt{2}}{\\ln 2} \\approx 0{,}84, x = \\frac{2 + \\sqrt{2}}{\\ln 2} \\approx 4{,}92$. \n Funkce je konvexní na $\\left(-\\infty, \\frac{2-\\sqrt{2}}{\\ln 2}\\right) \\cup \\left(\\frac{2+\\sqrt{2}}{\\ln 2}, \\infty\\right)$, funkce je konkávní na $\\left(\\frac{2-\\sqrt{2}}{\\ln 2}, \\frac{2+\\sqrt{2}}{\\ln 2}\\right)$. \n 6. Asymptota bez směrnice: neexistuje, asymptota se směrnicí: $y = 0$ (pro $x \\to \\infty$).",
+      "vysledek_latex": "f(x) = x^2 \\cdot 2^{-x}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte průběh funkce $f(x) = \\ln(4 - x^2)$.",
+      "postup_latex": "1. $D(f) = (-2, 2)$, nulové body: $x = -\\sqrt{3}, x = \\sqrt{3}$, funkce je kladná na $(-\\sqrt{3}, \\sqrt{3})$, záporná na $(-2, -\\sqrt{3}) \\cup (\\sqrt{3}, 2)$. \n 2. $f(-x) = \\ln(4 - (-x)^2) = \\ln(4 - x^2) \\Rightarrow$ sudá, $-f(x) = -\\ln(4 - x^2) \\Rightarrow$ není lichá, není periodická. \n 3. Spojitá na $D(f)$. \n 4. $f'(x) = \\frac{-2x}{4 - x^2}$, stacionární body: $x = 0$. \n Lokální maximum: $f(0) \\doteq 1{,}39$, klesající na $(0, 2)$, rostoucí na $(-2, 0)$. \n 5. $f''(x) = \\frac{-2(4 - x^2) + 2x(-2x)}{(4 - x^2)^2} = \\frac{-2(x^2 + 4)}{(4 - x^2)^2}$, inflexní body: neexistují. \n Konkávní na $(-2, 2)$. \n 6. Asymptoty bez směrnice: $x = -2, x = 2$, se směrnicí: neexistují.",
+      "vysledek_latex": "f(x) = \\ln(4 - x^2)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3",
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte průběh funkce $f(x) = \\frac{\\ln(x - 1)}{x - 1}$.",
+      "postup_latex": "1. $D(f) = (1, \\infty)$, nulové body: $x = 2$, záporná na $(1, 2)$, kladná na $(2, \\infty)$. \n 2. Není sudá, není lichá, není periodická. \n 3. Spojitá na $D(f)$. \n 4. $f'(x) = \\frac{1 - \\ln(x - 1)}{(x - 1)^2}$, stacionární body: $x = e + 1 \\approx 3{,}72$. \n Lokální maximum: $f(e + 1) \\doteq 0{,}38$, klesající na $(e + 1, \\infty)$, rostoucí na $(1, e + 1)$. \n 5. $f''(x) = \\frac{2 \\ln(x - 1) - 3}{(x - 1)^3}$, inflexní body: $x = e^{\\frac{3}{2}} + 1 \\approx 5{,}48$. \n Konvexní na $(e^{\\frac{3}{2}} + 1, \\infty)$, konkávní na $(1, e^{\\frac{3}{2}} + 1)$. \n 6. Asymptota bez směrnice: $x = 1$, se směrnicí: $y = 0$ (pro $x \\to \\infty$).",
+      "vysledek_latex": "f(x) = \\frac{\\ln(x - 1)}{x - 1}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4",
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte průběh funkce $f(x) = x e^{\\frac{1}{x}}$.",
+      "postup_latex": "1. $D(f) = \\mathbb{R} \\setminus \\{0\\}$, nulové body: neexistují, záporná na $(-\\infty, 0)$, kladná na $(0, \\infty)$. \n 2. Není sudá, není lichá, není periodická. \n 3. Nespojitá v bodě $x = 0$, $\\lim_{x \\to 0^-} x e^{1/x} = 0$, $\\lim_{x \\to 0^+} x e^{1/x} = +\\infty$. \n 4. $f'(x) = e^{1/x} - \\frac{x}{x^2}e^{1/x} = e^{1/x}\\left(1 - \\frac{1}{x}\\right)$, stacionární body: $x = 1$. \n Lokální minimum: $f(1) = e$, klesající na $(0, 1)$, rostoucí na $(-\\infty, 0) \\cup (1, \\infty)$. \n 5. $f''(x) = e^{1/x} \\cdot \\frac{1}{x^3}$, inflexní body: neexistují. \n Konvexní na $(0, \\infty)$, konkávní na $(-\\infty, 0)$. \n 6. Asymptota bez směrnice: $x = 0$, se směrnicí: $y = x + 1$ (pro $x \\to \\pm \\infty$).",
+      "vysledek_latex": "f(x) = x e^{\\frac{1}{x}}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5",
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte průběh funkce $f(x) = \\frac{x^2 - 2x + 1}{x^2 + 1}$.",
+      "postup_latex": "1. $D(f) = \\mathbb{R}$, nulové body: $x = 1$, kladná na celém $\\mathbb{R}$. \n 2. Není sudá, není lichá, není periodická. \n 3. Spojitá na $\\mathbb{R}$. \n 4. $f'(x) = \\frac{2(x^2 - 1)}{(x^2 + 1)^2}$, stacionární body: $x = -1, x = 1$. \n Lokální minimum: $f(1) = 0$, lokální maximum: $f(-1) = 2$, klesající na $(-1, 1)$, rostoucí na $(-\\infty, -1) \\cup (1, \\infty)$. \n 5. $f''(x) = \\frac{-4(x^2 - 3)}{(x^2 + 1)^3}$, inflexní body: $x = 0, x = -\\sqrt{3}, x = \\sqrt{3}$. \n Konvexní na $(-\\infty, -\\sqrt{3}) \\cup (0, \\sqrt{3})$, konkávní na $(-\\sqrt{3}, 0) \\cup (\\sqrt{3}, \\infty)$. \n 6. Asymptota bez směrnice: neexistuje, se směrnicí: $y = 1$ (pro $x \\to \\pm \\infty$).",
+      "vysledek_latex": "f(x) = \\frac{x^2 - 2x + 1}{x^2 + 1}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 6",
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte průběh funkce $f(x) = \\operatorname{arctg} \\frac{1}{x}$.",
+      "postup_latex": null,
+      "vysledek_latex": "f(x) = \\operatorname{arctg} \\frac{1}{x}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 6",
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyšetřete průběh funkce $f(x) = \\operatorname{arctg} \\frac{1}{x}$.",
+      "postup_latex": "1. $D(f) = \\mathbb{R} \\setminus \\{0\\}$, nulové body: neexistují, funkce je kladná na $(0, \\infty)$, záporná na $(-\\infty, 0)$.\\n2. $f(-x) = \\operatorname{arctg} \\frac{1}{-x} \\Rightarrow$ funkce není sudá, $-f(x) = -\\operatorname{arctg} \\frac{1}{x} \\Rightarrow$ funkce je lichá, není periodická.\\n3. Funkce je nespojitá v bodě $x = 0$, jednostranné limity: $\\lim_{x \\to 0^-} \\operatorname{arctan}\\left(\\frac{1}{x}\\right) = -\\frac{\\pi}{2}$, $\\lim_{x \\to 0^+} \\operatorname{arctan}\\left(\\frac{1}{x}\\right) = \\frac{\\pi}{2}$.\\n4. $f'(x) = -\\frac{1}{\\left(\\frac{1}{x}\\right)^2 + 1} \\cdot \\frac{1}{x^2} = -\\frac{1}{x^2 + 1}$, stacionární body: neexistují, lokální minimum: neexistuje, lokální maximum: neexistuje, funkce je klesající na celém $D(f)$.\\n5. $f''(x) = \\frac{2x}{(x^2 + 1)^2}$, inflexní body: $x = 0$, funkce je konvexní na $(0, \\infty)$, konkávní na $(-\\infty, 0)$.\\n6. Asymptota bez směrnice: neexistuje. Asymptota se směrnicí: $y = 0$ (pro $x \\to \\pm\\infty$).\\n7. Graf funkce $f(x) = \\operatorname{arctg} \\frac{1}{x}$.",
+      "vysledek_latex": null
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_11_LinearniAlgebra_HodnostMatice_Francu.pdf",
+  "hlavni_tema": "hodnost_matice",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.18",
+      "tema": "linearni_kombinace_radku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $A = (a_{ij})$ matice typu $m \\times n$ s prvky $a_{ij} \\in X$. Matice $A$ se skládá z $m$ řádků $r_1, r_2, \\dots, r_m$, délky $n$: $r_i = (a_{i1}, a_{i2}, \\dots, a_{in})$. Pro $c_1, c_2, \\dots, c_m \\in X$ lineární kombinací řádků nazveme vektor $c_1 r_1 + c_2 r_2 + \\dots + c_m r_m := (c_1 a_{11} + \\dots + c_m a_{m1}, \\dots, c_1 a_{1n} + \\dots + c_m a_{mn})$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.19",
+      "tema": "linearni_kombinace_radku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řádek $r_1 = (-4, 4, 5, 1)$ je závislý na řádcích $r_2 = (1, 3, 2, 4)$, $r_3 = (2, 0, 1, 2)$, $r_4 = (0, -2, 4, -1)$, protože existují čísla $c_2 = 2, c_3 = -3, c_4 = 1$, že $r_1 = 2r_2 - 3r_3 + r_4$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.20",
+      "tema": "linearni_nezavislost_radku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řádky $r_1, r_2, \\dots, r_m$ matice $A$ nazveme lineárně nezávislé, pokud jediná jejich lineární kombinace, která dává nulový vektor $\\mathbf{0} = (0, \\dots, 0)$, je kombinace nulová, tj. $c_1 r_1 + c_2 r_2 + \\dots + c_m r_m = 0 \\implies c_1 = c_2 = \\dots = c_m = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.22",
+      "tema": "hodnost_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Hodnost matice $A$ je počet jejích lineárně nezávislých řádků. Značíme ji $h(A)$. Přesněji, $h(A) = p$ pokud v matici existuje $p$ nezávislých řádků, přičemž případné ostatní řádky jsou na nich závislé. Hodnost nulové matice položíme $h(0) = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.24",
+      "tema": "schodovita_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Matici $A$ nazveme schodovitou také stupňovitou, pokud každý další nenulový řádek \"začíná více nulami\" než řádek předchozí.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 2.25",
+      "tema": "hodnost_schodovite_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Schodovitá je například matice typu $5 \\times 7$ $$A = \\begin{pmatrix} 2 & 0 & 1 & 3 & 5 & 0 & 2 \\\\ 0 & 1 & 2 & 0 & 6 & 2 & 1 \\\\ 0 & 0 & 0 & 0 & 2 & 4 & 7 \\\\ 0 & 0 & 0 & 0 & 0 & 0 & 5 \\\\ 0 & 0 & 0 & 0 & 0 & 0 & 0 \\end{pmatrix}$$ protože má schody šířky 1, 3, 2 a 1, poslední řádek je nulový. Má čtyři nezávislé řádky a její hodnost je proto $h(A) = 4$.",
+      "postup_latex": null,
+      "vysledek_latex": "h(A) = 4"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.26",
+      "tema": "elementarni_radkove_upravy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Následující tzv. elementární řádkové úpravy nemění hodnost matice $A$: (a) změníme pořadí řádků, (b) řádek vynásobíme nenulovým číslem, (c) k řádku přičteme násobek jiného řádku nebo lineární kombinaci jiných řádků, (d) vypustíme nulový řádek.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.28",
+      "tema": "gaussova_eliminace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Každou matici lze konečným počtem elementárních řádkových úprav převést na schodovitý tvar. Hodnost matice ve schodovitém tvaru je rovna počtu jejích nenulových řádků.",
+      "postup_latex": "Algoritmus Gaussovy eliminace využívající pivoty a přičítání násobků řádků k odstranění prvků pod hlavní diagonálou.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.29",
+      "tema": "vypocet_hodnosti_matice",
+      "metodicky_pokyn": "Určete hodnost matice",
+      "obsah_latex": "Určete hodnost matice $A = \\begin{pmatrix} 1 & -1 & 2 \\\\ 7 & -6 & 5 \\\\ 0 & 1 & 2 \\end{pmatrix}$.",
+      "postup_latex": "\\begin{pmatrix} 1 & -1 & 2 \\\\ 7 & -6 & 5 \\\\ 0 & 1 & 2 \\end{pmatrix} / -7 \\cdot r_1 \\sim \\begin{pmatrix} 1 & -1 & 2 \\\\ 0 & 1 & -9 \\\\ 0 & 1 & 2 \\end{pmatrix} / -r_2 \\sim \\begin{pmatrix} 1 & -1 & 2 \\\\ 0 & 1 & -9 \\\\ 0 & 0 & 11 \\end{pmatrix}",
+      "vysledek_latex": "h(A) = 3"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.30",
+      "tema": "vypocet_hodnosti_matice",
+      "metodicky_pokyn": "Určete hodnost matice",
+      "obsah_latex": "Určete hodnost matice $B = \\begin{pmatrix} 1 & 3 & -5 & -1 \\\\ 2 & 6 & 3 & 8 \\\\ -3 & -9 & 15 & 3 \\end{pmatrix}$.",
+      "postup_latex": "\\begin{pmatrix} 1 & 3 & -5 & -1 \\\\ 2 & 6 & 3 & 8 \\\\ -3 & -9 & 15 & 3 \\end{pmatrix} \\begin{matrix} / -2 \\cdot r_1 \\\\ / +3 \\cdot r_1 \\end{matrix} \\sim \\begin{pmatrix} 1 & 3 & -5 & -1 \\\\ 0 & 0 & 13 & 10 \\\\ 0 & 0 & 0 & 0 \\end{pmatrix}",
+      "vysledek_latex": "h(B) = 2"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.31",
+      "tema": "sloupcove_upravy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $A$ matice typu $m \\times n$. Potom počet nezávislých řádků je roven počtu nezávislých sloupců a platí $h(A^T) = h(A)$. Hodnost matice $A$ se rovná počtu nezávislých sloupců. Hodnost matice je menší nebo rovna minimu počtu řádků a sloupců: $h(A) \\le \\min(m, n)$. Elementární sloupcové úpravy nemění hodnost matice.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.32",
+      "tema": "vypocet_hodnosti_matice_sloupcovymi_upravami",
+      "metodicky_pokyn": "Pomocí sloupcových úprav určete hodnost matice",
+      "obsah_latex": "Pomocí sloupcových úprav určete hodnost matice $B = \\begin{pmatrix} 1 & 3 & -5 & -1 \\\\ 2 & 6 & 3 & 8 \\\\ -3 & -9 & 15 & 3 \\end{pmatrix}$.",
+      "postup_latex": "\\begin{pmatrix} 1 & 3 & -5 & -1 \\\\ 2 & 6 & 3 & 8 \\\\ -3 & -9 & 15 & 3 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & 0 & 0 & 0 \\\\ 2 & 0 & 13 & 10 \\\\ 3 & 0 & 0 & 0 \\end{pmatrix} \\sim \\begin{pmatrix} 1 & 0 & 0 & 0 \\\\ 2 & 0 & 13 & 0 \\\\ 3 & 0 & 0 & 0 \\end{pmatrix}",
+      "vysledek_latex": "h(B) = 2"
+    }
+  ]
+}

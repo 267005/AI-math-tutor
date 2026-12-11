@@ -1,0 +1,116 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_11_LimitaSpojitostFunkce_Vasik.pdf",
+  "hlavni_tema": "Limita a spojitost funkce",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 11.1",
+      "tema": "okoli_bodu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\delta\\text{-okolí bodu } X_0 \\text{ je otevřený interval } (x_0 - \\delta, x_0 + \\delta)...\\mathcal{O}(x_0)$$\\n$$\\text{Okolím bodu } \\infty \\text{ je každý interval } (a, \\infty) \\text{ kde } a \\in \\mathbb{R}...\\mathcal{O}(\\infty)$$\\n$$\\text{Okolím bodu } -\\infty \\text{ je každý interval } (-\\infty, a) \\text{ kde } a \\in \\mathbb{R}...\\mathcal{O}(-\\infty)$$\\n$$\\text{Ryzí okolí bodu } X_0 \\text{ je množina } \\mathcal{O}(x_0) - \\{x_0\\}$$\\n$$\\text{Pravé (levé) okolí bodu } X_0 \\text{ je } \\langle x_0, x_0 + \\delta), \\text{ resp. } (x_0 - \\delta, x_0 \\rangle$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 11.2",
+      "tema": "limita_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řekneme, že funkce $f(x)$ má v bodě $X_0 \\in \\mathbb{R}^*$ limitu $a \\in \\mathbb{R}^*$, $\\lim_{x \\to x_0} f(x) = a$ právě když $\\forall \\text{ okolí } \\mathcal{O}(a) \\text{ bodu } a \\text{ existuje ryzí okolí } \\mathcal{O}(x_0) \\text{ bodu } X_0 \\text{ tak, že } \\forall x \\in \\mathcal{O}(x_0) \\implies f(x) \\in \\mathcal{O}(a)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 11.1",
+      "tema": "limita_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) $X_0 \\in \\mathbb{R}, X_0 \\neq \\pm\\infty$, pak $\\lim_{x \\to x_0} f(x) = $ (a) $a \\in \\mathbb{R}$, (b) $\\pm\\infty$, (c) neexistuje.\\n(2) V definici limity se vyskytuje ryzí okolí bodu $X_0$, neboli nepožadujeme, aby $f(x)$ byla definována v bodě $X_0$. Tedy $X_0$ nemusí být prvkem $D_f$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 11.1",
+      "tema": "limita_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Libovolná funkce má v libovolném bodě nejvýše jednu limitu.\\n(b) Nechť $\\lim_{x \\to x_0} f(x) = 0$ a nechť $g(x)$ je ohraničená na nějakém ryzím okolí bodu $X_0$. Pak $\\lim_{x \\to x_0} (f(x) \\cdot g(x)) = 0$.\\n(c) Nechť $X_0 \\in \\mathbb{R}$. Pak $\\lim_{x \\to x_0} f(x) = a \\in \\mathbb{R}^* \\iff \\lim_{x \\to x_0^+} f(x) = \\lim_{x \\to x_0^-} f(x) = a$.\\n(d) Nechť $\\lim_{x \\to x_0} |f(x)| = \\infty$. Pak $\\lim_{x \\to x_0} \\frac{1}{f(x)} = 0$.\\n(e) Nechť $\\lim_{x \\to x_0} f(x) = 0$ a nechť $f(x) \\neq 0$ na něj. ryzím okolí bodu $X_0$. Pak $\\lim_{x \\to x_0} \\frac{1}{f(x)} = \\infty$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 11.1",
+      "tema": "limita_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočtěte limity vybraných funkcí.",
+      "postup_latex": null,
+      "vysledek_latex": "(1) $f(x) = \\begin{cases} x^2, & x \\neq 0 \\\\ 1, & x = 0 \\end{cases}, \\lim_{x \\to \\infty} f(x) = \\lim_{x \\to -\\infty} f(x) = \\infty, \\lim_{x \\to 0} f(x) = 0, \\lim_{x \\to 5} f(x) = 25$"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 11.2",
+      "tema": "aritmetika_limit",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\lim_{x \\to x_0} f(x) = a$, $\\lim_{x \\to x_0} g(x) = b$, $a, b \\in \\mathbb{R}$. Pak:\\n(a) $\\lim_{x \\to x_0} |f(x)| = |a|$\\n(b) $\\lim_{x \\to x_0} (f(x) \\pm g(x)) = a \\pm b$\\n(c) $\\lim_{x \\to x_0} (f(x) \\cdot g(x)) = a \\cdot b$\\n(d) $\\lim_{x \\to x_0} \\frac{f(x)}{g(x)} = \\frac{a}{b}$ pro $b \\neq 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "dulezite_limity",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1, \\quad \\lim_{x \\to 0} \\frac{e^x - 1}{x} = 1$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad",
+      "tema": "vypocty_limit",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\lim_{x \\to 2} \\frac{x^2-4}{x-2}$$",
+      "postup_latex": "$$\\lim_{x \\to 2} \\frac{(x-2)(x+2)}{x-2}$$",
+      "vysledek_latex": "$$4$$"
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 11.2",
+      "tema": "pravidla_s_nekrecnem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\infty + \\infty = \\infty, \\quad a + \\infty = \\infty, \\quad \\frac{a}{\\infty} = 0 \\text{ kde } a \\neq \\pm\\infty$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 11.3",
+      "tema": "spojitost_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řekneme, že funkce $f(x)$ je spojitá v bodě $X_0 \\in \\mathbb{R} \\iff \\lim_{x \\to x_0} f(x) = f(x_0)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 11.3",
+      "tema": "bolzanova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1. Bolzanova). Nechť $f$ je spojitá na $\\langle a, b \\rangle$, $f(a) \\cdot f(b) < 0$. Pak existuje takové číslo $c \\in (a, b)$, že $f(c) = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 11.2",
+      "tema": "metoda_puleni_intervalu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Metodou půlení intervalů řešte rovnici $e^x + x = 0, x \\in \\langle -1, 0 \\rangle$",
+      "postup_latex": null,
+      "vysledek_latex": "$a = -1, b = 0, f(a) = -0.63, f(b) = 1, x_1 = \\frac{-1+0}{2} = -0.5$"
+    }
+  ]
+}

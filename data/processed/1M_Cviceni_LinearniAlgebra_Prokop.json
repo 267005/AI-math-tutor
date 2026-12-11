@@ -1,0 +1,197 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Cviceni_LinearniAlgebra_Prokop.pdf",
+  "hlavni_tema": "Lineární algebra",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "uvod_do_linearni_algebry",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Lineární algebra je odvětví matematiky, které se zabývá vektorovými prostory, vektory, lineárními zobrazeními a soustavami lineárních algebraických rovnic a jejich řešeními.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 15",
+      "tema": "scitani_odcitani_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A, B \\in \\mathbb{C}^{m,n}$, kde $m, n \\in \\mathbb{N}$ jsou matice. Pak jejich součet a rozdíl označme $C_1 = A + B$ a $C_2 = A - B$ a pro matice $C_1$ a $C_2$ platí $[C_1]_{ij} := [A]_{ij} + [B]_{ij}$, $[C_2]_{ij} := [A]_{ij} - [B]_{ij}$ pro všechna $i \\in \\{1, 2, 3, 4, \\dots, m\\}$ a $j \\in \\{1, 2, 3, 4, \\dots, n\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 22",
+      "tema": "scitani_odcitani_matic",
+      "metodicky_pokyn": "Vypočtěte A+B, A-B, B+A a B-A.",
+      "obsah_latex": "Mějme matice $A = \\begin{pmatrix} 1 & 0 \\\\ 5 & -6 \\\\ 2 & 8 \\\\ 0 & -1 \\end{pmatrix}$ a $B = \\begin{pmatrix} 6 & 3 \\\\ 5 & 0 \\\\ 1 & 1 \\\\ -9 & 3 \\end{pmatrix}$. Vypočtěte $A+B$, $A-B$, $B+A$ a $B-A$.",
+      "postup_latex": "A+B = \\begin{pmatrix} 1+6 & 3+0 \\\\ 5+5 & -6+0 \\\\ 2+1 & 8+1 \\\\ 0+(-9) & -1+3 \\end{pmatrix}",
+      "vysledek_latex": "A+B = \\begin{pmatrix} 7 & 3 \\\\ 10 & -6 \\\\ 3 & 9 \\\\ -9 & 2 \\end{pmatrix}, \\quad A-B = \\begin{pmatrix} -5 & -3 \\\\ 0 & -6 \\\\ 1 & 7 \\\\ 9 & -4 \\end{pmatrix}, \\quad B+A = \\begin{pmatrix} 7 & 3 \\\\ 10 & -6 \\\\ 3 & 9 \\\\ -9 & 2 \\end{pmatrix}, \\quad B-A = \\begin{pmatrix} 5 & 3 \\\\ 0 & 6 \\\\ -1 & -7 \\\\ -9 & 4 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 16",
+      "tema": "transpozice_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,n}$, pak transpozici matice $A$ značíme jako $A^T$ a platí $[A^T]_{ji} := [A]_{ij}$ pro všechna $i \\in \\{1, 2, 3, \\dots, m\\}$ a pro všechna $j \\in \\{1, 2, 3, \\dots, n\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 23",
+      "tema": "transpozice_matice",
+      "metodicky_pokyn": "Vypočtěte A^T, B^T, (A+B)^T a (A-B)^T.",
+      "obsah_latex": "Vypočtěte $A^T$, $B^T$, $(A+B)^T$ a $(A-B)^T$, kde $A = \\begin{pmatrix} 1 & 2 & -3 \\\\ 5 & 0 & 2 \\\\ 1 & -1 & 1 \\end{pmatrix}$ a $B = \\begin{pmatrix} 3 & -1 & 2 \\\\ 4 & 2 & 5 \\\\ 2 & 0 & 3 \\end{pmatrix}$.",
+      "postup_latex": "Vyměníme řádky a sloupce v maticích a provedeme součty.",
+      "vysledek_latex": "A^T = \\begin{pmatrix} 1 & 5 & 1 \\\\ 2 & 0 & -1 \\\\ -3 & 2 & 1 \\end{pmatrix}, \\quad B^T = \\begin{pmatrix} 3 & 4 & 2 \\\\ -1 & 2 & 0 \\\\ 2 & 5 & 3 \\end{pmatrix}, \\quad (A+B)^T = \\begin{pmatrix} 4 & 9 & 3 \\\\ 1 & 2 & -2 \\\\ -1 & 7 & 4 \\end{pmatrix}, \\quad (A-B)^T = \\begin{pmatrix} -2 & 1 & -1 \\\\ 3 & -2 & -1 \\\\ -5 & -3 & -2 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 17",
+      "tema": "nasobeni_matice_skalarem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,n}$, kde $m, n \\in \\mathbb{N}$ a dále nechť $d \\in \\mathbb{C}$. Pak platí $d \\cdot A = B$, kde jednotlivé složky matice $B$ definujeme jako $[B]_{ij} := d \\cdot [A]_{ij}$ pro všechna $i \\in \\{1, 2, 3, \\dots, m\\}$ a pro všechna $j \\in \\{1, 2, 3, \\dots, n\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 24",
+      "tema": "nasobeni_matice_skalarem",
+      "metodicky_pokyn": "Vypočtěte d*A.",
+      "obsah_latex": "Vypočtěte $d \\cdot A$, kde $d = 5$ a $A = \\begin{pmatrix} 1 & 2 & -3 \\\\ 5 & 0 & 2 \\\\ 1 & -1 & 1 \\end{pmatrix}$.",
+      "postup_latex": "d \\cdot A = \\begin{pmatrix} 5 \\cdot 1 & 5 \\cdot 2 & 5 \\cdot (-3) \\\\ 5 \\cdot 5 & 5 \\cdot 0 & 5 \\cdot 2 \\\\ 5 \\cdot 1 & 5 \\cdot (-1) & 5 \\cdot 1 \\end{pmatrix}",
+      "vysledek_latex": "\\begin{pmatrix} 5 & 10 & -15 \\\\ 25 & 0 & 10 \\\\ 5 & -5 & 5 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 18",
+      "tema": "nasobeni_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme matice $A \\in \\mathbb{C}^{m,p}$ a $B \\in \\mathbb{C}^{p,n}$, kde $m, n, p \\in \\mathbb{N}$. Součin matice $A$ s maticí $B$ označíme jako $D$, tzn. $D = A \\cdot B$, kde pro matici $D$ platí $D \\in \\mathbb{C}^{m,n}$. Pak platí $[D]_{ij} := \\sum_{k=1}^{p} [A]_{ik}[B]_{kj}.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 25",
+      "tema": "nasobeni_matic",
+      "metodicky_pokyn": "Vypočtěte z definice matici D.",
+      "obsah_latex": "Vypočtěte z Definice 3.1.6 matici $D$, kterou zde definujeme jako $D = A \\cdot B$, kde $A = \\begin{pmatrix} 2 & 1 \\\\ 3 & 2 \\end{pmatrix}$ a $B = \\begin{pmatrix} 1 & 3 \\\\ 1 & 2 \\end{pmatrix}$.",
+      "postup_latex": "d_{11} = 2 \\cdot 1 + 1 \\cdot 1 = 3, \\quad d_{12} = 2 \\cdot 3 + 1 \\cdot 2 = 8, \\quad d_{21} = 3 \\cdot 1 + 2 \\cdot 1 = 5, \\quad d_{22} = 3 \\cdot 3 + 2 \\cdot 2 = 13.",
+      "vysledek_latex": "\\begin{pmatrix} 3 & 8 \\\\ 5 & 13 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 22",
+      "tema": "hodnost_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,n}$ je matice. Pak hodnost této matice je maximální počet lineárně nezávislých řádků. Hodnost matice značíme několika způsoby $\\text{rank}(A)$, $r(A)$, $h(A)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 23",
+      "tema": "regularni_a_singularni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$, kde $m \\in \\mathbb{N}$, je čtvercová matice. Matici $A$ nazýváme regulární, jestliže platí $\\text{rank}(A) = m$. Pokud matice není regulární, pak je singulární.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 15",
+      "tema": "frobeniova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Uvažujme SLAR $Ax = b$, která má $m$ rovnic a $n$ proměnných, kde $(A|b)$ je rozšířený maticový zápis této soustavy. Pak platí:\n(i) Pokud $\\text{rank}(A) < \\text{rank}((A|b))$, pak soustava nemá řešení.\n(ii) Pokud $\\text{rank}(A) = \\text{rank}((A|b)) = n$, pak má soustava právě jedno řešení.\n(iii) Pokud $\\text{rank}(A) = \\text{rank}((A|b)) < n$, pak má soustava nekonečně mnoho řešení.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 33",
+      "tema": "gaussova_eliminacni_metoda",
+      "metodicky_pokyn": "Nalezněte všechna řešení soustavy.",
+      "obsah_latex": "Nalezněte všechna řešení soustavy lineárních algebraických rovnic:\n$$2x_1 + x_2 - x_3 = 8$$\n$$-3x_1 - x_2 + 2x_3 = -11$$\n$$-2x_1 + x_2 + 2x_3 = -3$$",
+      "postup_latex": "Úpravou rozšířené matice soustavy na schodovitý tvar získáme:\n$$\\begin{pmatrix} 2 & 1 & -1 & \\bar{v} & 8 \\\\ 0 & \\frac{1}{2} & \\frac{1}{2} & \\bar{v} & 1 \\\\ 0 & 0 & -1 & \\bar{v} & 1 \\end{pmatrix}$$\nZpětnou substitucí dostáváme řešení.",
+      "vysledek_latex": "x = \\begin{pmatrix} 2 \\\\ 3 \\\\ -1 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 24",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je regulární matice (tj. $\\text{rank}(A) = m$), pak existuje k matici $A$ inverzní matice, kterou značíme $A^{-1}$, pro kterou platí $AA^{-1} = I = A^{-1}A$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 18",
+      "tema": "uplna_gaussova_eliminace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je regulární matice a nechť $B \\in \\mathbb{C}^{m,n}$. Pak $A$ lze pomocí EŘÚ převést na jednotkovou matici. Pokud převedeme rozšířenou matici $(A|B)$ pomocí EŘÚ do tvaru $(I|X)$, potom platí $X = A^{-1}B$. Speciálně pro $B = I$ dostáváme $(A|I) \\to \\text{EŘÚ} \\to (I|A^{-1})$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 37",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": "Nalezněte inverzní matici pomocí Úplné Gaussovy eliminace.",
+      "obsah_latex": "Ke každé z matic nalezněte inverzní matici pomocí Úplně Gaussovy eliminace a následně proveďte zkoušku:\n$$A = \\begin{pmatrix} 0 & 1 & -1 \\\\ 0 & 0 & 1 \\\\ 1 & -1 & 0 \\end{pmatrix}$$",
+      "postup_latex": "Upravujeme matici $(A|I)$ pomocí EŘÚ na tvar $(I|A^{-1})$.",
+      "vysledek_latex": "A^{-1} = \\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 1 & 0 \\\\ 0 & 1 & 0 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 25",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je čtvercová matice. Pak determinant matice $A$ značíme $\\text{det}(A)$ nebo $|A|$ a definujeme jej jako:\n$$\\text{det}(A) = |A| := \\sum_{\\sigma_i \\in S_m} \\text{sgn}(\\sigma_i) a_{1,\\sigma_i(1)} a_{2,\\sigma_i(2)} \\dots a_{m,\\sigma_i(m)}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 19",
+      "tema": "sarrusovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je čtvercová matice, kde $m \\le 3$. Pak determinant pro $m=2$ je roven $\\text{det}(A) = a_{11}a_{22} - a_{12}a_{21}$ a pro $m=3$ je roven $\\text{det}(A) = a_{11}a_{22}a_{33} + a_{21}a_{32}a_{13} + a_{12}a_{23}a_{31} - a_{31}a_{22}a_{13} - a_{32}a_{23}a_{11} - a_{12}a_{21}a_{33}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 21",
+      "tema": "laplaceova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$, kde $m > 1$. Pak můžeme determinant matice $A$ počítat pomocí rozvoje podle $i$-tého řádku: $\\text{det}(A) = \\sum_{j=1}^{m} a_{ij}D_{ij}$, kde $D_{ij} = (-1)^{i+j} \\text{det}(A^{(i,j)})$ a $A^{(i,j)}$ je původní matice $A$ bez $i$-tého řádku a $j$-tého sloupce.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 26",
+      "tema": "adjungovana_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je čtvercová matice, pak adjungovanou matici k matici $A$ značíme jako $A^{\\text{adj}}$ a definujeme ji jako $[A^{\\text{adj}}]_{ji} := D_{ij} = (-1)^{i+j} \\text{det}(A^{(i,j)}).$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 44",
+      "tema": "adjungovana_matice",
+      "metodicky_pokyn": "Vypočtěte inverzní matici pomocí matice adjungované.",
+      "obsah_latex": "Vypočtěte inverzní matici k matici $A$ pomocí matice adjungované, kde $A = \\begin{pmatrix} 1 & -1 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 1 & -1 \\end{pmatrix}$.",
+      "postup_latex": "Vypočteme determinant $\\text{det}(A) = -2$ a algebraické doplňky, sestavíme matici $A^{\\text{adj}}$ a užijeme vzorec $A^{-1} = \\frac{1}{\\text{det}(A)}A^{\\text{adj}}$.",
+      "vysledek_latex": "A^{-1} = \\begin{pmatrix} 1 & \\frac{1}{2} & 0 \\\\ 0 & \\frac{1}{2} & 0 \\\\ 0 & \\frac{1}{2} & -1 \\end{pmatrix}"
+    }
+  ]
+}

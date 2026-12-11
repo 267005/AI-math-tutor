@@ -1,0 +1,125 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_33_Derivace_VypocetDerivace_Francu.pdf",
+  "hlavni_tema": "vypocet_derivace",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": null,
+      "tema": "vyssi_derivace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $f(x)$ má $k$-tou derivaci $f^{(k)}(x)$ v každém bodě $x$ nějakého okolí bodu $x_0$, potom $(k+1)$-derivace funkce $f(x)$ v bodě $x_0$ je limita $$f^{(k+1)}(x_0) = \\lim_{x \\to x_0} \\frac{f^{(k)}(x) - f^{(k)}(x_0)}{x - x_0} \\equiv \\lim_{h \\to 0} \\frac{f^{(k)}(x_0 + h) - f^{(k)}(x_0)}{h}.$$ Množina funkcí, které mají spojité derivace do řádu $k$ (včetně) na intervalu $I$ se označuje symbolem $C^k(I)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.8",
+      "tema": "derivace_nasobku_soucctu_rozdilu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $c \\in \\mathbb{R}$ a $f(x), g(x)$ reálné funkce, které mají v bodě $x$ derivace $f'(x)$ a $g'(x)$. Potom platí: \\begin{align*} [c \\cdot f(x)]' &= c \\cdot f'(x), \\\\ [f(x) + g(x)]' &= f'(x) + g'(x), \\\\ [f(x) - g(x)]' &= f'(x) - g'(x). \\end{align*} Pokud funkce $f(x)$ a $g(x)$ mají derivace ve všech bodech nějakého intervalu, potom uvedené rovnosti platí na celém intervalu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.9",
+      "tema": "derivace_soucinu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f(x)$ a $g(x)$ reálné funkce, které mají v bodě $x$ derivace $f'(x)$ a $g'(x)$. Potom platí: $$[f(x) \\cdot g(x)]' = f'(x) \\cdot g(x) + f(x) \\cdot g'(x).$$ Pokud funkce mají derivace na intervalu $I = (a, b)$, potom rovnost platí na celém intervalu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.11",
+      "tema": "derivace_podilu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f(x), g(x)$ reálné funkce, které mají v bodě $x$ derivace $f'(x), g'(x)$ a jmenovatel $g(x)$ je různý od nuly. Potom platí: $$\\left[\\frac{f(x)}{g(x)}\\right]' = \\frac{f'(x) \\cdot g(x) - f(x) \\cdot g'(x)}{[g(x)]^2}.$$ Pokud obě funkce mají derivace v nějakém intervalu, přičemž v celém intervalu platí $g(x) \\neq 0$, potom rovnost platí v celém intervalu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.12",
+      "tema": "derivace_goniometrickych_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Platí \\begin{align*} [\\sin x]' &= \\cos x \\quad \\text{a} \\quad [\\cos x]' = -\\sin x \\quad \\text{pro každé } x \\in \\mathbb{R}, \\\\ [\\operatorname{tg} x]' &= \\frac{1}{\\cos^2 x} \\quad \\text{pro každé } x \\neq (2k+1)\\frac{\\pi}{2} \\equiv \\left(k+\\frac{1}{2}\\right)\\pi, \\, k \\in \\mathbb{Z}, \\\\ [\\operatorname{cotg} x]' &= -\\frac{1}{\\sin^2 x} \\quad \\text{pro každé } x \\neq k\\pi, \\, k \\in \\mathbb{Z}. \\end{align*}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.13",
+      "tema": "derivace_slozene_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $g(x)$ má derivaci v bodě $x$ a funkce $F(\\xi)$ derivaci v bodě $\\xi_0 = g(x)$. Potom složená funkce $(F \\circ g)(x) \\equiv F(g(x))$ má derivaci v bodě $x$ a platí $$[F(g(x))]' = F'(g(x)) \\cdot g'(x) \\quad \\text{neboli} \\quad \\frac{\\text{d}(F \\circ g)}{\\text{d}x}(x) = \\frac{\\text{d}F}{\\text{d}\\xi}(g(x)) \\cdot \\frac{\\text{d}g}{\\text{d}x}(x).$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.14",
+      "tema": "derivace_exponencialnich_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro $a > 0$ a všechna reálná $x$ platí: $$[e^x]' = e^x, \\quad [a^x]' = a^x \\cdot \\ln a.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.15",
+      "tema": "derivace_logaritmickych_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro $a \\in (0, 1) \\cup (1, \\infty)$ a $x \\in (0, \\infty)$ platí: $$[\\ln x]' = \\frac{1}{x}, \\quad [\\log_a x]' = \\frac{1}{\\ln a \\cdot x}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.17",
+      "tema": "derivace_inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $y = f^{-1}(x)$ funkce inverzní k prosté funkci $x = f(y)$. Potom platí $$[f^{-1}(x)]' = \\frac{1}{f'(f^{-1}(x))}.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.18",
+      "tema": "derivace_cyklometrickych_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\begin{align*} [\\arcsin x]' &= \\frac{1}{\\sqrt{1-x^2}}, \\quad x \\in (-1, 1), & [\\arccos x]' &= -\\frac{1}{\\sqrt{1-x^2}}, \\quad x \\in (-1, 1), \\\\ [\\operatorname{arctg} x]' &= \\frac{1}{x^2+1}, \\quad x \\in (-\\infty, \\infty), & [\\operatorname{arccotg} x]' &= -\\frac{1}{x^2+1}, \\quad x \\in (-\\infty, \\infty). \\end{align*}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.19",
+      "tema": "derivace_hyperbolickych_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\begin{align*} [\\sinh x]' &= \\cosh x, \\quad x \\in (-\\infty, \\infty), & [\\cosh x]' &= \\sinh x, \\quad x \\in (-\\infty, \\infty), \\\\ [\\operatorname{tgh} x]' &= \\frac{1}{\\cosh^2 x}, \\quad x \\in (-\\infty, \\infty), & [\\operatorname{cotgh} x]' &= -\\frac{1}{\\sinh^2 x}, \\quad x \\in (-\\infty, 0) \\cup (0, \\infty). \\end{align*}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.20",
+      "tema": "derivace_hyperbolometrickych_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\begin{align*} [\\operatorname{argsinh} x]' &= \\frac{1}{\\sqrt{x^2+1}}, \\quad x \\in (-\\infty, \\infty), & [\\operatorname{argcosh} x]' &= \\frac{1}{\\sqrt{x^2-1}}, \\quad x \\in (1, \\infty), \\\\ [\\operatorname{argtgh} x]' &= \\frac{1}{1-x^2}, \\quad x \\in (-1, 1), & [\\operatorname{argcotgh} x]' &= -\\frac{1}{x^2-1}, \\quad x \\in (-\\infty, -1) \\cup (1, \\infty). \\end{align*}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.22",
+      "tema": "prehled_derivaci_elementarnich_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\begin{align*} [x^p]' &= p \\cdot x^{p-1}, \\quad x \\in (0, \\infty), \\, (p \\in \\mathbb{R}), \\\\ [e^x]' &= e^x, \\quad x \\in (-\\infty, \\infty), \\\\ [a^x]' &= a^x \\cdot \\ln a, \\quad x \\in (-\\infty, \\infty), \\, (a > 0, \\, a \\neq 1), \\\\ [\\ln x]' &= \\frac{1}{x}, \\quad x > 0, \\\\ [\\log_a x]' &= \\frac{1}{x \\cdot \\ln a}, \\quad x > 0, \\, (a > 0, \\, a \\neq 1), \\\\ [\\sin x]' &= \\cos x, \\quad x \\in (-\\infty, \\infty), \\\\ [\\cos x]' &= -\\sin x, \\quad x \\in (-\\infty, \\infty), \\\\ [\\operatorname{tg} x]' &= \\frac{1}{\\cos^2 x}, \\quad x \\neq \\left(k+\\frac{1}{2}\\right)\\pi, \\, k \\in \\mathbb{Z}, \\\\ [\\operatorname{cotg} x]' &= -\\frac{1}{\\sin^2 x}, \\quad x \\neq k\\pi, \\, k \\in \\mathbb{Z}, \\\\ [\\arcsin x]' &= \\frac{1}{\\sqrt{1-x^2}}, \\quad x \\in (-1, 1), \\\\ [\\arccos x]' &= -\\frac{1}{\\sqrt{1-x^2}}, \\quad x \\in (-1, 1), \\\\ [\\operatorname{arctg} x]' &= \\frac{1}{x^2+1}, \\quad x \\in (-\\infty, \\infty), \\\\ [\\operatorname{arccotg} x]' &= -\\frac{1}{x^2+1}, \\quad x \\in (-\\infty, \\infty), \\\\ [\\sinh x]' &= \\cosh x, \\quad x \\in (-\\infty, \\infty), \\\\ [\\cosh x]' &= \\sinh x, \\quad x \\in (-\\infty, \\infty), \\\\ [\\operatorname{tgh} x]' &= \\frac{1}{\\cosh^2 x}, \\quad x \\in (-\\infty, \\infty), \\\\ [\\operatorname{cotgh} x]' &= -\\frac{1}{\\sinh^2 x}, \\quad x \\in (-\\infty, 0) \\cup (0, \\infty), \\\\ [\\operatorname{argsinh} x]' &= \\frac{1}{\\sqrt{x^2+1}}, \\quad x \\in (-\\infty, \\infty), \\\\ [\\operatorname{argcosh} x]' &= \\frac{1}{\\sqrt{x^2-1}}, \\quad x \\in (1, \\infty), \\\\ [\\operatorname{argtgh} x]' &= \\frac{1}{1-x^2}, \\quad x \\in (-1, 1), \\\\ [\\operatorname{argcotgh} x]' &= -\\frac{1}{x^2-1} = \\frac{1}{1-x^2}, \\quad x \\in (-\\infty, -1) \\cup (1, \\infty). \\end{align*}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

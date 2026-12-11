@@ -1,0 +1,440 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_02_MaticeDeterminanty_Vasik.pdf",
+  "hlavni_tema": "Matice a determinanty",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.1",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Maticí typu $m/n$ rozumíme obdélníkové schéma $$A = \\begin{pmatrix} A_{11} & A_{12} & \\dots & A_{1n} \\\\ A_{21} & A_{22} & \\dots & A_{2n} \\\\ \\vdots & & & \\\\ A_{m1} & A_{m2} & \\dots & A_{mn} \\end{pmatrix}$$ $a_{ij}$...prvky matice $A$; $i, j$...indexy. Pišeme $A = (a_{ij})$ a říkáme, že matice $A$ typu $(m/n)$ má $m$ řádků a $n$ sloupců.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.1",
+      "tema": "matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$A = \\begin{pmatrix} 5 & -3 & 1 \\\\ 1 & 2 & -5 \\end{pmatrix}$ je matice typu $2/3$. $a_{21} = +1, a_{12} = -3$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.2",
+      "tema": "operace_s_maticemi",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) rovnosti matic: $A, B$ jsou téhož typu a $a_{ij} = b_{ij}$ \\\\ (b) součtu matic $A, B$ téhož typu: $C = A + B$, $c_{ij} = a_{ij} + b_{ij}$ \\\\ (c) součin čísla a matice: $B = c \\cdot A$, $b_{ij} = c \\cdot a_{ij}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.2",
+      "tema": "operace_s_maticemi",
+      "metodicky_pokyn": "Vypočítejte C = 2A - 5B",
+      "obsah_latex": "$A = \\begin{pmatrix} 1 & -3 & 2 \\\\ 0 & 4 & 1 \\\\ 1 & -1 & 0 \\end{pmatrix}$, $B = \\begin{pmatrix} 0 & 2 & -1 \\\\ 4 & -5 & 0 \\\\ 1 & -2 & 1 \\end{pmatrix}$. Vypočítejte $C = 2A - 5B$",
+      "postup_latex": null,
+      "vysledek_latex": "C = \\begin{pmatrix} 2 & -16 & 9 \\\\ -20 & 33 & 2 \\\\ -3 & 8 & -5 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.3",
+      "tema": "transponovana_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A = (a_{ij})$ je matice typu $m/n$. Transponovanou maticí k matici rozumíme matici $A^T$ typu $n/m$, která má prvky $a_{ji}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.3",
+      "tema": "transponovana_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$A = \\begin{pmatrix} 1 & -1 & 3 & 2 \\\\ 5 & 4 & 0 & 1 \\end{pmatrix}$; $A^T = ?$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.4",
+      "tema": "nasobeni_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A = (a_{ij})$ je matice typu $m/n$, $B = (b_{ij})$ je typu $n/p$. Součinem $A \\cdot B$ rozumíme matici $C$ typu $m/n$ (pozn. správně m/p), $$c_{ij} = a_{i1}b_{1j} + a_{i2}b_{2j} + \\dots + a_{in}b_{nj}$$ Podmínka: počet sloupců matice $A$ = počet řádků matice $B$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.4",
+      "tema": "nasobeni_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$A = \\begin{pmatrix} 1 & 0 & 2 \\\\ -3 & 4 & -5 \\end{pmatrix}$, $B = \\begin{pmatrix} 6 & 2 & -1 & 8 & 5 \\\\ 0 & -1 & 3 & 7 & 9 \\\\ 4 & 5 & -6 & 0 & 1 \\end{pmatrix}$",
+      "postup_latex": null,
+      "vysledek_latex": "A \\cdot B = \\begin{pmatrix} 14 & 12 & -13 & 8 & 7 \\\\ -38 & -35 & 45 & 4 & 16 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.5",
+      "tema": "nasobeni_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$A = \\begin{pmatrix} 5 & 2 & -3 \\end{pmatrix}$, $B = \\begin{pmatrix} 2 \\\\ -1 \\\\ 4 \\end{pmatrix}$",
+      "postup_latex": null,
+      "vysledek_latex": "A \\cdot B = \\begin{pmatrix} -4 \\end{pmatrix}, \\quad B \\cdot A = \\begin{pmatrix} 10 & 4 & -6 \\\\ -5 & -2 & 3 \\\\ 20 & 8 & -12 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.6",
+      "tema": "maticova_indukce",
+      "metodicky_pokyn": "Matematickou indukcí dokažte",
+      "obsah_latex": "Pro $A = \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}$, $n \\in \\mathbb{N}$",
+      "postup_latex": null,
+      "vysledek_latex": "A^n = \\begin{pmatrix} 1 & n \\\\ 0 & 1 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "specialni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Speciální matice: nulová $0$, jednotková $E$, čtvercová, obdélníková, řádkový vektor, sloupcový vektor, symetrická $A = A^T$, antisymetrická $A = -A^T$, diagonální, horní(dolní) trojúhelníková.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.1",
+      "tema": "vlastnosti_souctu_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) $A + B = B + A$ \\\\ (2) $A + 0 = 0 + A = A$ \\\\ (3) $A + (-A) = (-A) + A = 0$ \\\\ (4) $A + (B + C) = (A + B) + C$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.2",
+      "tema": "vlastnosti_soucinu_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) $A \\cdot E = E \\cdot A = A$ \\\\ (2) $A \\cdot 0 = 0 \\cdot A = 0$ \\\\ (3) $A \\cdot (B + C) = A \\cdot B + A \\cdot C$ \\\\ (4) $(A \\cdot B)^T = B^T \\cdot A^T$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 2.1",
+      "tema": "nasobeni_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Násobení matic není obecně komutativní, tj. neplatí obecně $A \\cdot B = B \\cdot A$. Dále, z rovnosti $A \\cdot B = 0$ obecně neplyne, že $A = 0$ nebo $B = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.7",
+      "tema": "nasobeni_matic",
+      "metodicky_pokyn": "Pro které varphi platí A * B = B * A",
+      "obsah_latex": "Nechť $A = \\begin{pmatrix} \\cos \\varphi & \\sin \\varphi \\\\ -\\sin \\varphi & \\cos \\varphi \\end{pmatrix}$, $B = \\begin{pmatrix} \\cos \\varphi & \\sin \\varphi \\\\ \\sin \\varphi & --\\cos \\varphi \\end{pmatrix}$. Pro které $\\varphi$ platí $A \\cdot B = B \\cdot A$?",
+      "postup_latex": null,
+      "vysledek_latex": "[\\varphi = k\\pi, k \\in \\mathbb{Z}]"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.5",
+      "tema": "permutace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Permutací $n$ prvků rozumíme každou uspořádanou $n$-tici utvořenou z těchto prvků.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.3",
+      "tema": "permutace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Počet permutací z $n$ prvků je $n!$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.6",
+      "tema": "inverze_permutace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $(p_1, \\dots, p_n)$ je nějaká permutace čísel $1, 2, \\dots, n$. Řekneme, že čísla $p_i, p_j$, kde $i < j$, tvoří v této permutaci inverzi, je-li $p_i > p_j$. Má-li permutace $(p_1, \\dots, p_n)$ lichý počet inverzí, potom o ní říkáme, že je lichá.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.8",
+      "tema": "inverze_permutace",
+      "metodicky_pokyn": "Určete počet inverzí a rozhodněte, zda je sudá nebo lichá",
+      "obsah_latex": "Určete počet inverzí v permutaci $(6, 4, 3, 5, 1, 2)$ a rozhodněte, zda je tato permutace sudá nebo lichá.",
+      "postup_latex": "Inverze: $(6, 4), (6, 3), (6, 5), (6, 1), (6, 2), (4, 3), (4, 1), (4, 2), (3, 1), (3, 2), (5, 1), (5, 2)$.",
+      "vysledek_latex": "Počet inverzí je 12, permutace je sudá."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.9",
+      "tema": "permutace",
+      "metodicky_pokyn": "Napište všechny permutace a rozhodněte",
+      "obsah_latex": "Napište všechny permutace prvků $(1, 2, 3)$ a rozhodněte, která je sudá a která je lichá.",
+      "postup_latex": "Počet permutací je $3! = 6$",
+      "vysledek_latex": "(1, 2, 3)...sudá, (1, 3, 2)...lichá, (2, 1, 3)...lichá, (2, 3, 1)...sudá, (3, 2, 1)...lichá, (3, 1, 2)...sudá"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.7",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A = \\begin{pmatrix} A_{11} & A_{12} & \\dots & A_{1n} \\\\ A_{21} & A_{22} & \\dots & A_{2n} \\\\ \\vdots & & & \\\\ A_{31} & A_{32} & \\dots & A_{3n} \\end{pmatrix}$ je čtvercová matice řádu $n$. Nechť $(p_1, \\dots, p_n)$ je libovolná permutace čísel $(1, \\dots, n)$. Utvořme součin $a_{1p_1}a_{2p_2}\\dots a_{np_n}$ a vynásobme jej číslem $(-1)$, je-li tato permutace lichá. Je-li sudá, tak ponecháme součin beze změny. Součet všech takovýchto součinů ($n!$) se nazývá determinantem matice $A$, značíme $|A|$ nebo $\\det(A)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 2.2",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Determinant matice A je tedy součet $n!$ součinů, kde v každém součinu se vyskytuje prvek z každého řádku a každého sloupce právě jednou a kde znaménko je závislé na pořadí sloupcových indexů (tj. druhých).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.10",
+      "tema": "determinant",
+      "metodicky_pokyn": "Odvoďte vzorec pro výpočet determinantu matice 2. řádu",
+      "obsah_latex": "Odvoďte vzorec pro výpočet determinantu matice 2. řádu $A = \\begin{pmatrix} a_{11} & a_{12} \\\\ a_{21} & a_{22} \\end{pmatrix}$.",
+      "postup_latex": "Permutace čísel 1, 2 jsou: $(1, 2)...$sudá, $(2, 1)...$lichá.",
+      "vysledek_latex": "|A| = a_{11}a_{22} - a_{12}a_{21}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.11",
+      "tema": "determinant",
+      "metodicky_pokyn": "Odvoďte",
+      "obsah_latex": "Odvoďte $",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 2.3",
+      "tema": "sarrusovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Sarusovo pravidlo pro výpočet determinantu $|A|$ pro $n = 1, n = 2, n = 3$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.12",
+      "tema": "vypocet_determinantu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Příklady výpočtu determinantů.",
+      "postup_latex": null,
+      "vysledek_latex": "|-5| = -5, \\quad \\begin{vmatrix} 3 & 2 \\\\ 5 & 4 \\end{vmatrix} = 2, \\quad \\begin{vmatrix} \\sqrt{a} & -1 \\\\ a & \\sqrt{a} \\end{vmatrix} = 2a, \\quad \\begin{vmatrix} \\sin x & \\cos x \\\\ -\\cos x & \\sin x \\end{vmatrix} = 1, \\quad \\begin{vmatrix} \\cos x & \\sin x \\\\ \\sin x & \\cos x \\end{vmatrix} = \\cos 2x, \\quad \\begin{vmatrix} 3 & -2 & 4 \\\\ -1 & 5 & 3 \\\\ 2 & -4 & -3 \\end{vmatrix} = -45 - 12 + 16 - 40 + 6 + 36 = -39, \\quad \\begin{vmatrix} a & 1 & a \\\\ -1 & a & 1 \\\\ a & -1 & a \\end{vmatrix} = 4a"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.13",
+      "tema": "rovnice_s_determinantem",
+      "metodicky_pokyn": "Řešte rovnici",
+      "obsah_latex": "Řešte rovnici $\\begin{vmatrix} x - 2 & 4 \\\\ x + 4 & 1 \\end{vmatrix} = 0$",
+      "postup_latex": null,
+      "vysledek_latex": "[x = -6]"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.8",
+      "tema": "subdeterminant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A = (a_{ij})$ je čtvercová matice řádu $n$. Označíme $A_{kl}$ čtvercovou matici stupně $(n - 1)$ vzniklou z $A$ vynecháním $k$-tého řádu a $l$-tého stupně.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.14",
+      "tema": "subdeterminant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro $A = \\begin{pmatrix} 0 & 3 & 2 & 1 \\\\ 4 & -1 & 5 & 3 \\\\ 3 & 1 & -3 & 5 \\\\ 7 & 8 & 1 & 0 \\end{pmatrix}$ určete $A_{13}$ a $A_{32}$.",
+      "postup_latex": null,
+      "vysledek_latex": "A_{13} = \\begin{pmatrix} 4 & -1 & 3 \\\\ 3 & 1 & 5 \\\\ 7 & 8 & 0 \\end{pmatrix}, \\quad A_{32} = \\begin{pmatrix} 0 & 2 & 1 \\\\ 4 & 5 & 3 \\\\ 7 & 1 & 0 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.4",
+      "tema": "rozvoj_determinantu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Výpočet determinantu rozvojem dle $k$-tého řádku). Nechť $A$ je čtvercová matice řádu $n$. Pak $|A| = a_{k1} \\cdot |A_{k1}| \\cdot (-1)^{k+1} + a_{k2} \\cdot |A_{k2}| \\cdot (-1)^{k+2} + \\dots + a_{kn} \\cdot |A_{kn}| \\cdot (-1)^{k+n}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.15",
+      "tema": "rozvoj_determinantu",
+      "metodicky_pokyn": "Spočtěte determinant rozvojem",
+      "obsah_latex": "Pro $A = \\begin{pmatrix} 1 & 2 & -1 & 3 \\\\ -2 & 0 & 0 & 2 \\\\ -1 & 1 & 0 & 4 \\\\ 2 & 3 & 0 & -1 \\end{pmatrix}$ vypočítejte determinant.",
+      "postup_latex": "(a) dle 2. řádku \\\\ (b) dle 3. sloupce",
+      "vysledek_latex": "-16"
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 2.4",
+      "tema": "rozvoj_determinantu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "V praxi počítáme determinant rozvojem dle toho řádku resp. sloupce, kde je nejvíce nul.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.5",
+      "tema": "vlastnosti_determinantu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Vlastnosti determinantů) \\\\ (a) $|A| = |A^T|$ neboli transponováním se hodnota determinantu nemění. \\\\ (b) Nechť v matici $A$ jsou 2 řádky stejné. Pak $|A| = 0$. \\\\ (c) Nechť matice $B$ vznikne z matice $A$ vynásobením nej. řádku číslem $C$. Pak $|B| = C \\cdot |A|$ \\\\ (d) Determinant matice se nezmění, přičteme-li k nějakému jejímu řádku násobek jiného řádku. \\\\ (e) Výměnou dvou řádků se změní znaménko determinantu matice. \\\\ (f) Vlastnosti (b), (c), (d), (e) platí i pro sloupce \\\\ (g) $|A \\cdot B| = |A| \\cdot |B|$ (tzv. Cauchyova věta). \\\\ (h) Determinant trojúhelníkové matice = součinu prvků na hlavní diagonále.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.16",
+      "tema": "vypocet_determinantu",
+      "metodicky_pokyn": "Upravte determinant pomocí úprav řádků",
+      "obsah_latex": "Výpočet determinantu 4. řádu pomocí úprav.",
+      "postup_latex": "1. řádek vynásobený 3 přičtu k 3. řádku, 1. řádek vynásobený 2 přičtu k 4. řádku.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 2.5",
+      "tema": "vypocet_determinantu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Předchozí příklad ukazuje na obecnou metodu: řádky (sloupce) násobíme vhodnými čísly a přičítáme k jiným řádkům (sloupcům), abychom v něj. řádku (sloupci) dostali co nejvíce nul. Determinant pak rozvineme dle tohoto řádku.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.9",
+      "tema": "regularni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Čtvercová matice $A$ se nazývá regulární, je-li $|A| \\neq 0$. Je-li $|A| = 0$, tak se $A$ nazývá singulární.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.10",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A, B$ jsou čtvercové matice řádu $n$. Řekneme, že $B$ je inverzní maticí k matici $A$, jestliže $A \\cdot B = B \\cdot A = E$. Značíme $B = A^{-1}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.11",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Analogie $x \\cdot \\frac{1}{x} = \\frac{1}{x} \\cdot x = 1$. Čili $x \\cdot x^{-1} = x^{-1} \\cdot x = 1$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.6",
+      "tema": "vlastnosti_inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) K matici $A$ existuje inverzní matice $\\Leftrightarrow A$ je regulární, tj. $|A| \\neq 0$ \\\\ (2) $(A^{-1})^{-1} = A$ \\\\ (3) $(A \\cdot B)^{-1} = B^{-1} \\cdot A^{-1}$ \\\\ (4) $|A^{-1}| = |A|^{-1}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 2.6",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Z (2) plyne, že k ověření toho, zda matice $B$ je inverzní maticí k $A$ stačí ověřit jednu z rovností $A \\cdot B = E$, $B \\cdot A = E$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.17",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": "Dokážete",
+      "obsah_latex": "Nechť $A \\cdot B = E$. Dokážeme, že $B \\cdot A = E$.",
+      "postup_latex": "Cauchyova věta o determinantech dává $|A \\cdot B| = |A| \\cdot |B| = |E| = 1$, odkud $|A| \\neq 0, |B| \\neq 0$. Protože $|B| \\neq 0$, tak existuje matice $C$ taková, že $B \\cdot C = E$. Vynásobíme tuto rovnost zleva maticí $A$: $A \\cdot (B \\cdot C) = A \\cdot E$; asociativní zákon dává $(A \\cdot B) \\cdot C = A \\Rightarrow C = A$.",
+      "vysledek_latex": "B \\cdot A = E"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.7",
+      "tema": "vypocet_inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Praktický výpočet inverzní matice pomocí determinantů) Nechť $|A| \\neq 0$. Sestavme matici $$A^* = \\begin{pmatrix} (-1)^{1+1}|A_{11}| & (-1)^{1+2}|A_{12}| & \\dots & (-1)^{1+n}|A_{1n}| \\\\ (-1)^{2+1}|A_{21}| & (-1)^{2+2}|A_{22}| & \\dots & (-1)^{2+n}|A_{2n}| \\\\ \\vdots & & & \\\\ (-1)^{n+1}|A_{n1}| & (-1)^{n+2}|A_{n2}| & \\dots & (-1)^{n+n}|A_{nn}| \\end{pmatrix}^T$$ (tzv. adjungovaná matice). Pak $A^{-1} = \\frac{1}{|A|} \\cdot A^*$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.18",
+      "tema": "vypocet_inverzni_matice",
+      "metodicky_pokyn": "Spočtěte inverzní matici",
+      "obsah_latex": "Pro $A = \\begin{pmatrix} 2 & 5 & 7 \\\\ 6 & 3 & 4 \\\\ 5 & -2 & -3 \\end{pmatrix}$ vypočítejte inverzní matici.",
+      "postup_latex": "Výpočet minorů a adjungované matice.",
+      "vysledek_latex": "A^{-1} = \\begin{pmatrix} 1 & -1 & 1 \\\\ -38 & 41 & -34 \\\\ 27 & -29 & 24 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.19",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": "Proveďte zkoušku násobením",
+      "obsah_latex": "Proveďte zkoušku násobením $A \\cdot A^{-1} = A^{-1} \\cdot A = E$. Spočítejte dále $(A^{-1})^{-1}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.20",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$A = \\begin{pmatrix} \\cos \\alpha & -\\sin \\alpha \\\\ \\sin \\alpha & \\cos \\alpha \\end{pmatrix}$, $|A| = 1$",
+      "postup_latex": null,
+      "vysledek_latex": "A^{-1} = \\begin{pmatrix} \\cos \\alpha & \\sin \\alpha \\\\ -\\sin \\alpha & \\cos \\alpha \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.21",
+      "tema": "maticova_rovnice",
+      "metodicky_pokyn": "Řešte maticovou rovnici",
+      "obsah_latex": "Řešte rovnici $X \\cdot \\begin{pmatrix} 3 & 2 \\\\ 1 & 3 \\end{pmatrix} = \\begin{pmatrix} 1 & 1 \\\\ 1 & 2 \\end{pmatrix}$, kde $X$ je matice.",
+      "postup_latex": "$A = \\begin{pmatrix} 3 & 2 \\\\ 1 & 3 \\end{pmatrix}$, $A^{-1} = \\begin{pmatrix} 3/7 & -2/7 \\\\ -1/7 & 3/7 \\end{pmatrix}$",
+      "vysledek_latex": "X = \\begin{pmatrix} 1 & 1 \\\\ 1 & 2 \\end{pmatrix} \\cdot A^{-1} = \\begin{pmatrix} 2/7 & 1/7 \\\\ 1/7 & 4/7 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.22",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": "Dokažte, že neexistuje invertní matice",
+      "obsah_latex": "Dokažte, že k matici $A = \\begin{pmatrix} 1 & 2 & 1 \\\\ 1 & -1 & 2 \\\\ 3 & 3 & 4 \\end{pmatrix}$ neexistuje invertní matice.",
+      "postup_latex": null,
+      "vysledek_latex": "|A| = 0"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.23",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$ odvoďte obecný vzorec pro inverzní matici.",
+      "postup_latex": null,
+      "vysledek_latex": "A^{-1} = \\frac{1}{ad-bc} \\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}"
+    }
+  ]
+}

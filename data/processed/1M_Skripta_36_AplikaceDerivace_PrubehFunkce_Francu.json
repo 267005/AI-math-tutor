@@ -1,0 +1,107 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_36_AplikaceDerivace_PrubehFunkce_Francu.pdf",
+  "hlavni_tema": "Průběh funkce",
+  "bloky": [
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 7.16",
+      "tema": "monotonicita",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $f(x)$ je spojitá na intervalu $I$ a má derivaci $f'(x)$ v $(a, b)$. Platí: (a) $f'(x) > 0$ v intervalu $(a, b)$, pak funkce $f(x)$ je rostoucí na $I$ , (b) $f'(x) < 0$ v intervalu $(a, b)$, pak funkce $f(x)$ je klesající na $I$ , (c) $f'(x) \\geq 0$ v intervalu $(a, b)$, právě když funkce $f(x)$ je neklesající na $I$ , (d) $f'(x) \\leq 0$ v intervalu $(a, b)$, právě když funkce $f(x)$ je nerostoucí na $I$ .",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7.18",
+      "tema": "extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f(x)$ funkce na množině $D$. Řekneme, že funkce $f(x)$ (a) má na množině $D$ absolutní maximum $M$, jestliže existuje $x_0 \\in D$ takové, že $f(x_0) = M$ a nerovnost $f(x) \\leq M$ platí pro všechna $x \\in D$, (b) má na množině $D$ absolutní minimum $M$, jestliže existuje $x_0 \\in D$ takové, že $f(x_0) = M$ a nerovnost $f(x) \\geq M$ platí pro všechna $x \\in D$, (c) má v bodě $x_0$ lokální maximum $m$, jestliže existuje okolí $O$ bodu $x_0$ takové, že nerovnost $f(x) \\leq f(x_0) = m$ platí pro všechna $x \\in O \\cap D$, (d) má v bodě $x_0$ lokální minimum $m$, jestliže existuje okolí $O$ bodu $x_0$ takové, že nerovnost $f(x) \\geq f(x_0) = m$ platí pro všechna $x \\in O \\cap D$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 7.19",
+      "tema": "lokalni_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Jestliže spojitá funkce $f(x)$ má ve vnitřním bodě $x_0$ množiny $D$ maximum nebo minimum a má v tomto bodě derivaci $f'(x_0)$, potom tato derivace je nulová.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7.20",
+      "tema": "stacionarni_body",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Body, ve kterých je derivace $f'(x)$ nulová, nazýváme stacionární body.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 7.21",
+      "tema": "lokalni_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f(x)$ funkce definovaná a spojitá v okolí bodu $x_0$. (a) Jestliže $f(x)$ je v levém okolí bodu $x_0$ rostoucí a v pravém klesající, potom má v bodě $x_0$ ostré lokální maximum. (b) Jestliže $f(x)$ je v levém okolí bodu $x_0$ klesající a v pravém rostoucí, potom má v bodě $x_0$ ostré lokální minimum. (c) Jestliže $f(x)$ je v levém i pravém okolí $x_0$ rostoucí, nebo v levém i pravém okolí klesající, potom v bodě $x_0$ funkce nemá lokální extrém.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 7.22",
+      "tema": "lokalni_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť spojitá funkce $f(x)$ má ve vnitřním bodě $x_0$ nulovou derivaci $f'(x_0) = 0$ a druhá derivace $f''(x_0)$ existuje. Potom platí: (a) Jestliže $f''(x_0) > 0$, pak $f(x)$ má v bodě $x_0$ ostré lokální minimum, (b) Jestliže $f''(x_0) < 0$, pak $f(x)$ má v bodě $x_0$ ostré lokální maximum, (c) Jestliže $f''(x_0) = 0$, pak nelze rozhodnout; funkce může mít v bodě $x_0$ lokální maximum, minimum nebo nemít extrém.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 7.24",
+      "tema": "lokalni_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $f(x)$ definovaná v okolí $x_0$ má v $x_0$ nulové derivace do řádu $n-1$, tj. $f'(x_0) = f''(x_0) = \\dots = f^{(n-1)}(x_0) = 0$, a n-tá derivace $f^{(n)}(x_0)$ je nenulová, může být i nevlastní. Potom platí: (a) Pokud $n$ je liché, funkce je v bodě rostoucí nebo klesající a v bodě $x_0$ nemá extrém. (b) Pokud $n$ je sudé a $f^{(n)}(x_0)$ je kladná nebo nekonečná, v bodě $x_0$ je lokální minimum. (c) Pokud $n$ je sudé a $f^{(n)}(x_0)$ je záporná nebo $-\\infty$, funkce má v bodě $x_0$ lokální maximum.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 7.26",
+      "tema": "absolutni_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $D$ je omezená uzavřená množina, tj. například omezený uzavřený interval, a funkce $f(x)$ je spojitá na množině $D$ (v koncových bodech intervalu spojitá zprava a zleva). Potom funkce $f(x)$ má na množině $D$ absolutní minimum i absolutní maximum.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7.27",
+      "tema": "asymptoty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je funkce definovaná v okolí nekonečna $(c, \\infty)$ [resp. na okolí minus nekonečna $(-\\infty, c)$]. Potom přímku $y = kx + q$ nazveme asymptotou (se směrnicí) funkce $f(x)$ pro $x \\to \\infty$ [resp. pro $x \\to -\\infty$] jestliže $\\lim_{x \\to \\infty} (f(x) - (kx + q)) = 0$ resp. $\\lim_{x \\to -\\infty} (f(x) - (kx + q)) = 0$. Nechť $f(x)$ je funkce definovaná v nějakém levém nebo pravém redukovaném okolí bodu $x_0$. Potom přímku $x = x_0$ nazveme asymptotou funkce $f(x)$ bez směrnice (nesměrnicovou), jestliže alespoň jedna z jednostranných limit funkce $f(x)$ je nevlastní, tj. rovna $\\infty$ nebo $-\\infty$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 7.28",
+      "tema": "asymptoty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je funkce definovaná v okolí nekonečna. Pokud existují konečné limity $k = \\lim_{x \\to \\infty} \\frac{f(x)}{x}$ a $q = \\lim_{x \\to \\infty} (f(x) - kx)$, potom přímka $y = kx + q$ je asymptota funkce $f(x)$ pro $x \\to \\infty$. Analogické tvrzení platí pro případ asymptoty $x \\to -\\infty$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 7.31",
+      "tema": "konvexnost_konkavnost",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je funkce spojitá na $I$ mající v $(a, b)$ druhou derivaci. Potom platí: (a) $f''(x) \\geq 0$ na intervalu $I$, potom $f(x)$ je na $I$ konvexní, (b) $f''(x) \\leq 0$ na intervalu $I$, potom $f(x)$ je na $I$ konkávní. Pokud pro druhou derivaci platí ostrá nerovnost, potom funkce $f(x)$ je ryze konvexní nebo ryze konkávní na intervalu $I$. Jestliže druhá derivace $f''(x)$ v bodě $x_0$ mění znaménko, $x_0$ je inflexním bodem funkce $f(x)$. Pokud druhá derivace funkce existuje, v inflexním bodě je nulová.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

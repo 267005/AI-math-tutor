@@ -1,0 +1,188 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_20_Mikulacek.pdf",
+  "hlavni_tema": "integralni_pocet",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": null,
+      "tema": "primitivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Říkáme, že $F(x)$ je v intervalu $(a, b)$ primitivní funkcí k funkci $f(x)$, jestliže pro všechna $x \\in (a, b)$ platí $F'(x) = f(x)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": null,
+      "tema": "primitivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Ke každé funkci $f(x)$ spojité na $(a, b)$ existuje v $(a, b)$ primitivní funkce. Je jich nekonečně mnoho. Je-li $F(x)$ jedna z nich, pak všechny ostatní mají tvar $F(x) + C$, kde $C$ je integrační konstanta, která je libovolná.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "neurcity_integral",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Používáme formální zápis $$\\int f(x) \\, dx = F(x) + C,$$\n$\\int f(x) \\, dx$ znamená množinu všech primitivních funkcí k funkci $f(x)$ a nazývá se neurčitý integrál funkce $f(x)$. Obvykle se symbolem $\\int f(x) \\, dx$ pracuje jako s jednou z primitivních funkcí a ve výsledku stačí připsat integrační konstantu $C$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "zakladni_integracni_vzorce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Základní integrační vzorce:\n- $\\int x^n \\, dx = \\frac{x^{n+1}}{n+1} + C, x > 0, n \\in \\mathbb{R}, n \\neq -1$\n- $\\int \\frac{1}{x} \\, dx = \\ln|x| + C, x \\neq 0$\n- $\\int e^x \\, dx = e^x + C$\n- $\\int a^x \\, dx = \\frac{a^x}{\\ln a} + C, a > 0, a \\neq 1$\n- $\\int \\sin x \\, dx = -\\cos x + C$\n- $\\int \\cos x \\, dx = \\sin x + C$\n- $\\int \\frac{1}{\\sin^2 x} \\, dx = -\\operatorname{cotg} x + C, x \\neq k\\pi, k \\in \\mathbb{Z}$\n- $\\int \\frac{1}{\\cos^2 x} \\, dx = \\operatorname{tg} x + C, x \\neq \\frac{\\pi}{2} + k\\pi, k \\in \\mathbb{Z}$\n- $\\int \\frac{1}{1 + x^2} \\, dx = \\operatorname{arctg} x + C_1 = -\\operatorname{arccotg} x + C_2$\n- $\\int \\frac{1}{\\sqrt{1 - x^2}} \\, dx = \\arcsin x + C_1 = -\\arccos x + C_2, x \\in (-1, 1)$\n- $\\int \\frac{1}{\\sqrt{x^2 + a}} \\, dx = \\ln\\left(x + \\sqrt{x^2 + a}\\right) + C, a > 0$\n- $\\int \\frac{1}{x^2 + a^2} \\, dx = \\frac{1}{a} \\operatorname{arctg} \\frac{x}{a} + C, a \\neq 0$\n- $\\int \\frac{f'(x)}{f(x)} \\, dx = \\ln|f(x)| + C$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": null,
+      "tema": "vlastnosti_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Existují-li k funkcím $f_1(x), f_2(x), f(x)$ primitivní funkce, tak:\n1. $\\int (f_1(x) \\pm f_2(x)) \\, dx = \\int f_1(x) \\, dx \\pm \\int f_2(x) \\, dx$\n2. $\\int k \\cdot f(x) \\, dx = k \\int f(x) \\, dx$, kde $k$ je konstanta.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": null,
+      "tema": "metoda_per_partes",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mají-li funkce $u(x)$ a $v(x)$ v intervalu $(a, b)$ spojitou derivaci, pak v intervalu $(a, b)$ platí $$\\int u(x) \\cdot v'(x) \\, dx = u(x) \\cdot v(x) - \\int u'(x) \\cdot v(x) \\, dx.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1a",
+      "tema": "neurcity_integral",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "$\\int \\frac{5x^2 - 3}{\\sqrt{x}} \\, dx$",
+      "postup_latex": "$= 5 \\int x^{\\frac{3}{2}} \\, dx - 3 \\int x^{-\\frac{1}{2}} \\, dx = 2x^{\\frac{5}{2}} + c_1 - 6x^{\\frac{1}{2}} + c_2$",
+      "vysledek_latex": "$2\\sqrt{x}(x^2 - 3) + c$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1b",
+      "tema": "neurcity_integral",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "$\\int \\left(3x^2 - 2x + \\frac{1}{\\sqrt{x^3}}\\right) \\, dx$",
+      "postup_latex": "$= 3 \\int x^2 \\, dx - 2 \\int x \\, dx + \\int \\frac{1}{\\sqrt{x^3}} \\, dx = x^3 - x^2 - \\frac{2}{\\sqrt{x}} + c$",
+      "vysledek_latex": "$x^3 - x^2 - \\frac{2}{\\sqrt{x}} + c$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1c",
+      "tema": "neurcity_integral",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "$\\int \\frac{1}{x \\ln x} \\, dx$",
+      "postup_latex": null,
+      "vysledek_latex": "$\\ln|\\ln(x)| + c$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1d",
+      "tema": "neurcity_integral",
+      "metodicky_pokyn": "Spočtěte následující integrály.",
+      "obsah_latex": "$\\int \\frac{3^x \\cos^2 x - 5}{\\cos^2 x} \\, dx$",
+      "postup_latex": "$= \\int 3^x \\, dx - 5 \\int \\frac{1}{\\cos^2 x} \\, dx$",
+      "vysledek_latex": "$\\frac{3^x}{\\ln(3)} - 5 \\operatorname{tg} x + x$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2a",
+      "tema": "metoda_per_partes",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou per partes.",
+      "obsah_latex": "$\\int x^2 \\cos x \\, dx$",
+      "postup_latex": "$\\begin{bmatrix} u = x^2 & v' = \\cos x \\\\ u' = 2x & v = \\sin x \\end{bmatrix} = x^2 \\sin x - 2 \\int x \\sin x \\, dx \\quad \\begin{bmatrix} u = x & v' = \\sin x \\\\ u' = 1 & v = -\\cos x \\end{bmatrix} = x^2 \\sin x + 2x \\cos x + 2 \\int \\cos x \\, dx$",
+      "vysledek_latex": "$(x^2 - 2) \\sin x + 2x \\cos x + c$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2b",
+      "tema": "metoda_per_partes",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou per partes.",
+      "obsah_latex": "$\\int (x^2 + 2x + 17)e^x \\, dx$",
+      "postup_latex": "$\\begin{bmatrix} u = x^2 + 2x + 17 & v' = e^x \\\\ u' = 2x + 2 & v = e^x \\end{bmatrix} = (x^2 + 2x + 17)e^x - 2 \\int (x + 1)e^x \\, dx \\quad \\begin{bmatrix} u = x + 1 & v' = e^x \\\\ u' = 1 & v = e^x \\end{bmatrix} = (x^2 + 2x + 17)e^x - 2(x + 1)e^x + 2e^x + c$",
+      "vysledek_latex": "$(x^2 + 17)e^x + c$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2c",
+      "tema": "metoda_per_partes",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou per partes.",
+      "obsah_latex": "$\\int x^2 \\operatorname{arctg} x \\, dx$",
+      "postup_latex": "$\\begin{bmatrix} u = \\operatorname{arctg} x & v' = x^2 \\\\ u' = \\frac{1}{1 + x^2} & v = \\frac{x^3}{3} \\end{bmatrix} = \\frac{x^3}{3} \\operatorname{arctg} x - \\frac{1}{3} \\int \\frac{x^3}{1 + x^2} \\, dx$. Úprava podílu polynomů: $\\int \\frac{x^3}{1 + x^2} \\, dx = \\int \\left(x - \\frac{x}{1 + x^2}\\right) \\, dx = \\frac{x^2}{2} - \\frac{1}{2} \\ln(x^2 + 1)$",
+      "vysledek_latex": "$\\frac{x^3}{3} \\operatorname{arctg} x - \\frac{1}{6} x^2 + \\frac{1}{6} \\ln(x^2 + 1) + c$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2d",
+      "tema": "metoda_per_partes",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou per partes.",
+      "obsah_latex": "$\\int \\frac{\\ln x}{x^2} \\, dx$",
+      "postup_latex": "$\\begin{bmatrix} u = \\ln x & v' = x^{-2} \\\\ u' = \\frac{1}{x} & v = -\\frac{1}{x} \\end{bmatrix} = -\\frac{\\ln x}{x} + \\int x^{-2} \\, dx$",
+      "vysledek_latex": "$-\\frac{\\ln x}{x} - \\frac{1}{x} + c$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2e",
+      "tema": "metoda_per_partes",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou per partes.",
+      "obsah_latex": "$\\int \\frac{\\ln^2 x}{\\sqrt{x}} \\, dx$",
+      "postup_latex": "$\\begin{bmatrix} u = \\ln^2 x & v' = x^{-\\frac{1}{2}} \\\\ u' = 2 \\ln x \\cdot \\frac{1}{x} & v = 2\\sqrt{x} \\end{bmatrix} = 2\\sqrt{x} \\ln^2 x - 4 \\int \\frac{\\ln x}{\\sqrt{x}} \\, dx$. Opakovanou aplikací per partes dostáváme:",
+      "vysledek_latex": "$\\sqrt{x}(2 \\ln^2 x - 8 \\ln x + 16) + c$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2f",
+      "tema": "metoda_per_partes",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou per partes.",
+      "obsah_latex": "$\\int \\ln x \\, dx$",
+      "postup_latex": "$\\begin{bmatrix} u = \\ln x & v' = 1 \\\\ u' = \\frac{1}{x} & v = x \\end{bmatrix} = x \\ln x - \\int 1 \\, dx$",
+      "vysledek_latex": "$x \\ln x - x + c$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2g",
+      "tema": "metoda_per_partes",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou per partes.",
+      "obsah_latex": "$\\int \\arcsin x \\, dx$",
+      "postup_latex": "$\\begin{bmatrix} u = \\arcsin x & v' = 1 \\\\ u' = \\frac{1}{\\sqrt{1 - x^2}} & v = x \\end{bmatrix} = x \\arcsin x - \\int \\frac{x}{\\sqrt{1 - x^2}} \\, dx$",
+      "vysledek_latex": "$x \\arcsin x + \\sqrt{1 - x^2} + c$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2h",
+      "tema": "metoda_per_partes",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou per partes.",
+      "obsah_latex": "$\\int e^x \\cos x \\, dx$",
+      "postup_latex": "$\\begin{bmatrix} u = e^x & v' = \\cos x \\\\ u' = e^x & v = \\sin x \\end{bmatrix} = e^x \\sin x - \\int e^x \\sin x \\, dx \\quad \\begin{bmatrix} u = e^x & v' = \\sin x \\\\ u' = e^x & v = -\\cos x \\end{bmatrix} = e^x \\sin x + e^x \\cos x + \\int e^x \\cos x \\, dx$",
+      "vysledek_latex": "$\\frac{1}{2} e^x (\\sin x + \\cos x) + c$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2i",
+      "tema": "metoda_per_partes",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou per partes.",
+      "obsah_latex": "$\\int \\frac{x}{\\sin^2 x} \\, dx$",
+      "postup_latex": "$\\begin{bmatrix} u = x & v' = \\frac{1}{\\sin^2 x} \\\\ u' = 1 & v = -\\operatorname{cotg} x \\end{bmatrix} = -x \\operatorname{cotg} x + \\int \\operatorname{cotg} x \\, dx$",
+      "vysledek_latex": "$-x \\operatorname{cotg} x + \\ln|\\sin x| + c$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2j",
+      "tema": "metoda_per_partes",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou per partes.",
+      "obsah_latex": "$\\int \\cos(\\ln(x)) \\, dx$",
+      "postup_latex": "$\\begin{bmatrix} u = \\cos(\\ln(x)) & v' = 1 \\\\ u' = -\\sin(\\ln(x)) \\cdot \\frac{1}{x} & v = x \\end{bmatrix} = \\cos(\\ln(x)) - \\int -\\sin(\\ln(x)) \\, dx$. Opakováním per partes získáme rovnici pro integrál.",
+      "vysledek_latex": "$\\frac{x}{2} [\\cos(\\ln(x)) + \\sin(\\ln(x))] + c$"
+    }
+  ]
+}

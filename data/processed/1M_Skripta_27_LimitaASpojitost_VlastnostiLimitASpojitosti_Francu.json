@@ -1,0 +1,44 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_27_LimitaASpojitost_VlastnostiLimitASpojitosti_Francu.pdf",
+  "hlavni_tema": "Vlastnosti limit a spojitosti",
+  "bloky": [
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 5.16",
+      "tema": "vlastnosti_limit",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Obvyklé operace zachovávají limitu: \\begin{enumerate}[(a)] \\item Limita násobku funkce je násobek limity funkce. Pokud limita na pravé straně rovnosti existuje, existuje i limita na levé straně a pro libovolné $c \\in \\mathbb{R}$ platí: $$\\lim_{x \\to x_0} (c \\cdot f(x)) = c \\cdot \\lim_{x \\to x_0} f(x)$$. \\item Limita součtu a součinu funkcí je součet a součin limit funkcí. Pokud existují limity vpravo, existuje i limita vlevo a platí rovnost: $$\\lim_{x \\to x_0} (f(x) + g(x)) = \\lim_{x \\to x_0} f(x) + \\lim_{x \\to x_0} g(x), \\quad \\lim_{x \\to x_0} (f(x) \\cdot g(x)) = \\lim_{x \\to x_0} f(x) \\cdot \\lim_{x \\to x_0} g(x)$$. \\item Limita podílu funkcí je podíl limit funkcí: pokud existují limity vpravo a limita ve jmenovateli je různá od nuly, potom existuje i limita vlevo a platí $$\\lim_{x \\to x_0} \\frac{f(x)}{g(x)} = \\frac{\\lim_{x \\to x_0} f(x)}{\\lim_{x \\to x_0} g(x)}, \\quad (\\text{pokud } \\lim_{x \\to x_0} g(x) \\neq 0)$$. \\item Limita složené funkce je rovna složené funkci limit, pokud vnitřní funkce je spojitá v bodě $x_0$ a existují limity vpravo: Jestliže $\\lim_{x \\to x_0} g(x) = g(x_0) = y_0$ a $\\lim_{y \\to y_0} f(y) = A$, potom existuje limita složené funkce a platí: $$\\lim_{x \\to x_0} (f(g(x)) = \\lim_{y \\to y_0} f(y) = A, \\quad \\text{kde } y_0 = \\lim_{x \\to x_0} g(x)$$. \\end{enumerate}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 5.17",
+      "tema": "vlastnosti_limit",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Důkazy všech tvrzení jsou jednoduché a podobné, ukajme si důkaz alespoň tvrzení (b) o součtu limit. Předpokládejme, že existují limity $\\lim_{x \\to x_0} f(x) = A$ a $\\lim_{x \\to x_0} g(x) = B$. Buď $\\varepsilon > 0$. Chceme najít $\\delta$, aby pro každé $x$ z ryzího $\\delta$-okolí bodu $x_0$ platilo $$|(f(x) + g(x)) - (A + B)| < \\varepsilon$$. Podle definice limity $\\lim_{x \\to x_0} f(x) = A$ pro $\\varepsilon_1 = \\frac{\\varepsilon}{2}$ existuje $\\delta_1$, že pro každé $x \\neq x_0$, $|x - x_0| < \\delta_1$ platí $|f(x) - A| < \\varepsilon_1$. Podobně z definice limity $\\lim_{x \\to x_0} g(x) = B$ pro $\\varepsilon_2 = \\frac{\\varepsilon}{2}$ existuje $\\delta_2$, že pro každé $x \\neq x_0$, $|x - x_0| < \\delta_2$ platí $|g(x) - B| < \\varepsilon_2$. Položme $\\delta = \\min(\\delta_1, \\delta_2)$. Pro každé $x \\neq x_0$ z $\\delta$-okolí bodu $x_0$ platí $$|(f(x) + g(x)) - (A + B)| = |(f(x) - A) + (g(x) - B)| \\leq |f(x) - A| + |g(x) - B| < \\varepsilon_1 + \\varepsilon_2 = \\varepsilon$$. (b) Při limitě podílu je podstatný předpoklad, že limita funkce $g(x)$ ve jmenovateli je nenulová. Potom funkce $g(x)$ je v jistém okolí také nenulová a podíl je tak definován.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 5.18",
+      "tema": "urcovani_spojitosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Obvyklé operace zachovávají spojitost funkcí: \\begin{enumerate}[(a)] \\item Násobek, součet a součin funkcí spojitých v bodě (resp. na intervalu) je funkce spojitá v bodě (resp. na intervalu). \\item Podíl funkcí spojitých v bodě (resp. na intervalu) je funkce spojitá, pokud funkce ve jmenovateli je různá od nuly v bodě (resp. na intervalu). \\item Složením spojitých funkcí dostaneme funkci spojitou, pokud složená funkce je definovaná, tj. obor hodnot vnitřního funkce je částí definičního oboru vnější funkce. Podrobněji: je-li $g(x)$ spojitá na intervalu $\\mathcal{D}(g) = (a, b)$ s oborem hodnot $\\mathcal{H}(g) = (c, d)$ a $f(y)$ spojitá na $\\mathcal{D}(f) = (A, B)$, přičemž $(c, d) \\subset (A, B)$, tj. $\\mathcal{H}(g) \\subset \\mathcal{D}(f)$, potom složená funkce $f(g(x))$ je spojitá na $(a, b)$. \\end{enumerate}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 5.19",
+      "tema": "vlastnosti_spojitych_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f(x)$ funkce spojitá na intervalu $I = \\langle a, b \\rangle$. \\begin{enumerate}[(a)] \\item Potom funkce $f(x)$ nabývá všech hodnot mezi $f(a) = A$ a $f(b) = B$, tj. $$\\forall C \\in \\langle A, B \\rangle \\text{ (resp. } \\forall C \\in \\langle B, A \\rangle) \\text{ existuje alespoň jedno } c \\in \\langle a, b \\rangle \\text{ takové, že } f(c) = C$$. \\item Speciálně, pokud hodnoty funkce v koncích intervalu mají opačná znaménka, tj. $f(a) \\cdot f(b) < 0$, potom rovnice $f(x) = 0$ má alespoň jedno řešení, tj. existuje alespoň jedno $c \\in (a, b)$ takové, že $f(c) = 0$. \\end{enumerate}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

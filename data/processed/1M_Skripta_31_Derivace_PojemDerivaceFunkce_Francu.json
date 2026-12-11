@@ -1,0 +1,98 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_31_Derivace_PojemDerivaceFunkce_Francu.pdf",
+  "hlavni_tema": "derivace",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 6.1",
+      "tema": "pojem_derivace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x)$ je funkce a $x_0$ vnitřní bod definičního oboru funkce $f$. Derivace funkce $f(x)$ v bodě $x_0$ je číslo označované $f'(x_0)$ rovné limitě $$f'(x_0) = \\lim_{x \\to x_0} \\frac{f(x) - f(x_0)}{x - x_0} \\equiv \\lim_{h \\to 0} \\frac{f(x_0 + h) - f(x_0)}{h} .$$ Pokud tato limita (konečná) existuje, řekneme, že funkce $f(x)$ má v bodě $x_0$ derivaci.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 6.3",
+      "tema": "derivace_na_intervalu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řekneme, že funkce má derivaci v intervalu $I = (a, b)$, má-li derivaci v každém bodě tohoto intervalu. Derivace funkce na intervalu je opět funkce s hodnotami derivace v každém bodě intervalu. O takové funkci říkáme také, že je diferencovatelná. Řekneme, že funkce $f(x)$ má v bodě $x_0$ derivaci zprava, případně zleva, jestliže existují jednostranné limity $$f'(x_0+) = \\lim_{x \\to x_0+} \\frac{f(x) - f(x_0)}{x - x_0}, \\quad f'(x_0-) = \\lim_{x \\to x_0-} \\frac{f(x) - f(x_0)}{x - x_0}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 6.4 (a)",
+      "tema": "derivace_konstantni_funkce",
+      "metodicky_pokyn": "Spočítejte derivaci podle definice",
+      "obsah_latex": "Derivace konstantní funkce $f(x) = c$.",
+      "postup_latex": "[f(x)]' = \\lim_{h \\to 0} \\frac{f(x + h) - f(x)}{h} = \\lim_{h \\to 0} \\frac{c - c}{h} = \\lim_{h \\to 0} \\frac{0}{h}",
+      "vysledek_latex": "0"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 6.4 (b)",
+      "tema": "derivace_mocniny",
+      "metodicky_pokyn": "Pomocí vzorce $A^2 - B^2 = (A - B)(A + B)$",
+      "obsah_latex": "Spočítejte derivaci $f(x) = x^2$.",
+      "postup_latex": "[f(x)]' = \\lim_{h \\to 0} \\frac{(x + h)^2 - x^2}{h} = \\lim_{h \\to 0} \\frac{(x + h - x)(x + h + x)}{h} = \\lim_{h \\to 0} (2x + h)",
+      "vysledek_latex": "2x"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 6.4 (c)",
+      "tema": "derivace_mocniny",
+      "metodicky_pokyn": "Pomocí vzorce $A^3 - B^3 = (A - B)(A^2 + AB + B^2)$",
+      "obsah_latex": "Spočítejte derivaci $f(x) = x^3$.",
+      "postup_latex": "\\lim_{h \\to 0} \\frac{(x + h)^3 - x^3}{h} = \\lim_{h \\to 0} \\frac{h((x + h)^2 + (x + h)x + x^2)}{h} = \\lim_{h \\to 0} ((x+h)^2 + (x+h)x + x^2)",
+      "vysledek_latex": "3x^2"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 6.4 (d)",
+      "tema": "derivace_podilu",
+      "metodicky_pokyn": "Použijte definici derivace",
+      "obsah_latex": "Definice derivace funkce $f(x) = 1/x$ pro $x \\neq 0$.",
+      "postup_latex": "\\lim_{h \\to 0} \\frac{1}{h} \\left(\\frac{1}{x+h} - \\frac{1}{x}\\right) = \\lim_{h \\to 0} \\frac{x - (x+h)}{hx(x+h)} = \\lim_{h \\to 0} \\frac{1}{h} \\frac{-h}{x(x+h)} = -\\lim_{h \\to 0} \\frac{1}{x(x+h)}",
+      "vysledek_latex": "-\\frac{1}{x^2} = (-1)x^{-2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 6.4 (e)",
+      "tema": "derivace_odmocniny",
+      "metodicky_pokyn": "Zlomek rozšíříme výrazem $\\sqrt{x + h} + \\sqrt{x}$",
+      "obsah_latex": "Pro derivaci odmocniny $f(x) = \\sqrt{x}$.",
+      "postup_latex": "[\\sqrt{x}]' = \\lim_{h \\to 0} \\frac{\\sqrt{x+h} - \\sqrt{x}}{h} \\cdot \\frac{\\sqrt{x+h} + \\sqrt{x}}{\\sqrt{x+h} + \\sqrt{x}} = \\lim_{h \\to 0} \\frac{x+h-x}{h(\\sqrt{x+h}+\\sqrt{x})} = \\lim_{h \\to 0} \\frac{1}{\\sqrt{x+h}+\\sqrt{x}}",
+      "vysledek_latex": "\\frac{1}{2\\sqrt{x}}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 6.4 (f)",
+      "tema": "derivace_odmocniny",
+      "metodicky_pokyn": "Zlomek rozšíříme výrazem a upravíme",
+      "obsah_latex": "Při derivování funkce $f(x) = 1/\\sqrt{x} = x^{-1/2}$.",
+      "postup_latex": "\\left[\\frac{1}{\\sqrt{x}}\\right]' = \\lim_{h \\to 0} \\frac{1}{h} \\left(\\frac{1}{\\sqrt{x+h}} - \\frac{1}{\\sqrt{x}}\\right) = \\dots = \\lim_{h \\to 0} \\frac{x - (x+h)}{h \\cdot \\sqrt{x} \\cdot \\sqrt{x+h} \\cdot (\\sqrt{x+h} + \\sqrt{x})}",
+      "vysledek_latex": "-\\frac{1}{2(\\sqrt{x})^3}"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 6.5",
+      "tema": "derivace_mocniny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Derivace mocniny $x^p$ je $p \\cdot x^{p-1}$ v bodech, kde je daná funkce definovaná, tj. obecně $$[x^p]' = p \\cdot x^{p-1} \\quad x \\in (0, \\infty) \\text{ pro všechna } p \\in \\mathbb{R},$$ přičemž v případě $p = 0, 1, 2, 3, \\dots$ vzorec platí pro všechna $x \\in (-\\infty, \\infty)$, v případě $p = -1, -2, -3, \\dots$ vzorec platí pro všechna $x \\in (-\\infty, 0) \\cup (0, \\infty) \\equiv \\mathbb{R} \\setminus \\{0\\}$, v ostatních případech vzorec platí jen na intervalu $(0, \\infty)$.",
+      "postup_latex": "Pro $p = 2, 3, -1, \\frac{1}{2}, -\\frac{1}{2}$ jsme vzorec spočítali v Příkladech 6.4. Pro celá kladná $p = n$ je výpočet založen na vzorci $a^n - b^n = (a - b)(a^{n-1} + a^{n-2}b + \\dots + ab^{n-2} + b^{n-1})$.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 6.6",
+      "tema": "derivace_vyssich_radu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $f(x)$ má (konečnou) derivaci $f'(x)$ v každém bodě nějakého okolí bodu $x_0$. Potom druhá derivace funkce $f(x)$ v bodě $x_0$ je $$f''(x_0) = \\lim_{x \\to x_0} \\frac{f'(x) - f'(x_0)}{x - x_0} \\equiv \\lim_{h \\to 0} \\frac{f'(x_0 + h) - f'(x_0)}{h},$$ pokud konečná limita existuje. Vedle označení $f''(x_0)$ se užívá i označení $\\frac{d^2f}{dx^2}(x_0)$. Jestliže funkce $f(x)$ má druhou derivaci $f''(x)$ v každém bodě $x$ nějakého okolí bodu $x_0$, potom třetí derivace $f'''(x)$ funkce $f(x)$ v bodě $x_0$ je limita (pokud existuje) $$f'''(x_0) = \\lim_{x \\to x_0} \\frac{f''(x) - f''(x_0)}{x - x_0} = \\lim_{h \\to 0} \\frac{f''(x_0 + h) - f''(x_0)}{h}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

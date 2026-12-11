@@ -1,0 +1,143 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_20_AnalytickaGeometrie_KvadratickePlochy_Francu.pdf",
+  "hlavni_tema": "kvadraticke_plochy",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.72",
+      "tema": "sfera_kulova_plocha",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Sféra, kulová plocha, viz Obr. 3.30, je geometrické místo bodů v $\\mathbb{R}^3$, které mají od bodu $S$ zvaného střed kladnou konstantní vzdálenost $r$: $\\{P \\in \\mathbb{R}^3, |PS| = r\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.73",
+      "tema": "sfera_kulova_plocha",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Sféra o poloměru $r > 0$ se středem v počátku, resp. se středem $S = [m, n, o]$, je množina bodů $[x, y, z] \\in \\mathbb{R}^3$ splňující rovnici $$x^2 + y^2 + z^2 = r^2, \\quad \\text{resp.} \\quad (x - m)^2 + (y - n)^2 + (z - o)^2 = r^2.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 3.74",
+      "tema": "sfera_kulova_plocha",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Pozor, na rozdíl od koule, která je těleso, sféra je plocha. Koule (včetně povrchu) je určena nerovnicí $x^2 + y^2 + z^2 \\le r^2$. Sféra je jen povrch koule, podobně jako kružnice je jen hranice kruhu. (b) Sféra má nekonečně mnoho os symetrie, jsou to všechny přímky procházející jejím středem. Sféra má také nekonečně mnoho rovin symetrie, jsou to všechny roviny procházející jejím středem. (c) Každý řez sféry rovinou je kružnice, případně bod nebo prázdná množina.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.75",
+      "tema": "elipsoid",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Elipsoid s osami $x, y, z$ a poloosami $a, b, c > 0$ na osách $x, y, z$ se středem v počátku, resp. se středem $S = [m, n, o]$, je dán rovnicí $$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} + \\frac{z^2}{c^2} = 1, \\quad \\text{resp.} \\quad \\frac{(x - m)^2}{a^2} + \\frac{(y - n)^2}{b^2} + \\frac{(z - o)^2}{c^2} = 1.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 3.76",
+      "tema": "elipsoid",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Pod pojmem elipsoid budeme brát plochu, pro těleso omezené elipsoidem se často užívá stejný název. Elipsoid je množina omezená. (b) Tvar elipsoidu je určen velikostmi poloos $a, b, c$. Speciálním případem $a = b = c$ je sféra, která vznikne rotací kružnice podél kterékoliv osy procházející středem kružnice. (c) Případ $a = b$ dává rotační elipsoid s osou rotace $z$; vznikne rotací elipsy $x^2/a^2 + z^2/c^2 = 1, y = 0$ okolo osy $z$. Případ $a = c$ dává rotační elipsoid s osou rotace $y$; vznikne rotací elipsy $x^2/a^2 + y^2/b^2 = 1, z = 0$ okolo osy $y$. Případ $b = c$ dává rotační elipsoid s osou rotace $x$; vznikne rotací elipsy $x^2/a^2 + y^2/b^2 = 1, z = 0$ okolo osy $x$. (d) Jestliže $a = b < c$ nebo $a = c < b$ nebo $b = c < a$, jde o elipsoid protáhlý, viz Obr. 3.32, v případě $a = b > c$ nebo $a = c > b$ nebo $b = c > a$ je elipsoid zploštělý, viz Obr. 3.33. (e) Elipsoid s různými poloosami $a, b, c$ má jen tři roviny symetrie $x = 0, y = 0$ a $z = 0$. Rotační elipsoid má nekonečně mnoho rovin symetrie. (f) V případě $a = b < c$ máme protáhlý rotační elipsoid, který vznikne rotací podle hlavní osy $z$ elipsy $y^2/b^2 + z^2/c^2 = 1$ v rovině $x = 0$, a proto ho lze definovat jako množinu všech bodů $P$, jejichž součet vzdáleností od ohnisek $E = [0, 0, e]$ a $F = [0, 0, -e]$ je roven $2c$, tj. $|PE| + |PF| = 2c$. Přitom $e = \\sqrt{c^2 - a^2}$ je výstřednost elipsy. (g) Analogická situace nastane v případech elipsoidů s osou rotace $y$ a $x$. V případech $a = c < b$ a $b = c < a$ dostaneme elipsoid protáhlý, pro $a = c > b$ nebo $b = c > a$ elipsoid zploštělý. (h) V případě $a = b > c$ je elipsoid zploštělý a nelze ho popsat rovností typu $|PE| + |PF| = 2c$. (i) Řez elipsoidu libovolnou rovinou je elipsa, případně kružnice, bod nebo prázdná množina.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.77",
+      "tema": "hyperboloidy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Jednodílný hyperboloid s osou symetrie $z$, poloosami $a, b, c$, středem v počátku, resp. se středem $S = [m, n, o]$, je dán rovnicí $$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = \\frac{z^2}{c^2} + 1, \\quad \\text{resp.} \\quad \\frac{(x - m)^2}{a^2} + \\frac{(y - n)^2}{b^2} = \\frac{(z - o)^2}{c^2} + 1.$$ Dvojdílný hyperboloid s osou symetrie $z$, poloosami $a, b, c$, středem v počátku, resp. se středem $S = [m, n, o]$ je dán rovnicí $$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = \\frac{z^2}{c^2} - 1, \\quad \\text{resp.} \\quad \\frac{(x - m)^2}{a^2} + \\frac{(y - n)^2}{b^2} = \\frac{(z - o)^2}{c^2} - 1.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "hyperboloidy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Body obou hyperboloidů pro $z \\to \\pm\\infty$ se „blíží“ ke kuželové ploše, viz Obr. 3.35, která je odděluje. Rovnice této kuželové plochy s vrcholem v počátku, resp. v bodě $[m, n, o]$, je $$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} - \\frac{z^2}{c^2} = 0, \\quad \\text{resp.} \\quad \\frac{(x - m)^2}{a^2} + \\frac{(y - n)^2}{b^2} - \\frac{(z - o)^2}{c^2} = 0.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 3.78",
+      "tema": "hyperboloidy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Oba hyperboloidy jsou plochy neomezené. Jednodílný hyperboloid je množina souvislá, dvoudílný se skládá ze dvou oddělených částí: „horní“ a „dolní“ plochy. (b) Pokud $a = b$ dostáváme plochu rotačně symetrickou, kterou dostaneme rotací hyperboly v rovině $y = 0$ podél osy $z$. V případě hyperboly s hlavní osou $x$, tj. $x^2/a^2 - z^2/c^2 = 1$, je to hyperboloid jednodílný, viz Obr. 3.34, a v případě hyperboly s hlavní osou $z$, tj. $x^2/a^2 - z^2/c^2 = -1$, je to hyperboloid dvoudílný, viz Obr. 3.36. „Mezi“ nimi je kuželová plocha $x^2/a^2 - z^2/c^2 = 0$, viz Obr. 3.35, která vznikne rotací různoběžek $x/a = \\pm z/c$ — asymptot obou hyperbol. (c) Jednodílný hyperboloid vznikne nejen rotací hyperboly okolo její vedlejší osy $z$, ale také rotací okolo osy $z$ přímky, která je mimoběžná s osou $z$. Je to tedy plocha přímková, která obsahuje dva systémy přímek mimoběžných s osou $z$. Toho se využívá ve stavebnictví, typickým tvarem chladicích věží elektráren a tepláren je jednodílný hyperboloid. (d) Řezy hyperboloidu rovinou jsou kružnice, elipsy, paraboly a hyperboly. V případě jednodílného hyperboloidu je to navíc dvojice různoběžných přímek a dvojice rovnoběžných přímek. V případě dvoudílného hyperboloidu je to navíc bod a prázdná množina. (e) Jestliže $a = b < c$, oba hyperboloidy jsou „protáhlé“, „úzké“. V případě $a = b > c$, oba hyperboloidy jsou „zploštělé“, „rozevřené“. (f) Hyperboloid s různými poloosami $a, b, c$ má jen tři roviny symetrie $x = 0, y = 0$ a $z = 0$. V případě stejných poloos $a = b$ je hyperboloid rotační s osou rotace $z$ a má nekonečně mnoho rovin symetrie, jsou to roviny procházející osou $z$. (g) Vedle zmíněných hyperboloidů s osou rotace $z$ existuje i jednodílný a dvoudílný hyperboloid s osou rotace $y$, jejich rovnice jsou $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} + \\frac{z^2}{c^2} = 1$ a $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} + \\frac{z^2}{c^2} = -1$. Konče jednodílný a dvoudílný hyperboloid s osou rotace $x$, je určen rovnicemi $-\\frac{x^2}{a^2} + \\frac{y^2}{b^2} + \\frac{z^2}{c^2} = 1$ a $-\\frac{x^2}{a^2} + \\frac{y^2}{b^2} + \\frac{z^2}{c^2} = -1$. (h) Jak poznáme osu a zda hyperboloid je jednodílný nebo dvoudílný? Upravme rovnici hyperboloidu tak, aby oba kladné kvadratické členy byly na levé straně. Třetí s opačným znaménkem převedeme na pravou stranu rovnice, např. $x^2 + z^2 = y^2 + q$. Osou rotace a symetrie je souřadnice na pravé straně, v tomto případě $y$. Pro $q > 0$ je pravá strana $y^2 + q$ stále kladná a výraz $x^2 + z^2$ na levé straně je kladný pro všechna $y$. Řez hyperboloidu všemi rovinami $y = k$ je kružnice (nebo elipsa v případných různých koeficientů u $x^2, z^2$). Hyperboloid je proto jednodílný. V případě $q < 0$ pravá strana rovnice $x^2 + z^2 = y^2 + q$ je záporná pro $y$ v okolí nuly ($|y| < \\sqrt{-q}$). Pro malé $k$ zkoumaná plocha prázdný průnik s rovinou $y = k$ a hyperboloid je proto dvoudílný. V případě $q = 0$ jde o kuželovou plochu. (i) Posunuté hyperboloidy s poloosami $a, b, c$, středem $S = [m, n, o]$ a hlavní osou $x$, resp. $y$, mají rovnice $-\\frac{(x - m)^2}{a^2} + \\frac{(y - n)^2}{b^2} + \\frac{(z - o)^2}{c^2} = \\pm 1$, resp. $\\frac{(x - m)^2}{a^2} - \\frac{(y - n)^2}{b^2} + \\frac{(z - o)^2}{c^2} = \\pm 1$, přičemž hyperboloidy jsou jednodílné, pokud na pravé straně je plus $1$ a dvoudílné, pokud na pravé straně je $-1$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.79",
+      "tema": "paraboloidy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rovnice s kladnými parametry $p, q$ $$z = \\frac{x^2}{2p} + \\frac{y^2}{2q}, \\quad z = -\\frac{x^2}{2p} - \\frac{y^2}{2q},$$ s kladnými parametry $p, q$ určují paraboloidy eliptické s vrcholem v počátku a osou $z$, první je otevřen „nahoru“, viz Obr. 3.41, druhý je „otevřen“ dolů viz Obr. 3.42. V případě $p = q$ se jedná o rotační paraboloidy s osou rotace $z$. Rovnice se čtverci s opačnými znaménky $$z = \\frac{x^2}{2p} - \\frac{y^2}{2q}, \\quad z = -\\frac{x^2}{2p} + \\frac{y^2}{2q}.$$ s kladnými parametry $p, q$ určují paraboloidy hyperbolické s vrcholem v počátku s osou $z$ a rovinami symetrie $x = 0$ a $y = 0$, viz Obr. 3.43 a Obr. 3.44. Rotací o pravý úhel okolo osy $z$ přejde jeden hyperbolický paraboloid na druhý.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 3.80",
+      "tema": "paraboloidy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Oba paraboloidy jsou plochy neomezené, eliptický je omezen zdola nebo shora. (b) Eliptický paraboloid pro $p = q$ je plocha rotační, kterou dostaneme rotací paraboly $2pz = x^2$ okolo osy $z$. (c) Řezy rotačního paraboloidu rovinou jsou kružnice, elipsy, paraboly, bod nebo prázdná množina. (d) Rotační paraboloid $z = \\frac{1}{2p}(x^2 + y^2)$ s osou $z$ je množina všech bodů, které mají stejnou vzdálenost od ohniska $F = [0, 0, \\frac{p}{2}]$ a řídící roviny $z = -\\frac{p}{2}$. Zrcadla astronomických dalekohledů mají odrazovou plochu ve tvaru rotačního paraboloidu, aby paprsky rovnoběžné s osou $z$ se odráželi do jednoho bodu, do ohniska $F$. Podobně reflektory mají zrcadlo tvaru rotačního paraboloidu za zdrojem světla, které je v ohnisku paraboloidu, aby paprsky ze zdroje po odrazu byly rovnoběžné a dosvítily co nejdál. (e) Hyperbolický paraboloid má tvar horského sedla (i sedla koňského): v jednom směru na obě strany plocha stoupá a ve směru kolmém na první plocha na obě strany klesá. (f) Řezy hyperbolického paraboloidu jsou paraboly, hyperboly a různoběžky. (g) Parametry $p, q$ určují pouze „velikost“ paraboloidů, při stejném poměru parametrů $p, q$ jsou paraboloidy podobné. (h) Eliptický paraboloid s různými parametry $p, q$ má jen dvě roviny symetrie $x = 0$ a $y = 0$. V případě rotačního paraboloidu je $z$ osou rotace a roviny procházející osou $z$ jsou rovinami symetrie. (i) Vedle zmíněných hyperboloidů s osou $z$ existují eliptické a hyperbolické paraboloidy s osou $y$ a parametry $p, q$ stejného znaménka. Jejich rovnice jsou $y = \\frac{x^2}{2p} + \\frac{z^2}{2q}, y = \\frac{x^2}{2p} - \\frac{z^2}{2q}$. Eliptické a hyperbolické paraboloidy s osou $x$ a parametry $p, q$ jsou: $x = \\frac{y^2}{2p} + \\frac{z^2}{2q}, x = \\frac{y^2}{2p} - \\frac{z^2}{2q}$. (j) Posunutý eliptický, resp. hyperbolický, paraboloid s osou $z$, parametry $p, q$ s vrcholem $V = [m, n, o]$ má rovnici $z = o + \\frac{(x - m)^2}{2p} + \\frac{(y - n)^2}{2q}$, resp. $z = o + \\frac{(x - m)^2}{2p} - \\frac{(y - n)^2}{2q}$. Analogicky lze napsat posunuté paraboloidy s hlavní osou rovnoběžnou s osou $x$ a $y$. (k) Rovnice $z = cxy$ pro $c \\neq 0$ určuje hyperbolický paraboloid s hlavní osou $z$ pootočený o úhel $\\frac{\\pi}{4} \\equiv 45^\\circ$ okolo osy $z$. Skutečně, substituce $x = x^* + y^*, y = x^* - y^*$ vede na rovnici $z = (x^*)^2 - (y^*)^2$ hyperbolického paraboloidu. (l) Vykreslení rotačního paraboloidu s osou $x$ nebo $y$ si lze snadno představit i vykreslit. Náčrt hyperbolického paraboloidu s osou $x$ nebo $y$ již tak snadný není, uvedeme proto obrázky jednoho hyperbolického paraboloidu s osou $x$ a jednoho s osou $y$. (m) Nechte programu MAPLE vykreslit různé elipsoidy, hyperboloidy, i ostatní paraboloidy. Po příkazu `with(plots);` například příkaz `implicitplot3d(y = x^2 - z^2, x = -2..2, y = -2..2, z = -3..3, grid = [20, 20, 20]);` vykreslí hyperbolický paraboloid s osou $y$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.81",
+      "tema": "obecna_kvadraticka_plocha",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť rovnice $P(x, y, z) = 0$ určuje množinu $M$. Potom platí: (a) Množina $M$ posunutá o vektor $[m, n, o]$ je dána rovnicí $P^*(x, y, z) := P(x - m, y - n, z - o) = 0$. (b) Množina $M$ otočená okolo osy $z$ o úhel $\\alpha$ v kladném směru je dána rovnicí $P^*(x, y, z) := P(x \\cos\\alpha + y \\sin\\alpha, -x \\sin\\alpha + y \\cos\\alpha, z) = 0$. (c) Množina $M$ otočená okolo osy $y$ o úhel $-\\beta$ v kladném směru je dána rovnicí $P^*(x, y, z) := P(x \\cos\\beta + z \\sin\\beta, y, -x \\sin\\beta + z \\cos\\beta) = 0$. (d) Množina $M$ otočená okolo osy $x$ o úhel $\\gamma$ v kladném směru je dána rovnicí $P^*(x, y, z) := P(x, y \\cos\\gamma + z \\sin\\gamma, -y \\sin\\gamma + z \\cos\\gamma) = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.82",
+      "tema": "obecna_kvadraticka_plocha",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Plochy určené kvadratickým polynomem: (a) Rovnice obsahuje tři kvadratické členy se stejnými znaménky, tj. rovnici lze napsat ve tvaru $Ax^2 + By^2 + Cz^2 = q$. Potom plocha je v případě (i) $q > 0$ – elipsoid (v případě $A = B = C$ sféra), (ii) $q = 0$ – bod (počátek) a (iii) $q < 0$ – prázdná množina. (b) Rovnice obsahuje tři kvadratické členy s nestejnými znaménky, tj. rovnici lze přepsat ve tvaru např. $Ax^2 + By^2 = Cz^2 + q$. Potom plocha s hlavní osou $z$ je v případě (i) $q > 0$ – hyperboloid jednodílný, (ii) $q = 0$ – kuželová plocha, (iii) $q < 0$ – dvoudílný hyperboloid. (c) Rovnice obsahuje jen dva kvadratické členy se stejným znaménkem, např. $Ax^2 + By^2 = cz + q$. Potom plocha s hlavní osou $z$ je v případě (i) $c \\neq 0$ – paraboloid eliptický, případně rotační, (ii) $c = 0$ a $q > 0$ – válec eliptický, případně rotační, (iii) $c = 0$ a $q = 0$ – přímka (osa $z$) a (iv) $c = 0$ a $q < 0$ – prázdná množina. (d) Rovnice obsahuje jen dva kvadratické členy s různými znaménky, např. $Ax^2 - By^2 = cz + q$. Potom plocha s hlavní osou $z$ je v případě (i) $c \\neq 0$ – paraboloid hyperbolický, (ii) $c = 0$ a $q \\neq 0$ – válec hyperbolický a (iii) $c = 0$ a $q = 0$ – různoběžné roviny protínající se v ose $z$. (e) Rovnice obsahuje jen jeden kvadratický člen, např. $Ax^2 = by + cz + q$. Potom plocha je v případě (i) $b \\neq 0$ nebo $c \\neq 0$ – parabolický válec, (ii) $b = c = 0$ a $q > 0$ – dvě rovnoběžné roviny, (iv) $b = c = q = 0$ – rovina $x = 0$, (v) $b = c = 0$ a $q < 0$ – prázdná množina.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 3.83",
+      "tema": "obecna_kvadraticka_plocha",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Počet a znaménka kvadratických členů lze zjistit přímo bez rotací tím, že kvadratické členy $Ax^2 + By^2 + Cz^2 + Dxy + Exz + Fyz$ polynomu upravíme na tvar s nezávislými kvadratickými členy „čtverci“. Dostáváme tak tzv. kvadratickou formu $Q(u, v, w) = A^*u^2 + B^*v^2 + C^*w^2$ v kosoúhlých souřadnicích $u, v, w$. Podle znamének $A^*, B^*, C^*$ určíme základní typ plochy. Případné lineární členy $ax + by + cz + q$ vyjádříme ve stejných souřadnicích $u, v, w$ a přidáme je ke „čtvercům“, čímž získáme i absolutní člen $q^*$ a tím i střed nebo vrchol plochy.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.84",
+      "tema": "obecna_kvadraticka_plocha",
+      "metodicky_pokyn": "Jakou plochu popisuje rovnice",
+      "obsah_latex": "x^2 + 3y^2 + z^2 + 4xy - 2xz + 4x + 6y - 8z = 2",
+      "postup_latex": "Kvadratické členy doplníme na „čtverce\": $x^2 + 3y^2 + z^2 + 4xy - 2xz = (x + 2y - z)^2 - y^2 + 4yz = (x + 2y - z)^2 - (y - 2z)^2 + (2z)^2$. V kosoúhlých souřadnicích $u = x + 2y - z, v = y - 2z, w = 2z$ máme výraz $u^2 - v^2 + w^2$. Je to případ (b) tří „čtverců“ s různými znaménky. Také lineární členy převedeme do souřadnic $u, v, w$: $4x + 6y - 8z = 4(x + 2y - z) - 2y - 4z = 4(x + 2y - z) - 2(y - 2z) - 4(2z) = 4u - 2v - 4w$. Lineární členy přidáme ke kvadratickým členům: $u^2 - v^2 + w^2 + 4u - 2v - 4w - 2 = (u + 2)^2 - (v + 1)^2 + (w - 2)^2 - 9$. Získali jsme rovnici plochy v kosoúhlých souřadnicích $(u + 2)^2 + (w - 2)^2 = (v + 1)^2 + 9$. Podle Věty 3.82 plocha je jednodílný hyperboloid. Střed určíme z rovnic $u = x + 2y - z = -2, v = y - 2z = -1, w = 2z = 2$, odkud plyne $z = 1, y = 1, x = -3$.",
+      "vysledek_latex": "Střed hyperboloidu má souřadnice $S = [-3, 1, 1]."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.85",
+      "tema": "obecna_kvadraticka_plocha",
+      "metodicky_pokyn": "Jakou plochu popisuje rovnice",
+      "obsah_latex": "4x^2 + 8y^2 - 3z^2 - 12xy + 4xz - 10yz - 4x + 12y + 8z = 5",
+      "postup_latex": "Kvadratické členy doplníme na „čtverce\": $4x^2 + 8y^2 - 3z^2 - 12xy + 4xz - 10yz = (2x - 3y + z)^2 - (2y)^2$. V kosoúhlých souřadnicích $u = 2x - 3y + z, v = 2z$ máme výraz $u^2 - v^2$. Je to případ (d) dvou „čtverců“ s různými znaménky. Také lineární členy převedeme do souřadnic $u, v$: $-4x + 12y + 8z = -2(2x - 3y + z) + 6y + 10z = -2(x - 3y + z) + 6(y + 2z) - 2z = -2u + 6v - 2z$. Lineární členy přidáme ke kvadratickým: $u^2 - v^2 - 2u + 6v - 2z - 5 = (u - 1)^2 - (v - 3)^2 - 2z + 3$. Položíme-li $w = 2z - 3$ získáme rovnici plochy v kosoúhlých souřadnicích $(u - 1)^2 - (v - 3)^2 = w$. Podle Věty 3.82 plocha je hyperbolický paraboloid. Střed určíme z rovnic $u = 2x - 3y + z = 1, v = y + 2z = 3, w = 2z - 3 = 0$, odkud plyne $z = 3/2, y = 0, x = -1/4$.",
+      "vysledek_latex": "Střed paraboloidu je $S = [-\\frac{1}{4}, 0, \\frac{3}{2}]."
+    }
+  ]
+}

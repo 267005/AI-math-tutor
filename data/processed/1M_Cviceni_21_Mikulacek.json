@@ -1,0 +1,350 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_21_Mikulacek.pdf",
+  "hlavni_tema": "integracni_metody",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme funkci $f(x)$ a její primitivní funkce $F(x)$ na intervalu $I$. Pak platí $\\int f(u(x))u'(x)\\,dx = \\int f(t)\\,dt$, kde $t = u(x)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (a)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{1}{\\sqrt{4x + 9}}\\,dx",
+      "postup_latex": "4x + 9 = t, 4\\,dx = dt",
+      "vysledek_latex": "\\frac{1}{2}\\sqrt{4x + 9} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (b)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{1}{\\sin^2(3x - 7)}\\,dx",
+      "postup_latex": "3x - 7 = t, 3\\,dx = dt",
+      "vysledek_latex": "-\\frac{1}{3}\\cdot \\operatorname{cotg}(3x - 7) + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (c)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{1}{7x - 9}\\,dx",
+      "postup_latex": "7x - 9 = t, 7\\,dx = dt",
+      "vysledek_latex": "\\frac{1}{7}\\ln|7x - 9| + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (d)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{1}{9 + 4x^2}\\,dx",
+      "postup_latex": "\\frac{2}{3}x = t, \\frac{2}{3}\\,dx = dt",
+      "vysledek_latex": "\\frac{1}{6}\\cdot \\operatorname{arctg}\\frac{2x}{3} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (e)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{\\sin^2 x}{\\cos^4 x}\\,dx",
+      "postup_latex": "\\operatorname{tg} x = t, \\frac{1}{\\cos^2 x}\\,dx = dt",
+      "vysledek_latex": "\\frac{1}{3}\\operatorname{tg}^3 x + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (f)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{1}{x \\ln x}\\,dx",
+      "postup_latex": "\\ln x = t, \\frac{1}{x}\\,dx = dt",
+      "vysledek_latex": "\\ln|\\ln x| + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (g)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{\\sqrt[3]{\\operatorname{arctg} x}}{1 + x^2}\\,dx",
+      "postup_latex": "\\operatorname{arctg} x = t, \\frac{1}{1 + x^2}\\,dx = dt",
+      "vysledek_latex": "\\frac{3}{4}\\sqrt[4]{(\\operatorname{arctg} x)^3} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (h)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\sin^3(x) \\cos(x)\\,dx",
+      "postup_latex": "\\sin x = t, \\cos x\\,dx = dt",
+      "vysledek_latex": "\\frac{1}{4}\\sin^4 x + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (i)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{\\sin x}{\\sqrt[3]{1 + 2 \\cos x}}\\,dx",
+      "postup_latex": "1 + 2 \\cos x = t, -2 \\sin x\\,dx = dt",
+      "vysledek_latex": "-\\frac{3}{4}\\sqrt[3]{(1 + 2 \\cos x)^2} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (j)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{e^{\\frac{1}{x}}}{x^2}\\,dx",
+      "postup_latex": "\\frac{1}{x} = t, -\\frac{1}{x^2}\\,dx = dt",
+      "vysledek_latex": "-e^{\\frac{1}{x}} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (k)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{3^x}{5 + 3^x}\\,dx",
+      "postup_latex": "5 + 3^x = t, 3^x \\ln 3\\,dx = dt",
+      "vysledek_latex": "\\frac{1}{\\ln 3} \\ln|5 + 3^x| + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (l)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{2^x}{\\sqrt{1 + 4^x}}\\,dx",
+      "postup_latex": "2^x = t, 2^x \\ln 2\\,dx = dt",
+      "vysledek_latex": "\\frac{1}{\\ln 2} \\ln|2^x + \\sqrt{1 + 4^x}| + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (m)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{x^3}{\\sqrt{1 - x^8}}\\,dx",
+      "postup_latex": "x^4 = t, 4x^3\\,dx = dt",
+      "vysledek_latex": "\\frac{1}{4} \\arcsin x^4 + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (n)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{1}{x^2} \\sin \\frac{1}{x}\\,dx",
+      "postup_latex": "\\frac{1}{x} = t, -\\frac{1}{x^2}\\,dx = dt",
+      "vysledek_latex": "\\cos \\frac{1}{x} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1 (o)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int 2x \\sqrt{x^2 + 1}\\,dx",
+      "postup_latex": "x^2 + 1 = t, 2x\\,dx = dt",
+      "vysledek_latex": "\\frac{3}{2} \\sqrt{(x^2 + 1)^3} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2 (a)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{\\sqrt{x^2 - 4}}{x}\\,dx",
+      "postup_latex": "\\arcsin \\frac{2}{x} = t \\Rightarrow x = \\frac{2}{\\sin t}",
+      "vysledek_latex": "\\sqrt{x^2 - 4} + 2 \\arcsin \\frac{2}{x} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2 (b)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{1}{(x^2 + 1)\\sqrt{1 - x^2}}\\,dx",
+      "postup_latex": "\\arcsin x = t",
+      "vysledek_latex": "\\frac{\\sqrt{2}}{2} \\operatorname{arctg} \\frac{\\sqrt{2}x}{\\sqrt{1 - x^2}} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2 (c)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{1}{\\sqrt{8 - x^2}}\\,dx",
+      "postup_latex": "\\arcsin \\frac{x}{\\sqrt{8}} = t",
+      "vysledek_latex": "\\arcsin \\frac{x}{\\sqrt{8}} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2 (d)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{1}{\\sin x}\\,dx",
+      "postup_latex": "x = 2t, dx = 2\\,dt",
+      "vysledek_latex": "\\ln \\left|\\operatorname{tg} \\frac{x}{2}\\right| + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2 (e)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\int \\frac{1}{\\sqrt{7 - 5x^2}}\\,dx",
+      "postup_latex": "\\arccos \\frac{x}{\\sqrt{7/5}} = t",
+      "vysledek_latex": "-\\frac{1}{\\sqrt{5}} \\cdot \\arccos \\left(\\frac{\\sqrt{5}}{\\sqrt{7}}x\\right)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (a)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int \\frac{4}{\\sqrt{5 - 2x}}\\,dx",
+      "postup_latex": "5 - 2x = t, -2\\,dx = dt",
+      "vysledek_latex": "-4\\sqrt{5 - 2x} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (b)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int \\frac{\\cos(2x + 1)}{1 + \\sin(2x + 1)}\\,dx",
+      "postup_latex": "1 + \\sin(2x + 1) = t, 2 \\cos(2x + 1)\\,dx = dt",
+      "vysledek_latex": "\\frac{1}{2} \\ln|1 + \\sin(2x + 1)| + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (c)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int \\frac{x}{1 + x^2}\\,dx",
+      "postup_latex": "1 + x^2 = t, 2x\\,dx = dt",
+      "vysledek_latex": "\\frac{1}{2} \\ln(1 + x^2) + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (d)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int \\frac{1}{\\sqrt{1 - 9x^2}}\\,dx",
+      "postup_latex": "3x = t, 3\\,dx = dt",
+      "vysledek_latex": "\\frac{1}{3} \\arcsin(3x) + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (e)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int \\frac{\\ln(3x)}{x}\\,dx",
+      "postup_latex": "\\ln(3x) = t, \\frac{3}{x}\\,dx = dt",
+      "vysledek_latex": "\\frac{1}{6} \\ln^2(3x) + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (f)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int (1 + \\operatorname{tg}^2 x)\\,dx",
+      "postup_latex": "\\operatorname{tg} x = t, \\frac{1}{\\cos^2 x}\\,dx = dt",
+      "vysledek_latex": "\\operatorname{tg} x + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (g)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int e^x \\cos(e^x)\\,dx",
+      "postup_latex": "e^x = t, e^x\\,dx = dt",
+      "vysledek_latex": "\\sin(e^x) + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (h)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int \\frac{1}{x \\sqrt{\\ln x}}\\,dx",
+      "postup_latex": "\\ln x = t, \\frac{1}{x}\\,dx = dt",
+      "vysledek_latex": "2 \\sqrt{\\ln x} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (i)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int \\frac{x^5}{\\sqrt{1 + x^6}}\\,dx",
+      "postup_latex": "1 + x^6 = t, 6x^5\\,dx = dt",
+      "vysledek_latex": "\\frac{1}{3} \\sqrt{1 + x^6} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (j)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int \\frac{\\sin(5x)}{\\sqrt{\\cos(5x)}}\\,dx",
+      "postup_latex": "\\cos(5x) = t, -5 \\sin(5x)\\,dx = dt",
+      "vysledek_latex": "-\\frac{2}{15} \\sqrt{(\\cos(5x))^3} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (k)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int \\frac{1}{\\sqrt[3]{2x - 7}}\\,dx",
+      "postup_latex": "2x - 7 = t, 2\\,dx = dt",
+      "vysledek_latex": "\\frac{3}{4} \\sqrt[3]{(2x - 7)^2} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (l)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int \\frac{\\cos 2x}{1 + \\sin^2(2x)}\\,dx",
+      "postup_latex": "\\sin(2x) = t, 2 \\cos(2x)\\,dx = dt",
+      "vysledek_latex": "\\frac{1}{2} \\operatorname{arctg}(\\sin 2x) + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (m)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int \\frac{\\sin 3x}{1 + \\cos^2(3x)}\\,dx",
+      "postup_latex": "\\cos(3x) = t, -3 \\sin(3x)\\,dx = dt",
+      "vysledek_latex": "-\\frac{1}{3} \\operatorname{arctg}(\\cos 3x) + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (n)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int \\frac{\\cos x}{\\sqrt{1 + \\sin x}}\\,dx",
+      "postup_latex": "1 + \\sin x = t, \\cos x\\,dx = dt",
+      "vysledek_latex": "2 \\sqrt{1 + \\sin x} + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (o)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int \\frac{\\sin x}{2 - \\cos x}\\,dx",
+      "postup_latex": "2 - \\cos x = t, \\sin x\\,dx = dt",
+      "vysledek_latex": "\\ln|2 - \\cos x| + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (p)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int \\frac{e^{4x}}{1 + e^{2x}}\\,dx",
+      "postup_latex": "e^x = t, e^x\\,dx = dt",
+      "vysledek_latex": "\\frac{e^{2x}}{2} - \\frac{1}{2} \\ln(1 + e^{2x}) + c"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3 (q)",
+      "tema": "substitucni_metoda",
+      "metodicky_pokyn": "Spočtěte následující integrály metodou substituce.",
+      "obsah_latex": "\\int \\frac{\\operatorname{tg}^3 x}{1 + \\operatorname{tg}^2 x} \\cdot \\frac{1}{\\cos^2 x}\\,dx",
+      "postup_latex": "\\operatorname{tg} x = t, \\frac{1}{\\cos^2 x}\\,dx = dt",
+      "vysledek_latex": "\\frac{\\operatorname{tg}^2 x}{2} - \\frac{1}{2} \\ln(1 + \\operatorname{tg}^2 x) + c"
+    }
+  ]
+}

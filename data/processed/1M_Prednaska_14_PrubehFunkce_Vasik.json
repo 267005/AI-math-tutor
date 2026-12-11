@@ -1,0 +1,233 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_14_PrubehFunkce_Vasik.pdf",
+  "hlavni_tema": "Vyšetřování extrémů, monotónnosti a průběh funkce",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 14.1",
+      "tema": "lokalni_extrem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řekneme, že funkce $f$ má v bodě $X_0 \\in \\mathbb{R}$ lokální maximum (minimum), právě když existuje také ryzí okolí $\\mathcal{O}(x_0)$ bodu $X_0$ že platí $\\mathcal{O}(x_0) \\subseteq D_f \\wedge (x \\in \\mathcal{O}(x_0) \\Rightarrow f(x) \\in f(x_0)) \\cdot (f(x) \\ge f(x_0))$. Ostré lokální maximum (minimum): $f(x) < f(x_0)$ ($f(x) > f(x_0)$).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 14.1",
+      "tema": "monotonnost_a_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) $f'(x) > 0$ ($f'(x) < 0$) na $j \\Rightarrow f$ je rostoucí (klesající) na $j$ \\\\ (b) Nechť $f$ má v bodě $X_0 \\in \\mathbb{R}$ lokální extrém, nechť existuje $f'(x_0)$. Pak $f'(x_0) = 0$. Body v nichž $f'(x_0) = 0$ se nazývají stacionární body. \\\\ (c) $f'(x_0) = 0, f''(x_0) > 0 \\Rightarrow X_0$ je bodem ostrého lok. minima \\\\ $f'(x_0) = 0, f''(x_0) < 0 \\Rightarrow X_0$ je bodem ostrého lok. maxima \\\\ (d) Nechť $f$ je spojitá v bodě $X_0 \\in \\mathbb{R}$, nechť existuje levé ryzí okolí $L(x_0)$ a pravé ryzí okolí $P(x_0)$ tak, že $f$ je rostoucí na $L(x_0)$ a klesající na $P(x_0)$. Pak $f$ má v $X_0$ ostré lok. maximum.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 14.1",
+      "tema": "lokalni_extrem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce může mít lokální extrémy pouze ve stacionárních bodech nebo v bodech kde neexistuje derivace. Př.: $f(x) = |x| = x_0 = 0$. Stacionární bod nemusí být bodem extrémní funkce. Př.: $f(x) = x^3, x_0 = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad",
+      "tema": "lokalni_extrem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyšetřete monotónnost a lokální extrémy funkce $f(x) = \\sqrt[3]{(x^4 - 1)^2}$.",
+      "postup_latex": null,
+      "vysledek_latex": "$f(x)$ klesající pro $x \\in (-\\infty, -1) \\cup (0, 1)$, $f(x)$ rostoucí pro $x \\in (-1, 0) \\cup (1, \\infty)$ \\\\ ostré lok. minimum: $x = -1, x = 1, f(-1) = f(1) = 0$ \\\\ ostré lok. maximum: $x = 0, f(0) = 1$."
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 14.2",
+      "tema": "absolutni_extrem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f$ je funkce, $M \\subseteq D_f$. Jestliže exituje bod $X_0 \\in M$ tak, že $(\\forall x \\in M)(f(x) \\le f(x_0))$ (nebo $f(x) \\ge f(x_0))$ tak říkáme, že funkce $f$ má v bodě $X_0$ absolutní maxima (minima) na množině $M$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 14.2",
+      "tema": "absolutni_extrem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f$ je spojitá funkce na $\\langle a, b \\rangle$. Pak $f$ nabývá na $\\langle a, b \\rangle$ svých absolutních extrémů. A to buď v bodech lokálních extrémů, nebo v krajních bodech intervalu $\\langle a, b \\rangle$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 14.1",
+      "tema": "absolutni_extrem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete absolutní extrémy funkce $f(x) = x^2 - 2x + 5, x \\in \\langle -2, 4 \\rangle$",
+      "postup_latex": "$f'(x) = 2x - 2 = 0 \\Rightarrow X_0 = 1 \\dots \\text{stac. bod} \\\\ f(1) = 4, f(-2) = 13, f(4) = 13$",
+      "vysledek_latex": "abs. maximum: v bodě $x = -2, x = 4, f(x) = 13 \\\\ \\text{abs. minimum: } x = 1, f(1) = 4$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 14.2",
+      "tema": "optimalizace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Kus drátu délky $a > 0$ rozdělte na 2 části, z nichž první se ohne do tvaru čtverce a druhá do tvaru kruhu. Kde je třeba provést řez, aby součet obsahů čtverce a kruhu byl nejmenší?",
+      "postup_latex": "$a = 4x + 2\\pi r \\Rightarrow r = \\frac{a-4x}{2\\pi} \\\\ P = x^2 + \\pi r^2 = x^2 + \\pi(\\frac{a-4x}{2\\pi})^2 = x^2 + \\frac{(a-4x)^2}{4\\pi}$. Hledáme minima $P(x)$ \\\\ $P'(x) = 2x + \\frac{1}{4\\pi} \\cdot 2(a-4x) \\cdot (-4) = \\frac{2\\pi x - 2a + 8x}{\\pi} = 0, x = \\frac{2a}{8+2\\pi} = \\frac{a}{4+\\pi} \\\\ P'' = 2 + \\frac{8}{\\pi} > 0 \\dots \\text{jde vskutku o minimum.}$",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 14.3",
+      "tema": "optimalizace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bazén má tvar kvádru a objemu $200\\text{ m}^3$. Délka má být 4-násobkem šířky a $1\\text{ m}^2$ základny je 2 krát levnější než $1\\text{ m}^2$ stěny. Jaké musí být rozměry, aby byla stavba co nejlevnější?",
+      "postup_latex": "$200 = 4x^2y \\Rightarrow y = \\frac{50}{x^2} \\\\ P_z = 4x^2, P_s = 2xy + 8xy = 10xy = \\frac{500}{x} \\\\ \\text{Cena } C = 4x^2 + 2 \\cdot \\frac{500}{x} = 4x^2 + \\frac{1000}{x} \\text{ Hledáme minima } C(x) : \\\\ C'(x) = 8x - \\frac{1000}{x^2} = 0 \\Rightarrow x = 5, y = 20, z = 2 \\\\ C''(x) = 8 + \\frac{2000}{x^3} > \\text{0 pro } x = 5 \\text{ jde vskutku o minimum.}$",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 14.4",
+      "tema": "optimalizace",
+      "metodicky_pokyn": "nejdelší (***) lze splavit těmito kanály",
+      "obsah_latex": "Dva splavné kanály, které jsou na sebe kolmé, mají šířku $4\\text{ m}$ a $6\\text{ m}$. Vypočtěte, jaké nejdelší (***) lze splavit těmito kanály?",
+      "postup_latex": null,
+      "vysledek_latex": "L = 14,04\\text{ m}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 14.3",
+      "tema": "konvexnost_konkavnost",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $f$ je konvexní na intervalu $\\mathcal{J} \\subseteq D_f$ právě když pro každé tři body $A = [X_1, f(x_1)], B = [X_2, f(x_2)], C = [X_3, f(x_3)], X_1 < X_2 < X_3$ bod $B$ leží pod přímkou $AC$. Obdobně definujeme funkce konkávní na $\\mathcal{J}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 14.4",
+      "tema": "inflexni_bod",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f$ je spojitá v bodě $X_0 \\in \\mathbb{R}$ a má zde vlastní nebo nevlastní derivaci. Řekneme, že bod $X_0$ je inflexním (v textu implexním) funkce $f \\iff$ existuje levé ryzí okolí $L(x_0)$ a pravé ryzí okolí $P(x_0)$ bodu $X_0$ tak, že na $L(x_0)$ je $f(x)$ konvexní a na $P(x_0)$ konkávní nebo naopak.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 14.3",
+      "tema": "konvexnost_konkavnost_inflexni_body",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) $f''(x) > 0$ na $\\mathcal{J}$ ($f''(x) < 0$ na $\\mathcal{J}$) $\\Rightarrow f$ je konvexní (konkávní) na $\\mathcal{J}$ \\\\ (2) Nechť $f$ má v bodě $X_0$ inflexní bod, nechť existuje $f''(x_0)$. Pak $f''(x_0) = 0$ \\\\ (3) $f''(x_0) = 0, f'''(x_0) \\neq 0 \\Rightarrow X_0$ je inflexní bod.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 14.2",
+      "tema": "inflexni_bod",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f$ může mít inflexní body pouze v bodech v nichž $f''(x) = 0$ nebo v nichž neexistuje $f''$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 14.4",
+      "tema": "vyssi_derivace_extremy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f'(x_0) = 0, f''(x_0) = 0, ..., f^{(n-1)}(x_0) = 0, f^{(n)}(x_0) \\neq 0, n \\ge 3$. Pak platí: \\\\ (1) Je-li $n$ sudé, má $f$ v bodě $X_0$ ostrý lokální extrém, a to maximum pro $f^{(n)}(x_0) < 0$, minimum pro $f^{(n)}(x_0) > 0$. \\\\ (2) Je-li $n$ liché, nemá $f$ v bodě $X_0$ extrém.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 14.5",
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte monotónnost, extrémy, konvexnost, konkávnost: \\\\ (1) $f(x) = \\frac{2x}{x^2+1}$ \\\\ $D_f = \\mathbb{R}, f'(x) = \\frac{-2(x+1)(x-1)}{(x^2+1)^2}, f' : (***), f''(x) = 4\\frac{x(x+\\sqrt{3})(x-\\sqrt{3})}{(x^2+1)^3}$ \\\\ (2) $f(x) = x + 2\\operatorname{arccotan} x$ \\\\ $D_f = \\mathbb{R}, f'(x) = \\frac{(x+1)(x-1)}{x^2+1}, f' : (***), f''(x) = \\frac{4x}{(x^2+1)^2}, f'' : (***)$ \\\\ (3) $f(x) = xe^{-\\frac{x^2}{2}}$ \\\\ $D_f = \\mathbb{R}, f'(x) = e^{-\\frac{x^2}{2}}(1-x)(1+x), f' : (***), f''(x) = -xe^{-\\frac{x^2}{2}}(\\sqrt{3}+x)(\\sqrt{3}-x)$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 14.5",
+      "tema": "asymptoty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Přímka $x = x_0$ se nazývá asymptotou funkce $f$ bez směrnice právě když tato funkce má v bodě $X_0$ nevlastní limitu zprava nebo zleva. Asymptoty bez směrnice jsou kolmé na osu $x$. Nemají směrnici, neboť $\\tan \\frac{\\pi}{2}$ není definován.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 14.3",
+      "tema": "asymptoty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Kandidáti na asymptoty bez směrnice: Hraniční body $D_f$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 14.6",
+      "tema": "asymptoty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $p$ přímka v rovině nerovnoběžná s osou $y$, nechť $d(x)$ značí vzdálenost bodu $[x, f(x)]$ od přímky $p$. Řekneme, že přímka $p$ je asymptotou se směrnicí funkce $f$ právě když platí $\\lim_{x \\to \\infty} d(x) = 0$ nebo $\\lim_{x \\to -\\infty} d(x) = 0$. Lib. funkce může mít nejvýše 2 asymptoty se směrnicí (pro $x \\to \\infty, x \\to -\\infty$) a nekonečně mnoho asymptot bez směrnice viz $y = \\tan x$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 14.5",
+      "tema": "asymptoty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Přímka $y = ax + b$ je asymptotou se směrnicí funkce $f \\iff \\lim_{x \\to \\pm\\infty} \\frac{f(x)}{x} = a, \\lim_{x \\to \\pm\\infty} (f(x) - ax) = b$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 14.6",
+      "tema": "asymptoty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete asymptoty funkce $f(x) = \\frac{3}{2x-1} - \\frac{2x-1}{3}, D_f = \\mathbb{R} - \\{\\frac{1}{2}\\}$. Krajním bodem $D_f$ je $X_0 = \\frac{1}{2}$.",
+      "postup_latex": "\\text{as. bez směrnice: } x = \\frac{1}{2} \\\\ \\text{as. se směrnicí: } a = \\lim_{x \\to \\infty} \\frac{\\frac{3}{2x-1} - \\frac{2x-1}{3}}{x} = \\frac{9-(2x-1)^2}{3x(2x-1)} = \\frac{9-4x^2+4x-1}{6x^2-3x} = -\\frac{4}{6} = -\\frac{2}{3} \\\\ b = \\lim_{x \\to \\infty} [\\frac{3}{2x-1} - \\frac{2x-1}{3} + \\frac{2}{3}x] = \\lim_{x \\to \\infty} \\frac{9-(2x-1)^2+2x(2x-1)}{3(2x-1)} = \\lim_{x \\to \\infty} \\frac{9-4x^2+4x-1+4x^2-2x}{6x^2-3} = \\frac{1}{3} \\\\ y = -\\frac{2}{3}x + \\frac{1}{3}. \\text{ Pro } x \\to -\\infty \\text{ by vyšla stejná asymptota} \\\\ \\text{asymptoty bez směr.: Krajní body } D_f \\text{ jsou } -\\frac{1}{e} \\text{ a } 0. \\\\ \\lim_{x \\to -\\frac{1}{e}^-} x \\ln(e + \\frac{1}{x}) = (-\\frac{1}{e}) \\cdot \\ln 0 = (-\\frac{1}{e}) \\cdot (-\\infty) = \\infty",
+      "vysledek_latex": "x = -\\frac{1}{e} \\text{ je asymptota bez směrnice.}"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Postup při vyšetřování průběhu funkce \\\\ (1) Určíme $D_f$, nulové body funkce $f$ a intervaly, na nichž je $f > 0$ a $f < 0$ \\\\ (2) $f'$ monotónnost, extrémy \\\\ (3) $f''$, konvexnost, konkávnost, inflexní body \\\\ (4) asymptoty",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 14.7",
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "f(x) = \\frac{2x}{x^2+1} \\\\ $D_f = \\mathbb{R}; f : (***)$ \\\\ $f'(x) = \\frac{-2(x+1)(x-1)}{(x^2+1)^2}, f' : (***), f(-1) = -1, f(***) = 1$ \\\\ $f''(x) = \\frac{4x(x+\\sqrt{3})(x-\\sqrt{3})}{(x^2+1)^2}, f'' : (***)$",
+      "postup_latex": "\\text{asymptoty bez směrnice neexistují} \\\\ a = \\lim_{x \\to \\infty} \\frac{2}{x^2+1} = 0, b = \\lim_{x \\to \\infty} (\\frac{2x}{x^2+1} - x) = 0 \\\\ \\text{Pro } x \\to -\\infty \\text{ totéž}",
+      "vysledek_latex": "y = 0 \\text{ je asymptota pro } x \\to \\infty \\text{ i pro } x \\to -\\infty"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 14.8",
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "f(x) = \\frac{\\ln(x-1)}{x-1} \\\\ $D_f = (1, \\infty), f : (***)$ \\\\ $f' = \\frac{1-\\ln(x-1)}{(x-1)^2}, f' : (***)$ \\\\ $f'' = \\frac{2\\ln(x-1)-3}{(x-1)^3}, f : (***)$",
+      "postup_latex": "a = \\lim_{x \\to 0} \\frac{\\ln(x-1)}{x^2-x} = \\left[\\frac{\\infty}{\\infty}\\right] = \\lim_{x \\to 0} \\frac{\\frac{1}{x-1}}{2x-1} = (***) \\\\ b = \\lim_{x \\to \\infty} \\frac{\\ln(x-1)}{x-1} = \\left[\\frac{\\infty}{\\infty}\\right] = 0",
+      "vysledek_latex": "\\text{as. bez směrnice: } x = 1, \\text{ as. se směrnicí: } y = 0 \\text{ pro } x \\to \\infty. \\text{ Pro } x \\to -\\infty \\text{ as. neexistuje.}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 14.9",
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "f(x) = x + 2\\operatorname{arccotan} x \\\\ $D_f = \\mathbb{R}$ Už bylo dříve spočteno $f'(x) = \\frac{(x+1)(x-1)}{x^2+1}$ \\\\ $f''(x) = \\frac{4x}{(x^2+1)^2}$ \\\\ $f(-1) = \\frac{3}{2}\\pi - 1, f(1) = \\frac{\\pi}{2} + 1, f(0) = \\pi$ \\\\ $\\text{as. bez směrnice neexistují}$",
+      "postup_latex": "\\lim_{x \\to \\infty} \\frac{f(x)}{x} = \\lim_{x \\to \\infty} (1 + \\frac{2\\operatorname{arccotan} x}{x}) = 1 \\\\ \\lim_{x \\to \\infty} (f(x) - ax) = \\lim_{x \\to \\infty} 2\\operatorname{arccotan} x = 0 \\\\ \\lim_{x \\to -\\infty} \\frac{f(x)}{x} = 1 \\\\ \\lim_{x \\to -\\infty} (f(x) - ax) = \\lim_{x \\to -\\infty} 2\\operatorname{arccotan} x = 2\\pi",
+      "vysledek_latex": "y = x \\text{ je asymptota pro } x \\to \\infty \\\\ y = x + 2\\pi \\text{ je asymptota pro } x \\to -\\infty"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_07_ZakladniPojmy_ZobrazeniAFunkce_Francu.pdf",
+  "hlavni_tema": "Zobrazení a funkce",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.53",
+      "tema": "relace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $\\mathcal{R}$ binární relace na množině $A$. Řekneme, že relace $\\mathcal{R}$ je (a) reflexivní, pokud $\\forall a \\in A$ platí $[a, a] \\in \\mathcal{R}$, (b) symetrická, pokud $\\forall a, b \\in A$ platí $([a, b] \\in \\mathcal{R}) \\implies ([b, a] \\in \\mathcal{R})$, (c) antisymetrická, pokud $\\forall a, b \\in A$ platí $([a, b] \\in \\mathcal{R}) \\land ([b, a] \\in \\mathcal{R}) \\implies (a = b)$, (d) tranzitivní, pokud $\\forall a, b, c \\in A$ platí $((([a, b] \\in \\mathcal{R}) \\land ([b, c] \\in \\mathcal{R}))) \\implies ([a, c] \\in \\mathcal{R})$, (e) ekvivalence, pokud je reflexivní, symetrická a tranzitivní.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.54",
+      "tema": "relace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Na množinách $\\mathbb{N}, \\mathbb{Z}, \\mathbb{Q}, \\mathbb{R}$ máme přirozenou relaci $\\mathcal{R}$ neostré nerovnosti $\\le$ definovanou $[x, y] \\in \\mathcal{R}$ jestliže $x \\le y$. Tato relace je reflexivní, antisymetrická a tranzitivní. Ostrá nerovnost $<$ je tranzitivní, není však symetrická ani antisymetrická ani reflexivní.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.55",
+      "tema": "relace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mezi konečnými podmnožinami množiny $\\mathbb{N}$ můžeme zavést relaci $\\mathcal{R}$ počtu prvků: $[A, B] \\in \\mathcal{R}$, pokud množiny $A$ a $B$ mají stejný počet prvků. Tato relace je reflexivní, symetrická a tranzitivní, je proto ekvivalencí.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.56",
+      "tema": "relace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $\\mathcal{R} \\subset A \\times B$. Relaci $\\mathcal{R}^{-1}$ nazveme relací inverzní k relaci $\\mathcal{R}$, pokud je podmnožinou $B \\times A$ a platí $[b, a] \\in \\mathcal{R}^{-1}$, právě když $[a, b] \\in \\mathcal{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.57",
+      "tema": "relace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Relace $\\ge$ je inverzní k relaci $\\le$ a $>$ je inverzní k relaci $<$. Je-li relace $\\mathcal{R}$ na množině $A$ symetrická, $\\mathcal{R}^{-1} = \\mathcal{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.58",
+      "tema": "relace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$n$-ární relací rozumíme podmnožinu kartézského součinu $A_1 \\times A_2 \\times \\dots A_n$, kde $A_1, A_2, \\dots, A_n$ jsou neprázdné, ne nutně navzájem různé množiny.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.59",
+      "tema": "zobrazeni",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Zobrazením z množiny $A$ do množiny $B$ nazveme relaci $\\mathcal{F}$ s definičním oborem $A$, která splňuje vlastnost $\\forall a \\in A \\forall b_1, b_2 \\in B \\text{ platí } (([a, b_1] \\in \\mathcal{F}) \\land ([a, b_2] \\in \\mathcal{F})) \\implies b_1 = b_2$. Místo $\\mathcal{F} \\subset A \\times B$ píšeme $f : A \\to B$ a místo $[a, b] \\in \\mathcal{F}$ píšeme $b = f(a)$ nebo $a \\mapsto f(a)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.60",
+      "tema": "zobrazeni",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Všechna $a \\in A$, pro které existuje $b \\in B$ takové, že $f(a) = b$, tj. $[a, b] \\in \\mathcal{F}$, tvoří množinu, které říkáme definiční obor funkce $f$ a značíme $\\mathcal{D}(f)$. Všechna $b \\in B$, pro které existuje $a \\in A$ takové, že $f(a) = b$, tj. $[a, b] \\in \\mathcal{F}$, tvoří množinu, které říkáme obor hodnot funkce i zobrazení $f$ a značíme ji $\\mathcal{H}(f)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.61",
+      "tema": "zobrazeni",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud'te $A, B, C$ množiny a $f : A \\to B$ a $g : B \\to C$ zobrazení. Jestliže $\\mathcal{H}(f) \\subset \\mathcal{D}(g)$, potom existuje zobrazení $g \\circ f : A \\to C$ definované vztahem $\\forall x \\in \\mathcal{D}(f), (g \\circ f)(x) = g(f(x))$, které nazýváme zobrazení složené.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.62",
+      "tema": "zobrazeni",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Zobrazení $f : A \\to B$ (definované na celém $A$, tj. $\\mathcal{D}(f) = A$) nazveme (a) prosté neboli injektivní nebo injekce, jestliže každý obraz má jen jeden vzor, tj. $\\forall a_1, a_2 \\in A \\forall b \\in B \\text{ platí } b = f(a_1), b = f(a_2) \\implies a_1 = a_2$, (b) na neboli surjektivní nebo surjekce, jestliže obor hodnot funkce je celá množina $B$, (c) vzájemně jednoznačné neboli bijektivní nebo bijekce, jestliže zobrazení je injektivní i surjektivní.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.63",
+      "tema": "zobrazeni",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f : A \\to B$ vzájemně jednoznačné zobrazení mezi množinami $A$ a $B$. Potom zobrazení $f^{-1}$ nazveme zobrazením inverzním k zobrazení $f$, jestliže příslušná relace $\\mathcal{F}^{-1}$ je inverzní k relaci $\\mathcal{F}$, tj. $\\forall a \\in A \\forall b \\in B \\text{ platí } f^{-1}(b) = a \\iff f(a) = b$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 1.64",
+      "tema": "zobrazeni",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Skládání zobrazení je asociativní: $(h \\circ g) \\circ f = h \\circ (g \\circ f)$, není však komutativní. (b) Zvláštním případem zobrazení je identické zobrazení $I_M$ na množině $M$, $I_M(x) = x, \\forall x \\in M$. (c) $(I_M)^{-1} = I_M$. (d) Inverzní zobrazení splňují $f^{-1} \\circ f = I_A, f \\circ f^{-1} = I_B$. (e) Zobrazení $F$ je rozšířením (extenzí) zobrazení $f$, pokud $\\mathcal{D}(f) \\subset \\mathcal{D}(F)$ a $F(x) = f(x)$ pro všechna $x \\in \\mathcal{D}(f)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

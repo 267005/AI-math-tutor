@@ -1,0 +1,53 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_25_LimitaASpojitost_LimitaPosloupnosti_Francu.pdf",
+  "hlavni_tema": "Limita a spojitost",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.1.",
+      "tema": "limita_posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řekneme, že limitou posloupnosti $\\{a_n\\}$ je číslo $A$, což zapisujeme $\\lim_{n\\to\\infty} a_n = A$, jestliže: Pro každé kladné $\\varepsilon$ existuje přirozené $n_0$, že pro každé $n > n_0$ platí $|a_n - A| < \\varepsilon$. Pomocí kvantifikátorů $\\forall$ -- „pro všechna“ a $\\exists$ -- „existuje“, definici limity lze zapsat: $$\\lim_{n\\to\\infty} a_n = A \\iff \\forall \\varepsilon > 0 \\exists n_0 \\in \\mathbb{N}, \\text{ že pro } \\forall n \\in \\mathbb{N}, n > n_0, \\text{ platí } |a_n - A| < \\varepsilon$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.2.",
+      "tema": "nevlastni_limita_posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řekneme, že limitou posloupnosti $\\{a_n\\}$ je nekonečno, jestliže: Pro každé kladné $K$ existuje přirozené $n_0$, že pro každé $n > n_0$ platí $a_n > K$, tj.: $$\\lim_{n\\to\\infty} a_n = \\infty \\iff \\forall K > 0 \\exists n_0 \\in \\mathbb{N}, \\text{ že pro } \\forall n \\in \\mathbb{N}, n > n_0 \\text{ platí } a_n > K$$ Podobně limitou posloupnosti $\\{a_n\\}$ je minus nekonečno, jestliže: $$\\lim_{n\\to\\infty} a_n = -\\infty \\iff \\forall K > 0 \\exists n_0 \\in \\mathbb{N}, \\text{ že pro } \\forall n \\in \\mathbb{N}, n > n_0 \\text{ platí } a_n < -K$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 5.3.",
+      "tema": "limita_neklesajici_posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Každá neklesající posloupnost $\\{a_n\\}$ má limitu. Buď je shora omezená a má nějakou konečnou limitu $A$, nebo je neomezená a má za limitu nekonečno.",
+      "postup_latex": "Posloupnost je neklesající, pokud pro každé $n$ platí $a_{n+1} \\geq a_n$. Pokud je posloupnost shora omezená, její supremum je číslo $A \\in \\mathbb{R}$. Podle definice suprema pro každé $\\varepsilon > 0$ existuje $n_0$ takové, že $a_{n_0} > A - \\varepsilon$. Protože posloupnost je neklesající, pro všechna $n$ větší než $n_0$ je $a_n \\ge a_{n_0}$. Na druhé straně však $a_n$ nemůže být větší než supremum $A$, a proto $A - \\varepsilon \\le a_{n_0} < a_n \\le A$, tedy $A$ je limitou posloupnosti $\\{a_n\\}$. Pokud posloupnost je shora neomezená, potom pro každé $K > 0$ existuje nějaké $n_0$ takové, že $a_{n_0} > K$. Protože posloupnost je neklesající, pro všechna $n > n_0$ platí také $a_n > K$.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": null,
+      "tema": "limita_nerostouci_posloupnosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Podobně každá nerostoucí posloupnost má limitu. Buď je zdola omezená, pak limitou je reálné číslo, nebo má za limitu minus nekonečno.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 5.4.",
+      "tema": "limita_funkce_epsilon_delta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f(x)$ funkce definovaná v nějakém okolí bodu $x_0$ (v bodě $x_0$ nemusí být definovaná), například na množině $M = (x_0 - \\Delta, x_0 + \\Delta) \\setminus \\{x_0\\}$ pro nějaké $\\Delta > 0$. Řekneme, že funkce $f(x)$ má v bodě $x_0$ limitu $A$, pokud pro každé $\\varepsilon > 0$ existuje $\\delta > 0$, že pro každé $x \\in M$ splňující $0 < |x - x_0| < \\delta$ platí $|f(x) - A| < \\varepsilon$, zapsáno pomocí symbolů: $$\\forall \\varepsilon > 0 \\exists \\delta > 0 \\forall x \\in M \\text{ splňující } 0 < |x - x_0| < \\delta \\text{ platí } |f(x) - A| < \\varepsilon$$ Limitu funkce $f(x)$ v bodě $x_0$ rovnou číslu $A$ zapisujeme $\\lim_{x\\to x_0} f(x) = A$. Řekneme, že funkce $f(x)$ má v bodě $x_0$ limitu, pokud existuje číslo $A$, že $\\lim_{x\\to x_0} f(x) = A$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

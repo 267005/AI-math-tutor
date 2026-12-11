@@ -1,0 +1,152 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_25v1_Mikulacek.pdf",
+  "hlavni_tema": "aplikace_urciteho_integralu",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "aplikace_urciteho_integralu_prehled",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Prehled vzorcu pro aplikace urciteho integralu pro explicitni rovnice $y=f(x), x \\in \\langle a, b \\rangle$, parametricke rovnice $x=\\varphi(t), y=\\psi(t), t \\in \\langle \\alpha, \\beta \\rangle$ a polarni souradnice $\\varrho = \\varrho(\\varphi)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Plošný obsah",
+      "tema": "plosny_obsah",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) $S = \\int_{a}^{b} f(x)\\,dx$ za predpokladu $f(x) \\ge 0$. (b) $S = \\int_{a}^{b} |f(x)|\\,dx = \\int_{a}^{c} f(x)\\,dx - \\int_{c}^{b} f(x)\\,dx$. (c) $S = \\int_{a}^{b} (f(x) - g(x))\\,dx$ pro obsah plochy mezi dvema krivkami, kde $f(x)$ je horni a $g(x)$ dolni funkce.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Objem",
+      "tema": "objem_rotacniho_teleso",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro objem vznikly rotaci kolem osy $x$ plati $V_x = \\pi \\int_{a}^{b} f^2(x)\\,dx$. Pro objem vznikly rotaci kolem osy $y$ plati $V_y = \\pi \\int_{a}^{b} f^2(x)\\,dy$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Povrch pláště",
+      "tema": "povrch_plaste",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro povrch plaste vznikly rotaci kolem osy $y$ plati $P_y = 2\\pi \\int_{c}^{d} g(y)\\sqrt{1 + (g'(y))^2}\\,dy$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "plosny_obsah",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Urcete obsah plochy ohranicene grafy funkci $y = 4 - x^2$ a $y = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "plosny_obsah",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Urcete obsah plochy ohranicene grafy funkci $y = x^2$ a $y^2 = x$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 3",
+      "tema": "plosny_obsah",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Urcete obsah plochy ohranicene grafy funkci $y^2 = 2x$ a $y = x - 4$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4",
+      "tema": "plosny_obsah",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Urcete obsah plochy ohranicene jednou vetvi cykloidy $x = r(t - \\sin t), y = r(1 - \\cos t), t \\in [0, 2\\pi]$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 5",
+      "tema": "delka_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Urcete delku oblouku rovinne krivky na intervalu $\\langle 0, 1 \\rangle$ pro krivku $y = \\sqrt{x - x^2} + \\arcsin \\sqrt{x}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 6",
+      "tema": "delka_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Urcete delku oblouku $\\frac{1}{8}$ kruznice.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "plosny_obsah",
+      "metodicky_pokyn": "Pomoci pruseciku s osou x zjistete meze integralu",
+      "obsah_latex": "Urcete obsah plochy ohranicene grafy funkci $y = 4 - x^2$ a $y = 0$.",
+      "postup_latex": "4 - x^2 = 0 \\Rightarrow x = \\pm 2, S = \\int_{-2}^{2} (4 - x^2)\\,dx = \\left[4x - \\frac{1}{3}x^3\\right]_{-2}^{2}",
+      "vysledek_latex": "\\frac{32}{3}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "plosny_obsah",
+      "metodicky_pokyn": "Pomoci pruseciku zadanych krivek zjistete meze integralu",
+      "obsah_latex": "Urcete obsah plochy ohranicene grafy funkci $y = x^2$ a $y^2 = x$.",
+      "postup_latex": "x^2 = \\sqrt{x} \\Rightarrow x_1 = 0, x_2 = 1, S = \\int_{0}^{1} (\\sqrt{x} - x^2)\\,dx = \\left[\\frac{x^{\\frac{3}{2}}}{\\frac{3}{2}} - \\frac{x^3}{3}\\right]_{0}^{1}",
+      "vysledek_latex": "\\frac{1}{3}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3",
+      "tema": "plosny_obsah",
+      "metodicky_pokyn": "Pomoci pruseciku zadanych krivek zjistete meze integralu",
+      "obsah_latex": "Urcete obsah plochy ohranicene grafy funkci $y^2 = 2x$ a $y = x - 4$.",
+      "postup_latex": "2x = (x - 4)^2 \\Rightarrow x_1 = 2, x_2 = 8, S_1 = \\int_{0}^{2} (\\sqrt{2x} - (-\\sqrt{2x}))\\,dx, S_2 = \\int_{2}^{8} (\\sqrt{2x} - (x - 4))\\,dx, S = S_1 + S_2",
+      "vysledek_latex": "18"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4",
+      "tema": "plosny_obsah",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Urcete obsah plochy ohranicene jednou vetvi cykloidy $x = r(t - \\sin t), y = r(1 - \\cos t), t \\in [0, 2\\pi]$.",
+      "postup_latex": "S = \\int_{0}^{2\\pi} r(1 - \\cos t)r(1 - \\cos t)\\,dt = r^2 \\int_{0}^{2\\pi} (1 - 2\\cos t + \\cos^2 t)\\,dt",
+      "vysledek_latex": "3\\pi r^2"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5",
+      "tema": "delka_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Urcete delku oblouku rovinne krivky na intervalu $\\langle 0, 1 \\rangle$ pro krivku $y = \\sqrt{x - x^2} + \\arcsin \\sqrt{x}$.",
+      "postup_latex": "f'(x) = \\frac{1}{2}(x-x^2)^{-\\frac{1}{2}}(1-2x) + \\frac{1}{\\sqrt{1-x}}\\cdot \\frac{1}{2}x^{-\\frac{1}{2}} = \\frac{1-x}{\\sqrt{x}\\sqrt{1-x}}, (f'(x))^2 = \\frac{1-x}{x}, L = \\int_{0}^{1} x^{-\\frac{1}{2}}\\,dx",
+      "vysledek_latex": "2"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 6",
+      "tema": "delka_krivky",
+      "metodicky_pokyn": "Parametricke vyjadreni",
+      "obsah_latex": "Urcete delku oblouku $\\frac{1}{8}$ kruznice.",
+      "postup_latex": "x = r \\cos t, y = r \\sin t, t \\in \\left[0, \\frac{\\pi}{4}\\right], \\varphi'(t) = -r \\sin t, \\psi'(t) = r \\cos t, L = \\int_{0}^{\\frac{\\pi}{4}} \\sqrt{r^2 \\sin^2 t + r^2 \\cos^2 t}\\,dt",
+      "vysledek_latex": "\\frac{1}{4}\\pi r"
+    }
+  ]
+}

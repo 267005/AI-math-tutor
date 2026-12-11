@@ -1,0 +1,134 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_19_Mikulacek.pdf",
+  "hlavni_tema": "aplikace_derivace",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": null,
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $y = f(x)$ má derivaci v bodě $x_0$. Potom diferenciál $df$ funkce $f(x)$ v bodě $x_0$ je zobrazení, které přírůstku $dx$ proměnné $x$ přiřadí přírůstek hodnoty $dy$ na tečně: $$(df)(x_0)dx = f'(x_0) \\cdot dx$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": null,
+      "tema": "druhy_diferencial",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Diferenciál $d^2f$ funkce $f(x)$ v bodě $x_0$ je zobrazení, které přírůstku $dx$ proměnné $x$ přiřadí číslo: $$d^2f(x_0)(dx) = f''(x_0) \\cdot (dx)^2$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": null,
+      "tema": "tayloruv_polynom",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť funkce $f(x)$ má v bodě $x_0$ derivace do řádu $n$. Potom Taylorův polynom stupně $n$ se středem v bodě $x_0$ je polynom $$T_n^{f, x_0}(x) = \\sum_{k=0}^n \\frac{f^{(k)}(x_0)}{k!}(x - x_0)^k \\equiv f(x_0) + f'(x_0)(x - x_0) + \\frac{f''(x_0)}{2!}(x - x_0)^2 + \\dots + \\frac{f^{(n)}(x_0)}{n!}(x - x_0)^n$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": null,
+      "tema": "tayloruv_zbytek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $T_n(x)$ Taylorův polynom funkce $f(x)$ stupně $n$ se středem v bodě $x_0$. Rozdíl $R_n(x) = f(x) - T_n(x)$ nazýváme Taylorův zbytek. Nechť funkce $f(x)$ má v okolí bodu $x_0$ derivace do řádu $(n+1)$. Potom pro každé $x$ v tomto okolí existuje $\\xi$ mezi body $x_0$ a $x$ takové, že Taylorův zbytek lze vyjádřit ve tvaru $$R_n(x) = \\frac{f^{(n+1)}(\\xi)}{(n+1)!}(x - x_0)^{n+1}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": "Vypočtěte diferenciál df(x0)(x).",
+      "obsah_latex": "(a) $f(x) = x^3, x_0 = 4$ \\\\ (b) $f(x) = x^2 + x + 1, x_0 = 2$",
+      "postup_latex": "(a) $f'(x) = 3x^2, f'(4) = 48$ \\\\ (b) $f'(x) = 2x + 1, f'(2) = 5$",
+      "vysledek_latex": "(a) $df(4)(x) = 48(x - 4) = 48dx$ \\\\ (b) $df(2)(x) = 5(x - 4) = 5dx$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "diferencial_funkce",
+      "metodicky_pokyn": "Spočtěte diferenciál.",
+      "obsah_latex": "(a) $f(x) = x \\sin 2x$ \\\\ (b) $f(x) = \\operatorname{arctg} 3x$ \\\\ (c) $f(x) = \\ln(x - \\sqrt{1 + x^2})$",
+      "postup_latex": null,
+      "vysledek_latex": "(a) $dy = (\\sin 2x + 2x \\cos 2x)dx$ \\\\ (b) $dy = \\frac{3}{1 + 9x^2}dx$ \\\\ (c) $dy = \\frac{1}{\\sqrt{1 + x^2}}dx$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3",
+      "tema": "aplikace_diferencialu",
+      "metodicky_pokyn": "Vypočtěte přibližně \\sqrt{4,02}.",
+      "obsah_latex": "Vypočtěte přibližně $\\sqrt{4,02}$.",
+      "postup_latex": "$f(x) = \\sqrt{x}, x_0 = 4, dx = 0,02, x = 4,02$ \\\\ $f'(x) = \\frac{1}{2\\sqrt{x}}$ \\\\ $df(4)(x) = \\frac{1}{4}(x - 4)$ \\\\ $df(4)(4,02) = \\frac{1}{4} \\cdot 0,02 = 0,005$ \\\\ $f(x) = f(x_0) + f'(x_0)dx$",
+      "vysledek_latex": "$\\sqrt{4,02} \\doteq 2,005$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4",
+      "tema": "aplikace_diferencialu",
+      "metodicky_pokyn": "Vypočtěte přibližně arctg 0,97.",
+      "obsah_latex": "Vypočtěte přibližně $\\operatorname{arctg} 0,97$.",
+      "postup_latex": "$f(x) = \\operatorname{arctg} x, x_0 = 1, dx = -0,003, x = 0,97$ \\\\ $f'(x) = \\frac{1}{1 + x^2}$ \\\\ $df(1)(x) = \\frac{1}{2}(x - 1)$ \\\\ $df(4)(0,97) = \\frac{1}{2} \\cdot (-0,03) = -0,015$",
+      "vysledek_latex": "$\\operatorname{arctg} 0,97 = \\frac{\\pi}{4} - 0,015 \\doteq 0,77$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5",
+      "tema": "aplikace_diferencialu",
+      "metodicky_pokyn": "Vypočtěte přibližně sin 46°.",
+      "obsah_latex": "Vypočtěte přibližně $\\sin 46^\\circ$.",
+      "postup_latex": "$f(x) = \\sin x, x_0 = 45^\\circ = \\frac{\\pi}{4}, dx = 1^\\circ = \\frac{\\pi}{180}, x = 46^\\circ = \\frac{23\\pi}{90}$ \\\\ $f'(x) = \\cos x$ \\\\ $df(\\frac{\\pi}{4})(x) = \\cos\\frac{\\pi}{4}(x - \\frac{\\pi}{4})$",
+      "vysledek_latex": "$\\sin \\frac{23\\pi}{90} = \\sin\\frac{\\pi}{4} + \\frac{\\sqrt{2}}{2} \\cdot \\frac{\\pi}{180} \\doteq 0,7194$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 6",
+      "tema": "treti_diferencial",
+      "metodicky_pokyn": "Najděte 3. diferenciál funkce f(x) = \\sqrt{x}",
+      "obsah_latex": "Najděte 3. diferenciál funkce $f(x) = \\sqrt{x}$",
+      "postup_latex": null,
+      "vysledek_latex": "$d^{(3)}f = f^{(3)}dx^3 = \\frac{3}{8}x^{-\\frac{5}{2}}dx^3$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7",
+      "tema": "tayloruv_polynom",
+      "metodicky_pokyn": "Najděte Taylorův polynom 4. stupně pro funkci f(x) = \\ln x a x0 = 4",
+      "obsah_latex": "Najděte Taylorův polynom 4. stupně pro funkci $f(x) = \\ln x$ a $x_0 = 4$",
+      "postup_latex": null,
+      "vysledek_latex": "\\ln x \\approx \\ln 4 + \\frac{1}{4}(x - 4) - \\frac{1}{32}(x - 4)^2 + \\frac{1}{192}(x - 4)^3 - \\frac{1}{1024}(x - 4)^4"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8",
+      "tema": "tayloruv_polynom",
+      "metodicky_pokyn": "Vypočítejte přibližně arctg 1,7 a porovnejte s přesnou hodnotou.",
+      "obsah_latex": "Vypočítejte přibližně $\\operatorname{arctg} 1,7$ a porovnejte s přesnou hodnotou.",
+      "postup_latex": "$f(x) = \\operatorname{arctg} x, x_0 = 1, f'(x_0) = \\frac{\\pi}{4}$ \\\\ $f'(x) = \\frac{1}{1 + x^2}, f'(x_0) = \\frac{1}{2}$ \\\\ $f''(x) = \\frac{-2x}{(1+x^2)^2}, f''(x_0) = -\\frac{1}{2}$ \\\\ $f^{(3)}(x) = \\frac{2(3x^2-1)}{(1+x^2)^3}, f^{(3)}(x_0) = \\frac{1}{2}$",
+      "vysledek_latex": "$\\operatorname{arctg} x = \\frac{\\pi}{4} + \\frac{1}{2 \\cdot 1!}(x - 1) - \\frac{1}{2 \\cdot 2!}(x - 1)^2 + \\frac{1}{2 \\cdot 3!}(x - 1)^3$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9",
+      "tema": "tayloruv_polynom",
+      "metodicky_pokyn": "Vypočítejte cos 5° s přesností 10^{-6}.",
+      "obsah_latex": "Vypočítejte $\\cos 5^\\circ$ s přesností $10^{-6}$.",
+      "postup_latex": "$5^\\circ \\approx \\frac{\\pi}{36}, x_0 = 0$ \\\\ $n = 0: |R_2| \\le \\frac{x^2}{2!} = \\frac{\\pi^2}{2!36^2} < 0,04$ \\\\ $n = 1: |R_4| \\le \\frac{x^4}{4!} = \\frac{\\pi^4}{4!36^4} < 0,000003$ \\\\ $n = 2: |R_6| \\le \\frac{x^6}{6!} = \\frac{\\pi^6}{6!36^6} < 0,0000000006$",
+      "vysledek_latex": "$\\cos 5^\\circ \\approx 1 - \\frac{\\pi^2}{2!36^2} + \\frac{\\pi^4}{4!36^4} \\doteq 0,996195$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10",
+      "tema": "tayloruv_polynom",
+      "metodicky_pokyn": "Vypočítejte s přesností 10^{-6} hodnotu \\sqrt[4]{83}.",
+      "obsah_latex": "Vypočítejte s přesností $10^{-6}$ hodnotu $\\sqrt[4]{83}$.",
+      "postup_latex": "$\\sqrt[4]{83} = \\sqrt[4]{81 + 2} = 3(1 + \\frac{2}{81})^{\\frac{1}{4}}$ \\\\ Postupně vyjde, že $3|R_4| < 0,000000006$ a stačí vzít první 4 členy.",
+      "vysledek_latex": "$\\sqrt[4]{83} \\doteq 3,01835$"
+    }
+  ]
+}

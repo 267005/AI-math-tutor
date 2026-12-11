@@ -1,0 +1,71 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_47_UrcityIntegral_NevlastniIntegraly_Francu.pdf",
+  "hlavni_tema": "Nevlastni integraly",
+  "bloky": [
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.37",
+      "tema": "nevlastni_integraly",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte integrál $\\int_0^1 1/x^p \\, dx$ pro (i) $p = \\frac{1}{2}$, (ii) $p = 1$, (iii) $p = 2$.",
+      "postup_latex": "(i) Primitivní funkce k funkci $f(x) = 1/\\sqrt{x} = x^{-1/2}$ na $(0,\\infty)$ je $F(x) = 2x^{1/2}$, proto $\\int_0^1 \\frac{1}{\\sqrt{x}} \\, dx = [2x^{1/2}]_0^1 = 2 [\\sqrt{x}]_0^1 = 2\\sqrt{1} - 2\\sqrt{0} = 2 - 0 = 2 < \\infty$. (ii) Funkce $f(x) = 1/x$ má na $(0,\\infty)$ primitivní funkci $F(x) = \\ln x$. Proto $\\int_0^1 \\frac{1}{x} \\, dx = [\\ln(x)]_0^1 = \\ln 1 - \\lim_{x\\to 0+} \\ln(x) = 0 - (-\\infty) = \\infty$. (iii) Pro $f(x) = 1/x^2 = x^{-2}$ je $F(x) = -1/x$ na $(0,\\infty)$, proto $\\int_0^1 \\frac{1}{x^2} \\, dx = \\left[-\\frac{1}{x}\\right]_0^1 = -\\frac{1}{1} + \\lim_{x\\to 0+} \\frac{1}{x} = -1 + \\infty = \\infty$.",
+      "vysledek_latex": "(i) $2$, (ii) $\\infty$, (iii) $\\infty$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.38",
+      "tema": "nevlastni_integraly",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte integrál $\\int_1^\\infty 1/x^p \\, dx$ pro (i) $p = \\frac{1}{2}$, (ii) $p = 1$, (iii) $p = 2$.",
+      "postup_latex": "(i) Funkce $f(x) = 1/\\sqrt{x} = x^{-1/2}$ má na $(0,\\infty)$ primitivní funkci $F(x) = 2x^{1/2}$, proto $\\int_1^\\infty \\frac{1}{\\sqrt{x}} \\, dx = [2x^{1/2}]_1^\\infty = 2 \\lim_{x\\to\\infty} \\sqrt{x} - 2\\sqrt{1} = 2 \\cdot \\infty - 2 = \\infty$. (ii) Funkce $f(x) = 1/x$ má na intervalu $(0,\\infty)$ primitivní funkci $F(x) = \\ln x$. Proto $\\int_1^\\infty \\frac{1}{x} \\, dx = [\\ln x]_1^\\infty = \\lim_{x\\to\\infty} \\ln x - \\ln(1) = \\infty - 0 = \\infty$. (iii) Pro $f(x) = 1/x^2 = x^{-2}$ je primitivní funkce $F(x) = -1/x$ na $(0,\\infty)$, proto $\\int_1^\\infty \\frac{1}{x^2} \\, dx = \\left[-\\frac{1}{x}\\right]_1^\\infty = -\\lim_{x\\to\\infty} \\left(-\\frac{1}{x}\\right) + \\frac{1}{1} = -0 + 1 = 1$.",
+      "vysledek_latex": "(i) $\\infty$, (ii) $\\infty$, (iii) $1$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.39",
+      "tema": "nevlastni_integraly",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Spočítejte integrál $\\int_0^\\infty e^{px} \\, dx$ pro různá $p$.",
+      "postup_latex": "Funkce $f(x) = e^{px}$ má primitivní funkci $F(x) = \\frac{1}{p} e^{px}$ pro $p \\neq 0$. $I_p \\equiv \\int_0^\\infty e^{px} \\, dx = \\left[\\frac{1}{p} e^{px}\\right]_0^\\infty = \\frac{1}{p} \\left[\\lim_{x\\to\\infty} e^{px} - 1\\right]$. Pro $p > 0$ platí $I_p = \\frac{1}{p}[\\infty - 1] = \\infty$, pro $p < 0$ je $I_p = \\frac{1}{p}[0 - 1] = -\\frac{1}{p} = \\frac{1}{|p|} < \\infty$ a pro $p = 0$ je $e^0 = 1$, a proto $I_p = \\infty$.",
+      "vysledek_latex": "Pro $p > 0$: $\\infty$, pro $p < 0$: $\\frac{1}{|p|}$, pro $p = 0$: $\\infty$"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 9.40",
+      "tema": "konvergence_nevlastnich_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Konvergence nevlastních integrálů funkcí typu $1/x^p, e^{px}$.) Nechť $\\delta > 0$, $K > 0$, $a \\in \\mathbb{R}$. Potom platí: (a) pro $0 < p < 1$ integrály v okolí singulárního bodu konvergují, tj. jsou konečné: $\\int_0^\\delta \\frac{1}{x^p} < \\infty$, $\\int_a^{a+\\delta} \\frac{1}{(x-a)^p} \\, dx < \\infty$, $\\int_{a-\\delta}^a \\frac{1}{(a-x)^p} \\, dx < \\infty$; (b) pro $p \\ge 1$ integrály v okolí singulárního bodu divergují, tj. jsou nekonečné: $\\int_0^\\delta \\frac{1}{x^p} = \\infty$, $\\int_a^{a+\\delta} \\frac{1}{(x-a)^p} \\, dx = \\infty$, $\\int_{a-\\delta}^a \\frac{1}{(a-x)^p} \\, dx = \\infty$; (c) a naopak pro $p > 1$ integrály v okolí nekonečna konvergují, tj. jsou konečné: $\\int_K^\\infty \\frac{1}{x^p} < \\infty$, $\\int_K^\\infty \\frac{1}{(x-a)^p} \\, dx < \\infty$, $\\int_{-\\infty}^{-K} \\frac{1}{(a-x)^p} \\, dx < \\infty$; (d) pro $0 \\le p \\le 1$ integrály v okolí nekonečna divergují, tj. jsou nekonečné: $\\int_K^\\infty \\frac{1}{x^p} = \\infty$, $\\int_K^\\infty \\frac{1}{(x-a)^p} \\, dx = \\infty$, $\\int_{-\\infty}^{-K} \\frac{1}{(a-x)^p} \\, dx = \\infty$; (e) pro $p < 0$ exponenciální funkce $e^{px}$ integrály v okolí nekonečna: $\\int_K^\\infty e^{px} < \\infty$, $\\int_{-\\infty}^{-K} e^{px} = \\infty$; (f) a pro $p > 0$ exponenciální funkce $e^{px}$ integrály v okolí nekonečna: $\\int_K^\\infty e^{px} = \\infty$, $\\int_{-\\infty}^{-K} e^{px} < \\infty$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.41",
+      "tema": "nevlastni_integraly",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozhodněte, zda integrál $\\int_0^{\\pi/2} \\operatorname{cotg} x$ je konečný.",
+      "postup_latex": "Funkce $\\operatorname{cotg} x$ je spojitá a kladná v intervalu $(0, \\frac{\\pi}{2}]$, v bodě $x \\to 0+$ však jde do nekonečna. Protože $\\operatorname{cotg} x = \\cos x / \\sin x$ a v pravém okolí nuly $(0, \\delta)$ je $\\cos x \\sim 1$ a $\\sin x \\sim x$, funkce $\\operatorname{cotg} x$ se v okolí nuly chová jako funkce $1/x$. Je to případ (b) předchozí věty, proto integrál diverguje (je nekonečno).",
+      "vysledek_latex": "Diverguje (nekonečno)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9.42",
+      "tema": "nevlastni_integraly",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyšetřete konvergenci nevlastního integrálu racionální lomené funkce $\\frac{(x+2)(x-2)}{(+5)x^2(x-5)}$.",
+      "postup_latex": "Funkce je podílem polynomu druhého a čtvrtého stupně, v okolí nekonečna je kladná a $f(x) \\sim \\frac{1}{x^2}$, což je případ (c) předchozí věty. Integrál $\\int_K^\\infty f(x) \\, dx$ je proto konečný. Funkce je spojitá kromě bodů $x = -5$, $x = 0$ a $x = 5$, v těchto bodech jdou hodnoty do nekonečna. V pravém okolí $(5, 5+\\delta)$ je kladná, $f(x) \\sim \\frac{1}{x-5}$, proto integrál je nekonečný. V levém okolí $(5-\\delta, 5)$ je funkce záporná a integrál je roven minus nekonečnu. Funkce mění znaménko v bodě $x = 2$. V levém i pravém okolí nuly je kladná a $f(x) \\sim \\frac{1}{x^2}$, integrál je proto opět plus nekonečno. Protože funkce $f(x)$ je sudá, symetrické výsledky dostáváme v bodě $x = -5$ a $x \\to -\\infty$.",
+      "vysledek_latex": "Konečný a kladný na $(-\\infty, -K)$ a $(K, \\infty)$; plus nekonečno na $(-5-\\delta, -5), (-\\delta, \\delta), (5, 5+\\delta)$; minus nekonečno na $(-5, -5+\\delta), (5-\\delta, 5)$."
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 9.43",
+      "tema": "integraly",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Riemannův, Newtonův a další integrály) (a) Pokud zobecněný Riemannův i Newtonův integrál existují, jsou si rovny. (b) Existují funkce, které mají Riemannův integrál, ale nemají Newtonův integrál (a naopak). (c) Hlavní hodnota integrálu: $(\\operatorname{V.P.}) \\int_a^b f(x) \\, dx = \\lim_{\\delta\\to0+} \\left[ \\int_a^{-\\delta} f(x) \\, dx + \\int_\\delta^b f(x) \\, dx \\right]$. Např. $(\\operatorname{V.P.}) \\int_{-1}^2 \\frac{dx}{x} = \\ln 2$. (d) Lebesgueův integrál. (e) Integrál pro více proměnných. (f) Riemannův-Stieltjesův integrál. (g) Henstockův-Kurzweilův integrál.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

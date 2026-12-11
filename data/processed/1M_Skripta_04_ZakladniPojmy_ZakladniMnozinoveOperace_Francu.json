@@ -1,0 +1,89 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_04_ZakladniPojmy_ZakladniMnozinoveOperace_Francu.pdf",
+  "hlavni_tema": "Základní množinové pojmy a číselné množiny",
+  "bloky": [
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Russellův paradox 1.29",
+      "tema": "mnozinove_paradoxy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $A$ libovolná množina. Pak nastane právě jedna z možností bud' $A \\in A$ nebo $A \\notin A$. Všechny množiny rozdělíme do dvou skupin: ty které jsou prvkem samy sebe, tj. $X = \\{A \\mid A \\in A\\}$, a ty, které nejsou prvkem samy sebe, tj. $Y = \\{A \\mid A \\notin A\\}$. Žádná množina však nemůže patřit do $X$ i $Y$ současně. Uvažme nyní $Y$. Protože $Y$ je množina, musí sama ležet v $X$ nebo $Y$. Připust'me nejprve $Y \\in X$. Pak ale podle definice $X$ platí $Y \\in Y$, což je spor, nebot' $Y$ nemůže ležet v $X$ i $Y$. Připust'me tedy, že $Y \\in Y$. Pak ale z definice $Y$ plyne $Y \\notin Y$, což je rovněž spor, protož $Y$ nemůže ležet a současně neležet v $Y$. Vzniká neřešitelná situace na úrovni intuitivní teorie množin.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.30",
+      "tema": "intuitivni_definice_mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Množina je souhrn libovolných různých (navzájem rozlišitelných) objektů. \\newline (b) Jednotlivé objekty nazveme prvky množiny a shrnování v jeden celek označíme pomocí složených závorek. V množinových závorkách nezáleží na pořadí, v jakém prvky zapíšeme. Nezáleží ani na tom, kolikrát prvek v množině zapíšeme. Pro přehlednost budeme zapisovat každý prvek pouze jednou. \\newline (c) Množiny zpravidla označujeme velkými písmeny a jejich prvky malými písmeny. \\newline (d) Zápis $a \\in A$ znamená, že objekt $a$ je prvkem množiny $A$. \\newline (e) Zápis $a \\notin A$ znamená, že $a$ není prvkem množiny $A$. \\newline (f) Řekneme, že množiny $A, B$ jsou si rovny, pokud mají stejné prvky, a píšeme $A = B$. \\newline (g) Řekneme, že množina $A$ je podmnožinou množiny $B$, když každý prvek množiny $A$ je prvkem množiny $B$, a píšeme $A \\subset B$. Symbol $\\subset$ se nazývá znak inkluze nebo také znak podmnožiny. \\newline (h) Množinu lze zadat výčtem prvků, tj. napsáním seznamu, např. $\\{1, 2, 3\\}$ nebo pomocí charakteristické vlastnosti, např. $\\{x \\in \\mathbb{N} : x \\le 3\\}$. \\newline (i) Symbolem $\\emptyset$ označujeme množinu, která nemá žádný prvek. Nazýváme ji prázdná množina.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.31",
+      "tema": "vlastnosti_ inkluze",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro libovolné množiny $A, B, C$ platí: \\newline (a) $\\emptyset \\subset A$, \\newline (b) $A \\subset A$, \\newline (c) $A \\subset B \\land B \\subset C \\implies A \\subset C$, \\newline (d) $A \\subset B \\land B \\subset A \\iff A = B$.",
+      "postup_latex": "Tvrzení (a) a (b) jsou zřejmá. Vlastnost (c) se nazývá tranzitivita inkluze. Tvrzení (d) má zásadní význam pro důkazy množinových rovností. Chceme-li dokázat, že $A = B$, tak postupujeme tak, že dokážeme obě inkluze $A \\subset B$ a $B \\subset A$. Odtud podle (d) plyne, že $A = B$.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklady 1.32",
+      "tema": "priklady_mnoziny",
+      "metodicky_pokyn": "Rozhodněte, které z výroků jsou pravdivé",
+      "obsah_latex": "Rozhodněte, které z výroků jsou pravdivé: \\newline $\\bullet$ $\\text{\"}\\text{Množina } \\{\\emptyset\\} \\text{ nemá žádný prvek\"}$ \\newline $\\bullet$ $\\text{\"}\\{1, 1\\} = \\{1\\}\\text{\"}$ \\newline $\\bullet$ $\\text{\"}\\{1\\} \\subset \\{1\\}\\text{\"}$ \\newline $\\bullet$ $\\text{\"}\\{1, 2\\} = \\{2, 1\\}\\text{\"}$",
+      "postup_latex": null,
+      "vysledek_latex": "$\\bullet$ Není pravdivý, prázdná množina je prvkem množiny. \\newline $\\bullet$ Platí, prvek může být zapsán viackrát. \\newline $\\bullet$ Platí. \\newline $\\bullet$ Platí, v zápisu množiny nezávisí na pořadí prvků."
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.33",
+      "tema": "mnozinove_operace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mezi množinami $A, B$ definujeme následující základní operace: \\newline (a) průnik $A \\cap B := \\{x : (x \\in A) \\land (x \\in B)\\}$. \\newline (b) sjednocení $A \\cup B := \\{x : (x \\in A) \\lor (x \\in B)\\}$. \\newline (c) rozdíl množin $A \\setminus B := \\{x : (x \\in A) \\land (x \\notin B)\\}$. \\newline (d) Pro množiny $A \\subset M$ doplněk (komplement) $A$ v $M$ je rozdíl $M \\setminus A = \\{x \\in M \\mid x \\notin A\\$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 1.35",
+      "tema": "vlastnosti_mnozinovych_operaci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pro množinové operace $\\cap, \\cup$ platí komutativní, asociativní a distributivní zákon: \\newline (a) $A \\cap B = B \\cap A, \\quad A \\cup B = B \\cup A$, \\newline (b) $A \\cap (B \\cap C) = (A \\cap B) \\cap C, \\quad A \\cup (B \\cup C) = (A \\cup B) \\cup C$, \\newline (c) $A \\cap (B \\cup C) = (A \\cap B) \\cup (A \\cap C), \\quad A \\cup (B \\cap C) = (A \\cup B) \\cap (A \\cup C)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.36",
+      "tema": "mnozina_vsech_podmnozin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Množina všech podmnožin množiny $A$, tj. $\\{X : X \\subset A\\}$ se označuje $\\exp(A)$ nebo $2^A$. V případě konečné množiny $A$ s $n$ prvky, množina $\\exp(A)$ má $2^n$ prvků.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.37",
+      "tema": "kartezsky_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Uspořádaná dvojice prvků $a, b$ je dvojice prvků, kdy záleží na pořadí, zapisujeme $[a, b]$. Proto $[a, b]$ a $[b, a]$ jsou různé dvojice. Obecně uspořádaná $n$-tice je soubor $n$ prvků, ve kterém je určeno, který prvek je první, druhý, $\\dots$ $n$-tý, zapisujeme $[a_1, a_2, a_3, \\dots, a_n]$. \\newline (b) Kartézský součin množin $A$ a $B$ je množina všech uspořádaných dvojic $[a, b]$: $A \\times B = \\{[a, b] \\mid a \\in A, b \\in B\\}$. \\newline (c) Podobně zavedeme kartézský součin $n$ množin $A_1, A_2, \\dots, A_n$: $A_1 \\times A_2 \\times \\dots \\times A_n := \\{[a_1, \\dots, a_n] \\mid a_1 \\in A_1, a_2 \\in A_2, \\dots, a_n \\in A_n\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.38",
+      "tema": "mnozina_prirozenych_cisel",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Množinu přirozených čísel označujeme $\\mathbb{N} := \\{1, 2, 3, 4, 5, 6, 7, \\dots\\}$, její prvky označujeme obvykle písmeny $m, n, i, j, k, l$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

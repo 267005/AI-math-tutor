@@ -1,0 +1,89 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_07_FunkceGoniometrickeCyklometricke_Vasik.pdf",
+  "hlavni_tema": "Funkce goniometrické a cyklometrické",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7.1",
+      "tema": "goniometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Značí-li $B$ bod na jednotkové kružnici, který (***), když na tuto kružnici naneseme od bodu $A = [1, 0]$ oblouk délky $|x|$ v kladném smyslu, je-li $x \\ge 0$ resp. v záporném smyslu ($x < 0$), tak 1. souřadnici bodu $B$ značíme $\\cos x$, druhou souřadnici $\\sin x$. $AB$ ... oblouk délky $|x|$, ... oblouková míra $\\tan x = \\frac{\\sin x}{\\cos x}$, $\\cot x = \\frac{\\cos x}{\\sin x}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 7.1",
+      "tema": "goniometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) grafy\\\\ (2) $D \\sin x = D \\cos x = \\mathbb{R}$, $H \\sin x = H \\cos x = \\langle -1, 1 \\rangle$\\\\ $D \\tan x = \\mathbb{R} - \\{\\frac{\\pi}{2} + k\\pi, k \\in \\mathbb{Z}\\}$, $D \\cot x = \\mathbb{R} - \\{k\\pi, k \\in \\mathbb{Z}\\}$, $H \\tan x = H \\cot x = \\mathbb{R}$\\\\ (3) $\\sin x$, $\\cos x$ jsou periodické s periodou $2\\pi$, $\\tan x$, $\\cot x$ jsou periodické s periodou $\\pi$\\\\ (4) $\\sin x$, $\\tan x$, $\\cot x$ ... liché, $\\cos x$ ... sudé\\\\ (5) $\\sin^2 x + \\cos^2 x = 1$, $\\tan x \\cdot \\cot x = 1$, $\\sin 2x = 2 \\sin x \\cos x$, $\\cos 2x = \\cos^2 x - \\sin^2 x$, $\\sin(x \\pm y)$, $\\cos(x \\pm y)$, $\\sin x \\pm \\sin y$, \\dots",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7.2",
+      "tema": "cyklometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Cyklometrické funkce jsou funkce inverzní k funkcím goniometrickým. Ve všech případech můžeme zúžit definiční obor původní goniometrické funkce na interval, v němž je prostá: $\\sin x$ na $\\langle -\\frac{\\pi}{2}, \\frac{\\pi}{2} \\rangle$, $\\cos x$ na $\\langle 0, \\pi \\rangle$, $\\tan x$ na $(-\\frac{\\pi}{2}, \\frac{\\pi}{2})$, $\\cot x$ na $(0, \\pi)$. Příslušné inverzní funkce značíme $\\arcsin x$, $\\arccos x$, $\\arctan x$, $\\arccotan x$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 7.1",
+      "tema": "cyklometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Např. rovnosti $y = \\arcsin x$ a $x = \\sin y$ jsou ekvivalentní pro $x \\in \\langle -\\frac{\\pi}{2}, \\frac{\\pi}{2} \\rangle$. Tedy $\\arcsin \\frac{1}{2} = \\frac{\\pi}{6}$, neboť $\\sin \\frac{\\pi}{6} = \\frac{1}{2}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7.1",
+      "tema": "cyklometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Sestrojte graf funkce $y = \\arcsin x$",
+      "postup_latex": "$y = \\sin x$ je prostá pro $x \\in \\langle -\\frac{\\pi}{2}, \\frac{\\pi}{2} \\rangle$\\\\ $D \\sin x = \\langle -\\frac{\\pi}{2}, \\frac{\\pi}{2} \\rangle = H \\arcsin x$\\\\ $H \\sin x = \\langle -1, 1 \\rangle = D \\arcsin x$",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 7.2",
+      "tema": "cyklometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(1) grafy\\\\ (2) $D \\arcsin x = D \\arccos x = \\langle -1, 1 \\rangle$, $D \\arctan x = D \\arccotan x = \\mathbb{R}$, $H \\arcsin x = \\langle -\\frac{\\pi}{2}, \\frac{\\pi}{2} \\rangle$, $H \\arccos x = \\langle 0, \\pi \\rangle$, $H \\arctan x = (-\\frac{\\pi}{2}, \\frac{\\pi}{2})$, $H \\arccotan x = (0, \\pi)$\\\\ (3) $\\arcsin x$, $\\arctan x$ jsou liché\\\\ (4) Pro $x \\in \\langle -1, 1 \\rangle$ platí: $\\arcsin x + \\arccos x = \\frac{\\pi}{2}$. Pro $x \\in \\mathbb{R}$ platí: $\\arctan x + \\arccotan x = \\frac{\\pi}{2}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 7.2 (a)",
+      "tema": "cyklometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nakreslete graf funkcí, určete $D_f$ a $H_f$: $y = |\\arcsin(x + \\pi)| - 1$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 7.2 (b)",
+      "tema": "cyklometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nakreslete graf funkcí, určete $D_f$ a $H_f$: $y = 1 - \\arccotan\\left(x + \\frac{\\pi}{4}\\right)$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 7.2 (c)",
+      "tema": "goniometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nakreslete graf funkcí, určete $D_f$ a $H_f$: $y = -\\frac{3}{2} \\sin\\left(3x + \\frac{\\pi}{4}\\right)$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

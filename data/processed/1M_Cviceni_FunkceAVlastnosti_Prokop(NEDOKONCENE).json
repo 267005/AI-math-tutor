@@ -1,0 +1,251 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_FunkceAVlastnosti_Prokop(NEDOKONCENE).pdf",
+  "hlavni_tema": "Funkce a jejich vlastnosti",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 35",
+      "tema": "funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce je pravidlo, které každému prvku z nějaké množiny $A$ přiřadí právě jeden prvek z množiny $B$. Toto pravidlo značíme $f$, kde skutečnost, že funkce přiřazuje prvkům z množiny $A$ prvky z množiny $B$ zapisujemy jako $f : A \\to B$. Pro každý prvek $x \\in A$, který nazýváme vzor, existuje právě jeden prvek $f(x) \\in B$, který se nazývá funkční hodnota nebo také obraz. Množinu $A$ nazýváme definičním oborem funkce $f$ a značíme jej $D_f$. Množinu $B$ nazýváme cílovou množinou nebo také kodoménou funkce $f$. Obraz celé množiny $A$ nazýváme oborem hodnot funkce $f$, značíme jej $H_f = f(A)$ a platí $H_f \\subseteq B$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 80",
+      "tema": "vzor_a_obraz_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme funkci $f : \\mathbb{R} \\to \\mathbb{R}$ s předpisem $f(x) = x^2$. Pro jednotlivé vzory níže, nalezněte příslušné obrazy funkce $f(x)$: (i) $x = 0$, (ii) $x = 1$, (iii) $x = -3$, (iv) $x = 2$.",
+      "postup_latex": "Do předpisu zadané funkce zkrátka dosadíme jednotlivé hodnoty a tím obdržíme obrazy. \\n (i) Pro $x = 0$ platí $f(x)|_{x=0} = f(0) = 0^2 = 0$. \\n (ii) Pro $x = 1$ platí $f(x)|_{x=1} = f(1) = 1^2 = 1$. \\n (iii) Pro $x = -3$ platí $f(x)|_{x=-3} = f(-3) = (-3)^2 = 9$. \\n (iv) Pro $x = 2$ platí $f(x)|_{x=2} = f(2) = 2^2 = 4$.",
+      "vysledek_latex": "0, 1, 9, 4"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 36",
+      "tema": "injektivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme funkci $f : A \\to B$, tuto funkci nazýváme injektivní/prostou/regulární jestliže platí $(\\forall x_1, x_2 \\in A)(x_1 \\neq x_2) \\Rightarrow (f(x_1) \\neq f(x_2))$. Ekvivalentně lze tuto vlastnost zapsat také jako $(\\forall x_1, x_2 \\in A)(f(x_1) = f(x_2)) \\Rightarrow (x_1 = x_2)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 37",
+      "tema": "surjektivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme funkci $f : A \\to B$, tuto funkci nazýváme surjektivní nebo také na $B$, jestliže platí $(\\forall y \\in B)(\\exists x \\in A)(f(x) = y)$. Alternativně slovy: Obor hodnot a cílová množina jsou totožné.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 38",
+      "tema": "bijektivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme funkci $f : A \\to B$, tuto funkci nazýváme bijektivní jestliže je tato funkce injektivní a surjektivní zároveň.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 81",
+      "tema": "charakteristika_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme funkci $f : A \\to B$ s předpisem $f(x) = x^2$, kde $A = \\mathbb{R}$ a $B = \\mathbb{R}$. Určete definiční obor, cílovou množinu, obor hodnot a rozhodněte zda je injektivní, surjektivní a potažmo bijektivní.",
+      "postup_latex": "Definiční obor je $D_f = \\mathbb{R}$, cílová množina je $B = \\mathbb{R}$. Obor hodnot je $H_f = [0, +\\infty) = \\mathbb{R}_0^+$. Funkce není injektivní, protože pro $x_1 = 2$ a $x_2 = -2$ platí $f(x_1) = f(x_2) = 4$, ale $x_1 \\neq x_2$. Není ani surjektivní, protože $H_f \\neq B$. Není ani bijektivní.",
+      "vysledek_latex": "D_f = \\mathbb{R}, B = \\mathbb{R}, H_f = \\mathbb{R}_0^+, \\text{není injektivní, není surjektivní, není bijektivní}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 82",
+      "tema": "charakteristika_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "U následujících předpisů funkcí nalezněte definiční obor, obor hodnot a rozhodněte zda je injektivní/prostá/regulární: \\n (i) $y = x^2$, \\n (ii) $y = \\frac{1}{x}$, \\n (iii) $y = \\sqrt{x}$, \\n (iv) $y = \\sqrt{4-x}$, \\n (v) $y = \\sqrt{1-x^2}$.",
+      "postup_latex": "(i) $D_f = \\mathbb{R}, H_f = [0, +\\infty)$, není prostá. \\n (ii) $D_f = \\mathbb{R} \\setminus \\{0\\}, H_f = \\mathbb{R} \\setminus \\{0\\}$, je prostá. \\n (iii) $D_f = [0, +\\infty), H_f = [0, +\\infty)$, je prostá. \\n (iv) $D_f = (-\\infty, 4], H_f = [0, +\\infty)$, je prostá. \\n (v) $D_f = [-1, 1], H_f = [0, 1]$, není prostá.",
+      "vysledek_latex": "(i) D_f = \\mathbb{R}, H_f = [0, +\\infty), \\text{není prostá}; (ii) D_f = \\mathbb{R} \\setminus \\{0\\}, H_f = \\mathbb{R} \\setminus \\{0\\}, \\text{je prostá}; (iii) D_f = [0, +\\infty), H_f = [0, +\\infty), \\text{je prostá}; (iv) D_f = (-\\infty, 4], H_f = [0, +\\infty), \\text{je prostá}; (v) D_f = [-1, 1], H_f = [0, 1], \\text{není prostá}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 85",
+      "tema": "suda_licha_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Explicitně ověřte, zda jsou jednotlivé funkce sudé, liché nebo ani jedna z těchto vlastností, kde: \\n (i) $f(x) = x^3$, \\n (ii) $f(x) = x^4$, \\n (iii) $f(x) = \\frac{1}{x}$, \\n (iv) $f(x) = x + 3$, \\n (v) $f(x) = |x|$.",
+      "postup_latex": "(i) $f(-x) = -x^3 = -f(x)$, lichá. \\n (ii) $f(-x) = x^4 = f(x)$, sudá. \\n (iii) $f(-x) = -\\frac{1}{x} = -f(x)$, lichá. \\n (iv) $f(-x) = -x+3$, ani sudá ani lichá. \\n (v) $f(-x) = |-x| = |x| = f(x)$, sudá.",
+      "vysledek_latex": "(i) lichá, (ii) sudá, (iii) lichá, (iv) ani sudá ani lichá, (v) sudá"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 86",
+      "tema": "definicni_obor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte definiční obor následujících funkcí: \\n (i) $f(x) = \\frac{x}{1+x^2}$, \\n (ii) $f(x) = \\sqrt{5-x}$, \\n (iii) $f(x) = \\frac{2x-1}{x^2-x}$, \\n (iv) $f(x) = \\sqrt{\\frac{x-1}{(x-2)(x+3)}}$.",
+      "postup_latex": "(i) Jmenovatel $1+x^2 \\neq 0$ platí vždy $\\Rightarrow D_f = \\mathbb{R}$. \\n (ii) Podmínka $5-x \\ge 0 \\Rightarrow x \\le 5 \\Rightarrow D_f = (-\\infty, 5]$. \\n (iii) Jmenovatel $x(x-1) \\neq 0 \\Rightarrow x \\neq 0, x \\neq 1 \\Rightarrow D_f = \\mathbb{R} \\setminus \\{0, 1\\}$. \\n (iv) Podmínka pro jmenovatel a odmocninu: $\\frac{x-1}{(x-2)(x+3)} \\ge 0$ a $(x-2)(x+3) \\neq 0 \\Rightarrow D_f = (-3, 1] \\cup (2, +\\infty)$.",
+      "vysledek_latex": "(i) D_f = \\mathbb{R}, (ii) D_f = (-\\infty, 5], (iii) D_f = \\mathbb{R} \\setminus \\{0, 1\\}, (iv) D_f = (-3, 1] \\cup (2, +\\infty)"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 40",
+      "tema": "periodicka_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x) : A \\to B$ je funkce. Pak funkci $f(x)$ nazýváme periodickou s periodou $p$ jestliže platí $(\\exists p \\in \\mathbb{R}^+ \\setminus \\{0\\})(\\forall x \\in A)(\\forall x + p \\in A)(f(x) = f(x+p))$. Periodou $p$ je myšleno nejmenší $p$ pro které je splněna vlastnost.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 5",
+      "tema": "periodičnost_funkcí",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Nejmenší perioda). Pokud je funkce periodická s periodou $p$, pak je periodická i s každým nenulovým celočíselným násobkem $k \\cdot p$, kde $k \\in \\mathbb{Z} \\setminus \\{0\\}$, tento fakt lze jednoduše ověřit přímo z definice. Jestliže budeme mít při hledání periody funkce více kandidátů na periodu $p$, pak ve smyslu Definice 5.1 považujeme za periodu nejmenší kladnou hodnotu z těchto kandidátů.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 87",
+      "tema": "periodičnost_funkcí",
+      "metodicky_pokyn": "Rozhodněte zda jsou dané funkce periodické a případně určete jejich periodu.",
+      "obsah_latex": "Rozhodněte zda jsou dané funkce periodické a případně určete jejich periodu: (i) $f(x) = \\frac{1}{x}$, (ii) $f(x) = \\cos(x)$.",
+      "postup_latex": "Pro $f(x) = \\frac{1}{x}$ dostáváme po úpravě $\\frac{1}{x} = \\frac{1}{x+p} \\Rightarrow x = x+p \\Rightarrow p = 0$, funkce není periodická. Pro $f(x) = \\cos(x)$ dostáváme podmínky $\\cos(p) = 1$ a $\\sin(p) = 0$, což je splněno pro $p = 2k\\pi$.",
+      "vysledek_latex": "Funkce $f(x) = \\frac{1}{x}$ není periodická. Funkce $f(x) = \\cos(x)$ je periodická s periodou $p = 2\\pi$."
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "vlastnosti_funkcí",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Přehled vlastností funkcí: zdola omezená funkce, shora omezená funkce, omezená funkce, neomezená funkce, rostoucí funkce, klesající funkce, ryze rostoucí funkce, ryze klesající funkce, konstantní funkce, monotónní funkce, konvexní funkce, konkávní funkce, ryze konvexní funkce, ryze konkávní funkce.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 88",
+      "tema": "definiční_obor_funkcí",
+      "metodicky_pokyn": "Na základě předpisů následujících funkcí, nalezněte jejich definiční obor.",
+      "obsah_latex": "Nalezněte definiční obor funkcí: (i) $f(x) = \\frac{x+2}{x^2+4x}$, (ii) $f(x) = x^2-8x+3$, (iii) $f(x) = \\sqrt{x^2-5x+4}$, (iv) $f(x) = \\sqrt{\\frac{x-3}{x+4}}$, (v) $f(x) = \\ln(x) + \\sqrt{x+5}$, (vi) $f(x) = \\ln(x^3-2x^2)$.",
+      "postup_latex": "Postupným řešením podmínek pro jmenovatele, odmocniny a logaritmy.",
+      "vysledek_latex": "(i) $D_f = \\mathbb{R} \\setminus \\{-4; 0\\}$, (ii) $D_f = \\mathbb{R}$, (iii) $D_f = (-\\infty; 1] \\cup [4; +\\infty)$, (iv) $D_f = (-\\infty; -4) \\cup [3; +\\infty)$, (v) $D_f = (0; +\\infty) = \\mathbb{R}^+$ , (vi) $D_f = (2; +\\infty)$."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 89",
+      "tema": "charakteristika_funkcí",
+      "metodicky_pokyn": "Rozhodněte zda jsou funkce sudé/liché a periodické, nalezněte definiční obor a obor hodnot, načrtněte graf průběhu funkcí, určete zda jsou funkce ne/ohraničené (shora/zdola) a rozhodněte zda jsou funkce injektivní.",
+      "obsah_latex": "Charakteristika funkcí: (i) $f(x) = \\frac{1}{x^2} - 3$, (ii) $f(x) = \\frac{1}{x^3}$, (iii) $f(x) = \\left(\\frac{1}{2}\\right)^{x-1}$.",
+      "postup_latex": "Analyzujeme definiční obor, obor hodnot, sudost/lichost, ohraničenost, injektivitu a periodičnost pomocí definic.",
+      "vysledek_latex": "(i) $D_f = \\mathbb{R} \\setminus \\{0\\}$, $H_f = (-3; +\\infty)$, sudá, zdola omezená, není injektivní, není periodická. (ii) $D_f = \\mathbb{R} \\setminus \\{0\\}$, $H_f = \\mathbb{R} \\setminus \\{0\\}$, lichá, neomezená, injektivní, není periodická. (iii) $D_f = \\mathbb{R}$, $H_f = (0; +\\infty)$, ani sudá ani lichá, zdola omezená, injektivní, není periodická."
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 41",
+      "tema": "inverzní_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f: A \\to B$ je nějaká funkce, která je prostá na $A$. Pak funkci $f^{-1}$ pro kterou platí (i) $D_{f^{-1}} = H_f$, (ii) $f^{-1}(f(x)) = f(f^{-1}(x)) = x$ nazýváme inverzní funkcí k funkci $f$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 90",
+      "tema": "inverzní_funkce",
+      "metodicky_pokyn": "U jednotlivých předpisů funkcí níže určete $f^{-1}(x)$, $D_f$, $H_f$, $D_{f^{-1}}$, $H_{f^{-1}}$, průsečíky s osami, načrtněte grafy.",
+      "obsah_latex": "Určete inverzní funkce a vlastnosti pro: (i) $f(x) = e^x + 1$, (ii) $f(x) = \\ln(x+2)$.",
+      "postup_latex": "Zaměníme $x$ a $y$ a vyjádříme $y$. Určíme definiční obory a obory hodnot z definice.",
+      "vysledek_latex": "(i) $f^{-1}(x) = \\ln(x-1)$, $D_f = \\mathbb{R}$, $H_f = (1; +\\infty)$, $D_{f^{-1}} = (1; +\\infty)$, $H_{f^{-1}} = \\mathbb{R}$. (ii) $f^{-1}(x) = e^x - 2$, $D_f = (-2; +\\infty)$, $H_f = \\mathbb{R}$, $D_{f^{-1}} = \\mathbb{R}$, $H_{f^{-1}} = (-2; +\\infty)$."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 91",
+      "tema": "grafy_funkcí",
+      "metodicky_pokyn": "Nalezněte definiční obor, obor hodnot a načrtněte průběh funkcí, které jsou dány předpisy.",
+      "obsah_latex": "Nalezněte definiční obor, obor hodnot a načrtněte průběh funkcí: (i) $f(x) = -\\ln(x)-2$, (ii) $f(x) = -1 + \\sqrt{4-x}$, (iii) $f(x) = -e^{3-x}$.",
+      "postup_latex": "Postupným posouváním a transformací známých elementárních funkcí.",
+      "vysledek_latex": "(i) $D_f = (0; +\\infty)$, $H_f = \\mathbb{R}$. (ii) $D_f = (-\\infty; 4]$, $H_f = [-1; +\\infty)$. (iii) $D_f = \\mathbb{R}$, $H_f = (-\\infty; 0)$."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": null,
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": "Náčrt grafu funkce pomocí transformací",
+      "obsah_latex": "Nyní tento graf trochu upravíme a přiblížíme se tak k zadané funkci, pokusme se na základě obrázku výše nakreslit průběh funkce $f(x)=\\sqrt{-x}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": null,
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": "Úprava argumentu",
+      "obsah_latex": "Nyní trochu upravíme argument tak, aby odpovídal argumentu v zadané funkci, tj. níže je průběh grafu $f(x)=\\sqrt{4-x}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": null,
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": "Posunutí grafu funkce",
+      "obsah_latex": "Tento graf už je skoro průběh zadané funkce. Ta se liší pouze tím, že od této funkce odečteme $1$, tím se podle návodu pro kreslení funkcí, celý graf pouze „posune“ o $1$ směrem „dolů“ podél osy $y$. Graf zadané funkce je $f(x)=-1+\\sqrt{4-x}$.",
+      "postup_latex": null,
+      "vysledek_latex": "H_f = [-1; +\\infty)"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(iii)",
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": "Určení definičního oboru a průběhu funkce",
+      "obsah_latex": "Máme funkci s předpisem $f(x) = -e^{3-x}$, do tohoto předpisu můžeme dosadit všechna čísla a tedy $D_f = \\mathbb{R}$. Zůstává otázka jak bude vypadat průběh této funkce. Místo toho, abychom se snažili průběh funkce nakreslit přímo, je vhodné začít od nějaké funkce, kterou známe a pak následně ji postupně upravovat a s ní upravovat i příslušný nákres průběhu, dokud se nedostaneme k zadané funkci. My jsme začali grafem funkce $e^x$, který všichni známe.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": null,
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": "Transformace grafu exponenciální funkce",
+      "obsah_latex": "Nyní tento graf trochu upravíme a přiblížíme se tak k zadané funkci, pokusme se na základě obrázku výše nakreslit průběh funkce $f(x)=e^{-x}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": null,
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": "Úprava argumentu exponenciální funkce",
+      "obsah_latex": "Nyní trochu upravíme argument tak, aby odpovídal argumentu v zadané funkci, tj. níže je průběh grafu $e^{3-x}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": null,
+      "tema": "prubeh_funkce",
+      "metodicky_pokyn": "Otočení grafu podél osy x",
+      "obsah_latex": "Tento graf už je skoro průběh zadané funkce. Ta se liší pouze tím, že tuto funkci vynásobíme $(-1)$, tím se pouze prohodí kladná část osy $y$ za její zápornou část, jinými slovy „otočíme“ graf podél osy $x$. Graf zadané funkce je $f(x)=-e^{3-x}$.",
+      "postup_latex": null,
+      "vysledek_latex": "H_f = \\mathbb{R}^- = (-\\infty; 0)"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 31",
+      "tema": "nazev",
+      "metodicky_pokyn": null,
+      "obsah_latex": "nazev",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 6",
+      "tema": "nazev",
+      "metodicky_pokyn": null,
+      "obsah_latex": "nazev",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_01_ObsahZnaceni_Francu.pdf",
+  "hlavni_tema": "matematika_i_uvod",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "predmluva",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Tento text byl vytvořen pro předmēt Matematika 1 v zimním semestru prvního ročníku inženórského studia na Fakultē strojního inženórství Vysokého učení technického v Brnē.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "uvodni_poznamky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "První kapitola \\emph{Základní pojmy} obsahuje a doplňuje středoškolské učivo. Vedle základů logiky zaměřené na matematické důkazy a intuitivní teorie množin kapitola shrnuje vlastnosti číselných množin od přirozených po komplexní čísla.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "prehled_oznaceni",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Prehled označení zahrnuje symboly z logiky ($\\neg, \\land, \\lor, \\Rightarrow, \\Leftrightarrow$), množin ($A \\cap B, A \\cup B, \\mathbb{N}, \\mathbb{Z}, \\mathbb{Q}, \\mathbb{R}, \\mathbb{C}$), lineární algebry, analytické geometrie, funkcí, limity a derivace, určitejch integrálů a aplikací integrálů.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "recka_abeceda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Písmena řecké abecedy se často užívají v matematice, fyzice i v technických vědách (např. $\\alpha, \\beta, \\gamma, \\delta, \\varepsilon, \\zeta, \\eta, \\vartheta, \\iota, \\kappa, \\lambda, \\mu, \\nu, \\xi, \\pi, \\rho, \\sigma, \\tau, \\varphi, \\chi, \\psi, \\omega$).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

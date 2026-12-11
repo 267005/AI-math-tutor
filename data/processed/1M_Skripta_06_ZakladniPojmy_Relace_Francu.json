@@ -1,0 +1,98 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_06_ZakladniPojmy_Relace_Francu.pdf",
+  "hlavni_tema": "zakladni_pojmy_relace_zobrazeni",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "kvaterniony",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Kvaterniony jsou dalším rozšířením komplexních čísel. Lze je reprezentovat pomocí čtveřice reálných čísel $(a, b, c, d)$. K reálné a imaginární složce označené jednotkou $i = (0, 1, 0, 0)$ přidáme další dvě imaginární složky $j = (0, 0, 1, 0)$ a $k = (0, 0, 0, 1)$. Kvaternion určený čtveřicí $(a, b, c, d)$ lze zapsat jako $a + b i + c j + d k$. Operace sčítání kvaternionů je sčítání po složkách jako sčítání vektorů: $(a_1, b_1, c_1, d_1) + (a_2, b_2, c_2, d_2) = (a_1 + a_2, b_1 + b_2, c_1 + c_2, d_1 + d_2)$ nebo v zápisu pomocí komplexních jednotek $(a_1+b_1 i+c_1 j+d_1 k)+(a_2+b_2 i+c_2 j+d_2 k) = (a_1+a_2)+(b_1+b_2) i+(c_1+c_2) j+(d_1+d_2) k$. Absolutní hodnota kvaternionu je $|a + b i + c j + d k| = \\sqrt{a^2 + b^2 + c^2 + d^2}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.52",
+      "tema": "binarni_relace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buďte $A, B$ neprázdné množiny, které nemusí být různé. Binární relací $\\mathcal{R}$ mezi množinami $A, B$ nazveme libovolnou podmnožinu $\\mathcal{R}$ kartézského součinu $A \\times B$: $\\mathcal{R} \\subset A \\times B := \\{[a, b] : a \\in A \\wedge b \\in B\\}$. Je-li $A = B$ mluvíme o binární relaci na množině $A$. Binární relace $\\mathcal{R}$ určuje dvě význačné množiny: Definiční obor relace $\\mathcal{R}$: $\\mathcal{D}(\\mathcal{R}) := \\{a \\in A \\mid \\exists b \\in B : [a, b] \\in \\mathcal{R}\\}$, Obor hodnot relace $\\mathcal{R}$: $\\mathcal{H}(\\mathcal{R}) := \\{b \\in B \\mid \\exists a \\in A : [a, b] \\in \\mathcal{R}\\}$. Vztah $[a, b] \\in \\mathcal{R}$ se také často zapisuje $a\\mathcal{R}b$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": null,
+      "tema": "relacni_databaze",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Příkladem binární relace je tzv. relační databáze, která strukturuje data ve formě tabulek. Například relace $\\mathcal{R} \\subset A \\times B$, kde $A$ je množina zaměstnanců, $B$ množina vozidel a relace $\\mathcal{R}$ vyjadřuje, kdo s kterým vozidlem má právo jezdit.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.53",
+      "tema": "vlastnosti_relaci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $\\mathcal{R}$ binární relace na množině $A$. Řekneme, že relace $\\mathcal{R}$ je (a) reflexivní, pokud $\\forall a \\in A$ platí $[a, a] \\in \\mathcal{R}$, (b) symetrická, pokud $\\forall a, b \\in A$ platí $([a, b] \\in \\mathcal{R}) \\implies ([b, a] \\in \\mathcal{R})$, (c) antisymetrická, pokud $\\forall a, b \\in A$ platí $([a, b] \\in \\mathcal{R}) \\wedge ([b, a] \\in \\mathcal{R}) \\implies (a = b)$, (d) tranzitivní, pokud $\\forall a, b, c \\in A$ platí $(([a, b] \\in \\mathcal{R}) \\wedge ([b, c] \\in \\mathcal{R})) \\implies ([a, c] \\in \\mathcal{R})$, (e) ekvivalence, pokud je reflexivní, symetrická a tranzitivní.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.54",
+      "tema": "prirozeny_relace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Na množinách $\\mathbb{N}, \\mathbb{Z}, \\mathbb{Q}, \\mathbb{R}$ máme přirozenou relaci $\\mathcal{R}$ neostré nerovnosti \"$\\le$\" definovanou $[x, y] \\in \\mathcal{R}$ jestliže $x \\le y$. Tato relace je reflexivní, antisymetrická a tranzitivní. Ostrá nerovnost \"$<$\" je tranzitivní, není však symetrická ani antisymetrická ani reflexivní.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.55",
+      "tema": "relace_ekvivalence",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mezi konečnými podmnožinami množiny $\\mathbb{N}$ můžeme zavést relaci $\\mathcal{R}$ počtu prvků: $[A, B] \\in \\mathcal{R}$, pokud množiny $A$ a $B$ mají stejný počet prvků. Tato relace je reflexivní, symetrická a tranzitivní, je proto ekvivalencí.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.56",
+      "tema": "inverzni_relace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $\\mathcal{R} \\subset A \\times B$. Relaci $\\mathcal{R}^{-1}$ nazveme relací inverzní k relaci $\\mathcal{R}$, pokud je podmnožinou $B \\times A$ a platí $[b, a] \\in \\mathcal{R}^{-1}$, právě když $[a, b] \\in \\mathcal{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1.57",
+      "tema": "inverzni_relace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Relace \"$\\ge$\" je inverzní k relaci \"$\\le$\" a \"$>$\" je inverzní k relaci \"$<$\". Je-li relace $\\mathcal{R}$ na množině $A$ symetrická, $\\mathcal{R}^{-1} = \\mathcal{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.58",
+      "tema": "n_arni_relace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$n$-ární relací rozumíme podmnožinu kartézského součinu $A_1 \\times A_2 \\times \\dots \\times A_n$, kde $A_1, A_2, \\dots, A_n$ jsou neprázdné, ne nutně navzájem různé množiny.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1.59",
+      "tema": "zobrazeni",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Zobrazením z množiny $A$ do množiny $B$ nazveme relaci $\\mathcal{F}$ s definičním oborem $A$, která splňuje vlastnost $\\forall a \\in A \\forall b_1, b_2 \\in B \\text{ platí } (([a, b_1] \\in \\mathcal{F}) \\wedge ([a, b_2] \\in \\mathcal{F})) \\implies b_1 = b_2$. Místo $\\mathcal{F} \\subset A \\times B$ píšeme $f : A \\to B$ a místo $[a, b] \\in \\mathcal{F}$ píšeme $b = f(a)$ nebo $a \\mapsto f(a)$. Prvek $a$ se nazývá vzor prvku $b$ v zobrazení $f$ a prvku $b$ říkáme obraz $a$ v zobrazení $f$. Funkcí obvykle rozumíme zobrazení, kde množiny $A, B$ jsou číselné, definiční obor však nemusí být celá množina $A$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

@@ -1,0 +1,1988 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_Komplet_Prokop(NEDOKONCENE).pdf",
+  "hlavni_tema": "Matematika I - Opakování učiva ze Střední školy",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 1",
+      "tema": "mocniny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pravidla pro počítání s mocninami: Nechť r,s \\in \\mathbb{R}, resp. r,s \\in \\mathbb{Z} a a,b \\in \\mathbb{R}^+, resp. a,b \\in \\mathbb{R}\\setminus\\{0\\}. Pak platí $a^0 = 1$, $a^{-r} = \\frac{1}{a^r}$ pro $a \\neq 0$, $a^r a^s = a^{r+s}$, $\\frac{a^r}{a^s} = a^{r-s}$ pro $a \\neq 0$, $(a^r)^s = a^{r \\cdot s}$, $(ab)^r = a^r b^r$, $\\left(\\frac{a}{b}\\right)^r = \\frac{a^r}{b^r}$ pro $b \\neq 0$, $\\left(\\frac{a}{b}\\right)^{-1} = \\frac{b}{a}$ pro $a \\neq 0 \\neq b$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "upravy_mocnin",
+      "metodicky_pokyn": "Upravte následující výrazy",
+      "obsah_latex": "Upravte výrazy: (i) Pro $x \\neq 0 \\neq y$: $\\frac{-18x^2 y^6}{-6x^2 y^3}$, (ii) $2^{11-12} + \\frac{1}{2}$, (iii) Pro $x,y,z \\neq 0$: $\\frac{8x^5 y^4 z^2}{3y^7 z^2 x^3}$.",
+      "postup_latex": "(i) $\\frac{-18x^2 y^6}{-6x^2 y^3} = 3y^2$. (ii) $2^{-1} + \\frac{1}{2} = \\frac{1}{2} + \\frac{1}{2} = 1$. (iii) $\\frac{8x^5 y^4 z^2}{3y^7 z^2 x^3} = 24a^2 y^3$.",
+      "vysledek_latex": "(i) $3y^2$, (ii) $1$, (iii) $24a^2 y^3$"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 2",
+      "tema": "odmocniny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Pravidla pro počítání s odmocninami: Nechť m,n \\in \\mathbb{N} a a \\ge 0$. Pak platí $\\sqrt[n]{a} = a^{\\frac{1}{n}}$, $\\sqrt[n]{a}\\sqrt[n]{b} = \\sqrt[n]{ab}$, $\\frac{\\sqrt[n]{a}}{\\sqrt[n]{b}} = \\sqrt[n]{\\frac{a}{b}}$, $(\\sqrt[n]{a})^m = \\sqrt[n]{a^m} = a^{\\frac{m}{n}}$, $\\sqrt[m]{\\sqrt[n]{a}} = \\sqrt[mn]{a}.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "upravy_odmocnin",
+      "metodicky_pokyn": "Zjednodušte následující výrazy",
+      "obsah_latex": "(i) $\\sqrt{27}\\sqrt{3}$, (ii) $(\\sqrt[6]{4})^3$, (iii) $\\sqrt[3]{16}\\sqrt{2}$.",
+      "postup_latex": "(i) $\\sqrt{27}\\sqrt{3} = \\sqrt{3^3 \\cdot 3} = \\sqrt{3^4} = 3^2 = 9$. (ii) $(\\sqrt[6]{4})^3 = \\sqrt[6]{4^3} = 4^{\\frac{3}{6}} = \\sqrt{4} = 2$. (iii) $\\sqrt[3]{16}\\sqrt{2} = \\sqrt[3]{2^4}\\cdot 2^{\\frac{1}{2}} = 2^{\\frac{4}{3}} \\cdot 2^{\\frac{1}{2}} = 2^{\\frac{11}{6}}$",
+      "vysledek_latex": "(i) $9$, (ii) $2$, (iii) $2\\sqrt{2}$"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 3",
+      "tema": "rozklady_mnohochlenu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Základní rozklady mnohočlenů pro $a,b \\in \\mathbb{R}$: $(a \\pm b)^2 = a^2 \\pm 2ab + b^2$, $(a \\pm b)^3 = a^3 \\pm 3a^2b + 3ab^2 \\pm b^3$, $a^2 - b^2 = (a-b)(a+b)$, $a^3 - b^3 = (a-b)(a^2+ab+b^2)$, $a^3+b^3 = (a+b)(a^2-ab+b^2)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1",
+      "tema": "absolutni_hodnota",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $a \\in \\mathbb{R}$, pak absolutní hodnotu z čísla $a$ definujeme jako $|a| := \\begin{cases} a & \\text{pro } a \\ge 0, \\\\ -a & \\text{pro } a < 0. \\end{cases}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2",
+      "tema": "linearni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Lineární rovnicí o jedné neznámé $x \\in \\mathbb{R}$ nazýváme každou rovnici ve tvaru $ax + b = 0$, kde $a \\in \\mathbb{R}\\setminus\\{0\\}$ a $b \\in \\mathbb{R}$. Tato rovnice má jedno řešení (kořen) $x_1 = -\\frac{b}{a}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3",
+      "tema": "linearni_rovnice",
+      "metodicky_pokyn": "Vyřešte následující rovnice",
+      "obsah_latex": "(i) $2x - 5 = \\frac{x+2}{2}$, (ii) $\\frac{2(x-1)}{11} - \\frac{x-3}{2} = 9 - \\frac{5(x+1)}{8}$, (iii) $\\frac{2x+5}{3x-6} = 0$.",
+      "postup_latex": "(i) $4x - 10 = x + 2 \\implies 3x = 12 \\implies x = 4$. (ii) Vynásobením společným jmenovatelem získáme $-28x + 116 = 737 - 55x \\implies x = \\frac{621}{27} = 23$. (iii) Podmínka $x \\neq 2$, čitatel $2x+5=0 \\implies x = -\\frac{5}{2}$.",
+      "vysledek_latex": "(i) $x = 4$, (ii) $x = 23$, (iii) $x = -\\frac{5}{2}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5",
+      "tema": "parametricke_rovnice",
+      "metodicky_pokyn": "Vyřešte parametrickou rovnici",
+      "obsah_latex": "Vyřešte parametrickou rovnici $p(2-p)x = 4p$, kde $p$ je parametr.",
+      "postup_latex": "Vyjádříme $x = \\frac{4p}{p(2-p)}$. Diskutujeme hodnoty parametru $p$: Pro $p=0$ je $x \\in \\mathbb{R}$, pro $p=2$ nemá řešení ($x \\in \\emptyset$), pro $p \\in \\mathbb{R}\\setminus\\{0,2\\}$ je $x = \\frac{4}{2-p}$.",
+      "vysledek_latex": "Pro $p=0 \\Rightarrow x \\in \\mathbb{R}$, pro $p=2 \\Rightarrow x \\in \\emptyset$, pro $p \\in \\mathbb{R}\\setminus\\{0,2\\} \\Rightarrow x = \\frac{4}{2-p}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3",
+      "tema": "kvadraticke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $a \\in \\mathbb{R}\\setminus\\{0\\}$ a $b,c \\in \\mathbb{R}$. Pak rovnici ve tvaru $ax^2 + bx + c = 0$ nazýváme kvadratickou rovnicí. Kořeny lze vypočítat pomocí formule $x_{1,2} = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a}$. Výraz $D := b^2 - 4ac$ nazýváme diskriminant.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 6",
+      "tema": "kvadraticke_rovnice",
+      "metodicky_pokyn": "Vyřešte následující rovnice",
+      "obsah_latex": "(i) $x^2 - 4 = 0$, (ii) $2x^2 - 4x + 3 = 0$, (iii) $(2x^2 - 3x + 4)(4x^2 + 17x + 4) = 0$.",
+      "postup_latex": "(i) $(x-2)(x+2)=0$. (ii) $x_{1,2} = \\frac{4 \\pm \\sqrt{-32}}{4}$. (iii) Rozdělením na dvě kvadratické rovnice.",
+      "vysledek_latex": "(i) $x_1 = 2, x_2 = -2$, (ii) $x_{1,2} = 1 \\pm i\\sqrt{2}$, (iii) $x_1 = \\frac{3+i\\sqrt{23}}{4}, x_2 = \\frac{3-i\\sqrt{23}}{4}, x_3 = -\\frac{1}{4}, x_4 = -4$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 7",
+      "tema": "rovnice_vyssiho_stupne",
+      "metodicky_pokyn": null,
+      "obsah_latex": "V oboru reálných čísel vyřešte rovnice: (i) $x^4 - 16 = 0$, (ii) $x^4 + 2x^2 + 1 = 0$.",
+      "postup_latex": "(i) $x^4 - 16 = (x^2 - 4)(x^2 + 4) = (x - 2)(x + 2)(x^2 + 4) = 0$. (ii) Substituce $y = x^2$, $(y + 1)^2 = (x^2 + 1)^2 = 0$.",
+      "vysledek_latex": "(i) $x_{1,2} = \\pm 2$, (ii) Nemá žádné řešení v $\\mathbb{R}$."
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Návod 1",
+      "tema": "rovnice_s_absolutni_hodnotou",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řešení rovnic s absolutní hodnotou: 1. Nalezneme nulové body. 2. Rozdělíme reálnou osu na intervaly. 3. Určíme znaménko každého výrazu. 4. Řešíme rovnici na každém intervalu zvlášť. 5. Zkontrolujeme, zda řešení leží v daném intervalu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 8",
+      "tema": "rovnice_s_absolutni_hodnotou",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řešte následující rovnice: (i) $|2x - 7| + |x - 2| = 3$, (ii) $3 + 4|x - 2| = 5x$.",
+      "postup_latex": "Nulové body a rozdělení na intervaly.",
+      "vysledek_latex": "(i) $x \\in \\{2, 4\\}$, (ii) $x = \\frac{11}{9}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 9",
+      "tema": "iracionalni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řešte následující rovnice: (i) $\\sqrt{x + 16} = x + 4$, (ii) $x - 4 = \\sqrt{2x}$, (iii) $\\sqrt{x + 1} + \\sqrt{x + 2} = \\sqrt{4x + 5}$.",
+      "postup_latex": "Umocněním rovnic a kontrolou podmínek.",
+      "vysledek_latex": "(i) $x = 0$, (ii) $x = 2$, (iii) $x = -1$"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "2.1.6",
+      "tema": "soustavy_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Metody řešení soustav lineárních rovnic: Metoda substituční a Metoda sčítací.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 10",
+      "tema": "soustavy_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte následující soustavy rovnic: (i) $x + y - z = -1, 4x - 3y + 2z = 16, 2x - 2y - 3z = 5$. (ii) $2x + y - z = -2, x - 2y - z = -9, x - 4y + z = 1$. (iii) $x - 2y - z = 8, 2x - 3y + z = 23, 4x - 5y + 5z = 53$.",
+      "postup_latex": "Použití substituční a sčítací metody.",
+      "vysledek_latex": "(i) $\\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ -2 \\\\ 1 \\end{pmatrix}$, (ii) Nemá řešení, (iii) $\\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} -5A + 22 \\\\ 7 - 3A \\\\ A \\end{pmatrix}, A \\in \\mathbb{R}$"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Návod 2",
+      "tema": "nerovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Postup při řešení nerovnic: 1. Převedení výrazů na jednu stranu. 2. Nalezení nulových bodů a bodů nespojitosti. 3. Určení znamének na intervalech. 4. Výběr intervalů vyhovujících nerovnosti.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 11",
+      "tema": "nerovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyřešte nerovnice: (i) $(3n - 5)^2 + (4n - 3)^2 \\ge (5n - 4)^2$, (ii) $2 - \\frac{x+2}{3} > x - \\frac{x+3}{3}$, (iii) $(4-x)x > 24 - x^2$, (iv) $\\frac{x^2+x-6}{2x-1} \\ge 0$, (v) $5x^2 - 3x - 36 > 0$.",
+      "postup_latex": "Úpravy výrazů a určení znaménka na intervalech.",
+      "vysledek_latex": "(i) $n \\in (-\\infty, \\frac{9}{7}]$, (ii) $x \\in (-\\infty, \\frac{7}{3})$, (iii) $x \\in (6, +\\infty)$, (iv) $x \\in [-3, \\frac{1}{2}) \\cup [2, +\\infty)$, (v) $x \\in (-\\infty, -\\frac{12}{5}) \\cup (3, +\\infty)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 12",
+      "tema": "soustavy_nerovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řešte soustavy nerovnic: (i) $2x - 7 \\le 0, 3x + 1 > 0$. (ii) $2x - 7 \\ge 0, 3x + 1 < 0$.",
+      "postup_latex": "Průnik řešení jednotlivých nerovnic.",
+      "vysledek_latex": "(i) $x \\in (-\\frac{1}{3}, \\frac{7}{2}]$, (ii) $x \\in \\emptyset$"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 4",
+      "tema": "logaritmus",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Logaritmus se základem $a$, kde $a > 0$ a $a \\neq 1$, značíme $y = \\log_a(x)$ právě tehdy, když $x = a^y$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 6",
+      "tema": "vlastnosti_logaritmu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $a, b, M, N > 0$ a zároveň $a \\neq 1 \\neq b$ a $r \\in \\mathbb{R}$. Pak platí $a^{\\log_a(M)} = M$, $\\log_a(a^r) = r$, $\\log_a(MN) = \\log_a(M) + \\log_a(N)$, $\\log_a\\left(\\frac{M}{N}\\right) = \\log_a(M) - \\log_a(N)$, $\\log_a(M^r) = r \\log_a(M)$, $a^r = e^{r \\ln(a)}$, $M = N \\iff \\log_a(M) = \\log_a(N)$, $\\log_a(M) = \\frac{\\log_b(M)}{\\log_b(a)}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 13 (i)",
+      "tema": "logaritmicke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\log_5(x + 6) + \\log_5(x + 2) = 1",
+      "postup_latex": "Určení přípustné množiny řešení: $x+6>0 \\land x+2>0 \\implies x>-2$. Úprava rovnice na $\\log_5((x+6)(x+2)) = 1$, odkud $(x+6)(x+2) = 5^1$, což vede na kvadratickou rovnici $x^2 + 8x + 7 = 0 s kořeny x_1 = -7, x_2 = -1$.",
+      "vysledek_latex": "x = -1"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 13 (ii)",
+      "tema": "exponencialni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "5^{x-2} = 3^{3x+2}",
+      "postup_latex": "Aplikujeme přirozený logaritmus: $\\ln(5^{x-2}) = \\ln(3^{3x+2})$, dále upravíme pomocí vlastností logaritmu na $(x-2)\\ln(5) = (3x+2)\\ln(3)$ a vyjádříme $x$.",
+      "vysledek_latex": "x = \\frac{2(\\ln(3) + \\ln(5))}{\\ln(5) - 3\\ln(3)}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 13 (iii)",
+      "tema": "logaritmicke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\log\\left(\\frac{1}{x^2}\\right) + \\log\\left(\\frac{1}{x}\\right) + \\log(x) + \\log(x^2) + \\log(x^3) = 6",
+      "postup_latex": "Přípustná množina řešení je $x > 0$. Pomocí vlastností logaritmů zjednodušíme rovnici na $-2\\log(x) - \\log(x) + \\log(x) + 2\\log(x) + 3\\log(x) = 6$, tedy $3\\log(x) = 6 \\implies \\log(x) = 2$.",
+      "vysledek_latex": "x = 100"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 13 (iv)",
+      "tema": "logaritmicke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "1 + \\log(x^3) = \\frac{20}{\\log(x^2)}",
+      "postup_latex": "Podmínky: $x > 0 \\land x \\neq 1$. Substitucí $y = \\log(x)$ získáme kvadratickou rovnici $2y + 6y^2 = 20 s kořeny y_1 = -2, y_2 = \\frac{5}{3}$. Zpětným dosazením dostáváme řešení.",
+      "vysledek_latex": "x_1 = 10^{-2}, x_2 = 10^{\\frac{5}{3}}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 13 (v)",
+      "tema": "exponencialni_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "2^{2x} + 2^{x+2} - 12 = 0",
+      "postup_latex": "Převedeme konstantu na pravou stranu, aplikujeme logaritmus o základu 2 a upravíme lineární rovnici pro $x$.",
+      "vysledek_latex": "x = \\frac{\\log_2(12) - 2}{3}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 6",
+      "tema": "goniometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme jednotkovou kružnici se středem v počátku a nechť bod $[x, y]$ je bod odpovídající úhlu $\\theta$ měřenému v radiánech od kladné osy $x$. Pak jsou goniometrické funkce definovány: $\\sin(\\theta) := y$, $\\cos(\\theta) := x$, $\\tan(\\theta) := \\frac{\\sin(\\theta)}{\\cos(\\theta)} = \\frac{y}{x}, x \\neq 0 \\neq \\cos(\\theta)$, $\\cot(\\theta) := \\frac{\\cos(\\theta)}{\\sin(\\theta)} = \\frac{x}{y}, y \\neq 0 \\neq \\sin(\\theta)$. Kde $\\pi$ radiánů $= 180^\\circ$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 7",
+      "tema": "goniometricke_identity",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\theta \\in \\mathbb{R}$. Pak platí $\\sin^2(\\theta) + \\cos^2(\\theta) = 1$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 8",
+      "tema": "goniometricke_identity",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(i) $\\sin(a \\pm b) = \\sin(a)\\cos(b) \\pm \\sin(b)\\cos(a)$, (ii) $\\cos(a \\pm b) = \\cos(a)\\cos(b) \\mp \\sin(a)\\sin(b)$, (iii) $\\tan(a \\pm b) = \\frac{\\tan(a) \\pm \\tan(b)}{1 \\mp \\tan(a)\\tan(b)}$, (iv) $\\sin(a) \\pm \\sin(b) = 2\\sin\\left(\\frac{a \\pm b}{2}\\right)\\cos\\left(\\frac{a \\mp b}{2}\\right)$, (v) $\\cos(a) + \\cos(b) = 2\\cos\\left(\\frac{a+b}{2}\\right)\\cos\\left(\\frac{a-b}{2}\\right)$, (vi) $\\cos(a) - \\cos(b) = -2\\sin\\left(\\frac{a+b}{2}\\right)\\sin\\left(\\frac{a-b}{2}\\right)$, (vii) $\\sin(a)\\sin(b) = \\frac{1}{2}(\\cos(a-b) - \\cos(a+b))$, (viii) $\\cos(a)\\cos(b) = \\frac{1}{2}(\\cos(a-b) + \\cos(a+b))$, (ix) $\\sin(a)\\cos(b) = \\frac{1}{2}(\\sin(a-b) + \\sin(a+b))$, (x) $\\sin^2(a) = \\frac{1}{2}(1 - \\cos(2a))$, (xi) $\\cos^2(a) = \\frac{1}{2}(1 + \\cos(2a))$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 14 (i)",
+      "tema": "goniometricke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\cos^2(x) - \\sin(x) = 1",
+      "postup_latex": "Dosazením $\\cos^2(x) = 1 - \\sin^2(x)$ dostaneme rovnici $\\sin^2(x) + \\sin(x) = 0$, tedy $\\sin(x)(\\sin(x) + 1) = 0$. Řešíme $\\sin(x) = 0$ a $\\sin(x) = -1$.",
+      "vysledek_latex": "x \\in \\left\\{\\frac{3\\pi}{2} + 2\\pi k \\mid k \\in \\mathbb{Z}\\right\\} \\cup \\{k\\pi \\mid k \\in \\mathbb{Z}\\}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 14 (ii)",
+      "tema": "goniometricke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\cos^2(x) - \\sin^2(x) + \\cos(x) = 0",
+      "postup_latex": "Využitím $\\sin^2(x) = 1 - \\cos^2(x)$ obdržíme kvadratickou rovnici $2\\cos^2(x) + \\cos(x) - 1 = 0$. Substitucí $a = \\cos(x)$ získáme kořeny $a_1 = -1, a_2 = \\frac{1}{2}$.",
+      "vysledek_latex": "x \\in \\{\\pi + 2\\pi k \\mid k \\in \\mathbb{Z}\\} \\cup \\left\\{\\pm \\frac{\\pi}{3} + 2\\pi k \\mid k \\in \\mathbb{Z}\\right\\}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 14 (iii)",
+      "tema": "goniometricke_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "2\\sin^2(x) - 3\\sin(x) + 1 = 0",
+      "postup_latex": "Rozložíme na součinový tvar $(2\\sin(x) - 1)(\\sin(x) - 1) = 0$ a řešíme jednotlivé goniometrické rovnice.",
+      "vysledek_latex": "x \\in \\left\\{\\frac{5\\pi}{6} + 2\\pi k \\mid k \\in \\mathbb{Z}\\right\\} \\cup \\left\\{\\frac{\\pi}{6} + 2\\pi k \\mid k \\in \\mathbb{Z}\\right\\} \\cup \\left\\{\\frac{\\pi}{2} + 2\\pi k \\mid k \\in \\mathbb{Z}\\right\\}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 7",
+      "tema": "vyrokova_logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Výrok $A$ je sdělení, o kterém má smysl uvažovat, jestli je pravdivé, tj. $P(A) = 1$, nebo nepravdivé, tj. $P(A) = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 15 (i)",
+      "tema": "vyrokova_logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\text{Dokažte, že platí } (A \\implies B) \\iff (\\neg B \\implies \\neg A).",
+      "postup_latex": "Sestavením pravdivostní tabulky pro obě strany ekvivalence a porovnáním sloupců.",
+      "vysledek_latex": "Pravdivostní tabulky jsou shodné."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 15 (ii)",
+      "tema": "vyrokova_logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\text{Dokažte, že platí } (A \\lor B) \\iff (\\neg A \\implies B).",
+      "postup_latex": "Sestavením pravdivostní tabulky.",
+      "vysledek_latex": "Pravdivostní tabulky jsou shodné."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 15 (iii)",
+      "tema": "vyrokova_logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\text{Dokažte, že platí } (A \\land B) \\iff \\neg(A \\implies \\neg B).",
+      "postup_latex": "Sestavením pravdivostní tabulky.",
+      "vysledek_latex": "Pravdivostní tabulky jsou shodné."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 15 (iv)",
+      "tema": "vyrokova_logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\text{Dokažte, že platí } (A \\iff B) \\iff ((A \\implies B) \\land (B \\implies A)).",
+      "postup_latex": "Sestavením pravdivostní tabulky.",
+      "vysledek_latex": "Pravdivostní tabulky jsou shodné."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 15 (v)",
+      "tema": "vyrokova_logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\text{Dokažte, že platí } \\neg(A \\implies B) \\iff A \\land \\neg B.",
+      "postup_latex": "Sestavením pravdivostní tabulky.",
+      "vysledek_latex": "Pravdivostní tabulky jsou shodné."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 15 (vi)",
+      "tema": "vyrokova_logika",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\text{Znegujte výrok: } \\text{Pokud bude hezky a budu-li mít čas, půjdu si zaběhat.}",
+      "postup_latex": "Označíme výroky $A, B, C$ a aplikujeme pravidlo pro negaci implikace.",
+      "vysledek_latex": "\\text{Jestliže bude hezky a budu mít čas, pak si nepůjdu zaběhat.}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 17",
+      "tema": "dukazy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dokažte, že $0,\\overline{999} = 1$.",
+      "postup_latex": "Označme $x = 0,\\overline{999}$. Pak $10x = 9,\\overline{999} = 9 + x$, odkud $9x = 9$, tedy $x = 1$.",
+      "vysledek_latex": "1"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 17",
+      "tema": "dukazy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dokažte, že $\\sqrt{2}$ je iracionální číslo (nelze zapsat jako podíl dvou celých čísel).",
+      "postup_latex": "Důkaz sporem. Předpokládejme, že $\\sqrt{2} = \\frac{a}{b}$ v základním tvaru. Pak $2b^2 = a^2$, odkud $a$ je sudé. Dosazením $a = 2k$ dostaneme $b^2 = 2k^2$, tedy i $b$ je sudé, což je spor s nesoudělností.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 17",
+      "tema": "dukazy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dokažte, že následující Zenónův paradox je chybný: Achilles a želva...",
+      "postup_latex": "Vzdálenost, kde Achilles dožene želvu, je dána součtem $x = 10 + 1 + \\frac{1}{10} + \\frac{1}{100} + \\dots = \\frac{100}{9}$. Chyba v argumentaci spočívá v předpokladu, že nekonečný součet členů musí být nekonečný.",
+      "vysledek_latex": "x \\approx 11,\\overline{11}}$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 17",
+      "tema": "dukazy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dokažte, že pro všechna sudá $a \\in \\mathbb{N}$ a lichá $b \\in \\mathbb{N}$ platí $a \\cdot b$ je liché číslo.",
+      "postup_latex": "Položme $a = 2k$ a $b = 2k+1$ ($k \\in \\mathbb{N}$). Pak $a \\cdot b = (2k)(2k+1) = 4k^2 + 2k = 2(2k^2 + k)$, což je sudé číslo.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 18",
+      "tema": "matematicka_indukce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dokažte, že $\\forall n \\in \\mathbb{N}$ platí, že $\\sum_{j=1}^{n} j = \\frac{n(n+1)}{2}$.",
+      "postup_latex": "1. Pro $n=2$ platí $1+2 = \\frac{2(3)}{2} = 3$. 2. Předpoklad pro $n$. 3. Pro $n+1$ rozepsáním levé strany: $\\sum_{j=1}^{n+1} j = (n+1) + \\frac{n(n+1)}{2} = \\frac{(n+1)(n+2)}{2}$.",
+      "vysledek_latex": "\\frac{n(n+1)}{2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 19",
+      "tema": "matematicka_indukce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dokažte, že $\\sum_{j=1}^{n} j^2 = \\frac{n(n+1)(2n+1)}{6}$.",
+      "postup_latex": "Indukcí přes $n$. Pro $n=2$ platí $1+4 = 5 = \\frac{2(3)(5)}{6}$. Krok pro $n+1$ ukázán úpravou obou stran na $\\frac{2n^3+9n^2+13n+6}{6}$.",
+      "vysledek_latex": "\\frac{n(n+1)(2n+1)}{6}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 8",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Množina $A$ je soubor různých objektů takových, že ani jeden z nich není množina $A$ samotná.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 9",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A$ a $B$ jsou nějaké množiny. Množinu všech prvků, které jsou obsaženy buď v množině $A$ nebo v množině $B$ nebo v obou množinách, nazýváme sjednocením množin $A$ a $B$, které značíme $A \\cup B = \\{x \\mid x \\in A \\lor x \\in B\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 10",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A$ a $B$ jsou nějaké množiny. Množinu všech prvků, které jsou obsaženy jak v množině $A$ tak i v množině $B$, nazýváme průnikem množin $A$ a $B$, který značíme $A \\cap B = \\{x \\mid x \\in A \\land x \\in B\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 11",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A$ a $B$ jsou nějaké množiny. Množinu všech prvků, které jsou obsaženy v množině $A$, ale nejsou obsaženy v množině $B$, nazýváme rozdílem množin $A$ a $B$, který značíme $A \\setminus B = \\{x \\mid x \\in A \\land x \\notin B\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 12",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A$ a $B$ jsou nějaké množiny. Množinu $A$ nazýváme podmnožinou množiny $B$, jestliže platí $A \\subseteq B = \\{x \\mid x \\in A \\Rightarrow x \\in B\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 13",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A$ a $B$ jsou nějaké množiny. Množina $A$ je rovna množině $B$, jestliže platí $A \\subseteq B \\land B \\subseteq A$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 20",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A = \\{1,2,3,4,5\\}$ a $B = \\{4,5,6,7\\}$. Vyjádřete $A \\cup B$, $A \\cap B$, $A \\setminus B$, $B \\setminus A$, $|A|$ a $|B|$.",
+      "postup_latex": null,
+      "vysledek_latex": "A \\cup B = \\{1,2,3,4,5,6,7\\}, A \\cap B = \\{4,5\\}, A \\setminus B = \\{1,2,3\\}, B \\setminus A = \\{6,7\\}, |A| = 5, |B| = 4"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 14",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Potenční množinu nebo také množinu všech podmnožin, množiny $A$, budeme značit symbolem $\\mathcal{P}(A)$ nebo také $2^A$ resp. $2^{|A|}vat$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 21",
+      "tema": "mnoziny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete kolik prvků má potenční množina množiny $A = \\{1,2,3\\}$ a příslušnou potenční množinu vypište.",
+      "postup_latex": "Počet prvků je $2^{|A|} = 2^3 = 8$.",
+      "vysledek_latex": "\\{\\emptyset, \\{1\\}, \\{2\\}, \\{3\\}, \\{1,2\\}, \\{1,3\\}, \\{2,3\\}, \\{1,2,3\\}\\}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 15",
+      "tema": "scitani_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A, B \\in \\mathbb{C}^{m,n}$, kde $m, n \\in \\mathbb{N}$ jsou matice. Pak jejich součet a rozdíl označme $C_1 = A + B$ a $C_2 = A - B$ a pro matice $C_1$ a $C_2$ platí $$[C_1]_{ij} := [A]_{ij} + [B]_{ij},$$ $$[C_2]_{ij} := [A]_{ij} - [B]_{ij},$$ pro všechna $i \\in \\{1,2,3,4,...,m\\}$ a $j \\in \\{1,2,3,4,...,n\\}$, kde zápisem $[A]_{ij}$ máme na mysli prvek v matici $A$, který se nachází na $i$-tém řádku a $j$-tém sloupci.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 22",
+      "tema": "scitani_a_odcitani_matic",
+      "metodicky_pokyn": "Vypočtěte A+B, A-B, B+A a B-A.",
+      "obsah_latex": "Mějme matice $A = \\begin{pmatrix} 1 & 0 \\\\ 5 & -6 \\\\ 2 & 8 \\\\ 0 & -1 \\end{pmatrix}$ a $B = \\begin{pmatrix} 6 & 3 \\\\ 5 & 0 \\\\ 1 & 1 \\\\ -9 & 3 \\end{pmatrix}$. Vypočtěte $A+B$, $A-B$, $B+A$ a $B-A$.",
+      "postup_latex": "Postupujeme přesně tak, jak jsme jednotlivé operace definovali v definici.",
+      "vysledek_latex": "A+B = \\begin{pmatrix} 7 & 3 \\\\ 10 & -6 \\\\ 3 & 9 \\\\ -9 & 2 \\end{pmatrix}, A-B = \\begin{pmatrix} -5 & -3 \\\\ 0 & -6 \\\\ 1 & 7 \\\\ 9 & -4 \\end{pmatrix}, B+A = \\begin{pmatrix} 7 & 3 \\\\ 10 & -6 \\\\ 3 & 9 \\\\ -9 & 2 \\end{pmatrix}, B-A = \\begin{pmatrix} 5 & 3 \\\\ 0 & 6 \\\\ -1 & -7 \\\\ -9 & 4 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 16",
+      "tema": "transpozice_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,n}$, pak transpozici matice $A$ značíme jako $A^T$ a platí $[A^T]_{ji} := [A]_{ij}$ pro všechna $i \\in \\{1, 2, 3, \\dots, m\\}$ a pro všechna $j \\in \\{1, 2, 3, \\dots, n\\}$. Z této formule automaticky plyne, že $A^T \\in \\mathbb{C}^{n,m}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 23",
+      "tema": "transponovana_matice",
+      "metodicky_pokyn": "Vypočtěte A^T, B^T, (A+B)^T a (A-B)^T.",
+      "obsah_latex": "Vypočtěte $A^T$, $B^T$, $(A+B)^T$ a $(A-B)^T$, kde $A = \\begin{pmatrix} 1 & 2 & -3 \\\\ 5 & 0 & 2 \\\\ 1 & -1 & 1 \\end{pmatrix}$, $B = \\begin{pmatrix} 3 & -1 & 2 \\\\ 4 & 2 & 5 \\\\ 2 & 0 & 3 \\end{pmatrix}$.",
+      "postup_latex": "Můžeme postupovat podle exaktní definice nebo podle jejího slovního překladu.",
+      "vysledek_latex": "A^T = \\begin{pmatrix} 1 & 5 & 1 \\\\ 2 & 0 & -1 \\\\ -3 & 2 & 1 \\end{pmatrix}, B^T = \\begin{pmatrix} 3 & 4 & 2 \\\\ -1 & 2 & 0 \\\\ 2 & 5 & 3 \\end{pmatrix}, (A+B)^T = \\begin{pmatrix} 4 & 9 & 3 \\\\ 1 & 2 & -2 \\\\ -1 & 7 & 4 \\end{pmatrix}, (A-B)^T = \\begin{pmatrix} -2 & 1 & -1 \\\\ 3 & -2 & -1 \\\\ -5 & -3 & -2 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 9",
+      "tema": "distributivita_transpozice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A, B \\in \\mathbb{C}^{m,n}$, kde $m, n \\in \\mathbb{N}$. Pak platí $A^T \\pm B^T = (A \\pm B)^T$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 17",
+      "tema": "nasobeni_matice_skalarem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,n}$, kde $m, n \\in \\mathbb{N}$ a dále nechť $d \\in \\mathbb{C}$. Pak platí $d \\cdot A = B$, kde jednotlivé složky matice $B$ definujeme jako $[B]_{ij} := d \\cdot [A]_{ij}$ pro všechna $i \\in \\{1, 2, 3, \\dots, m\\}$ a pro všechna $j \\in \\{1, 2, 3, \\dots, n\\}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 24",
+      "tema": "soucin_matice_a_skalaru",
+      "metodicky_pokyn": "Vypočtěte d * A.",
+      "obsah_latex": "Vypočtěte $d \\cdot A$, kde $d = 5$ a $A = \\begin{pmatrix} 1 & 2 & -3 \\\\ 5 & 0 & 2 \\\\ 1 & -1 & 1 \\end{pmatrix}$.",
+      "postup_latex": "Přímo z definice dostáváme vynásobením každého prvku skalárem.",
+      "vysledek_latex": "d \\cdot A = \\begin{pmatrix} 5 & 10 & -15 \\\\ 25 & 0 & 10 \\\\ 5 & -5 & 5 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 18",
+      "tema": "soucin_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme matice $A \\in \\mathbb{C}^{m,p}$ a $B \\in \\mathbb{C}^{p,n}$, kde $m, n, p \\in \\mathbb{N}$. Součin matice $A$ s maticí $B$ označíme jako $D$, tzn. $D = A \\cdot B$, kde pro matici $D$ platí $D \\in \\mathbb{C}^{m,n}$. Pak platí $[D]_{ij} := \\sum_{k=1}^{p} [A]_{ik} [B]_{kj}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 25",
+      "tema": "soucin_matic",
+      "metodicky_pokyn": "Vypočtěte matici D = A * B.",
+      "obsah_latex": "Vypočtěte z Definice matici $D$, kterou definujeme jako $D = A \\cdot B$, kde $A = \\begin{pmatrix} 2 & 1 \\\\ 3 & 2 \\end{pmatrix}$ a $B = \\begin{pmatrix} 1 & 3 \\\\ 1 & 2 \\end{pmatrix}$.",
+      "postup_latex": "Vypočítáme jednotlivé prvky pomocí součtů po složkách.",
+      "vysledek_latex": "D = A \\cdot B = \\begin{pmatrix} 3 & 8 \\\\ 5 & 13 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 26",
+      "tema": "soucin_matic",
+      "metodicky_pokyn": "Vypočtěte součin matic A * B a B * A.",
+      "obsah_latex": "Vypočtěte součin matic $A \\cdot B$. Kde $A = \\begin{pmatrix} 3 & 1 & 0 \\\\ 2 & 3 & 4 \\end{pmatrix}$ a $B = \\begin{pmatrix} 2 & 0 \\\\ 3 & 4 \\\\ 0 & 1 \\end{pmatrix}$. (i) $A \\cdot B = ?$ (ii) $B \\cdot A = ?$",
+      "postup_latex": "Ověříme rozměry a provedeme násobení.",
+      "vysledek_latex": "(i) A \\cdot B = \\begin{pmatrix} 7 & 4 \\\\ 13 & 16 \\end{pmatrix}, (ii) B \\cdot A nelze provést."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 27",
+      "tema": "soucin_matic_vlastnosti",
+      "metodicky_pokyn": "Vypočtěte AB, BA, (AB)D, A(BD) a ověřte vztahy pro transpozici.",
+      "obsah_latex": "Mějme matice $A = \\begin{pmatrix} 1 & 2 & -3 \\\\ 5 & 0 & 2 \\\\ 1 & -1 & 1 \\end{pmatrix}$, $B = \\begin{pmatrix} 3 & -1 & 2 \\\\ 4 & 2 & 5 \\\\ 2 & 0 & 3 \\end{pmatrix}$, $D = \\begin{pmatrix} 2 & 0 & 1 \\\\ -1 & 0 & 1 \\\\ 3 & 1 & 0 \\end{pmatrix}$. Vypočtěte: (i) $AB$ (ii) $BA$ (iii) $(AB)D$ (iv) $A(BD)$ (v) $(\\alpha A)^T = \\alpha A^T$ pro $\\alpha = 2$ (vi) $(AB)^T = B^T A^T$.",
+      "postup_latex": "Postupně aplikujeme maticové násobení a transpozici.",
+      "vysledek_latex": "AB = \\begin{pmatrix} 5 & 3 & 3 \\\\ 19 & -5 & 16 \\\\ 1 & -3 & 0 \\end{pmatrix}, BA = \\begin{pmatrix} 0 & 4 & -9 \\\\ 19 & 3 & -3 \\\\ 5 & 1 & -3 \\end{pmatrix}, (AB)D = \\begin{pmatrix} 16 & 3 & 8 \\\\ 91 & 16 & 14 \\\\ 5 & 0 & -2 \\end{pmatrix}, A(BD) = \\begin{pmatrix} 16 & 3 & 8 \\\\ 91 & 16 & 14 \\\\ 5 & 0 & -2 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 10",
+      "tema": "vlastnosti_soucinu_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť mají matice $A, B$ a $D$ takové rozměry, aby měly součiny ve formulích níže smysl a dále nechť $\\alpha$ je skalár. Pak platí (i) $(AB)D = A(BD)$, (ii) $(\\alpha A)^T = \\alpha A^T$, (iii) $(AB)^T = B^T A^T$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 11",
+      "tema": "vlastnosti_soucinu_matic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť mají matice $A, B$ a $D$ takové rozměry, aby měly součiny ve formulích níže smysl a dále nechť $\\alpha$ je skalár. Pak platí (i) $IA = AI = A$, (ii) $AB \\neq BA$, (iii) $A(B \\pm D) = AB \\pm AD$, (iv) $A(\\alpha B) = (\\alpha A)B = \\alpha(AB)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 19",
+      "tema": "schodovity_tvar_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Matice $A \\in \\mathbb{C}^{m,n}$ je ve schodovitém tvaru, jestliže platí následující podmínky: (i) Existuje $r \\in \\mathbb{N}$, kde $0 \\le r \\le m$, takové, že prvních $r$ řádků je nenulových a ostatních $m-r$ řádků je nulových. (ii) Pro každý první nenulový prvek na $i$-tém řádku (pivot) označme jeho sloupec jako $j_i$. Pak pro každý $i$-tý a $i+1$-ní nenulový řádek platí $j_1 < j_2 < \\dots < j_r$. (iii) Pro každý pivot platí, že všechny prvky pod ním jsou nulové.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 20",
+      "tema": "ekvivalentni_radkove_upravy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Ekvivalentní řádkové úpravy (EŘÚ) v matici jsou úpravy: (i) Záměna pořadí dvou řádků. (ii) Vynásobení řádku nenulovým číslem. (iii) K jednomu řádku přičteme libovolný násobek jiného řádku. (iv) Nulové řádky/sloupce můžeme ignorovat/škrtnout/zapomenout.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Návod 5",
+      "tema": "schodovity_tvar_matice",
+      "metodicky_pokyn": "Upravte matici na schodovitý tvar pomocí EŘÚ",
+      "obsah_latex": "Mějme nějakou matici $A \\in \\mathbb{C}^{m,n}$. Pak tuto matici pomocí EŘÚ dostaneme do schodovitého tvaru aplikací následujících kroků: (i) Prohození řádků tak, aby na pozici $a_{11}$ byl nenulový prvek, následné vynulování prvků v prvním sloupci pod pivotem pomocí EŘÚ. (ii) Odhlédnutí od prvního řádku a sloupce a opakování postupu pro druhý řádek a sloupec. (iii) Opakováním kroků (i) a (ii) dostaneme matici do schodovitého tvaru.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 28",
+      "tema": "schodovity_tvar_matice",
+      "metodicky_pokyn": "Upravte příslušné matice na schodovitý tvar a určete počet hlavních sloupců",
+      "obsah_latex": "Upravte matice na schodovitý tvar a určete počet hlavních sloupců: (i) $\\begin{pmatrix} 4 & 1 & 3 \\\\ 3 & 3 & 6 \\\\ 2 & 5 & 9 \\end{pmatrix}$, (ii) $\\begin{pmatrix} 1 & 2 & 5 \\\\ 3 & 2 & 3 \\\\ 2 & 1 & 2 \\end{pmatrix}$, (iii) $\\begin{pmatrix} 6 & 2 & 4 \\\\ 3 & 3 & 2 \\\\ 1 & 4 & -6 \\end{pmatrix}$.",
+      "postup_latex": null,
+      "vysledek_latex": "(i) $\\begin{pmatrix} 4 & 1 & 3 \\\\ 0 & \\frac{9}{4} & \\frac{15}{4} \\end{pmatrix}$, 2 hlavní sloupce, 1 vedlejší. (ii) $\\begin{pmatrix} 1 & 2 & 5 \\\\ 0 & 4 & 9 \\\\ 0 & 0 & 1 \\end{pmatrix}$, 3 hlavní sloupce, 0 vedlejších. (iii) $\\begin{pmatrix} 1 & 4 & -6 \\\\ 0 & -9 & -16 \\\\ 0 & 0 & \\frac{32}{9} \\end{pmatrix}$, 3 hlavní sloupce, 0 vedlejších."
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 21",
+      "tema": "linearni_nezavislost_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme $m$-rozměrné vektory $a_1, a_2, \\dots, a_n$. Tyto vektory nazýváme lineárně závislé, jestliže $\\exists \\beta_1, \\beta_2, \\dots, \\beta_n \\in \\mathbb{R}$ takové, že platí $\\beta_1 a_1 + \\beta_2 a_2 + \\dots + \\beta_n a_n = 0$, kde navíc $\\exists i \\in \\{1, 2, \\dots, n\\}$ takové, že $\\beta_i \\neq 0$. V opačném případě jsou vektory lineárně nezávislé.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 29",
+      "tema": "linearni_nezavislost_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete, zda jsou zadané vektory lineárně závislé nebo nezávislé: (i) $x = \\begin{pmatrix} 2 \\\\ -1 \\\\ 3 \\end{pmatrix}, y = \\begin{pmatrix} 1 \\\\ 0 \\\\ 4 \\end{pmatrix}, z = \\begin{pmatrix} 1 \\\\ 2 \\\\ -1 \\\\ -3 \\end{pmatrix}$, (ii) $x = \\begin{pmatrix} 1 \\\\ 0 \\\\ 0 \\end{pmatrix}, y = \\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}, z = \\begin{pmatrix} 0 \\\\ 0 \\\\ 1 \\end{pmatrix}$.",
+      "postup_latex": null,
+      "vysledek_latex": "(i) Vektory jsou lineárně závislé. (ii) Vektory jsou lineárně nezávislé."
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 22",
+      "tema": "hodnost_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,n}$ je matice. Pak hodnost této matice je maximální počet lineárně nezávislých řádků. Značíme $\\text{rank}(A)$, $r(A)$, $h(A)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Návod 7",
+      "tema": "overeni_linearni_nezavislosti",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme $m$-rozměrné sloupcové vektory $a_1, \\dots, a_n$. (i) Vektory poskládáme do matice $A$ ($m$ řádků, $n$ sloupců). (ii) Pomocí EŘÚ převedeme matici do schodovitého tvaru. (iii) Určíme počet hlavních sloupců (hodnost matice). (iv) Pokud je hodnost stejná jako počet vektorů, jsou lineárně nezávislé, jinak závislé.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 30",
+      "tema": "linearni_nezavislost_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "U vektorů $x, y, z$ určete závislost a počet lineárně nezávislých vektorů: (i) $x = \\begin{pmatrix} 1 \\\\ 3 \\\\ 2 \\end{pmatrix}, y = \\begin{pmatrix} 1 \\\\ 3 \\\\ 5 \\end{pmatrix}, z = \\begin{pmatrix} 3 \\\\ 6 \\\\ 9 \\end{pmatrix}$, (ii) $x = \\begin{pmatrix} 1 \\\\ 2 \\\\ -2 \\\\ 3 \\end{pmatrix}, y = \\begin{pmatrix} 2 \\\\ 1 \\\\ 6 \\\\ 0 \\end{pmatrix}, z = \\begin{pmatrix} 2 \\\\ -2 \\\\ 4 \\\\ -3 \\end{pmatrix}$.",
+      "postup_latex": null,
+      "vysledek_latex": "(i) $\\text{rank}(A) = 2$, vektory jsou lineárně závislé, maximálně 2 nezávislé. (ii) $\\text{rank}(A) = 3$, vektory jsou lineárně nezávislé."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 31",
+      "tema": "hodnost_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete hodnost matice $A$ a lineární závislost jejích sloupců pro $A = \\begin{pmatrix} 7 & 3 & 1 & 2 \\\\ 3 & 3 & 2 & 3 \\\\ 0 & 5 & 6 & 4 \\\\ 2 & 2 & 6 & 2 \\end{pmatrix}$.",
+      "postup_latex": null,
+      "vysledek_latex": "Matice má hodnost $\\text{rank}(A) = 4$, 4 hlavní sloupce, sloupcové i řádkové vektory jsou lineárně nezávislé."
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 23",
+      "tema": "regularni_singularni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je čtvercová matice. Matici $A$ nazýváme regulární, jestliže $\\text{rank}(A) = m$ (má plnou hodnost). Pokud matice není regulární, pak je singulární.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 32",
+      "tema": "regularni_singularni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozhodněte, zda jsou matice regulární/singulární a určete jejich hodnost: (i) $A = \\begin{pmatrix} 2 & 3 & 1 \\\\ 1 & 4 & 0 \\\\ -3 & 2 & 1 \\end{pmatrix}$, (ii) $A = \\begin{pmatrix} 2 & 3 & 1 \\\\ 3 & -1 & 0 \\end{pmatrix}$, (iii) $A = \\begin{pmatrix} -5 & 1 \\\\ 2 & 1 \\\\ 3 & 4 \\end{pmatrix}$, (iv) $A = \\begin{pmatrix} 1 & 4 & 2 \\\\ 2 & 3 & 1 \\\\ 2 & 8 & 4 \\end{pmatrix}$.",
+      "postup_latex": null,
+      "vysledek_latex": "(i) $\\text{rank}(A) = 3$, regulární. (ii) Není čtvercová, singulární. (iii) Není čtvercová, singulární. (iv) $\\text{rank}(A) = 2$, singulární."
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Návod 8",
+      "tema": "gaussova_eliminacni_metoda",
+      "metodicky_pokyn": "Řešení soustavy lineárních algebraických rovnic pomocí GEM",
+      "obsah_latex": "Pro soustavu $Ax = b$: (i) Zapište matici $A$, vektor $b$ a $x$. (ii) Zapište maticový tvar $Ax = b$. (iii) Zapište rozšířenou matici $(A|b)$. (iv) Upravte $(A|b)$ do schodovitého tvaru pomocí EŘÚ. (v) Dopočítejte jednotlivé složky řešení zpětnou substitucí.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 33",
+      "tema": "gaussova_eliminacni_metoda",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte všechna řešení soustav: (i) $2x_1 + x_2 - x_3 = 8$, $-3x_1 - x_2 + 2x_3 = -11$, $-2x_1 + x_2 + 2x_3 = -3$. (ii) $x_1 + 3x_2 - 2x_4 = 1$, $-4x_1 - 2x_2 + 5x_3 - 9x_4 = 0$, $x_1 + 3x_2 + x_4 = 0$. (iii) $x_1 + 2x_2 = 3$, $2x_1 + 4x_2 = 1$.",
+      "postup_latex": null,
+      "vysledek_latex": "(i) $x = \\begin{pmatrix} 2 & 3 & -1 \\end{pmatrix}^T$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 34",
+      "tema": "frobeniova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Uvažujme, že jsme řešili nějaké SLAR a když jsme počítali schodovitý tvar rozšířených matic příslušných soustav, obdrželi jsme následující matice. Pomocí Frobeniovy věty určete, kolik řešení by měla každá z těchto soustavy v závislosti na vzniklých rozšířených maticích ve schodovitém tvaru: (i) $\\left(\\begin{array}{ccc|c} 1 & 1 & 1 & 1 \\\\ 0 & 1 & 1 & 2 \\\\ 0 & 0 & 1 & 3 \\\\ \\end{array}\\right)$, (ii) $\\left(\\begin{array}{ccc|c} 1 & 1 & 1 & 1 \\\\ 0 & 1 & 1 & 2 \\\\ 0 & 0 & 0 & 3 \\\\ \\end{array}\\right)$, (iii) $\\left(\\begin{array}{ccc|c} 1 & 1 & 1 & 1 \\\\ 0 & 1 & 1 & 2 \\\\ 0 & 0 & 0 & 0 \\\\ \\end{array}\\right)$",
+      "postup_latex": "Pro (i): $\\operatorname{rank}(A) = 3$, $\\operatorname{rank}(A|b) = 3$, $n = 3$. Pro (ii): $\\operatorname{rank}(A) = 2$, $\\operatorname{rank}(A|b) = 3$, $n = 3$. Pro (iii): $\\operatorname{rank}(A) = 2$, $\\operatorname{rank}(A|b) = 2$, $n = 3$.",
+      "vysledek_latex": "(i) Právě jedno řešení, (ii) Nemá řešení, (iii) Nekonečně mnoho řešení."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 35",
+      "tema": "gaussova_eliminace_frobeniova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "U následujících SLAR určete počet jejich řešení pomocí Frobeniovy věty a nalezněte všechna řešení těchto soustav: (i) $x + 2z = 5$, $2x - 2y + 3z = 3$, $-x + 2y - z = 5$. (ii) $2x - 2y - z = -2$, $3x + y + 2z = 2$, $4x - y - 2z = 5$.",
+      "postup_latex": "Pro (i) rozš. matice $\\left(\\begin{array}{ccc|c} 1 & 0 & 2 & 5 \\\\ 2 & -2 & 3 & 3 \\\\ -1 & 2 & -1 & 5 \\end{array}\\right) \\sim \\left(\\begin{array}{ccc|c} 1 & 0 & 2 & 5 \\\\ 0 & -2 & -1 & -7 \\\\ 0 & 0 & 0 & 3 \\end{array}\\right)$.",
+      "vysledek_latex": "(i) Nemá řešení. (ii) Jediné řešení $\\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 3 \\\\ -2 \\end{pmatrix}$."
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Definice 24",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je regulární matice (tj. $\\operatorname{rank}(A) = m$), pak existuje k matici $A$ inverzní matice, kterou značíme $A^{-1}$, pro kterou platí $AA^{-1} = I = A^{-1}A$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 36",
+      "tema": "inverzni_matice_slar",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme soustavu lineárních algebraických rovnic $x + 2y = 5$, $x + y = 3$. Vidíme, že matice koeficientů $A$ je $A = \\begin{pmatrix} 1 & 2 \\\\ 1 & 1 \\end{pmatrix}$. Vyřešte tuto soustavu pomocí inverzní matice $A^{-1}$.",
+      "postup_latex": "$A^{-1} = \\begin{pmatrix} -1 & 2 \\\\ 1 & -1 \\end{pmatrix}$, $x = A^{-1}b = \\begin{pmatrix} -1 & 2 \\\\ 1 & -1 \\end{pmatrix} \\begin{pmatrix} 5 \\\\ 3 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}$.",
+      "vysledek_latex": "\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Fakt 18",
+      "tema": "uplna_gaussova_eliminace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je regulární matice a nechť $B \\in \\mathbb{C}^{m,n}$. Pak $A$ lze pomocí EŘÚ převést na jednotkovou matici. Pokud převedeme rozšířenou matici $(A|B)$ pomocí EŘÚ do tvaru $(I|X)$, potom platí $X = A^{-1}B$. Speciálně $(A|I) \\to \\text{EŘÚ} \\to (I|A^{-1})$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 37",
+      "tema": "uplna_gaussova_eliminace_inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Ke každé z matic nalezněte inverzní matici pomocí Úplně Gaussovy eliminace a následně proveďte zkoušku: (i) $\\begin{pmatrix} 0 & 1 & -1 \\\\ 0 & 0 & 1 \\\\ 1 & -1 & 0 \\end{pmatrix}$",
+      "postup_latex": "Úpravou matice $(A|I)$ pomocí EŘÚ získáme na levé straně jednotkovou matici a na pravé straně hledanou inverzní matici.",
+      "vysledek_latex": "A^{-1} = \\begin{pmatrix} 1 & 1 & 1 \\\\ 1 & 1 & 0 \\\\ 0 & 1 & 0 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 25",
+      "tema": "determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je čtvercová matice. Pak determinant matice $A$ značíme $\\det(A)$ nebo $|A|$ a definujeme jej jako $\\det(A) = |A| := \\sum_{\\sigma_i \\in S_m} \\text{sgn}(\\sigma_i) a_{1,\\sigma_i(1)} a_{2,\\sigma_i(2)} a_{3,\\sigma_i(3)} \\dots a_{m,\\sigma_i(m)}$, kde sumu sčítáme přes všechny permutace $\\sigma_i$, kde $i \\in \\{1,2,3,\\dots,m!\\}$, množiny $\\{1,2,\\dots,m\\}$ a $\\text{sgn}(\\sigma)$ značí znaménko permutace, tj. $+1$, resp. $-1$, pro sudou, resp. lichou permutaci.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": null,
+      "tema": "funkce_signum",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce $\\text{sgn}(x)$ je definovaná pro všechna reálná čísla $x \\in \\mathbb{R}$, konkrétně $\\text{sgn}(x) = \\begin{cases} 1, & \\text{pro } x > 0, \\\\ 0, & \\text{pro } x = 0, \\\\ -1, & \\text{pro } x < 0. \\end{cases}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 38",
+      "tema": "vypocet_determinantu_z_definice",
+      "metodicky_pokyn": "Z definice vypočtěte determinant matice A",
+      "obsah_latex": "Z definice vypočtěte determinant matice $A$, kde $A = \\begin{pmatrix} 1 & 1 & 2 \\\\ -1 & 2 & 3 \\\\ 2 & 3 & 1 \\end{pmatrix}$.",
+      "postup_latex": "\\det(A) = \\sum_{\\sigma_i \\in S_3} \\text{sgn}(\\sigma_i) a_{1,\\sigma_i(1)} a_{2,\\sigma_i(2)} a_{3,\\sigma_i(3)} = 1 \\cdot 1 \\cdot 2 \\cdot 1 + (-1) \\cdot 1 \\cdot 3 \\cdot 3 + (-1) \\cdot 1 \\cdot (-1) \\cdot 1 + 1 \\cdot 1 \\cdot 3 \\cdot 2 + 1 \\cdot 2 \\cdot (-1) \\cdot 3 + (-1) \\cdot 2 \\cdot 2 \\cdot 2 = 2 - 9 + 1 + 6 - 6 - 8 = -14",
+      "vysledek_latex": "\\det(A) = |A| = -14"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 19",
+      "tema": "sarrusovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je čtvercová matice, kde $m \\le 3$. Pak determinant této matice je roven: (i) Pro $m = 1$, tj. $A = (a_{11})$, $\\det(A) = a_{11}$. (ii) Pro $m = 2$, tj. $A = \\begin{pmatrix} a_{11} & a_{12} \\\\ a_{21} & a_{22} \\end{pmatrix}$, $\\det(A) = a_{11}a_{22} - a_{12}a_{21}$. (iii) Pro $m = 3$, tj. $A = \\begin{pmatrix} a_{11} & a_{12} & a_{13} \\\\ a_{21} & a_{22} & a_{23} \\\\ a_{31} & a_{32} & a_{33} \\end{pmatrix}$, $\\det(A) = a_{11}a_{22}a_{33} + a_{21}a_{32}a_{13} + a_{12}a_{23}a_{31} - a_{31}a_{22}a_{13} - a_{32}a_{23}a_{11} - a_{12}a_{21}a_{33}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 39",
+      "tema": "sarrusovo_pravidlo",
+      "metodicky_pokyn": "Vypočtěte determinant následujících matic za využití Sarrusova pravidla.",
+      "obsah_latex": "Vypočtěte determinant následujících matic za využití Sarrusova pravidla: (i) $A_1 = (2)$, (ii) $A_2 = \\begin{pmatrix} 2 & 3 \\\\ 1 & 3 \\end{pmatrix}$, (iii) $A_3 = \\begin{pmatrix} 1 & 1 & 2 \\\\ -1 & 2 & 3 \\\\ 2 & 3 & 1 \\end{pmatrix}$.",
+      "postup_latex": "(i) $\\det(A_1) = 2$, (ii) $\\det(A_2) = 2 \\cdot 3 - 1 \\cdot 3 = 3$, (iii) $\\det(A_3) = 1 \\cdot 2 \\cdot 1 + 2 \\cdot 3 \\cdot (-1) + 1 \\cdot 3 \\cdot 2 - 2 \\cdot 2 \\cdot 2 - 3 \\cdot 3 \\cdot 1 - 1 \\cdot 1 \\cdot (-1) = -14$.",
+      "vysledek_latex": "\\det(A_1) = 2, \\det(A_2) = 3, \\det(A_3) = -14"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 20",
+      "tema": "obsah_trojuhelniku_determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť body $A = [a_1, a_2]$, $B = [b_1, b_2]$ a $C = [c_1, c_2]$ jsou různé body v rovině $\\mathbb{R}^2$, které tvoří trojúhelník. Pak obsah trojúhelníku $S$ tvořeného těmito vrcholy je roven $S = \\frac{1}{2} \\begin{vmatrix} a_1 & b_1 & c_1 \\\\ a_2 & b_2 & c_2 \\\\ 1 & 1 & 1 \\end{vmatrix}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 40",
+      "tema": "obsah_trojuhelniku",
+      "metodicky_pokyn": "Určete obsah trojúhelníku",
+      "obsah_latex": "Určete obsah trojúhelníku, který je tvořen body $[2,3]$, $[5,2]$ a $[6,5]$.",
+      "postup_latex": "S = \\frac{1}{2} \\begin{vmatrix} 2 & 5 & 6 \\\\ 3 & 2 & 5 \\\\ 1 & 1 & 1 \\end{vmatrix} = \\frac{1}{2} \\cdot (4 + 18 + 25 - (12 + 10 + 15)) = \\frac{1}{2} \\cdot 10 = 5",
+      "vysledek_latex": "S = 5"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 21",
+      "tema": "laplaceova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$, kde $m > 1$. Pak můžeme determinant matice $A$ počítat pomocí Rozvoje podle $i$-tého řádku, tj. $\\det(A) = \\sum_{j=1}^m a_{ij}D_{ij}$, kde $D_{ij} = (-1)^{i+j} \\det(A^{(i,j)})$ a $A^{(i,j)}$ je původní matice $A$ bez $i$-tého řádku a $j$-tého sloupce. Nebo pomocí rozvoje podle $j$-tého sloupce.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 41",
+      "tema": "laplaceova_veta",
+      "metodicky_pokyn": "Pomocí Laplaceovy věty vypočtěte determinanty.",
+      "obsah_latex": "Pomocí Laplaceovy věty vypočtěte determinanty: (i) $\\begin{vmatrix} 1 & 2 & 3 & 4 \\\\ 0 & -1 & 0 & 11 \\\\ 2 & -1 & 0 & 3 \\\\ -2 & 0 & -1 & 3 \\end{vmatrix}$, (ii) $\\begin{vmatrix} 2 & 1 & 3 & 3 \\\\ 3 & 2 & 1 & 6 \\\\ 1 & 3 & 0 & 9 \\\\ 2 & 4 & 1 & 12 \\end{vmatrix}$, (iii) $\\begin{vmatrix} 1 & 2 & 0 & -1 & 2 \\\\ -1 & 1 & 0 & 1 & 0 \\\\ 0 & 3 & 2 & 1 & -1 \\\\ 1 & 0 & -2 & 0 & 3 \\\\ 2 & -1 & 0 & 1 & 0 \\end{vmatrix}$.",
+      "postup_latex": "Aplikace rozvoje podle řádku/sloupce s nejvíce nulami.",
+      "vysledek_latex": "(i) 30, (ii) 0, (iii) 4"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 22",
+      "tema": "determinant_trojuhelnikove_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je horní/dolní trojúhelníková matice. Pak platí $\\det(A) = a_{11}a_{22}a_{33}\\dots a_{mm}$. Determinant horní/dolní trojúhelníkové matice je roven součinu prvků na diagonále.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 23",
+      "tema": "ekvivalentni_radkove_upravy_determinant",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je čtvercová matice. Při úpravě matice $A$ pomocí EŘÚ platí: (i) Vynásobení řádku/sloupce $\\alpha \\neq 0$ vydělí determinant $\\alpha$, (ii) Nulový řádek/sloupec dává determinant 0, (iii) Prohození dvou řádků/sloupců mění znaménko determinantu, (iv) Stejné dva řádky/sloupce dávají determinant 0, (v) Přičtení násobku jiného řádku/sloupce nemění determinant.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 42",
+      "tema": "vypocet_determinantu_pomoci_eru",
+      "metodicky_pokyn": "Pomocí EŘÚ vypočtěte det(A)",
+      "obsah_latex": "Pomocí EŘÚ vypočtěte $\\det(A)$, kde $A = \\begin{pmatrix} 1 & 0 & -1 & 0 & 3 \\\\ 0 & 1 & 2 & -2 & 1 \\\\ 1 & -1 & 1 & -1 & 1 \\\\ 3 & 0 & 1 & 0 & 2 \\\\ 2 & 0 & 0 & 0 & -2 \\end{pmatrix}$.",
+      "postup_latex": "Úprava na trojúhelníkový tvar pomocí EŘÚ s evidencí změn determinantu.",
+      "vysledek_latex": "\\det(A) = -54"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 24",
+      "tema": "determinant_regularni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je čtvercová matice. Pak platí, že tato matice je regulární právě tehdy, když je její determinant nenulový (resp. singulární právě tehdy, když je determinant roven nule).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 25",
+      "tema": "vlastnosti_determinantu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je regulární matice a $B \\in \\mathbb{C}^{n,n}$ čtvercová matice. Pak platí: (i) $\\det(A) = \\det(A^T)$, (ii) $\\det(AB) = \\det(A)\\det(B)$, (iii) $\\det(A^{-1}) = \\frac{1}{\\det(A)}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 26",
+      "tema": "cramerovo_pravidlo",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je regulární matice. Pak řešením soustavy $Ax = b$ je vektor $x$, jehož složky jsou dány vztahem $x_i = \\frac{\\det(B^{(i)})}{\\det(A)}$, kde $B^{(i)}$ je matice vzniklá nahrazením $i$-tého sloupce matice $A$ vektorem pravé strany $b$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 43",
+      "tema": "cramerovo_pravidlo_slar",
+      "metodicky_pokyn": "Vyřešte SLAR pomocí Cramerova pravidla.",
+      "obsah_latex": "Vyřešte následující SLAR pomocí Cramerova pravidla: (i) $x + 2y - z = -5, 2x - y + z = 6, x - y - 3z = -3$. (ii) $x + 2y - 5z = 1, 2x - 2y + 3z = 2, x - 3y + 2z = 1$.",
+      "postup_latex": "Výpočet pomocí determinantu matice soustavy a matic s nahrazenými sloupci.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": null,
+      "tema": "soustavy_linearnich_rovnic",
+      "metodicky_pokyn": "Budeme postupovat přesně podle Faktu 3.4.3.",
+      "obsah_latex": "Budeme postupovat přesně podle Faktu 3.4.3. Matice $A$ a vektor pravé strany $b$ mají tvar $A = \\begin{pmatrix} 1 & 2 & -1 \\\\ 2 & -1 & 1 \\\\ 1 & -1 & 3 \\end{pmatrix}, b = \\begin{pmatrix} -5 \\\\ 6 \\\\ -3 \\end{pmatrix}$. Vypočteme determinant matice $A$: $\\det(A) = \\begin{vmatrix} 1 & 2 & -1 \\\\ 2 & -1 & 1 \\\\ 1 & -1 & 3 \\end{vmatrix} = 3+2+2-(1-1-12) = 19$.",
+      "postup_latex": "Matice $B^{(1)}$, $B^{(2)}$ a $B^{(3)}$ mají tvar $B^{(1)} = \\begin{pmatrix} -5 & 2 & -1 \\\\ 6 & -1 & 1 \\\\ -3 & -1 & -3 \\end{pmatrix}$, $B^{(2)} = \\begin{pmatrix} 1 & -5 & -1 \\\\ 2 & 6 & 1 \\\\ 1 & -3 & -3 \\end{pmatrix}$, $B^{(3)} = \\begin{pmatrix} 1 & 2 & -5 \\\\ 2 & -1 & 6 \\\\ 1 & -1 & -3 \\end{pmatrix}$. Determinanty těchto matic jsou $\\det(B^{(1)}) = 19$, $\\det(B^{(2)}) = -38$, $\\det(B^{(3)}) = 38$. Složky řešení: $x_1 = \\frac{\\det(B^{(1)})}{\\det(A)} = 1$, $x_2 = \\frac{\\det(B^{(2)})}{\\det(A)} = -2$, $x_3 = \\frac{\\det(B^{(3)})}{\\det(A)} = 2$.",
+      "vysledek_latex": "x = \\begin{pmatrix} 1 \\\\ -2 \\\\ 2 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": null,
+      "tema": "soustavy_linearnich_rovnic",
+      "metodicky_pokyn": "Budeme postupovat přesně podle Faktu 3.4.3.",
+      "obsah_latex": "Budeme postupovat přesně podle Faktu 3.4.3. Matice $A$ a vektor pravé strany $b$ mají tvar $A = \\begin{pmatrix} 1 & 2 & -5 \\\\ 2 & -2 & 3 \\\\ 1 & -3 & 2 \\end{pmatrix}, b = \\begin{pmatrix} 1 \\\\ 2 \\\\ 1 \\end{pmatrix}$. Vypočteme determinant matice $A$: $\\det(A) = \\begin{vmatrix} 1 & 2 & -5 \\\\ 2 & -2 & 3 \\\\ 1 & -3 & 2 \\end{vmatrix} = -4+30+6-(10-9+8) = 23$.",
+      "postup_latex": "Matice $B^{(1)}$, $B^{(2)}$ a $B^{(3)}$ mají tvar $B^{(1)} = \\begin{pmatrix} 1 & 2 & -5 \\\\ 2 & -2 & 3 \\\\ 1 & -3 & 2 \\end{pmatrix}$, $B^{(2)} = \\begin{pmatrix} 1 & 1 & -5 \\\\ 2 & 2 & 3 \\\\ 1 & 1 & 2 \\end{pmatrix}$, $B^{(3)} = \\begin{pmatrix} 1 & 2 & 1 \\\\ 2 & -2 & 2 \\\\ 1 & -3 & 1 \\end{pmatrix}$. Determinanty: $\\det(B^{(1)}) = 23$, $\\det(B^{(2)}) = 0$, $\\det(B^{(3)}) = 0$. Složky řešení: $x_1 = 1, x_2 = 0, x_3 = 0$.",
+      "vysledek_latex": "x = \\begin{pmatrix} 1 \\\\ 0 \\\\ 0 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 26",
+      "tema": "adjungovana_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je čtvercová matice, pak adjungovanou matici k matici $A$ značíme jako $A^{\\text{adj}}$ a definujeme ji jako $[A^{\\text{adj}}]_{ji} := D_{ij} = (-1)^{i+j} \\det(A^{(i,j)})$, kde matice $A^{(i,j)}$ je matice $A$ ve které vynecháme $i$-tý řádek a $j$-tý sloupec a matice $D$ složená z prvků $D_{ij}$ nazýváme algebraický doplněk k matici $A$. Platí tedy $(A^{\\text{adj}})^T = D$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 27",
+      "tema": "adjungovana_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $A \\in \\mathbb{C}^{m,m}$ je čtvercová matice. Pak platí (i) $(\\det(A))I = A^{\\text{adj}}A$, (ii) jestliže je $A$ regulární, pak platí $A^{-1} = \\frac{1}{\\det(A)} A^{\\text{adj}}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 44",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": "Vypočtěte inverzní matici k matici A pomocí matice adjungované",
+      "obsah_latex": "Vypočtěte inverzní matici k matici $A$ pomocí matice adjungované a ověřte správnost výpočtu potvrzením platnosti formule $AA^{-1} = I = A^{-1}A$. Kde $A = \\begin{pmatrix} 1 & -1 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 1 & -1 \\end{pmatrix}$.",
+      "postup_latex": "Určíme $\\det(A) = -2$. Spočítáme jednotlivé složky $A^{\\text{adj}}$ pomocí algebraických doplňků. Získáme $A^{\\text{adj}} = \\begin{pmatrix} -2 & -1 & 0 \\\\ 0 & -1 & 0 \\\\ 0 & -1 & 2 \\end{pmatrix}$.",
+      "vysledek_latex": "A^{-1} = \\begin{pmatrix} 1 & \\frac{1}{2} & 0 \\\\ 0 & \\frac{1}{2} & 0 \\\\ 0 & \\frac{1}{2} & -1 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 45",
+      "tema": "soustavy_linearnich_rovnic",
+      "metodicky_pokyn": "Vyřešte soustavu pomocí inverzní matice",
+      "obsah_latex": "Vyřešte následující soustavu lineárních algebraických rovnic pomocí inverzní matice, kde inverzní matici spočítáte pomocí UGEM a pomocí adjungované matice a dále ověřte správnost výsledku pomocí GEM: $x_1 + x_3 = 2$, $x_2 + x_3 = 1$, $x_1 + x_2 + x_3 = 3$. Matice soustavy $A = \\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 1 \\\\ 1 & 1 & 1 \\end{pmatrix}, b = \\begin{pmatrix} 2 \\\\ 1 \\\\ 3 \\end{pmatrix}$.",
+      "postup_latex": "Nalezneme $A^{-1}$ pomocí UGEM nebo adjungované matice, $A^{-1} = \\begin{pmatrix} 0 & -1 & 1 \\\\ -1 & 0 & 1 \\\\ 1 & 1 & -1 \\end{pmatrix}$. Poté spočítáme $x = A^{-1}b$.",
+      "vysledek_latex": "x = \\begin{pmatrix} 2 \\\\ 1 \\\\ 0 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 46",
+      "tema": "maticove_rovnice",
+      "metodicky_pokyn": "Nalezněte matici X transformací na SLAR",
+      "obsah_latex": "Nalezněte matici $X$, která je řešením rovnice $\\begin{pmatrix} 1 & 1 \\\\ 3 & 2 \\end{pmatrix} X = \\begin{pmatrix} 3 & -2 \\\\ 2 & 1 \\end{pmatrix}$.",
+      "postup_latex": "Rozepíšeme rovnici na soustavy lineárních rovnic nebo použijeme rozšířenou matici $\\begin{pmatrix} 1 & 1 & | & 3 & -2 \\\\ 3 & 2 & | & 2 & 1 \\end{pmatrix}$ a upravíme na schodovitý tvar.",
+      "vysledek_latex": "X = \\begin{pmatrix} -4 & 5 \\\\ 7 & -7 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 47",
+      "tema": "maticove_rovnice",
+      "metodicky_pokyn": "Nalezněte matici X pomocí inverzní matice",
+      "obsah_latex": "Nalezněte matici $X$, která je řešením rovnice $\\begin{pmatrix} 1 & 1 \\\\ 3 & 2 \\end{pmatrix} X = \\begin{pmatrix} 3 & -2 \\\\ 2 & 1 \\end{pmatrix}$.",
+      "postup_latex": "Spočítáme $A^{-1} = \\begin{pmatrix} -2 & 1 \\\\ 3 & -1 \\end{pmatrix}$ a vynásobíme maticí $B$.",
+      "vysledek_latex": "X = \\begin{pmatrix} -4 & 5 \\\\ 7 & -7 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 48",
+      "tema": "maticove_rovnice",
+      "metodicky_pokyn": "Upravte maticové rovnice na základní tvar",
+      "obsah_latex": "Vyřešte následující maticové rovnice (známe všechny matice, kromě matice $X$, předpokládejme, že jsou všechny matice regulární): (i) $B+AX-D = O$, (ii) $AB-XD = E$, (iii) $A+B-D+EXF = G+H$, (iv) $\\begin{pmatrix} 3 & -2 \\\\ 2 & -1 \\end{pmatrix} X + \\begin{pmatrix} 1 & -1 \\\\ 2 & 3 \\end{pmatrix} = \\begin{pmatrix} 1 & 2 \\\\ 3 & -1 \\end{pmatrix}$.",
+      "postup_latex": "Úpravami převedeme na tvar $AX = B$ nebo $XD = P$ apod. Pro (iv) dostaneme $X = A^{-1}B$.",
+      "vysledek_latex": "X = \\begin{pmatrix} 2 & -11 \\\\ 3 & -18 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 49",
+      "tema": "linearni_algebra",
+      "metodicky_pokyn": "Příklad shrnující celou lineární algebru",
+      "obsah_latex": "Uvažujme soustavu lineárních algebraických rovnic $3x+2y-z=8$, $-x+3y+2z=3$, $2x-y+4z=-4$, kde $b = \\begin{pmatrix} 8 \\\\ 3 \\\\ -4 \\end{pmatrix}, A = \\begin{pmatrix} 3 & 2 & -1 \\\\ -1 & 3 & 2 \\\\ 2 & -1 & 4 \\end{pmatrix}$. Splňte úkoly: (i) Nalezněte hodnost matice A, (ii) Rozhodněte o lineární ne/závislosti vektorů, (iii) Určete zda je matice A regulární/singulární, (iv) Na základě Frobeniovy věty rozhodněte o počtu řešení soustavy, (v) Nalezněte inverzní matici, (vi) Určete determinant matice A, (vii) Nalezněte všechna řešení soustavy.",
+      "postup_latex": "Ekvivalentními úpravami matice $A$ zjistíme hodnost $rank(A) = 3$. Vektory jsou lineárně nezávislé, matice je regulární. Soustava má právě jedno řešení.",
+      "vysledek_latex": "A^{-1} = \\frac{1}{63}\\begin{pmatrix} 14 & -7 & 7 \\\\ 8 & 14 & -5 \\\\ -5 & 7 & 11 \\end{pmatrix}, \\det(A) = 63"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad (vii)(a)",
+      "tema": "soustavy_linearnich_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte všechna řešení soustavy pomocí Gaussovy eliminace: \\begin{pmatrix} 3 & 2 & -1 & | & 8 \\\\ -1 & 3 & 2 & | & 3 \\\\ 2 & -1 & 4 & | & -4 \\end{pmatrix}",
+      "postup_latex": "Úpravou matice na trojúhelníkový tvar dostaneme \\begin{pmatrix} 3 & 2 & -1 & | & 8 \\\\ 0 & \\frac{11}{3} & \\frac{5}{3} & | & \\frac{17}{3} \\\\ 0 & 0 & \\frac{63}{11} & | & -\\frac{63}{11} \\end{pmatrix} \\Rightarrow z = -1 \\Rightarrow y = 2 \\Rightarrow x = 1.",
+      "vysledek_latex": "\\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 2 \\\\ -1 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Cvičení 14 (1)",
+      "tema": "operace_s_maticemi",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte AB, kde $A = \\begin{pmatrix} 2 & -3 & 5 \\\\ 1 & 4 & 2 \\end{pmatrix}$ a $B = \\begin{pmatrix} 3 & 5 & 1 & 2 \\\\ -3 & 2 & 4 & -6 \\\\ 1 & 8 & 2 & 3 \\end{pmatrix}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Cvičení 15 (1)",
+      "tema": "linearne_nezavislost",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete, zda jsou zadané soubory vektorů lineárně závislé (LZ) nebo lineárně nezávislé (LN): $\\begin{pmatrix} 4 \\\\ 3 \\\\ 2 \\end{pmatrix}, \\begin{pmatrix} 1 \\\\ 3 \\\\ 5 \\end{pmatrix}, \\begin{pmatrix} 3 \\\\ 6 \\\\ 9 \\end{pmatrix}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Cvičení 16 (1)",
+      "tema": "hodnost_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete hodnost následující matice a rozhodněte, zda je daná matice regulární nebo singulární: $A = \\begin{pmatrix} 4 & 8 & 18 & 7 \\\\ 0 & 4 & 10 & 1 \\\\ 2 & 12 & 17 & 3 \\\\ 10 & 18 & 40 & 17 \\end{pmatrix}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Cvičení 17 (1)",
+      "tema": "soustavy_linearnich_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte obecné řešení soustavy lineárních algebraických rovnic: \\begin{align*} 2x_1 - 3x_2 + 2x_3 &= 1 \\\\ x_1 - 2x_2 + x_3 &= 0 \\\\ x_1 - 9x_2 + 5x_3 &= 1 \\end{align*}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Cvičení 18 (1)",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte inverzní matici k matici $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 1 \\end{pmatrix}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Cvičení 19 (1)",
+      "tema": "determinanty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte determinant: $|A| = \\begin{vmatrix} 1 & 3 \\\\ 6 & 2 \\end{vmatrix}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "maticove_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "X = 3A - 4B, \\text{ kde } A = \\begin{pmatrix} 4 & -2 \\\\ 1 & -7 \\end{pmatrix}, \\, B = \\begin{pmatrix} -1 & 2 \\\\ 6 & -5 \\end{pmatrix}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "maticove_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "2X + 4A = 3BA, \\text{ kde } A = \\begin{pmatrix} 0 & -1 \\\\ 2 & 1 \\end{pmatrix}, \\, B = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\text{určete vektor } x = 2a - 3b - c, \\text{ kde } a = \\begin{pmatrix} 3 \\\\ 5 \\\\ -2 \\\\ 0 \\end{pmatrix}, \\, b = \\begin{pmatrix} -1 \\\\ 7 \\\\ 13 \\\\ -3 \\end{pmatrix}, \\, c = \\begin{pmatrix} 1 \\\\ 0 \\\\ -2 \\\\ 3 \\end{pmatrix}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "\\text{rozhodněte o lineární ne/závislosti vektorů } a = \\begin{pmatrix} 2 \\\\ 3 \\\\ 6 \\end{pmatrix}, \\, b = \\begin{pmatrix} 1 \\\\ 5 \\\\ 2 \\end{pmatrix}, \\, c = \\begin{pmatrix} 1 \\\\ 0 \\\\ 3 \\end{pmatrix}",
+      "postup_latex": null,
+      "vysledek_latex": "LZ"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "soustavy_linearnich_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Soustava lineárních rovnic (1)",
+      "postup_latex": null,
+      "vysledek_latex": "$$ \\begin{pmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ 1 \\\\ 2 \\end{pmatrix} $$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "soustavy_linearnich_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Soustava lineárních rovnic (2)",
+      "postup_latex": null,
+      "vysledek_latex": "$$ \\begin{pmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{pmatrix} = \\begin{pmatrix} \\frac{1}{3} \\\\ \\frac{1}{3} \\\\ -\\frac{1}{3} \\end{pmatrix} $$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Inverzní matice (1)",
+      "postup_latex": null,
+      "vysledek_latex": "$$ A^{-1} = \\frac{1}{5} \\begin{pmatrix} -1 & 2 \\\\ 3 & -1 \\end{pmatrix} $$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "inverzni_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Inverzní matice (2)",
+      "postup_latex": null,
+      "vysledek_latex": "$$ A^{-1} = \\frac{1}{13} \\begin{pmatrix} -4 & 3 \\\\ 7 & -2 \\end{pmatrix} $$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "determinanty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Determinant (1)",
+      "postup_latex": null,
+      "vysledek_latex": "$$ |A| = -16 $$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "determinanty",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Determinant (2)",
+      "postup_latex": null,
+      "vysledek_latex": "$$ |A| = 0 $$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "maticove_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Maticová rovnice (1)",
+      "postup_latex": null,
+      "vysledek_latex": "$$ X = \\begin{pmatrix} 16 & -14 \\\\ -21 & -1 \\end{pmatrix} $$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "maticove_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Maticová rovnice (2)",
+      "postup_latex": null,
+      "vysledek_latex": "$$ X = \\begin{pmatrix} 6 & \\frac{7}{2} \\\\ 8 & -\\frac{1}{2} \\end{pmatrix} $$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(1)",
+      "tema": "linearni_algebra_mix",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Lineární algebra mix (1)",
+      "postup_latex": null,
+      "vysledek_latex": "$$ x = \\begin{pmatrix} 8 \\\\ -11 \\\\ -41 \\\\ 6 \\end{pmatrix} $$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(2)",
+      "tema": "linearni_algebra_mix",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Lineární algebra mix (2)",
+      "postup_latex": null,
+      "vysledek_latex": "LN"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 27",
+      "tema": "vektory_v_rovine_a_prostoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vektory značíme malými písmeny, např. $u, v$ a někdy tyto písmena pro přehlednost doplňujeme šipkou, kterou umisťujeme na tato písmenka, např. $\\vec{u}, \\vec{v}$. Vektory reprezentujeme pomocí jejich koncových souřadnic v rovině, resp. prostoru s tím, že jejich počáteční souřadnice jsou vždy v počátku souřadné soustavy, pokud není uvedeno jinak. Vektory v rovině, tj. v $\\mathbb{R}^2$ definujeme tedy jako uspořádanou dvojici bodů $\\vec{u} = \\begin{pmatrix} u_x \\\\ u_y \\end{pmatrix}$, kde $u_x$ je koncová $x$-ová souřadnice vektoru $\\vec{u}$ a $u_y$ je koncová $y$-ová souřadnice vektoru $\\vec{u}$. Obdobně vektory v prostoru, tj. v $\\mathbb{R}^3$ definujeme jako uspořádanou trojici bodů $\\vec{v} = \\begin{pmatrix} v_x \\\\ v_y \\\\ v_z \\end{pmatrix}$, kde $v_x$ je koncová $x$-ová souřadnice vektoru $\\vec{v}$, $v_y$ je koncová $y$-ová souřadnice vektoru $\\vec{v}$ a $v_z$ je $z$-ová souřadnice vektoru $\\vec{v}$. Pro $n$-rozměrný prostor vyjadřujeme vektor jako $u = \\begin{pmatrix} u_1 \\\\ u_2 \\\\ \\vdots \\\\ u_n \\end{pmatrix}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka",
+      "tema": "zapis_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vektory můžeme zapisovat jako sloupce (sloupcové vektory) nebo jako řádky (řádkové vektory). Můžeme řádkový vektor jednoduše převést na sloupcový pomocí transpozice: $u = \\begin{pmatrix} u_1 \\\\ u_2 \\\\ \\vdots \\\\ u_n \\end{pmatrix} = \\begin{pmatrix} u_1 & u_2 & \\dots & u_n \\end{pmatrix}^T$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 28",
+      "tema": "velikost_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $u$ je vektor v rovině ($\\mathbb{R}^2$), v prostoru ($\\mathbb{R}^3$) nebo $n$-rozměrném prostoru, pak velikost tohoto vektoru značíme jako $|u|$ a definujeme ji: (i) Pro $u \\in \\mathbb{R}^2$: $|u| = \\sqrt{u_x^2 + u_y^2}$. (ii) Pro $u \\in \\mathbb{R}^3$: $|u| = \\sqrt{u_x^2 + u_y^2 + u_z^2}$. (iii) Pro $u \\in \\mathbb{R}^n$: $|u| = \\sqrt{u_1^2 + u_2^2 + \\dots + u_n^2}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 50",
+      "tema": "velikost_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme dva vektory $u$ a $v$, které jsou definovány jako $u = \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}, v = \\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix}$. Určete jejich velikost, tj. $|u| = ? = |v|$.",
+      "postup_latex": "$|u| = \\sqrt{u_x^2 + u_y^2} = \\sqrt{2^2 + 3^2} = \\sqrt{4+9} = \\sqrt{13}$, $|v| = \\sqrt{v_x^2 + v_y^2 + v_z^2} = \\sqrt{1^2 + 2^2 + 3^2} = \\sqrt{1+4+9} = \\sqrt{14}$",
+      "vysledek_latex": "|u| = \\sqrt{13}, |v| = \\sqrt{14}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 29",
+      "tema": "scitani_a_odcitani_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $u$ a $v$ jsou vektory, která mají $n \\in \\mathbb{N}$ složek. Pak vektor $w$, který definujeme jako součet, resp. rozdíl vektorů $u$ a $v$, tj. $w = u + v$, resp. $w = u - v$ má taktéž $n$ složek a platí $u = \\begin{pmatrix} u_1 \\\\ u_2 \\\\ \\vdots \\\\ u_n \\end{pmatrix}, v = \\begin{pmatrix} v_1 \\\\ v_2 \\\\ \\vdots \\\\ v_n \\end{pmatrix}, w = u \\pm v = \\begin{pmatrix} u_1 \\pm v_1 \\\\ u_2 \\pm v_2 \\\\ \\vdots \\\\ u_n \\pm v_n \\end{pmatrix}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 51",
+      "tema": "scitani_a_odcitani_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte součet $u + v$ a rozdíl $u - v$ vektorů $u$ a $v$, kde $u = \\begin{pmatrix} 1 \\\\ 2 \\\\ 1 \\end{pmatrix}, v = \\begin{pmatrix} 0 \\\\ 3 \\\\ -1 \\end{pmatrix}$.",
+      "postup_latex": "w_1 = u + v = \\begin{pmatrix} 1+0 \\\\ 2+3 \\\\ 1-1 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 5 \\\\ 0 \\end{pmatrix}, w_2 = u - v = \\begin{pmatrix} 1-0 \\\\ 2-3 \\\\ 1-(-1) \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ -1 \\\\ 2 \\end{pmatrix}",
+      "vysledek_latex": "u+v = \\begin{pmatrix} 1 \\\\ 5 \\\\ 0 \\end{pmatrix}, u-v = \\begin{pmatrix} 1 \\\\ -1 \\\\ 2 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 30",
+      "tema": "nasobeni_vektoru_skalarem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $d \\in \\mathbb{R}$ je skalár (číslo) a nechť $u \\in \\mathbb{R}^n$ je $n$-rozměrný vektor, tj. $u = \\begin{pmatrix} u_1 \\\\ u_2 \\\\ \\vdots \\\\ u_n \\end{pmatrix}$. Pak součin vektoru $u$ a skaláru $d$ je definován jako $d \\cdot u = d \\cdot \\begin{pmatrix} u_1 \\\\ u_2 \\\\ \\vdots \\\\ u_n \\end{pmatrix} = \\begin{pmatrix} d \\cdot u_1 \\\\ d \\cdot u_2 \\\\ \\vdots \\\\ d \\cdot u_n \\end{pmatrix}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 52",
+      "tema": "nasobeni_vektoru_skalarem",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $d$ je reálné číslo a $u$ je třírozměrný vektor. Určete součin $d \\cdot u$, kde $d = 5, u = \\begin{pmatrix} 2 \\\\ 3 \\\\ 5 \\end{pmatrix}$.",
+      "postup_latex": "d \\cdot u = 5 \\cdot \\begin{pmatrix} 2 \\\\ 3 \\\\ 5 \\end{pmatrix} = \\begin{pmatrix} 5 \\cdot 2 \\\\ 5 \\cdot 3 \\\\ 5 \\cdot 5 \\end{pmatrix}",
+      "vysledek_latex": "\\begin{pmatrix} 10 \\\\ 15 \\\\ 25 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 31",
+      "tema": "skalarni_soucin_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $u \\in \\mathbb{R}^n$ a $v \\in \\mathbb{R}^n$ jsou $n$-rozměrné vektory, pak jejich skalární součin značíme $u \\cdot v$ a definujeme jako $u \\cdot v = u_1 \\cdot v_1 + u_2 \\cdot v_2 + \\dots + u_n \\cdot v_n$. Dále platí $u \\cdot v = |u| \\cdot |v| \\cdot \\cos(\\alpha)$, kde $\\alpha$ je úhel, který spolu svírají vektory $u$ a $v$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 53",
+      "tema": "skalarni_soucin_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme vektory $u$ a $v$, spočtěte jejich skalární součin a určete úhel, který spolu vektory $u$ a $v$ svírají, kde $u = \\begin{pmatrix} 1 \\\\ 8 \\\\ 3 \\end{pmatrix}, v = \\begin{pmatrix} 2 \\\\ 4 \\\\ 5 \\end{pmatrix}$.",
+      "postup_latex": "u \\cdot v = 1 \\cdot 2 + 8 \\cdot 4 + 3 \\cdot 5 = 2 + 32 + 15 = 49. |u| = \\sqrt{1^2+8^2+3^2} = \\sqrt{74}, |v| = \\sqrt{2^2+4^2+5^2} = \\sqrt{45}. \\alpha = \\arccos\\left(\\frac{u \\cdot v}{|u| \\cdot |v|}\\right) = \\arccos\\left(\\frac{49}{\\sqrt{74}\\sqrt{45}}\\right)",
+      "vysledek_latex": "u \\cdot v = 49, \\alpha \\doteq 31,8969^\\circ"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 54",
+      "tema": "uhel_vektoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete úhel co svírají vektory $u$ a $v$, kde $u = \\begin{pmatrix} 3 \\\\ 0 \\end{pmatrix}, v = \\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}$.",
+      "postup_latex": "\\cos(\\alpha) = \\frac{u \\cdot v}{|u| \\cdot |v|} \\Rightarrow \\alpha = \\arccos\\left(\\frac{3 \\cdot 1 + 0 \\cdot 1}{\\sqrt{3^2+0^2}\\sqrt{1^2+1^2}}\\right) = \\arccos\\left(\\frac{3}{3\\sqrt{2}}\\right) = \\arccos\\left(\\frac{\\sqrt{2}}{2}\\right)",
+      "vysledek_latex": "\\frac{\\pi}{4} \\text{ rad} = 45^\\circ"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 32",
+      "tema": "vektorovy_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $u, v \\in \\mathbb{R}^3$ jsou vektory, které nejsou rovnoběžné a nechť $w$ je vektor, který je kolmý na tyto dva vektory. Pak vektor $w$ nazýváme vektorovým součinem vektorů $u$ a $v$: $w = u \\times v$. Navíc platí $|w| = |u||v|\\sin(\\alpha)$, kde $\\alpha$ je úhel, který svírají vektory $u$ a $v$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 55",
+      "tema": "levi_civituv_symbol",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete hodnoty Levi-Civitova symbolu: (i) $\\varepsilon_{123}$, (ii) $\\varepsilon_{213}$, (iii) $\\varepsilon_{323}$, (iv) $\\varepsilon_{321}$, (v) $\\varepsilon_{231}$, (vi) $\\varepsilon_{222}$, (vii) $\\varepsilon_{132}$.",
+      "postup_latex": "(i) základní pozice, sudá $\\Rightarrow 1$. (ii) 1 prohození, lichá $\\Rightarrow -1$. (iii) opakování $\\Rightarrow 0$. (iv) 1 prohození $\\Rightarrow -1$. (v) 2 prohození $\\Rightarrow 1$. (vi) opakování $\\Rightarrow 0$. (vii) 1 prohození $\\Rightarrow -1$.",
+      "vysledek_latex": "\\varepsilon_{123}=1, \\varepsilon_{213}=-1, \\varepsilon_{323}=0, \\varepsilon_{321}=-1, \\varepsilon_{231}=1, \\varepsilon_{222}=0, \\varepsilon_{132}=-1"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 56",
+      "tema": "vektorovy_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vektorový součin vektorů $u$ a $v$, pomocí Levi-Civitova symbolu, kde $u = \\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix}, v = \\begin{pmatrix} 2 \\\\ 2 \\\\ 1 \\end{pmatrix}$.",
+      "postup_latex": "w_1 = \\varepsilon_{123}a_2b_3 + \\varepsilon_{132}a_3b_2 = 2 \\cdot 1 - 3 \\cdot 2 = -4, w_2 = \\varepsilon_{231}a_3b_1 + \\varepsilon_{213}a_1b_3 = 6 - 1 = 5, w_3 = \\varepsilon_{321}a_2b_1 + \\varepsilon_{312}a_1b_2 = 2 - 4 = -2",
+      "vysledek_latex": "w = \\begin{pmatrix} -4 \\\\ 5 \\\\ -2 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 57",
+      "tema": "vektorovy_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte jednotlivé vektorové součiny $w = u \\times v$, kde (i) $u = \\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix}, v = \\begin{pmatrix} 2 \\\\ 2 \\\\ 1 \\end{pmatrix}$, (ii) $u = \\begin{pmatrix} 4 \\\\ -2 \\\\ 8 \\end{pmatrix}, v = \\begin{pmatrix} -9 \\\\ 4 \\\\ 6 \\end{pmatrix}$.",
+      "postup_latex": "(i) Determinant z řádků $(i, j, k)$, $(1, 2, 3)$, $(2, 2, 1)$ dá $-4i + 5j - 2k$. (ii) Determinant z řádků $(i, j, k)$, $(4, -2, 8)$, $(-9, 4, 6)$ dá $-44i - 96j - 2k$.",
+      "vysledek_latex": "(i) \\begin{pmatrix} -4 \\\\ 5 \\\\ -2 \\end{pmatrix}, (ii) \\begin{pmatrix} -44 \\\\ -96 \\\\ -2 \\end{pmatrix}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 58",
+      "tema": "obsah_rovnobezniku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete obsah rovnoběžníku, který je určen vektory $u = \\begin{pmatrix} 2 & 2 & 3 \\end{pmatrix}$ a $v = \\begin{pmatrix} 5 & 8 & 6 \\end{pmatrix}$.",
+      "postup_latex": "w = \\begin{pmatrix} 2 \\\\ 2 \\\\ 3 \\end{pmatrix} \\times \\begin{pmatrix} 5 \\\\ 8 \\\\ 6 \\end{pmatrix} = \\begin{pmatrix} -12 \\\\ 3 \\\\ 6 \\end{pmatrix}, S = |w| = \\sqrt{(-12)^2 + 3^2 + 6^2} = \\sqrt{144+9+36}",
+      "vysledek_latex": "S = 3\\sqrt{21}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 59",
+      "tema": "kolmy_vektor_a_obsah",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme vektory $u = \\begin{pmatrix} -1 & -1 & 1 \\end{pmatrix}$ a $v = \\begin{pmatrix} 3 & 0 & -2 \\end{pmatrix}$, nalezněte k těmto vektorům vektor, který je na ně kolmý a vypočtěte obsah rovnoběžníku, tvořeného těmito vektory.",
+      "postup_latex": "w = \\begin{pmatrix} -1 \\\\ -1 \\\\ 1 \\end{pmatrix} \\times \\begin{pmatrix} 3 \\\\ 0 \\\\ -2 \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ 1 \\\\ 3 \\end{pmatrix}, |w| = \\sqrt{2^2 + 1^2 + 3^2}",
+      "vysledek_latex": "w = \\begin{pmatrix} 2 \\\\ 1 \\\\ 3 \\end{pmatrix}, S = \\sqrt{14}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 33",
+      "tema": "smiseny_soucin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $u, v, w \\in \\mathbb{R}^3$ jsou vektory, pak smíšený součin těchto vektorů značíme $[u, v, w]$ a definujeme jej jako $[u, v, w] := u \\cdot (v \\times w)$ nebo pomocí determinantu $[u, v, w] = \\begin{vmatrix} u_1 & u_2 & u_3 \\\\ v_1 & v_2 & v_3 \\\\ w_1 & w_2 & w_3 \\end{vmatrix}$. Výsledkem je číslo představující objem rovnoběžnostěnu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 60",
+      "tema": "smiseny_soucin",
+      "metodicky_pokyn": "Vypočtěte pomocí smíšeného součinu objem rovnoběžnostěnu, využijte obě metody.",
+      "obsah_latex": "Vypočtěte pomocí smíšeného součinu objem rovnoběžnostěnu, který je určen vektory $u, v, w$, k výpočtu využijte obě metody pro výpočet smíšeného součinu, kde $u = \\begin{pmatrix} 2 \\\\ -1 \\\\ 3 \\end{pmatrix}$, $v = \\begin{pmatrix} 1 \\\\ 2 \\\\ 1 \\end{pmatrix}$, $w = \\begin{pmatrix} -2 \\\\ 3 \\\\ 4 \\end{pmatrix}$.",
+      "postup_latex": "(i) Pomocí vektorového a skalárního součinu: $(v \\times w) = \\begin{pmatrix} 5 \\\\ -6 \\\\ 7 \\end{pmatrix}$, $[u, v, w] = u \\cdot (v \\times w) = 37. (ii) Pomocí determinantu: $\\begin{vmatrix} 2 & -1 & 3 \\\\ 1 & 2 & 1 \\\\ -2 & 3 & 4 \\end{vmatrix} = 37.$",
+      "vysledek_latex": "37"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 34",
+      "tema": "body_v_rovin_a_prostoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme rovinu $\\mathbb{R}^2$, resp. prostor $\\mathbb{R}^3$, pak uspořádaná dvojice $A = \\begin{pmatrix} A_x \\\\ A_y \\end{pmatrix}$, resp. trojice $A = \\begin{pmatrix} A_x \\\\ A_y \\\\ A_z \\end{pmatrix}$ reálných čísel jsou bodem v rovině, resp. prostoru a jednotlivé složky popořadě určují vzdálenost tohoto bodu od počátku na příslušné ose.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka",
+      "tema": "znaceni_bodu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Velmi často se kvůli přehlednosti setkáváme s tím, že body zapisujeme velkými písmeny a souřadnice do hranatých závorek, tj. $A = [A_x; A_y]$ nebo $A = [A_x; A_y; A_z]$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Obecná rovnice přímky",
+      "tema": "primka_v_rovině",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Obecná rovnice přímky má tvar $$ax + by + c = 0,$$ kde koeficienty $a$ a $b$ tvoří normálový vektor $(a,b)$ ke směrovému vektoru.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Směrnicová rovnice přímky",
+      "tema": "primka_v_rovině",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Směrnicová rovnice přímky má tvar $$y = kx + q,$$ kde koeficient $k$ nazýváme směrnicí.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Parametrická rovnice přímky",
+      "tema": "primka_v_rovině",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Parametrická rovnice přímky má tvar \\begin{align*} x &= x_1 + s_1t, \\\\ y &= y_1 + s_2t, \\end{align*} kde $[x_1; y_1]$ je bod na přímce, $(s_1; s_2)$ je směrový vektor a $t \\in \\mathbb{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 61",
+      "tema": "vzdalenost_bodu_od_primky",
+      "metodicky_pokyn": "Určete nejkratší vzdálenost bodu od přímky.",
+      "obsah_latex": "Určete (nejkratší) vzdálenost bodu $[4;2]$ od přímky $y = \\frac{1}{2}x + 3$.",
+      "postup_latex": "Převedení na obecnou rovnici, nalezení kolmice procházející bodem, průsečík přímek a výpočet vzdálenosti dvou bodů.",
+      "vysledek_latex": "\\frac{\\sqrt{180}}{5} \\approx 2,683"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 29",
+      "tema": "vzdalenost_bodu_od_primky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme přímku v rovině danou rovnicí $ax + by + c = 0$ a bod $A = [A_x; A_y]$. Pak vzdálenost této přímky od bodu $A$ je dána vzorcem $$d = \\frac{|a \\cdot A_x + b \\cdot A_y + c|}{\\sqrt{a^2 + b^2}}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 62",
+      "tema": "vzdalenost_bodu_od_primky",
+      "metodicky_pokyn": "Ověřte platnost formule z věty výše.",
+      "obsah_latex": "Ověřte platnost formule ve větě výše na předchozím řešeném příkladu.",
+      "postup_latex": "Dosazení do vzorce $d = \\frac{|4 \\cdot \\frac{1}{2} + 2 \\cdot (-1) + 3|}{\\sqrt{(\\frac{1}{2})^2 + (-1)^2}}$.",
+      "vysledek_latex": "\\frac{6}{\\sqrt{5}} \\approx 2,683"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 63",
+      "tema": "vzdalenost_rovnobeznych_primek",
+      "metodicky_pokyn": "Určete vzdálenost rovnoběžných přímek.",
+      "obsah_latex": "Mějme dvě přímky dané rovnicemi $x - y = 0$ a $x - y - 4 = 0$. Jakou vzdálenost $d$ mají tyto přímky?",
+      "postup_latex": "Nalezení kolmice na přímky, určení průsečíků a výpočet vzdálenosti průsečíků.",
+      "vysledek_latex": "\\sqrt{8} = 2\\sqrt{2}"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Fakt 30",
+      "tema": "vzdalenost_rovnobeznych_primek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme přímky $ax + by + c_p = 0$ a $ax + by + c_q = 0$. Pak vzdálenost přímek je dána vzorcem $$d = \\frac{|c_p - c_q|}{\\sqrt{a^2 + b^2}}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 64",
+      "tema": "vzdalenost_rovnobeznych_primek",
+      "metodicky_pokyn": "Ověřte pravdivost formule.",
+      "obsah_latex": "Ověřte pravdivost formule z věty výše na posledním řešeném příkladě.",
+      "postup_latex": "Dosazení koeficientů do vzorce pro vzdálenost rovnoběžných přímek.",
+      "vysledek_latex": "2\\sqrt{2}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 65",
+      "tema": "primka_prochazejici_body",
+      "metodicky_pokyn": "Nalezněte rovnici přímky a osu úsečky.",
+      "obsah_latex": "Mějme body $A_1 = [1;0]$ a $A_2 = [5;4]$. (i) Nalezněte rovnici přímky, která prochází body $A_1$ a $A_2$. (ii) Určete rovnici osy úsečky, která spojuje body $A_1$ a $A_2$.",
+      "postup_latex": "Dosazení bodů do směrnicového tvaru přímky, výpočet koeficientů $k$ a $q$. Pro osu úsečky nalezení středu a kolmého vektoru.",
+      "vysledek_latex": "y = x - 1 \\text{ (přímka), } y = 5 - x \\text{ (osa úsečky)}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 66",
+      "tema": "body_urcene_primkami",
+      "metodicky_pokyn": "Nalezněte všechny průsečíky přímek.",
+      "obsah_latex": "Nalezněte všechny body, které jsou průsečíky dvou nebo tří přímek: $y = -2x + 4$, $y = 4x + 1$, $y = 5$.",
+      "postup_latex": "Ověření řešitelnosti soustavy pro všechny tři přímky a následné řešení soustav pro jednotlivé dvojice přímek.",
+      "vysledek_latex": "A_{12} = [\\frac{1}{2}; 3], A_{23} = [1;5], A_{13} = [-\\frac{1}{2}; 5]"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 67",
+      "tema": "obsah_trojuhelniku",
+      "metodicky_pokyn": "Určete obsah trojúhelníku dvěma metodami.",
+      "obsah_latex": "Určete obsah trojúhelníku určeného vrcholy $A, B$ a $C$, kde $A = [1;1]$, $B = [4;2]$ a $C = [3;5]$.",
+      "postup_latex": "(i) Pomocí determinantu. (ii) Pomocí délky strany a výšky na tuto stranu.",
+      "vysledek_latex": "5"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Parametrická rovnice přímky v prostoru",
+      "tema": "primka_v_prostoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rovnice přímky v prostoru má parametrický tvar \\begin{align*} x &= A_x + s_1t, \\\\ y &= A_y + s_2t, \\\\ z &= A_z + s_3t, \\end{align*} kde $A = [A_x; A_y; A_z]$ je bod na přímce, $s = (s_1; s_2; s_3)$ je směrový vektor a $t \\in \\mathbb{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 68",
+      "tema": "rovnice_primky_v_prostoru",
+      "metodicky_pokyn": "Určete parametrické vyjádření přímky.",
+      "obsah_latex": "Určete parametrické vyjádření přímky v prostoru, která prochází body $A$ a $B$, kde $A = [2;3;-1]$ a $B = [0;-1;5]$.",
+      "postup_latex": "Vypočítání směrového vektoru $u = B - A$ a sestavení parametrických rovnic.",
+      "vysledek_latex": "x = 2 - 2t, y = 3 - 4t, z = -1 + 6t"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 69",
+      "tema": "vzajemna_poloha_primek",
+      "metodicky_pokyn": "Určete vzájemnou polohu přímek.",
+      "obsah_latex": "Mějme přímky $p$ a $q$ zadané parametricky. Určete vzájemnou polohu těchto přímek.",
+      "postup_latex": "Sestavení soustavy pro průsečík a zjištění, že nemá řešení.",
+      "vysledek_latex": "mimoběžné"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Symetrický tvar rovnice přímky",
+      "tema": "symetricky_tvar_primky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Za předpokladu nenulových složek směrového vektoru lze přímku v prostoru vyjádřit v symetrickém tvaru: $$\\frac{x - A_x}{s_1} = \\frac{y - A_y}{s_2} = \\frac{z - A_z}{s_3}.$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 70",
+      "tema": "symetricky_tvar_primky",
+      "metodicky_pokyn": "Napište symetrickou a parametrickou rovnici přímky.",
+      "obsah_latex": "Napište symetrickou a parametrickou rovnici přímky v prostoru, která prochází body $A$ a $B$, kde $A = [17;5;-11]$, $B = [21;9;-9]$.",
+      "postup_latex": "Určení směrového vektoru $s = AB$ a dosazení do vzorců.",
+      "vysledek_latex": "\\frac{x-21}{2} = \\frac{y-9}{2} = z+9 \\text{ (symetrická rovnice)}"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Obecná rovnice roviny",
+      "tema": "rovina_v_prostoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Obecná rovnice roviny v prostoru je dána ve tvaru $$ax + by + cz + d = 0,$$ kde koeficienty $a, b, c$ tvoří normálový vektor $n = (a;b;c)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 71",
+      "tema": "prunik_rovin",
+      "metodicky_pokyn": "Nalezněte množinu všech bodů a určete geometrický objekt.",
+      "obsah_latex": "Nalezněte množinu všech bodů, které sdílí roviny $2x + 3y - 2z + 3 = 0$ a $3x + y + z + 2 = 0$.",
+      "postup_latex": "Úprava soustavy maticovou metodou a vyjádření proměnných pomocí parametru $t$.",
+      "vysledek_latex": "přímka v prostoru"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 72",
+      "tema": "prunik_rovin",
+      "metodicky_pokyn": "Napište parametrickou a symetrickou rovnici přímky.",
+      "obsah_latex": "Napište parametrickou a symetrickou rovnici přímky definovanou jako průnik rovin $p: 2x - 3z + 4 = 0$ a $q: x + y + 7 = 0$.",
+      "postup_latex": "Postupujeme analogicky jako v předchozím příkladě.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 73",
+      "tema": "rovina_urcena_body",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte rovnici roviny, která je určená body $A, B$ a $C$, kde $A = [0; 1; 2]$, $B = [-1; 0; 3]$ a $C = [3; 1; 0]$.",
+      "postup_latex": "Určíme směrové vektory $\\vec{AB} = (-1; -1; 1)$ a $\\vec{AC} = (3; 0; -2)$. Vektorovým součinem získáme normálový vektor $\\vec{n} = (2; 1; 3)$. Dosazením bodu $A$ do obecné rovnice $2x + y + 3z + d = 0$ dostaneme $d = -7$.",
+      "vysledek_latex": "2x + y + 3z - 7 = 0"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 74",
+      "tema": "rovina_kolma_na_primku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte obecnou rovnici roviny, která prochází bodem $A = [3; 2; -3]$ a je kolmá na přímku $p$ danou rovnicemi $x = 1 - t, y = 2 + 2t, z = -t, kde t \\in \\mathbb{R}$.",
+      "postup_latex": "Normálový vektor roviny je roven směrovému vektoru přímky $p$, tedy $\\vec{n} = (-1; 2; -1)$. Po dosazení do rovnice $-x + 2y - z + d = 0$ a použití bodu $A$ dostaneme $d = -4$.",
+      "vysledek_latex": "-x + 2y - z - 4 = 0"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "4.2.4",
+      "tema": "kruznice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Kružnice je množina všech bodů v rovině, které mají od daného bodu $S = [m; n]$ (střed kružnice) stejnou vzdálenost $r$ (poloměr). Středová rovnice: $(x-m)^2 + (y-n)^2 = r^2$. Obecná rovnice: $x^2 + y^2 - 2mx - 2ny + p = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 75",
+      "tema": "kruznice_stred_bod",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete středovou a obecnou rovnici kružnice, která má střed v bodě $S = [-7; 4]$ a prochází bodem $A = [2; 5]$.",
+      "postup_latex": "Vypočítáme poloměr $r = |AS| = \\sqrt{(2+7)^2 + (5-4)^2} = \\sqrt{82}$. Středová rovnice je $(x+7)^2 + (y-4)^2 = 82$. Úpravou získáme obecnou rovnici.",
+      "vysledek_latex": "x^2 + y^2 + 14x - 8y - 17 = 0"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 76",
+      "tema": "kruznice_tri_body",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte rovnici kružnice, která prochází body $A = [0; 0]$, $B = [4; 2]$, $C = [2; 6]$.",
+      "postup_latex": "Dosazením bodů do obecné rovnice kružnice $x^2 + y^2 + 2ax + 2by + c = 0$ získáme soustavu lineárních rovnic pro $a, b, c$. Vyřešením soustavy dostaneme $c = 0, b = -3, a = -1$.",
+      "vysledek_latex": "x^2 + y^2 - 2x - 6y = 0"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "4.2.5",
+      "tema": "elipsa",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Elipsa je množina všech bodů v rovině, které mají od dvou různých bodů (ohnisek $F_1, F_2$) konstantní součet vzdáleností $2a$. Platí $e^2 = a^2 - b^2$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 77",
+      "tema": "elipsa_stred_bod_poloosa",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete středovou a obecnou rovnici elipsy se středem $S = [-4; 3]$ a bodem $X = [-1; 4]$, je-li $a = 2\\sqrt{3}$ a hlavní osa je rovnoběžná s osou $x$.",
+      "postup_latex": "Do středové rovnice dosadíme $S$ a $a$, čímž získáme neznámou $b^2 = 4$. Následnou úpravou získáme obecnou rovnici.",
+      "vysledek_latex": "x^2 + 3y^2 + 8x - 18y + 31 = 0"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "4.2.6",
+      "tema": "hyperbola",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Hyperbola je množina všech bodů v rovině, které mají od dvou různých bodů (ohnisek $F_1, F_2$) konstantní absolutní hodnotu rozdílu vzdáleností $2a$. Platí $e^2 = a^2 + b^2$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 78",
+      "tema": "hyperbola_stred_bod_poloosa",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete středovou a obecnou rovnici hyperboly se středem $S = [2; -5]$, bodem $X = [-1; -2]$, je-li $b = 3\\sqrt{2}$ a hlavní osa je rovnoběžná s osou $y$.",
+      "postup_latex": "Dosazením bodu $X$ do středové rovnice hyperboly s hlavním oborem s osou $y$ vypočítáme $a^2 = 6$. Úpravou získáme obecnou rovnici.",
+      "vysledek_latex": "x^2 - 3y^2 - 4x - 30y - 53 = 0"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "4.2.7",
+      "tema": "parabola",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Parabola je množina všech bodů v rovině, které mají stejnou vzdálenost od ohniska $F$ a řídící přímky $d$. Vzdálenost $|DV| = |VF| = \\frac{p}{2}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 79",
+      "tema": "parabola_vrchol_bod",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vrcholovou a obecnou rovnici paraboly s vrcholem $V = [-5; 4]$ a bodem $C = [-8; 10]$, je-li její osa $o$ rovnoběžná s osou $x$.",
+      "postup_latex": "Podle orientace jde o rovnici $(y-n)^2 = -2p(x-m)$. Dosazením bodu $C$ určíme parametr $p = 6$. Úpravou získáme obecnou rovnici.",
+      "vysledek_latex": "y^2 + 12x - 8y + 76 = 0"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "23",
+      "tema": "vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte velikost úhlu, který svírají vektory $\\mathbf{BA}$ a $\\mathbf{BC}$, kde $A = [-1; 11; -17]$, $B = [27; 33; -3]$ a $C = [13; 5; 11]$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "24",
+      "tema": "vektory",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte velikost úhlu, který svírají vektory $\\mathbf{BA}$ a $\\mathbf{BC}$, kde $A = [-4; 12; -18]$, $B = [28; 37; -2]$ a $C = [44; 37; 30]$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "1",
+      "tema": "pramka_v_rovine",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete směrový a normálový vektor přímky $p = AB$, kde $A = [-2; 3]$ a $B = [4; 5]$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "2",
+      "tema": "primka_v_rovine",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete směrový a normálový vektor přímky $p: \\begin{cases} x = -3 + 2t \\\\ y = 1 - 4t \\end{cases}$, kde $t \\in \\mathbb{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "113",
+      "tema": "vzajemna_poloha_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu rovin $p$ a $q$, určete úhel, který spolu roviny svírají a nalezněte množinu bodů, kterými obě tyto roviny prochází (pokud taková množina existuje), kde $p: x=t+s, y=t-2s, z=2-2t-s$ a $q: x=1-r+2k, y=2+2r-5k, z=7-k$, kde $t,s,r,k \\in \\mathbb{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": "d = 6,5"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "114",
+      "tema": "vzajemna_poloha_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu rovin $p$ a $q$, určete úhel, který spolu roviny svírají a nalezněte množinu bodů, kterými obě tyto roviny prochází (pokud taková množina existuje), kde $q: x=1+t+s, y=t-s, z=s$, kde $t,s \\in \\mathbb{R}$ a $p: x-y-2z-1 = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": "h : x+y-12=0"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "115",
+      "tema": "vzdalenost_primky_a_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte vzdálenost přímky $p$ od roviny $q: x+5y+z-3 = 0$, kde $p: x=2t-1, y=1-t, z=2+3t$, kde $t \\in \\mathbb{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": "h_1 : x-3=0, h_2 : x-y\\sqrt{3}-3=0"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "116",
+      "tema": "vzdalenost_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vypočtěte vzdálenost rovin $p: 2x+y+3z+1 = 0$ a $q: 6x+3y+9z+5 = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": "h_1 : y-3=0, h_2 : 4x+3y-17=0"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "117",
+      "tema": "vzajemna_poloha_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu rovin $p: x+y+z = 0$, $q: 2x+y+3z-18 = 0$ a $w: 3x+2y+4z-12 = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": "A=[-2;5], B=[1;-3], C=[5;-9] \\text{ a } D=[8;-17]"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "118",
+      "tema": "vzajemna_poloha_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete vzájemnou polohu rovin $p: 2x+y-z-2 = 0$, $q: x-2y-z+1 = 0$ a $w: x+y+z-7 = 0$.",
+      "postup_latex": null,
+      "vysledek_latex": "C=[6;-6]"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "119",
+      "tema": "uhly_v_trojuhelniku",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete velikosti vnitřních úhlů trojúhelníka $\\Delta ABC$, kde $A=[4;0;6]$, $B=[6;-3;12]$ a $C=[10;2;3]$.",
+      "postup_latex": null,
+      "vysledek_latex": "A=[-4;-3], B=[-5;4] \\text{ a } C=[3;-2]"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "120",
+      "tema": "uhly_pribuznych_primek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme čtyřstěn $ABCD$, kde $A=[6;0;0]$, $B=[0;5;0]$, $C=[5;6;0]$ a $D=[2;3;8]$. Určete úhel, který svírají přímky procházející body $A$ a $B$, $C$ a $D$.",
+      "postup_latex": null,
+      "vysledek_latex": "\\text{hyperbola, } S=[1;-2], a=5, b=3, e=\\sqrt{34}"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "uvod_do_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "V technické praxi i v matematickém modelování se často setkáváme s případy, kdy určitá veličina závisí na jiné. Funkce je matematický nástroj, který popisuje, jak každému vstupu (například hodnotě proměnné $x$) jednoznačně přiřadíme odpovídající výstup $f(x)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 35",
+      "tema": "funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkce je pravidlo, které každému prvku z nějaké množiny $A$ přiřadí právě jeden prvek z množiny $B$. Toto pravidlo značíme $f$, kde skutečnost, že funkce přiřazuje prvkům z množiny $A$ prvky z množiny $B$ zapisujeme jako $f : A \\to B$. Pro každý prvek $x \\in A$, který nazýváme vzor, existuje právě jeden prvek $f(x) \\in B$, který se nazývá funkční hodnota nebo také obraz. Množinu $A$ nazýváme definičním oborem funkce $f$ a značíme jej $D_f$. Množinu $B$ nazýváme cílovou množinou nebo také kodoménou funkce $f$. Obraz celé množiny $A$ nazýváme oborem hodnot funkce $f$, značíme jej $H_f = f(A)$ a platí $H_f \\subseteq B$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 1",
+      "tema": "definicni_obor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Můžeme se setkat s tím, že budeme mít zadanou funkci pouze za pomocí předpisu, např. $f(x) = x^2$ nebo $f(x) = \\frac{1}{x}$, bez specifikace definičního oboru a cílové množiny. V takovém případě je definiční obor množina všech prvků, pro které má daný předpis význam a cílová množina je obrazem nalezeného definičního oboru, tj. největší možná množina obrazů, která má smysl.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 80",
+      "tema": "vzor_a_obraz_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme funkci $f : \\mathbb{R} \\to \\mathbb{R}$ s předpisem $f(x) = x^2$. Pro jednotlivé vzory níže, nalezněte příslušné obrazy funkce $f(x)$: (i) $x = 0$, (ii) $x = 1$, (iii) $x = -3$, (iv) $x = 2$.",
+      "postup_latex": "Do předpisu zadané funkce zkrátka dosadíme jednotlivé hodnoty a tím obdržíme obrazy. \\n (i) Pro $x = 0$ platí $f(0) = 0^2 = 0$. \\n (ii) Pro $x = 1$ platí $f(1) = 1^2 = 1$. \\n (iii) Pro $x = -3$ platí $f(-3) = (-3)^2 = 9$. \\n (iv) Pro $x = 2$ platí $f(2) = 2^2 = 4$.",
+      "vysledek_latex": "f(0) = 0, f(1) = 1, f(-3) = 9, f(2) = 4"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 36",
+      "tema": "injektivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme funkci $f : A \\to B$, tuto funkci nazýváme injektivní/prostou/regulární jestliže platí $(\\forall x_1, x_2 \\in A)(x_1 \\neq x_2) \\Rightarrow (f(x_1) \\neq f(x_2))$. Ekvivalentně lze tuto vlastnost zapsat také jako $(\\forall x_1, x_2 \\in A)(f(x_1) = f(x_2)) \\Rightarrow (x_1 = x_2)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 37",
+      "tema": "surjektivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme funkci $f : A \\to B$, tuto funkci nazýváme surjektivní nebo také na $B$, jestliže platí $(\\forall y \\in B)(\\exists x \\in A)(f(x) = y)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 38",
+      "tema": "bijektivni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme funkci $f : A \\to B$, tuto funkci nazýváme bijektivní jestliže je tato funkce injektivní a surjektivní zároveň.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 81",
+      "tema": "charakteristika_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme funkci $f : A \\to B$ s předpisem $f(x) = x^2$, kde $A = \\mathbb{R}$ a $B = \\mathbb{R}$. Určete definiční obor, cílovou množinu, obor hodnot a rozhodněte zda je injektivní, surjektivní a potažmo bijektivní.",
+      "postup_latex": "Definiční obor je zadán (množina A), tj. $D_f = \\mathbb{R}$, cílová množina je také zadaná (množina B), tj. $\\mathbb{R}$. Obor hodnot je $H_f = [0, +\\infty) = \\mathbb{R}_0^+$. Funkce není injektivní, protože pro $x_1 = 2$ a $x_2 = -2$ platí $f(2) = f(-2) = 4$. Není ani surjektivní, protože $H_f \\neq B$.",
+      "vysledek_latex": "D_f = \\mathbb{R}, H_f = [0, +\\infty), \\text{není injektivní, není surjektivní, není bijektivní}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 82",
+      "tema": "charakteristika_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "U následujících předpisů funkcí nalezněte definiční obor, obor hodnot a rozhodněte zda je injektivní/prostá/regulární: (i) $y = x^2$, (ii) $y = \\frac{1}{x}$, (iii) $y = \\sqrt{x}$, (iv) $y = \\sqrt{4-x}$, (v) $y = \\sqrt{1-x^2}$.",
+      "postup_latex": "Určení vlastností na základě průběhů funkcí.",
+      "vysledek_latex": "(i) D_f = \\mathbb{R}, H_f = [0, +\\infty), \\text{není prostá}; (ii) D_f = \\mathbb{R} \\setminus \\{0\\}, H_f = \\mathbb{R} \\setminus \\{0\\}, \\text{je prostá}; (iii) D_f = [0, +\\infty), H_f = [0, +\\infty), \\text{je prostá}; (iv) D_f = (-\\infty, 4], H_f = [0, +\\infty), \\text{je prostá}; (v) D_f = [-1, 1], H_f = [0, 1], \\text{není prostá}"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Návod 12",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Při náčrtu 'dostatečně jednoduchých' funkcí postupujeme následovně: (i) Nalezněte definiční obor ($D_f$), (ii) nalezněte obor hodnot ($H_f$), (iii) určete průsečíky s osou x a osou y.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 83",
+      "tema": "graf_transformace_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Postupně načrtněte grafy jednotlivých funkcí a určete $D_f$ a $H_f$, kde (i) $y = x^2$, (ii) $y = x^2 + 2$, (iii) $y = x^2 - 2$, (iv) $y = (x+2)^2$, (v) $y = (x-2)^2$.",
+      "postup_latex": "Využití posunutí grafů funkcí.",
+      "vysledek_latex": "(i) D_f = \\mathbb{R}, H_f = [0, +\\infty); (ii) D_f = \\mathbb{R}, H_f = [2, +\\infty); (iii) D_f = \\mathbb{R}, H_f = [-2, +\\infty); (iv) D_f = \\mathbb{R}, H_f = [0, +\\infty); (v) D_f = \\mathbb{R}, H_f = [0, +\\infty)"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 39",
+      "tema": "suda_licha_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme funkci $f : A \\to B$. O funkci $y = f(x)$ říkáme, že je sudá, resp. lichá jestliže platí $f(-x) = f(x)$ pro všechna $x \\in D_f$, resp. $f(-x) = -f(x)$ pro všechna $x \\in D_f$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 85",
+      "tema": "suda_licha_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Explicitně ověřte, zda jsou jednotlivé funkce sudé, liché nebo ani jedna z těchto vlastností, kde (i) $f(x) = x^3$, (ii) $f(x) = x^4$, (iii) $f(x) = \\frac{1}{x}$, (iv) $f(x) = x + 3$, (v) $f(x) = |x|$.",
+      "postup_latex": "Dosazením $-x$ do předpisu funkce.",
+      "vysledek_latex": "(i) lichá, (ii) sudá, (iii) lichá, (iv) ani sudá ani lichá, (v) sudá"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 86",
+      "tema": "definicni_obor_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nalezněte definiční obor následujících funkcí: (i) $f(x) = \\frac{x}{1+x^2}$, (ii) $f(x) = \\sqrt{5-x}$, (iii) $f(x) = \\frac{2x-1}{x^2-x}$, (iv) $f(x) = \\sqrt{\\frac{x-1}{(x-2)(x+3)}}$.",
+      "postup_latex": "Pro (i) jmenovatel $1+x^2=0$ nemá řešení v $\\mathbb{R}$. Pro (ii) pod odmocninou $5-x \\ge 0$. Pro (iii) jmenovatel $x^2-x \\neq 0$. Pro (iv) podmínky $x+4 \\neq 0$ a $\\frac{x-3}{x+4} \\ge 0$.",
+      "vysledek_latex": "(i) $D_f = \\mathbb{R}$, (ii) $D_f = (-\\infty; 5]$, (iii) $D_f = \\mathbb{R} \\setminus \\{0; 1\\}$, (iv) $D_f = (-\\infty; -4) \\cup [3; +\\infty)$"
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Definice 40",
+      "tema": "periodicka_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f(x) : A \\to B$ je funkce. Pak funkci $f(x)$ nazýváme periodickou s periodou $p$ jestliže platí $(\\exists p \\in \\mathbb{R}^+ \\setminus \\{0\\})(\\forall x \\in A)(\\forall x + p \\in A)(f(x) = f(x+p))$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 87",
+      "tema": "periodicnost_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozhodněte zda jsou dané funkce periodické a případně určete jejich periodu: (i) $f(x) = \\frac{1}{x}$, (ii) $f(x) = \\cos(x)$.",
+      "postup_latex": "Dosazením do definice $f(x) = f(x+p)$ u (i) vychází $p=0$, u (ii) z goniometrických vzorců vychází $p = 2k\\pi$.",
+      "vysledek_latex": "(i) Není periodická, (ii) Periodická s periodou $p = 2\\pi$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 88",
+      "tema": "definicni_obor_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Na základě předpisů následujících funkcí, nalezněte jejich definiční obor: (i) $f(x) = \\frac{x+2}{x^2+4x}$, (ii) $f(x) = x^2-8x+3$, (iii) $f(x) = \\sqrt{x^2-5x+4}$, (iv) $f(x) = \\sqrt{\\frac{x-3}{x+4}}$, (v) $f(x) = \\ln(x) + \\sqrt{x+5}$, (vi) $f(x) = \\ln(x^3-2x^2)$.",
+      "postup_latex": "Postupným řešením nulových bodů jmenovatelů a výrazů pod odmocninami a logaritmy.",
+      "vysledek_latex": "(i) $D_f = \\mathbb{R} \\setminus \\{-4; 0\\}$, (ii) $D_f = \\mathbb{R}$, (iii) $D_f = (-\\infty; 1] \\cup [4; +\\infty)$, (iv) $D_f = (-\\infty; -4) \\cup [3; +\\infty)$, (v) $D_f = (0; +\\infty)$, (vi) $D_f = (2; +\\infty)$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 89",
+      "tema": "charakteristika_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozhodněte zda jsou funkce sudé/liché a periodické, nalezněte definiční obor a obor hodnot, načrtněte graf průběhu funkcí, určete zda jsou funkce ne/ohraničené (shora/zdola) a rozhodněte zda jsou funkce injektivní: (i) $f(x) = \\frac{1}{x^2}-3$, (ii) $f(x) = \\frac{1}{x^3}$, (iii) $f(x) = \\left(\\frac{1}{2}\\right)^{x-1}$.",
+      "postup_latex": "Analyzujeme sudost/lichost dosazením $-x$, ověříme periodičnost, zkoumáme omezenost z grafu a injektivitu.",
+      "vysledek_latex": "(i) Sudá, $D_f = \\mathbb{R} \\setminus \\{0\\}$, $H_f = (-3; +\\infty)$, zdola ohraničená, není injektivní, není periodická. (ii) Lichá, $D_f = \\mathbb{R} \\setminus \\{0\\}$, $H_f = \\mathbb{R} \\setminus \\{0\\}$, neomezená, injektivní, není periodická. (iii) Ani sudá ani lichá, $D_f = \\mathbb{R}$, $H_f = (0; +\\infty)$, zdola ohraničená, injektivní, není periodická."
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Definice 41",
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $f : A \\to B$ je nějaká funkce, která je prostá na $A$. Pak funkci $f^{-1}$ pro kterou platí (i) $D_{f^{-1}} = H_f$, (ii) $f^{-1}(f(x)) = f(f^{-1}(x)) = x$ nazýváme inverzní funkcí k funkci $f$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 90",
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": "Určete f^{-1}(x), D_f, H_f, D_{f^{-1}}, H_{f^{-1}}, průsečíky s osami, načrtněte grafy",
+      "obsah_latex": "U jednotlivých předpisů funkcí níže určete $f^{-1}(x)$, $D_f$, $H_f$, $D_{f^{-1}}$, $H_{f^{-1}}$, průsečíky $f(x)$ a $f^{-1}(x)$ s osou $x$, resp. $y$, načrtněte grafy průběhu $f(x)$ a $f^{-1}(x)$ a z náčrtků ověřte, že inverzní funkce zachovává monotónnost a souměrnost podle 1. a 3. kvadrantu: (i) $f(x) = e^{x+1}$, (ii) $f(x) = \\ln(x+2)$.",
+      "postup_latex": "Pro (i): $y = e^{x+1} \\implies x = \\ln(y-1) \\implies f^{-1}(x) = \\ln(x-1)$. Pro (ii): $y = \\ln(x+2) \\implies x = e^y - 2 \\implies f^{-1}(x) = e^x - 2$.",
+      "vysledek_latex": "Pro (i): $f^{-1}(x) = \\ln(x-1)$, $D_f = \\mathbb{R}$, $H_f = (1;+\\infty)$. Pro (ii): $f^{-1}(x) = e^x - 2$, $D_f = (-2;+\\infty)$, $H_f = \\mathbb{R}$."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 91",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": "Nalezněte definiční obor, obor hodnot a načrtněte průběh funkcí",
+      "obsah_latex": "Nalezněte definiční obor, obor hodnot a načrtněte průběh funkcí, které jsou dány předpisy: (i) $f(x) = -\\ln(x)-2$, (ii) $f(x) = -1+\\sqrt{4-x}$, (iii) $f(x) = -e^{3-x}$.",
+      "postup_latex": "Postupujeme od základních známých funkcí postupnými úpravami (posunutí, zrcadlení).",
+      "vysledek_latex": "Pro (i) $H_f = \\mathbb{R}$, pro (ii) $H_f = [-1;+\\infty)$, pro (iii) $H_f = \\mathbb{R}^- = (-\\infty;0)$."
+    }
+  ]
+}

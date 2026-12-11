@@ -1,0 +1,152 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_12_LinearniAlgebra_SoustavyLinearnichRovnic_Francu.pdf",
+  "hlavni_tema": "Soustavy lineárních rovnic",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.33",
+      "tema": "soustava_linearnich_rovnic",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $a_{ij}, b_i$ jsou reálná nebo komplexní čísla a $x_i$ neznámé. Potom zápis $$\\begin{aligned} a_{11} x_1 + a_{12} x_2 + \\dots + a_{1n} x_n &= b_1 \\\\ a_{21} x_1 + a_{22} x_2 + \\dots + a_{2n} x_n &= b_2 \\\\ & \\ \\vdots \\\\ a_{m1} x_1 + a_{m2} x_2 + \\dots + a_{mn} x_n &= b_m \\end{aligned}$$ se nazývá soustava $m$ lineárních rovnic o $n$ neznámých $x_1, \\dots, x_n$. Číslo $a_{ij}$ se nazývá koeficient v $i$-té rovnici u $j$-té neznámé. Číslo $b_i$ se nazývá pravá strana nebo také absolutní člen $i$-té rovnice.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.34",
+      "tema": "maticovy_zapis_soustavy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Koeficienty $a_{ij}$ uvedené soustavy rovnic tvoří matici $\\mathbf{A}$ typu $m \\times n$ zvanou matici soustavy. Koeficienty $b_i$ tvoří sloupcový vektor pravých stran $\\mathbf{b}$ typu $m \\times 1$ a neznámé $x_j$ sloupcový vektor neznámých $\\mathbf{x}$ typu $n \\times 1$: $$\\mathbf{A} = \\begin{pmatrix} a_{11} & a_{12} & \\dots & a_{1n} \\\\ a_{21} & a_{22} & \\dots & a_{2n} \\\\ \\vdots & \\vdots & & \\vdots \\\\ a_{m1} & a_{m2} & \\dots & a_{mn} \\end{pmatrix}, \\quad \\mathbf{b} = \\begin{pmatrix} b_1 \\\\ b_2 \\\\ \\vdots \\\\ b_m \\end{pmatrix}, \\quad \\mathbf{x} = \\begin{pmatrix} x_1 \\\\ x_2 \\\\ \\vdots \\\\ x_n \\end{pmatrix}.$$ Soustavu lineárních rovnic tak lze potom zapsat v maticovém tvaru $\\mathbf{A} \\cdot \\mathbf{x} = \\mathbf{b}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": "Rozšířená matice",
+      "tema": "rozsirena_matice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozšířenou maticí soustavy nazýváme matici $\\mathbf{A}$ rozšířenou o vektor $\\mathbf{b}$ oddělený od matice $\\mathbf{A}$ svislou čárou: $$\\mathbf{A}|\\mathbf{b} = \\left(\\begin{array}{cccc|c} a_{11} & a_{12} & \\dots & a_{1n} & b_1 \\\\ a_{21} & a_{22} & \\dots & a_{2n} & b_2 \\\\ \\vdots & \\vdots & & \\vdots & \\vdots \\\\ a_{m1} & a_{m2} & \\dots & a_{mn} & b_m \\end{array}\\right)$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 2.35",
+      "tema": "oznaceni_neznanych",
+      "metodicky_pokyn": null,
+      "obsah_latex": "V příkladu mají neznámé jména $(x_1, x_2, \\dots, x_n)$. V praxi se však neznámé mohou jmenovat jinak: například $(x, y, z)$, nebo $(s, t, u, v, w)$ nebo $(a, b, c, d)$ a pod.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 2.36",
+      "tema": "rovnost_a_rovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vyjasněme si pojmy: Rovnost, například $2+3=5$, $\\sqrt{9}=3$, $\\cos(\\pi)=1$, je výrok, který platí nebo neplatí. Naproti tomu rovnice není výrok, představuje úkol najít všechna řešení.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.37",
+      "tema": "reseni_soustavy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Uvažujme soustavu rovnic. Sloupcový vektor $\\mathbf{x} = (x_1, x_2, \\dots, x_n)^T$ nazveme řešením soustavy, pokud po dosazení hodnot do rovnic dostaneme ve všech rovnicích rovnosti.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.38",
+      "tema": "ekvivalentni_upravy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Soustavu $\\mathbf{A}\\mathbf{x} = \\mathbf{b}$ lze vzájemně jednoznačně reprezentovat rozšířenou maticí $\\mathbf{A}|\\mathbf{b}$. Ekvivalentním úpravám SLR vzájemně jednoznačně odpovídají elementární řádkové úpravy rozšířené matice. Každou SLR lze řádkovými úpravami převést na soustavu se schodovitou rozšířenou maticí.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 2.39",
+      "tema": "gaussova_eliminace",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Popsaná metoda se nazývá Gaussova eliminace. Pokud při úpravě nulujeme nejen prvky pod klíčovým prvkem, ale i nad ním, mluvíme o Jordanově eliminaci.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.40",
+      "tema": "frobeniova_veta",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Uvažujme soustavu $m$ lineárních rovnic o $n$ neznámých zapsanou v maticovém tvaru $\\mathbf{A} \\cdot \\mathbf{x} = \\mathbf{b}$ s maticí soustavy $\\mathbf{A}$ a rozšířenou maticí $\\mathbf{A}|\\mathbf{b}$. Potom: (a) Jestliže $h(\\mathbf{A}) < h(\\mathbf{A}|\\mathbf{b})$, soustava nemá řešení. (b) Jestliže $h(\\mathbf{A}) = h(\\mathbf{A}|\\mathbf{b}) = n$, soustava má právě jedno řešení. (c) Jestliže $h(\\mathbf{A}) = h(\\mathbf{A}|\\mathbf{b}) < n$, soustava má nekonečně mnoho řešení.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.42",
+      "tema": "reseni_soustavy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řešte soustavu lineárních rovnic: $$\\begin{aligned} x_1 + 2x_2 - x_3 + x_4 &= 1 \\\\ -2x_1 - 3x_2 + 2x_3 - 3x_4 &= 2 \\\\ x_1 + x_2 - x_3 + 2x_4 &= -1 \\\\ x_2 + 2x_4 &= 3 \\end{aligned}$$",
+      "postup_latex": "Převedení rozšířené matice na schodovitý tvar pomocí řádkových úprav.",
+      "vysledek_latex": "Daná soustava nemá řešení, protože $h(\\mathbf{A}) = 3 \\neq h(\\mathbf{A}|\\mathbf{b}) = 4$."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.43",
+      "tema": "reseni_soustavy",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řešte soustavu lineárních rovnic: $$\\begin{aligned} x_1 - 2x_2 + x_3 &= -1 \\\\ x_1 + x_3 &= 1 \\\\ 2x_1 - 5x_2 + 4x_3 &= 0 \\\\ 2x_1 - 3x_2 &= -4 \\end{aligned}$$",
+      "postup_latex": "Úprava matice na schodovitý tvar a zpětný chod.",
+      "vysledek_latex": "\\mathbf{x} = \\left(-\\frac{1}{2}, 1, \\frac{3}{2}\\right)^T"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.44",
+      "tema": "soustava_s_parametry",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řešte soustavu lineárních rovnic: $$\\begin{aligned} x_1 - 2x_2 + x_3 + x_4 &= 2 \\\\ x_1 - 2x_2 - x_3 + x_4 &= -2 \\\\ x_1 - 2x_2 + 3x_3 + x_4 &= 6 \\end{aligned}$$",
+      "postup_latex": "Úpravou získáme schodovitou matici, volné neznámé zvolíme jako parametry.",
+      "vysledek_latex": "\\mathbf{x} = (2t - s, t, 2, s)^T, \\text{kde } t, s \\in \\mathbb{R}"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 2.46",
+      "tema": "homogenni_soustava",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $a_{ij}$ jsou reálná čísla. Pak soustava s nulovými pravými stranami se nazývá homogenní soustava $m$ lineárních rovnic o $n$ neznámých.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 2.47",
+      "tema": "homogenni_soustava",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Každá homogenní soustava lineárních rovnic má alespoň jedno řešení, a to nulové řešení $\\mathbf{x} = \\mathbf{0} = (0, 0, \\dots, 0)^T$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.48",
+      "tema": "homogenni_soustava",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řešte homogenní soustavu lineárních rovnic: $$\\begin{aligned} x_1 + 2x_2 + 3x_3 + 4x_4 &= 0 \\\\ 2x_1 + 3x_2 + 2x_3 + 5x_4 &= 0 \\\\ x_1 + 3x_2 + 5x_3 + 5x_4 &= 0 \\end{aligned}$$",
+      "postup_latex": "Gaussova eliminace rozšířené matice soustavy.",
+      "vysledek_latex": "\\mathbf{x} = (-3t, t, -t, t)^T, \\text{kde } t \\in \\mathbb{R}"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2.49",
+      "tema": "homogenni_soustava",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Řešte homogenní soustavu lineárních rovnic: $$\\begin{aligned} x_1 + 2x_2 + x_3 + x_4 &= 0 \\\\ x_2 - x_3 + x_4 &= 0 \\\\ x_1 + 3x_2 + 2x_4 &= 0 \\end{aligned}$$",
+      "postup_latex": "Gaussova eliminace.",
+      "vysledek_latex": "\\mathbf{x} = (-3t + s, t - s, t, s)^T, \\text{kde } t, s \\in \\mathbb{R}"
+    }
+  ]
+}

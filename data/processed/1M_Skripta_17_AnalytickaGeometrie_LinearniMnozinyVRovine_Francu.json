@@ -1,0 +1,98 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_17_AnalytickaGeometrie_LinearniMnozinyVRovine_Francu.pdf",
+  "hlavni_tema": "Lineární množiny v rovině",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.20",
+      "tema": "primka_v_rovine",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Přímka je množina bodů $P = [x, y]$ daná jedním z následujících způsobů:\\n(a) (obecná rovnice přímky) $\\{[x, y] \\in \\mathbb{R}^2 \\mid ax + by + c = 0\\}$, kde $a, b, c \\in \\mathbb{R}$ a alespoň jedno z čísel $a, b$ je různé od nuly,\\n(b) (směrnicová rovnice přímky) $\\{[x, y] \\in \\mathbb{R}^2 \\mid y = kx + q\\}$, kde $k, q \\in \\mathbb{R}$. Číslo $q$ je y-souřadnice průsečíku přímky s osou $y$, $k$ je tzv. směrnice, tj. tangens orientovaného úhlu, který přímka svírá s osou $x$,\\n(c) (úseková rovnice přímky) $\\{[x, y] \\in \\mathbb{R}^2 \\mid \\frac{x}{p} + \\frac{y}{q} = 1\\}$, kde $p, q \\neq 0$ jsou úseky, které přímka \"vytíná\" na osách $x, y$, tj. průsečík přímky s osou $x$ je bod $[p, 0]$ a s osou $y$ bod $[0, q]$,\\n(d) (parametrické rovnice přímky) $\\{[x, y] \\in \\mathbb{R}^2 \\mid x = x_A + s_1 t, y = y_A + s_2 t, t \\in \\mathbb{R}\\}$, kde $A = [x_A, y_A]$ je bod přímky a $\\mathbf{s} = (s_1, s_2)$ je (nenulový) směrový vektor přímky,\\n(e) (vektorová parametrická rovnice) je $\\{P \\in \\mathbb{R}^2 : P = A + t\\mathbf{s}, t \\in \\mathbb{R}\\}$, kde $A$ je bod přímky a $\\mathbf{s}$ je směrový vektor přímky.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.21",
+      "tema": "primka_v_rovine",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Přímka $p$ je určena bodem $A = [4, 2]$ a směrovým vektorem $\\mathbf{s} = (4, 1)$. Její normálový vektor je $\\mathbf{n} = (-1, 4)$. Rovnice této přímky $p$ jsou:\\n(a) Obecná rovnice: $x - 4y + 4 = 0$.\\n(b) Směrnicová rovnice: $y = \\frac{1}{4}x + 1$.\\n(c) Úseková rovnice: $\\frac{x}{-4} + \\frac{y}{1} = 1$.\\n(d) Parametrické rovnice s bodem $A$: $x = 4 + 4t, y = 2 + t, t \\in \\mathbb{R}$.\\n(e) Vektorová parametrická: $P = [4, 2] + t(4, 1)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.22",
+      "tema": "vlastnosti_primky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(Vlastnosti jednotlivých zápisů přímky)\\n(a) Obecná rovnice přímky $ax + by + c = 0$ dovede popsat všechny přímky v rovině. Rovnice není jednoznačná, každý nenulový násobek rovnice popisuje stejnou přímku. Popis přímky bude jednoznačný, přidáme-li například podmínku $a^2 + b^2 = 1$ a $a > 0$ (nebo $b > 0$ pro případ, kdy $a = 0$). Koeficienty $a, b$ určují normálový vektor $\\mathbf{n} = (a, b)$ a tím i směrový vektor $\\mathbf{s} = (-b, a)$. V případě $a = 0$ je přímka rovnoběžná s osou $x$. Pokud $b = 0$, je přímka rovnoběžná s osou $y$. Pokud $c = 0$, přímka prochází počátkem $O = [0, 0]$. Pokud $a \\neq 0$, přímka protíná osu $x$ v bodě $[-\\frac{c}{a}, 0]$ a v případě $b \\neq 0$ přímka protíná osu $y$ v bodě $[0, -\\frac{c}{b}]$.\\n(b) Směrnicová rovnice $y = kx + q$ dovede popsat všechny přímky kromě přímek rovnoběžných s osou $y$. Zápis je jednoznačný, tj. různé $k, q$ určují různé přímky. Vektor $\\mathbf{s} = (1, k)$ je směrový vektor a vektor $\\mathbf{n} = (k, -1)$ normálový vektor přímky. Číslo $q$ určuje průsečík $[0, q]$ přímky s osou $y$. Případ $k = 0$ určuje přímku rovnoběžnou s osou $x$. Pro $k \\neq 0$ přímka protíná osu $x$ v bodě $[-\\frac{q}{k}, 0]$.\\n(c) Úseková rovnice dovede popsat všechny přímky, kromě přímek procházejících počátkem a přímek protínajících jen jednu z os $x, y$. Protože průsečíky s osami dávají parametry $p, q$, zápis je jednoznačný. Převedeme-li jedničku z pravé strany na levou, dostaneme rovnici obecnou.\\n(d) Parametrické rovnice dovedou popsat všechny přímky, přímka však má mnoho zápisů: může začínat z libovolného bodu přímky a také být popsána libovolným nenulovým násobkem směrového vektoru $\\mathbf{s}$. Rovnice obsahují směrový vektor $\\mathbf{s} = (s_1, s_2)$, normálový vektor je $\\mathbf{n} = \\pm(-s_2, s_1)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámky 3.23",
+      "tema": "prevody_rovnic_primky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "(a) Naučte se převádět jeden druh rovnice přímky na ostatní!\\n(b) Dva různé body $A = [x_A, y_A], B = [x_B, y_B]$ určují přímku. Body $A, B$ určují její směrový vektor: $\\mathbf{s} = (x_B - x_A, y_B - y_A)$ odkud můžeme přímo napsat její parametrické rovnice: $x = x_A + t(x_B - x_A), y = y_A + t(y_B - y_A), t \\in \\mathbb{R}$. V případě $x_A \\neq x_B$ je směrnice přímky číslo $k = \\frac{y_B - y_A}{x_B - x_A}$ a směrnicová rovnice přímky je $y = y_A + \\frac{y_B - y_A}{x_B - x_A} (x - x_A)$. Roznásobením lze rovnici snadno upravit na směrnicovou i obecnou rovnici přímky. Normálový vektor je $(y_A - y_B, x_B - x_A)$. Vydělením obecné rovnice absolutním členem (pokud je nenulový) po převedení jedničky na pravou stranu dostaneme úsekovou rovnici přímky.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.24",
+      "tema": "prevody_rovnic_primky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Přímka $p$ je určena obecnou rovnicí $3x - y - 6 = 0$. Určete směrový a normálový vektor a ostatní druhy popisu této přímky.",
+      "postup_latex": "Koeficienty obecné rovnice dávají normálový vektor $\\mathbf{n} = (a, b) = (3, -1)$. Z rovnice lze hned určit směrnicový tvar $y = 3x - 6$, odkud máme směrový vektor $\\mathbf{s} = (1, k) = (1, 3)$. Dělením obecné rovnice číslem $6$ dává $\\frac{x}{2} - \\frac{y}{6} - 1 = 0$, odkud máme úsekový tvar $\\frac{x}{2} - \\frac{y}{6} = 1$ s průsečíky $[2, 0]$ a $[0, -6]$ na osách $x$ a $y$. Volbou $x = 1$ dostáváme bod $[1, -3]$ a tím i parametrické rovnice $x = 1 + t, y = -3 + 3t$. Pokud za bod vezmeme $[2, 0]$, parametrické rovnice jsou $x = 2 + t, y = 3t$.",
+      "vysledek_latex": "\\mathbf{n} = (3, -1), \\mathbf{s} = (1, 3)"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.25",
+      "tema": "vzdalenost_bodu_od_primky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme přímku $p : ax + by + c = 0$ a bod $A = [x_A, y_A]$. Potom jejich vzdálenost $v$ je\\n$$v = \\frac{|ax_A + by_A + c|}{\\sqrt{a^2 + b^2}}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.26",
+      "tema": "vzdalenost_dvoch_rovnobeznych_primek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Uvažujme dvě rovnoběžné přímky $p$ a $q$, které zapíšeme se stejnými koeficienty $a, b$: přímka $p$ má rovnici $ax + by + c_p = 0$, přímka $q$ rovnici $ax + by + c_q = 0$. Potom jejich vzdálenost je\\n$$v = \\frac{|c_p - c_q|}{\\sqrt{a^2 + b^2}}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.27",
+      "tema": "podmnoziny_primky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Mějme dva různé body $A = [x_A, y_A]$ a $B = [x_B, y_B]$. Potom parametrické rovnice\\n$$x = x_A + t(x_B - x_A) \\equiv (1 - t)x_A + tx_B, \\quad y = y_A + t(y_B - y_A) \\equiv (1 - t)y_A + ty_B$$\\nurčují následující body a podmnožiny přímky pro různé hodnoty parametru $t$:\\n(a) bod $A$ pro $t = 0$, bod $B$ pro $t = 1$, střed úsečky $AB$ pro $t = \\frac{1}{2}$,\\n(b) otevřenou úsečku $AB$ pro $t \\in (0, 1)$, úsečku $AB$ s koncovými body $A, B$ pro $t \\in \\langle 0, 1 \\rangle$,\\n(c) polopřímku $\\overrightarrow{AB}$ pro $t \\in \\langle 0, \\infty)$, polopřímku $\\overrightarrow{BA}$ pro $t \\in (-\\infty, 1 \\rangle$,\\n(d) celou přímku $p$ pro $t \\in \\mathbb{R}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.29",
+      "tema": "mnoziny_v_rovine_nerovnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete množinu v rovině popsanou nerovnicí:\\n(a) $x + 2y + 1 > 0$,\\n(b) $x - 3y \\le 2$,\\n(c) $x = -2 + 3t + s, y = 1 - t + 2s, t > 0, s \\le 1$",
+      "postup_latex": "Jednotlivé plochy jsou vyznačeny na Obr. 3.15, 3.16, 3.17.",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.30",
+      "tema": "trojuhelnik_v_rovine",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Trojúhelník $\\triangle ABC$ je určen vrcholy $A = [1, -1]$, $B = [5, 0]$ a $C = [3, 4]$. Určete jeho obsah, těžiště, středy a délky stran a popište trojúhelník parametricky a nerovnostmi.",
+      "postup_latex": "Těžiště $T = [x_T, y_T]$ trojúhelníka $\\triangle ABC$ má souřadnice, které jsou aritmetickým průměrem souřadnic jeho vrcholů: $x_T = \\frac{1}{3}(1 + 5 + 3) = 3$, $y_T = \\frac{1}{3}(-1 + 0 + 4) = 1$, těžiště je proto $T = [3, 1]$. Středy stran jsou opět průměry souřadnic koncových bodů jednotlivých stran: střed strany $c = AB$ je $S_c = [\\frac{1}{2}(1 + 5), \\frac{1}{2}(-1 + 0)] = [3, -\\frac{1}{2}]$, střed strany $b = AC$ je $S_b = [2, \\frac{3}{2}]$ a střed strany $a = BC$ je $S_a = [4, 2]$. Délka strany $c$ je $|AB| = |(4, 1)| = \\sqrt{17}$, podobně délka strany $b$ je $|AC| = |(2, 5)| = \\sqrt{29}$ a délka strany $a$ je $|BC| = |(-2, 4)| = \\sqrt{20} = 2\\sqrt{5}$. Obsah trojúhelníka spočítáme pomocí vektorového součinu vektorů $\\overrightarrow{AB}$ a $\\overrightarrow{AC}$.",
+      "vysledek_latex": "T = [3, 1], S_c = [3, -1/2], S_b = [2, 3/2], S_a = [4, 2], |AB| = \\sqrt{17}, |AC| = \\sqrt{29}, |BC| = 2\\sqrt{5}, \\text{Obsah} = 9"
+    }
+  ]
+}

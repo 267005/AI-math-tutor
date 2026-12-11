@@ -1,0 +1,170 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_09Mikulacek.pdf",
+  "hlavni_tema": "Zakladni elementarni funkce",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 1",
+      "tema": "goniometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Bud' $k$ jednotkova kruznice se stredem v pocatku $O = [0, 0]$ a orientovany uhel s pocatecnim ramenem $\\vec{OA}$ smerujici vpravo a koncovym ramenem $\\vec{OB}$, kde $A = [1, 0]$ a $B$ jsou pruseciky ramen s kruznici $k$. Potom delka orientovaneho oblouku $AB$ urcuje velikost uhlu $x$, svisla souradnice bodu $B$ je hodnota $\\sin x$ funkce sinus a vodorovna souradnice bodu $B$ je hodnota $\\cos x$ funkce kosinus. Funkce tangens a kotangens jsou definovany jako $tg\\, x = \\frac{\\sin x}{\\cos x}$, $\\cotg\\, x = \\frac{\\cos x}{\\sin x}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "goniometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vlastnosti goniometrickych funkci:$\\bullet$ funkce $\\sin x$ a $\\cos x$ jsou definovany pro vsechny hodnoty uhlu $x \\in \\mathbb{R}$\\bullet$ \\operatorname{tg} x není definovany pro $x = \\frac{1}{2}\\pi + k\\pi$\\bullet$ \\operatorname{cotg} x není definovany pro $x = k\\pi$\\bullet$ funkce $\\sin x$ a $\\cos x$ maji nejmensi periodu $2\\pi$, kdezto funkce $\\operatorname{tg} x$ a $\\operatorname{cotg} x$ maji policni periodu $\\pi$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "cyklometricke_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Cyklometricke funkce jsou funkce inverzni k funkcim goniometrickym. Vzhledem k periodicnote je treba zuzit definicni obor tak, aby na nem byla goniometricka funkce prosta:(a) funkce arkussinus je inverzni k funkci sinus na $\\langle-\\frac{1}{2}\\pi, \\frac{1}{2}\\pi\\rangle$, pro $x \\in \\langle-1, 1\\rangle$ plati $\\arcsin x = y$, pokud $\\sin y = x$ a $y \\in \\langle-\\frac{1}{2}\\pi, \\frac{1}{2}\\pi\\rangle$(b) funkce arkuskosinus je inverzni k funkci kosinus na $\\langle0, \\pi\\rangle$, pro $x \\in \\langle-1, 1\\rangle$ plati $\\arccos x = y$, pokud $\\cos y = x$ a $y \\in \\langle0, \\pi\\rangle$(c) funkce arkustangens je inverzni k funkci tanges na $(-\\frac{1}{2}\\pi, \\frac{1}{2}\\pi)$, pro $x \\in \\mathbb{R}$ plati $\\operatorname{arctg} x = y$, pokud $\\operatorname{tg} y = x$ a $y \\in (-\\frac{1}{2}\\pi, \\frac{1}{2}\\pi)$(d) funkce arkuskotangens je inverzni k funkci kotangens na $(0, \\pi)$, pro $x \\in \\mathbb{R}$ plati $\\operatorname{arccotg} x = y$, pokud $\\operatorname{cotg} y = x$ a $y \\in (0, \\pi)$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Priklad 1",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": "Sestrojte grafy nasledujicich funkci.",
+      "obsah_latex": "(a) $f(x) = 2 \\sin x$\n(b) $f(x) = \\sin \\frac{x}{2}$\n(c) $f(x) = \\sin^2 x$\n(d) $f(x) = \\sin |x|$\n(e) $f(x) = 1 + 2 \\sin \\left(x - \\frac{\\pi}{2}\\right)$\n(f) $f(x) = -\\frac{3}{2} \\sin \\left(3x + \\frac{\\pi}{4}\\right)$\n(g) $f(x) = -\\frac{1}{2} + \\frac{1}{2} \\cos \\left(2x - \\frac{\\pi}{2}\\right)$\n(h) $f(x) = \\left|-1 + 2 \\cos \\left(x + \\frac{\\pi}{3}\\right)\\right|$\n(i) $f(x) = -\\operatorname{tg} \\left(2x - \\frac{\\pi}{4}\\right)$\n(j) $f(x) = \\left|\\sqrt{3} + \\operatorname{cotg} \\left(x + \\frac{\\pi}{3}\\right)\\right|$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Priklad 2",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": "Sestrojte grafy nasledujicich funkci.",
+      "obsah_latex": "(a) $f(x) = \\frac{\\pi}{2} - \\arcsin(x - 3)$\n(b) $f(x) = \\pi - \\arccos \\left(\\frac{1}{2}x - 2\\right)$\n(c) $f(x) = \\operatorname{arctg}(x - 2) - 1$\n(d) $f(x) = -\\pi + 2 \\operatorname{arccotg}(0.5x - 2)$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Priklad 1a",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f(x) = 2 \\sin x$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Priklad 1b",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f(x) = \\sin \\frac{x}{2}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Priklad 1c",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f(x) = \\sin^2 x$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Priklad 1d",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f(x) = \\sin |x|$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Priklad 1e",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f(x) = 1 + 2 \\sin \\left(x - \\frac{\\pi}{2}\\right)$",
+      "postup_latex": "\\sin(x) \\rightarrow 2 \\sin(x) \\rightarrow 1 + 2 \\sin(x) \\rightarrow 1 + 2 \\sin \\left(x - \\frac{\\pi}{2}\\right)\n\\sin(x) = 0 \\Rightarrow x = k\\pi, k \\in \\mathbb{Z}\n1 + 2 \\sin \\left(x + \\frac{\\pi}{2}\\right) = 0 \\Rightarrow \\sin \\left(x + \\frac{\\pi}{2}\\right) = -\\frac{1}{2} \\Rightarrow x = \\frac{11\\pi}{6} + \\frac{\\pi}{2} + 2k\\pi \\lor x = \\frac{7\\pi}{6} + \\frac{\\pi}{2} + 2k\\pi, k \\in \\mathbb{Z}",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Priklad 1f",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f(x) = -\\frac{3}{2} \\sin \\left(3x + \\frac{\\pi}{4}\\right)$",
+      "postup_latex": "\\sin(x) \\rightarrow -\\frac{3}{2} \\sin(x) \\rightarrow -\\frac{3}{2} \\sin(3x) \\rightarrow -\\frac{3}{2} \\sin \\left(3x + \\frac{\\pi}{4}\\right)\n-\\frac{3}{2} \\sin \\left(3x + \\frac{\\pi}{4}\\right) = 0 \\Rightarrow \\sin \\left(3x + \\frac{\\pi}{4}\\right) = 0 \\Rightarrow x = \\frac{k\\pi}{3} - \\frac{\\pi}{12}, k \\in \\mathbb{Z}",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Priklad 1g",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f(x) = -\\frac{1}{2} + \\frac{1}{2} \\cos \\left(2x - \\frac{\\pi}{2}\\right)$",
+      "postup_latex": "\\cos(x) \\rightarrow -\\frac{1}{2} \\cos(x) \\rightarrow -\\frac{1}{2} + \\frac{1}{2} \\cos(x) \\rightarrow -\\frac{1}{2} + \\frac{1}{2} \\cos(2x) \\rightarrow -\\frac{1}{2} + \\frac{1}{2} \\cos \\left(2x - \\frac{\\pi}{2}\\right)\n-\\frac{1}{2} + \\frac{1}{2} \\cos \\left(2x - \\frac{\\pi}{2}\\right) = 0 \\Rightarrow \\cos \\left(2x - \\frac{\\pi}{2}\\right) = 1 \\Rightarrow x = k\\pi + \\frac{\\pi}{2} \\cdot \\frac{1}{2}, k \\in \\mathbb{Z}",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Priklad 1h",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f(x) = \\left|-1 + 2 \\cos \\left(x + \\frac{\\pi}{3}\\right)\\right|$",
+      "postup_latex": "2 \\cos(x) \\rightarrow -1 + 2 \\cos(x) \\rightarrow -1 + 2 \\cos \\left(x + \\frac{\\pi}{3}\\right) \\rightarrow \\left|-1 + 2 \\cos \\left(x + \\frac{\\pi}{3}\\right)\\right|\n-1 + 2 \\cos \\left(x + \\frac{\\pi}{3}\\right) = 0 \\Rightarrow \\cos \\left(x + \\frac{\\pi}{3}\\right) = \\frac{1}{2} \\Rightarrow x = \\frac{\\pi}{3} + 2k\\pi - \\frac{\\pi}{3} \\lor x = \\frac{5\\pi}{3} + 2k\\pi - \\frac{\\pi}{3}, k \\in \\mathbb{Z}",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Priklad 1i",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f(x) = -\\operatorname{tg} \\left(2x - \\frac{\\pi}{4}\\right)$",
+      "postup_latex": "-\\operatorname{tg}(x) \\rightarrow -\\operatorname{tg}(2x) \\rightarrow -\\operatorname{tg} \\left(2x - \\frac{\\pi}{4}\\right)\n-\\operatorname{tg} \\left(2x - \\frac{\\pi}{4}\\right) = 0 \\Rightarrow x = \\frac{k\\pi}{2} + \\frac{\\pi}{4} \\cdot \\frac{1}{2}, k \\in \\mathbb{Z}, \\text{asymptoty: } x = \\frac{\\pi}{4} + \\frac{k\\pi}{2} + \\frac{\\pi}{8}, k \\in \\mathbb{Z}",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Priklad 1j",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$f(x) = \\left|\\sqrt{3} + \\operatorname{cotg} \\left(x + \\frac{\\pi}{3}\\right)\\right|$",
+      "postup_latex": "\\operatorname{cotg}(x) \\rightarrow \\sqrt{3} + \\operatorname{cotg}(x) \\rightarrow \\sqrt{3} + \\operatorname{cotg} \\left(x + \\frac{\\pi}{3}\\right) \\rightarrow \\left|\\sqrt{3} + \\operatorname{cotg} \\left(x + \\frac{\\pi}{3}\\right)\\right|\n\\sqrt{3} + \\operatorname{cotg} \\left(x + \\frac{\\pi}{3}\\right) = 0 \\Rightarrow x = \\frac{5\\pi}{6} + k\\pi - \\frac{\\pi}{3}, k \\in \\mathbb{Z}, \\text{asymptoty: } x = k\\pi - \\frac{\\pi}{3}, k \\in \\mathbb{Z}",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(b)",
+      "tema": "graf_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nakreslete graf funkce $f(x) = \\pi - \\arccos\\left(\\frac{1}{2}x - 2\\right)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(c)",
+      "tema": "graf_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nakreslete graf funkce $f(x) = \\operatorname{arctg}(x - 2) - 1$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "(d)",
+      "tema": "graf_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nakreslete graf funkce $f(x) = -\\pi + 2\\operatorname{arccotg}(0.5x - 2)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

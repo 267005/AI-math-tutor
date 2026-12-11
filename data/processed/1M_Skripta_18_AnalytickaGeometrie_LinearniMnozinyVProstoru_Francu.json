@@ -1,0 +1,161 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Skripta_18_AnalytickaGeometrie_LinearniMnozinyVProstoru_Francu.pdf",
+  "hlavni_tema": "Lineární množiny v prostoru",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.31",
+      "tema": "rovina_v_prostoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rovina $\\alpha$ v euklidovském prostoru $\\mathbb{R}^3$ je množina bodů $P = [x, y, z]$ daná jedním z následujících způsobů:\\begin{enumerate}[(a)]\\item (obecná rovnice roviny) $\\{[x, y, z] \\in \\mathbb{R}^3 \\mid ax + by + cz + d = 0\\}$, kde $a, b, c, d \\in \\mathbb{R}$ a alespoň jedno z čísel $a, b, c$ je různé od nuly,\\item (směrnicová rovnice roviny) $\\{[x, y, z] \\in \\mathbb{R}^3 \\mid z = kx + ly + q\\}$, kde $k, l, q \\in \\mathbb{R}$,\\item (úseková rovnice roviny) $\\{[x, y, z] \\in \\mathbb{R}^3 \\mid \\frac{x}{p} + \\frac{y}{q} + \\frac{z}{r} = 1\\}$, kde $p, q, r \\neq 0$ jsou úseky,\\item (parametrické rovnice roviny) $\\{[x, y, z] \\in \\mathbb{R}^3 \\mid x = x_A + s u_1 + t v_1, y = y_A + s u_2 + t v_2, z = z_A + s u_3 + t v_3, s, t \\in \\mathbb{R}\\}$.\\end{enumerate}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.32",
+      "tema": "vlastnosti_zapisu_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vlastnosti jednotlivých zápisů roviny (obecná rovnice, směrnicová rovnice, úseková rovnice, parametrické rovnice).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.34",
+      "tema": "rovina_zadana_body",
+      "metodicky_pokyn": "Ověřte, že body neleží na přímce. Napište všechna vyjádření roviny a analyticky vyjádřete trojúhelník a jeho těžiště.",
+      "obsah_latex": "Ověřte, že body $A = [1, 1, 3]$, $B = [5, 4, 1]$, $C = [2, 1, 6]$ neleží na přímce. Tyto body určují rovinu, napište všechna její vyjádření! Vyjádřete analyticky i trojúhelník $\\Delta ABC$ a jeho těžiště.",
+      "postup_latex": "Vektory $\\vec{u} = \\vec{AB} = (4, 3, -2)$ a $\\vec{v} = \\vec{AC} = (1, 0, 3)$ jsou lineárně nezávislé. Vektorový součin $\\vec{u} \\times \\vec{v} = (9, -14, -3)$ je normálový vektor roviny. Obecná rovnice je $9x - 14y - 3z + 14 = 0$.",
+      "vysledek_latex": "9x - 14y - 3z + 14 = 0, T = \\left[\\frac{8}{3}, 2, \\frac{10}{3}\\]"
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.35",
+      "tema": "primka_v_prostoru",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Přímka v prostoru je množina bodů $P = [x, y, z]$ daná jedním z následujících způsobů:\\begin{enumerate}[(a)]\\item (parametrické rovnice přímky) $\\{[x, y, z] \\in \\mathbb{R}^3 \\mid x = x_A + s_1 t, y = y_A + s_2 t, z = z_A + s_3 t, t \\in \\mathbb{R}\\}$,\\item (kanonický tvar rovnic přímky) $\\frac{x - x_A}{s_1} = \\frac{y - y_A}{s_2} = \\frac{z - z_A}{s_3}$,\\item (průnik dvou různoběžných rovin).\\end{enumerate}",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.36",
+      "tema": "vlastnosti_zapisu_primek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vlastnosti jednotlivých zápisů přímek (parametrické rovnice, kanonický tvar, průnik dvou rovin).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.37",
+      "tema": "primka_prochazejici_body",
+      "metodicky_pokyn": "Zapište přímku všemi způsoby.",
+      "obsah_latex": "Zapište přímku procházející body $A = [1, 2, 3]$, $B = [4, -2, 5]$ všemi způsoby.",
+      "postup_latex": "Směrový vektor $\\mathbf{s} = (3, -4, 2)$. Parametrické rovnice: $x = 1 + 3t, y = 2 - 4t, z = 3 + 2t$. Kanonický tvar: $\\frac{x-1}{3} = \\frac{y-2}{-4} = \\frac{z-3}{2}$. Obecné rovnice rovin: $4x + 3y - 10 = 0$, $y + 2z - 8 = 0$.",
+      "vysledek_latex": "x = 1 + 3t, y = 2 - 4t, z = 3 + 2t"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.38",
+      "tema": "vzdalenost_bodu_od_roviny",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vzdálenost bodu $A = [x_A, y_A, z_A$ od roviny $\\alpha : ax + by + cz + d = 0$ je: $$v = \\frac{|ax_A + by_A + cz_A + d|}{\\sqrt{a^2 + b^2 + c^2}}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.39",
+      "tema": "vzdalenost_bodu_od_primky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vzdálenost $v$ bodu $A = [x_A, y_A, z_A]$ od přímky $p$ určené bodem $P = [x_P, y_P, z_P]$ a směrovým vektorem $\\mathbf{s} = (s_1, s_2, s_3)$ dává vzorec: $$v = \\frac{|\\vec{PA} \\times \\mathbf{s}|}{|\\mathbf{s}|} = \\frac{|(x_A - x_P, y_A - y_P, z_A - z_P) \\times (s_1, s_2, s_3)|}{\\sqrt{s_1^2 + s_2^2 + s_3^2}}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.40",
+      "tema": "vzajemna_poloha_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dvě roviny v prostoru nazveme: (a) různoběžné, (b) rovnoběžné různé, (c) totožné.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.41",
+      "tema": "vlastnosti_vzajemne_polohy_rovin",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Uvažujme dvě roviny $\\alpha_1, \\alpha_2$. Vztahy pro úhel rovin a vzdálenost rovnoběžných rovin $$v = \\frac{|d_1 - d_2|}{\\sqrt{a^2 + b^2 + c^2}}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.42",
+      "tema": "rovina_rovnobezna",
+      "metodicky_pokyn": "Veďte rovinu rovnoběžnou s danou rovinou.",
+      "obsah_latex": "Bodem $P = [3, 4, 5]$ veďte rovinu rovnoběžnou s rovinou procházející body $A = [4, 1, 2]$, $B = [1, 5, 2]$, $C = [2, 1, 5]$.",
+      "postup_latex": "Vektorový součin $\\vec{AB} \\times \\vec{AC} = (12, 9, 8)$. Dosazením bodu $P$ získáme $d = -112$.",
+      "vysledek_latex": "12x + 9y + 8z - 112 = 0"
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.43",
+      "tema": "vzajemna_poloha_roviny_a_primky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vzájemná poloha roviny a přímky (různoběžné, rovnoběžné, přímka leží v rovině).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 3.44",
+      "tema": "vzajemna_poloha_primek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Dvě přímky v prostoru mohou být: (a) různoběžné, (b) mimoběžné, (c) rovnoběžné, (d) totožné (splývající).",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.45",
+      "tema": "vysetreni_vzajemne_polohy_dvou_primek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vzájemná poloha dvou přímek pomocí smíšeného součinu a vektorového součinu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 3.46",
+      "tema": "vzdalenost_mimobezek",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Vzdálenost mimoběžžek $p, q$ je rovna $$v = \\frac{|[\\mathbf{u}, \\mathbf{v}, \\mathbf{w}]|}{|\\mathbf{u} \\times \\mathbf{v}|}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.47",
+      "tema": "trojuhelnik_v_prostoru",
+      "metodicky_pokyn": "Popište trojúhelník nerovnostmi a parametricky, určete těžiště a plošný obsah.",
+      "obsah_latex": "Body $A = [3, 1, 0]$, $B = [1, 4, 1]$, $C = [-1, 2, 2]$ určují trojúhelník $\\Delta ABC$. Popište ho nerovnostmi a parametricky. Určete jeho těžiště a plošný obsah.",
+      "postup_latex": "Normálový vektor $\\mathbf{n} = (5, 0, 10) \\sim (1, 0, 2)$. Plošný obsah $P = 5.5$. Těžiště $T = [1, \\frac{7}{3}, 1]$.",
+      "vysledek_latex": "P = 5.5, T = \\left[1, \\frac{7}{3}, 1\\],"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3.48",
+      "tema": "ctyrsten_v_prostoru",
+      "metodicky_pokyn": "Popište čtyřstěn nerovnostmi a parametricky, určete těžiště a objem.",
+      "obsah_latex": "Body $A = [3, 1, 0]$, $B = [1, 4, 1]$, $C = [-1, 2, 2]$, $D = [2, 2, 5]$ určují čtyřstěn $ABCD$. Popište ho nerovnostmi a parametricky, určete jeho těžiště a objem.",
+      "postup_latex": "Aritmetický průměr dává těžiště $T = [\\frac{5}{4}, \\frac{9}{4}, 2]$. Objem $V = 7.5$.",
+      "vysledek_latex": "V = 7.5, T = \\left[\\frac{5}{4}, \\frac{9}{4}, 2\\]"
+    }
+  ]
+}

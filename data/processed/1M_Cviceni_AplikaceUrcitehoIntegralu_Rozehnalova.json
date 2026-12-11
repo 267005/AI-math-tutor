@@ -1,0 +1,71 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_AplikaceUrcitehoIntegralu_Rozehnalova.pdf",
+  "hlavni_tema": "aplikace_urciteho_integralu",
+  "bloky": [
+    {
+      "typ_bloku": "teorie_prehled",
+      "oznaceni": null,
+      "tema": "prehled_vzorcu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "$$\\begin{array}{|c|c|c|c|} \\hline & & \\text{Explicitní rovnice} & \\text{Parametrické rovnice} \\\\ & & y = f(x), x \\in \\langle a, b \\rangle & x = \\varphi(t), y = \\psi(t), t \\in \\langle \\alpha, \\beta \\rangle \\\\ \\hline \\text{Rovinná deska} & \\text{Plošný obsah} & S = \\int_a^b |f(x)|\\, \\mathrm{d}x & S = \\left| \\int_\\alpha^\\beta \\psi(t)\\varphi'(t)\\, \\mathrm{d}t \\right| \\\\ \\hline \\end{array}$$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklady",
+      "tema": "geometricke_aplikace_integralu",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Seznam příkladů z geometrických a fyzikálních aplikací určitého integrálu.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 1",
+      "tema": "objem_a_povrch_kuzele",
+      "metodicky_pokyn": "Určete objem, povrch pláště a celkový povrch komolého rotačního kužele.",
+      "obsah_latex": "Nechť je dán komolý rotační kužel s poloměrem podstav $r_1 = 4$, $r_2 = 2$ a výškou $h = 3$. Určete: a) objem kužele, b) povrch pláště, c) celkový povrch.",
+      "postup_latex": null,
+      "vysledek_latex": "a) $V = 28\\pi$, b) $P_{pl} = 6\\sqrt{13}\\pi$, c) $P_{celk} = (6\\sqrt{13} + 20)\\pi$"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 2",
+      "tema": "teziste_rovinneho_obrazce",
+      "metodicky_pokyn": "Vypočtěte souřadnice těžiště pro různé typy hustoty.",
+      "obsah_latex": "Mějme dán rovinný obrazec ohraničený křivkami $y = 6x - x^2$ a $y = 0$. Vypočtěte souřadnice těžiště víte-li, že a) těleso je homogenní, b) hustota tělesa je přímo úměrná $x$-ové souřadnici, c) těleso se skládá ze dvou homogenních částí a hustota levé poloviny je dvakrát větší než hustota té pravé, d) hustota tělesa je přímo úměrná vzdálenosti od počátku, e) těleso se skládá ze dvou homogenních částí a jeho hustota nad přímkou $y = 5$ je $\\sigma_1 = 3$, zbytek tělesa má hustotu $\\sigma_2 = 5$.",
+      "postup_latex": null,
+      "vysledek_latex": "a) $T = [3, \\frac{18}{5}] = [3, 3.6]$, b) $T = [\\frac{18}{5}, \\frac{18}{5}] = [3.6, 3.6]$, c) $T = [\\frac{21}{8}, \\frac{18}{5}] = [2.625, 3.6]$, d), e) kdo to vyřeší, získá velké plus."
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 3",
+      "tema": "delka_krivky",
+      "metodicky_pokyn": "Určete délku asteroidy.",
+      "obsah_latex": "Určete délku asteroidy. To je křivka daná parametrickými rovnicemi $x = a \\cos^3 t$, $y = a \\sin^3 t$, $t \\in \\langle 0, 2\\pi \\rangle$.",
+      "postup_latex": null,
+      "vysledek_latex": "L = 6a"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 4",
+      "tema": "objem_a_povrch_anuloidu",
+      "metodicky_pokyn": "Určete objem anuloidu a povrch anuloidové plochy.",
+      "obsah_latex": "Určete objem anuloidu a povrch anuloidové plochy. Anuloid přitom vznikne rotuje-li kolem osy $x$ kružnice $x^2 + (y-a)^2 = r^2$, $a > r$.",
+      "postup_latex": null,
+      "vysledek_latex": "V = 2ar^2\\pi^2, P = 4ar\\pi^2"
+    },
+    {
+      "typ_bloku": "nereseny_priklad",
+      "oznaceni": "Příklad 5",
+      "tema": "objem_a_povrch_koule",
+      "metodicky_pokyn": "Pomocí Riemannova integrálu určete objem a povrch koule.",
+      "obsah_latex": "Pomocí Riemannova integrálu určete objem a povrch koule o poloměru $r$ je-li tvořící půlkružnice dána: a) explicitně $y = \\sqrt{r^2 - x^2}$, b) parametricky $x = r \\cos t$, $y = r \\sin t$, $t \\in \\langle 0, \\pi \\rangle$.",
+      "postup_latex": null,
+      "vysledek_latex": "V = \\frac{4}{3}\\pi r^3, S = 4\\pi r^2"
+    }
+  ]
+}

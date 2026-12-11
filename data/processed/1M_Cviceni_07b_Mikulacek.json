@@ -1,0 +1,341 @@
+{
+  "predmet": "1M",
+  "kategorie": "cviceni",
+  "zdrojovy_soubor": "1M_Cviceni_07b_Mikulacek.pdf",
+  "hlavni_tema": "funkce",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice",
+      "tema": "funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Zobrazení z množin $X$ do množiny $Y$ je formálně podmnožina $\\mathcal{R}$ kartézského součinu $X \\times Y$ (množina uspořádaných dvojic $[x, y]$, kde $x \\in X$ a $y \\in Y$) splňující vlastnost: $[x, y_1], [x, y_2] \\in \\mathcal{R} \\Rightarrow y_1 = y_2$, tj. pro každé $x$ existuje nejvýše jedno $y$, tak že $[x, y] \\in \\mathcal{R}$. Místo $[x, y] \\in \\mathcal{R}$ píšeme $y = f(x)$. Prvek $x$ se nazývá vzor a prvek $y$ se nazývá obraz prvku $x$ v zobrazení $f$. Jsou-li $X$ a $Y$ číselné množiny, pak se zobrazení nazývá funkce. Proměnná $x$ je nezávislá proměnná a $y$ je závislá proměnná.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice",
+      "tema": "definicni_obor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Definiční obor: množina všech $x$, které mají svůj obraz (funkční hodnotu) $y$, značíme $\\mathcal{D}(f)$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice",
+      "tema": "obor_hodnot",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Obor hodnot: množina všech hodnot $y = f(x)$, značíme $\\mathcal{H}(f)$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice",
+      "tema": "slozena_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Složená funkce: daná vztahem $g(f(x))$ a platí $\\mathcal{H}(f) \\subset \\mathcal{D}(g)$, značíme $g \\circ f$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice",
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Inverzní funkce: funkce $f : X \\to Y$ je bijektivní, potom existuje funkce $g : Y \\to X$ inverzní k funkci $f$ taková, že $g(y) = x$ právě když $f(x) = y$, značíme $f^{-1}$, platí také $\\mathcal{D}(g) = \\mathcal{H}(f)$ a $\\mathcal{H}(g) = \\mathcal{D}(f)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice",
+      "tema": "suda_licha_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkci $f : \\mathbb{R} \\to \\mathbb{R}$ nazveme sudou, pokud definiční obor $\\mathcal{D}(f)$ je symetrická množina a platí $f(-x) = f(x)$ pro každé $x \\in \\mathcal{D}(f)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice",
+      "tema": "suda_licha_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Funkci $f : \\mathbb{R} \\to \\mathbb{R}$ nazveme lichou, pokud definiční obor $\\mathcal{D}(f)$ je symetrická množina a platí $f(-x) = -f(x)$ pro každé $x \\in \\mathcal{D}(f)$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice",
+      "tema": "periodicka_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť existuje kladné číslo $p$ takové, že (a) definiční obor funkce $f$ je množina periodická, tedy $x \\in \\mathcal{D}(f) \\iff x + p \\in \\mathcal{D}(f)$, (b) platí $f(x + p) = f(x)$ pro všechny $x \\in \\mathcal{D}(f)$, potom řekneme, že funkce $f$ je periodická s periodou $p$, zkráceně funkce $f$ je $p$-periodická.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice",
+      "tema": "omezena_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f$ funkce a $M \\subset \\mathcal{D}(f)$. Řekneme, že funkce $f$ je (a) zdola omezená na $M$, pokud existuje $K \\in \\mathbb{R}$ tak, že pro všechna $x \\in M$ je $f(x) \\ge K$, (b) shora omezená na $M$, pokud existuje $L \\in \\mathbb{R}$ tak, že pro všechna $x \\in M$ je $f(x) \\le L$, (c) omezená na $M$, pokud je na $M$ současně zdola omezená i shora omezená, (d) neomezená na $M$, není-li na $M$ omezená zdola nebo shora.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice",
+      "tema": "monotonie_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f$ funkce a $I \\subset \\mathcal{D}(f)$ interval. Řekneme, že funkce $f$ je (a) rostoucí na $I$, jestliže pro každé $x_1, x_2 \\in I$ platí $x_1 < x_2 \\Rightarrow f(x_1) < f(x_2)$, (b) neklesající na $I$, jestliže pro každé $x_1, x_2 \\in I$ platí $x_1 < x_2 \\Rightarrow f(x_1) \\le f(x_2)$, (c) klesající na $I$, jestliže pro každé $x_1, x_2 \\in I$ platí $x_1 < x_2 \\Rightarrow f(x_1) > f(x_2)$, (d) nerostoucí na $I$, jestliže pro každé $x_1, x_2 \\in I$ platí $x_1 < x_2 \\Rightarrow f(x_1) \\ge f(x_2)$, (e) konstantní na $I$, jestliže pro každé $x_1, x_2 \\in I$ platí $f(x_1) = f(x_2)$, (f) monotónní na $I$, jestliže je neklesající na $I$ nebo nerostoucí na $I$, (g) ryze monotónní na $I$, jestliže je rostoucí na $I$ nebo klesající na $I$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice",
+      "tema": "konvexni_konkavni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Buď $f$ funkce a $I \\subset \\mathcal{D}(f)$ interval. Řekneme, že funkce $f$ je (a) konvexní na $I$, jestliže pro všechna $x_0, x_1 \\in I$ a všechna $t \\in (0, 1)$ platí $f((1 - t)x_0 + tx_1) \\le (1 - t)f(x_0) + tf(x_1)$, (b) ryze konvexní na $I$, jestliže pro všechna $x_0, x_1 \\in I$, $x_0 \\neq x_1$ a všechna $t \\in (0, 1)$ platí $f((1 - t)x_0 + tx_1) < (1 - t)f(x_0) + tf(x_1)$, (c) konkávní na $I$, jestliže pro všechna $x_0, x_1 \\in I$ a všechna $t \\in (0, 1)$ platí $f((1 - t)x_0 + tx_1) \\ge (1 - t)f(x_0) + tf(x_1)$, (d) ryze konkávní na $I$, jestliže pro všechna $x_0, x_1 \\in I$, $x_0 \\neq x_1$ a všechna $t \\in (0, 1)$ platí $f((1 - t)x_0 + tx_1) > (1 - t)f(x_0) + tf(x_1)$, (e) bod $x = a$ nazveme inflexním bodem funkce $f(x)$, jestliže v levém okolí bodu $a$ je funkce $f(x)$ konvexní a v pravém okolí konkávní nebo naopak.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1a",
+      "tema": "definicni_obor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete definiční obor funkce $f(x) = \\sqrt{3x - x^2}$.",
+      "postup_latex": "$$3x - x^2 \\ge 0$$\n$$x(-x + 3) \\ge 0$$\n$$(x \\ge 0 \\land x \\le 3)$$",
+      "vysledek_latex": "$$\\mathcal{D}(f) = \\langle 0, 3 \\rangle$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1b",
+      "tema": "definicni_obor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete definiční obor funkce $f(x) = \\sqrt{2 + x - x^2}$.",
+      "postup_latex": "$$-x^2 + x + 2 \\ge 0$$\n$$D = 1 - 4 \\cdot (-1) \\cdot 2 = 9$$\n$$x_{1,2} = \\frac{-1 \\pm \\sqrt{9}}{-2}$$\n$$x_1 = -1, \\quad x_2 = 2$$",
+      "vysledek_latex": "$$\\mathcal{D}(f) = \\langle -1, 2 \\rangle$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1c",
+      "tema": "definicni_obor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete definiční obor funkce $f(x) = \\frac{x - 1}{x^2 - 5x + 6} + \\sqrt[3]{2x + 1}$.",
+      "postup_latex": null,
+      "vysledek_latex": "$$\\mathcal{D}(f) = \\mathbb{R} \\setminus \\{-2, -3\\}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1d",
+      "tema": "definicni_obor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete definiční obor funkce $f(x) = \\ln(1 - e^x)$.",
+      "postup_latex": null,
+      "vysledek_latex": "$$\\mathcal{D}(f) = (-\\infty, 0)$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1e",
+      "tema": "definicni_obor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete definiční obor funkce $f(x) = 5 + e^{\\frac{1}{x-2}}$.",
+      "postup_latex": null,
+      "vysledek_latex": "$$\\mathcal{D}(f) = \\mathbb{R} \\setminus \\{2\\}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1f",
+      "tema": "definicni_obor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete definiční obor funkce $f(x) = (x - 2)\\sqrt{\\frac{1 + x}{1 - x}}.$",
+      "postup_latex": null,
+      "vysledek_latex": "$$\\mathcal{D}(f) = \\langle -1, 1)$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 1g",
+      "tema": "definicni_obor",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Určete definiční obor funkce $f(x) = \\sqrt{x \\sqrt{x \\sqrt{x}}}$.",
+      "postup_latex": null,
+      "vysledek_latex": "$$\\mathcal{D}(f) = \\langle 0, \\infty)$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2a",
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "K dané funkci určete funkci inverzní: $f(x) = 3x$.",
+      "postup_latex": "$$3y = x$$\n$$y = \\frac{x}{3}$$",
+      "vysledek_latex": "$$f^{-1}(x) = \\frac{x}{3}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2b",
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "K dané funkci určete funkci inverzní: $f(x) = \\frac{x - 1}{1 - 3x}$.",
+      "postup_latex": "$$\\frac{y - 1}{1 - 3y} = x$$\n$$y - 1 = x - 3xy$$\n$$y + 3xy = x + 1$$\n$$y(1 + 3x) = x + 1$$\n$$y = \\frac{x + 1}{1 + 3x}$$",
+      "vysledek_latex": "$$f^{-1}(x) = \\frac{x + 1}{1 + 3x}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2c",
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "K dané funkci určete funkci inverzní: $f(x) = \\sin(2x)$.",
+      "postup_latex": "$$\\sin(2y) = x$$\n$$2y = \\arcsin(x)$$\n$$y = \\frac{1}{2} \\arcsin(x)$$",
+      "vysledek_latex": "$$f^{-1}(x) = \\frac{1}{2} \\arcsin(x)$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2d",
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "K dané funkci určete funkci inverzní: $f(x) = 1 - 2^{-x}$.",
+      "postup_latex": "$$1 - 2^{-y} = x$$\n$$2^{-y} = -x + 1$$\n$$\\ln(2^{-y}) = \\ln(-x + 1)$$\n$$-y \\ln(2) = \\ln(-x + 1)$$\n$$y = -\\frac{\\ln(-x + 1)}{\\ln(2)}$$",
+      "vysledek_latex": "$$f^{-1}(x) = -\\frac{\\ln(-x + 1)}{\\ln(2)}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2e",
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "K dané funkci určete funkci inverzní: $f(x) = \\frac{1}{x} \\sqrt[5]{x^2}$.",
+      "postup_latex": "$$\\frac{1}{y} \\sqrt[5]{y^2} = x$$\n$$y^{-1} \\cdot y^{\\frac{2}{5}} = x$$\n$$y^{-\\frac{3}{5}} = x$$\n$$y = x^{-\\frac{5}{3}}$$",
+      "vysledek_latex": "$$f^{-1}(x) = x^{-\\frac{5}{3}}$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 2f",
+      "tema": "inverzni_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "K dané funkci určete funkci inverzní: $f(x) = \\ln\\left(\\frac{3}{x - 1}\\right)$.",
+      "postup_latex": "$$\\ln\\left(\\frac{3}{y - 1}\\right) = x$$\n$$\\frac{3}{y - 1} = e^x$$\n$$\\frac{1}{y - 1} = \\frac{1}{3}e^x$$\n$$y - 1 = \\frac{3}{e^x}$$\n$$y = 3e^{-x} + 1$$",
+      "vysledek_latex": "$$f^{-1}(x) = 3e^{-x} + 1$$"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3a",
+      "tema": "suda_licha_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozhodněte o sudosti a lichosti následující funkce: $f(x) = \\frac{|x|}{x}$.",
+      "postup_latex": "$$f(-x) = \\frac{|-x|}{-x} = -\\frac{|x|}{x}$$\n$$-f(x) = -\\frac{|x|}{x}$$\n$$f(-x) = -f(x)$$",
+      "vysledek_latex": "Funkce je lichá."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3b",
+      "tema": "suda_licha_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozhodněte o sudosti a lichosti následující funkce: $f(x) = 2^x$.",
+      "postup_latex": "$$f(-x) = 2^{-x} = \\frac{1}{2^x}$$\n$$-f(x) = -2^x$$\n$$f(-x) \\neq -f(x)$$\n$$f(-x) \\neq f(x)$$",
+      "vysledek_latex": "Funkce není ani sudá ani lichá."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3c",
+      "tema": "suda_licha_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozhodněte o sudosti a lichosti následující funkce: $f(x) = 2 \\sin\\left(\\frac{x^2}{2}\\right) - 17$.",
+      "postup_latex": "$$f(-x) = 2 \\sin\\left(\\frac{(-x)^2}{2}\\right) - 17 = 2 \\sin\\left(\\frac{x^2}{2}\\right) - 17$$\n$$f(x) = 2 \\sin\\left(\\frac{x^2}{2}\\right) - 17$$\n$$f(-x) = f(x)$$",
+      "vysledek_latex": "Funkce je sudá."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3d",
+      "tema": "suda_licha_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozhodněte o sudosti a lichosti následující funkce: $f(x) = x \\ln|x|$.",
+      "postup_latex": "$$f(-x) = -x \\ln(|-x|) = -x \\ln(|x|)$$\n$$-f(x) = -x \\ln(|x|)$$\n$$f(-x) = -f(x)$$",
+      "vysledek_latex": "Funkce je lichá."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3e",
+      "tema": "suda_licha_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozhodněte o sudosti a lichosti následující funkce: $f(x) = 2^{-x} + 2^x$.",
+      "postup_latex": "$$f(-x) = 2^{-x} + 2^{-(-x)} = 2^{-x} + 2^x$$\n$$f(x) = 2^x + 2^{-x}$$\n$$f(-x) = f(x)$$",
+      "vysledek_latex": "Funkce je sudá."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 3f",
+      "tema": "suda_licha_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozhodněte o sudosti a lichosti následující funkce: $f(x) = \\frac{\\sin(x)}{x}$.",
+      "postup_latex": "$$f(-x) = \\frac{\\sin(-x)}{-x} = \\frac{\\sin(x)}{x}$$\n$$f(x) = \\frac{\\sin(x)}{x}$$\n$$f(-x) = f(x)$$",
+      "vysledek_latex": "Funkce je sudá."
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4a",
+      "tema": "rovnost_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozhodněte, zda se rovnají funkce: $f(x) = \\sqrt{x^2}, \\ g(x) = |x|$.",
+      "postup_latex": null,
+      "vysledek_latex": "ANO"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4b",
+      "tema": "rovnost_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozhodněte, zda se rovnají funkce: $f(x) = 1, \\ g(x) = \\frac{x}{x}$.",
+      "postup_latex": null,
+      "vysledek_latex": "NE"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 4c",
+      "tema": "rovnost_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Rozhodněte, zda se rovnají funkce: $f(x) = \\frac{1}{x}, \\ g(x) = \\frac{x}{x^2}$.",
+      "postup_latex": null,
+      "vysledek_latex": "ANO"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5a",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Sestrojte graf následující funkce: $f(x) = -|x|$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5b",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Sestrojte graf následující funkce: $f(x) = ||x - 5| - 1|$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5c",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Sestrojte graf následující funkce: $f(x) = |x - 1| + 2|x - 2| - |x|$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 5d",
+      "tema": "grafy_funkci",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Sestrojte graf následující funkce: $f(x) = \\frac{|x - 1|}{1 + |x|}$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    }
+  ]
+}

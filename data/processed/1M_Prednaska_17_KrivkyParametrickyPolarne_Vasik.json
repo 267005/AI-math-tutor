@@ -1,0 +1,98 @@
+{
+  "predmet": "1M",
+  "kategorie": "prednaska",
+  "zdrojovy_soubor": "1M_Prednaska_17_KrivkyParametrickyPolarne_Vasik.pdf",
+  "hlavni_tema": "Krivky zadane parametricky a polarne",
+  "bloky": [
+    {
+      "typ_bloku": "definice",
+      "oznaceni": "Definice 17.1",
+      "tema": "parametricke_rovnice_krivky",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Nechť $\\varphi(t)$, $\\psi(t)$ jsou spojité funkce na intervalu $(\\alpha, \\beta)$ [resp. $\\langle \\alpha \\beta \\rangle$]. Pak množina $C$ bodů v rovině tvaru $C = \\{[\\varphi(t), \\psi(t)], t \\in (\\alpha \\beta)\\}$ se nazývá křivka, $t \\dots$ parametr, rovnice $x = \\varphi(t)$, $y = \\psi(t) \\dots$ param. rovnice $C$.",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 17.2",
+      "tema": "parametricke_rovnice_krivky",
+      "metodicky_pokyn": "Nakreslete křivky pomocí tabulky",
+      "obsah_latex": "Nakreslete křivky (pomocí tabulky) (1) $x = t^3, y = t^2, t \\in \\mathbb{R}$ (2) $x = t^2, y = t^3, t \\in \\mathbb{R}$ (3) $x = a \\cos^3 t, y = a \\sin^3 t, t \\in \\langle 0, 2\\pi \\rangle \\dots$ asteroida",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 17.3",
+      "tema": "parametricke_rovnice_krivky",
+      "metodicky_pokyn": "Vyloučením parametru t nakreslete křivku",
+      "obsah_latex": "Vyloučením parametru $t$ nakreslete křivku. (1) $x = a \\cos t, y = b \\sin t, t \\in \\langle 0, 2\\pi \\rangle, a = b \\dots$ kružnice (2) $x = 2 + 3 \\cos t, y = 3 + 3 \\sin t, t \\in \\langle 0, \\pi \\rangle \\dots$ horní půlkružnice, $\\rho = [2, 3], r = 3$ (3) $x = \\cos t, y = \\sin t, z = t, t \\in \\mathbb{R}$ (prostorová křivka) (4) $x = 2 \\sin^2 t, y = \\cos^2 t, t \\in \\langle 0, \\pi/2 \\rangle \\dots$ úsečka $x + 2y - 2 = 0, A = [2, 0], B = [0, 1]$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 17.1",
+      "tema": "vztah_parametricke_rovnice_a_funkce",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Je-li $\\varphi$ prostá funkce, pak křivka $x = \\varphi(t), y = \\psi(t), t \\in \\langle \\alpha \\beta \\rangle$ je grafem funkce $y = f(x)$. $\\varphi$ prostá $\\Rightarrow$ existuje inverzní $\\varphi^{-1} \\Rightarrow$ z rovnice $x = \\varphi(t)$ lze spočítat $t = \\varphi^{-1}(x)$, dosadíme $y = \\psi[\\varphi^{-1}(x)]$, neboli $f(x) = \\psi[\\varphi^{-1}(x)]$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "veta",
+      "oznaceni": "Věta 17.2",
+      "tema": "derivace_parametricky_zane_funkce",
+      "metodicky_pokyn": "O derivaci funkce dané parametry",
+      "obsah_latex": "Nechť $\\varphi'(t) \\neq 0$. Pak $f'(x) = \\frac{\\psi'(t)}{\\varphi'(t)}$, $f''(x) = \\frac{\\mathrm{d}}{\\mathrm{d}t}(f') \\cdot \\frac{1}{\\varphi'(t)}$, $f'''(x) = \\frac{\\mathrm{d}}{\\mathrm{d}t}(f'') \\cdot \\frac{1}{\\varphi'(t)}, \\dots, f^{(n)}(x) = \\frac{\\mathrm{d}}{\\mathrm{d}t}(f^{(n-1)}) \\cdot \\frac{1}{\\varphi'(t)}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 17.4",
+      "tema": "derivace_parametricky_zane_funkce",
+      "metodicky_pokyn": "Vypočtěte derivace funkce zadané parametricky",
+      "obsah_latex": "Vypočtěte derivace funkce zadané parametricky: (1) $x = e^{2t}, y = e^{3t}$ (2) $x = a(t+1), y = at^3$ (3) $x = a \\sin t, y = a \\cos t$",
+      "postup_latex": "(1) $f' = \\frac{3e^{3t}}{2e^{2t}} = \\frac{3}{2}e^t$, $f'' = \\frac{3}{2}e^t \\cdot \\frac{1}{2e^{2t}} = \\frac{3}{4}e^{-t}$, $f''' = -\\frac{3}{4}e^{-t} \\cdot \\frac{1}{2e^{2t}} = -\\frac{3}{8}e^{-3t}$ \\newline (2) $f' = \\frac{3at^2}{a} = 3t^2$, $f'' = 6t \\cdot \\frac{1}{a} = \\frac{6}{a}t$, $f''' = \\frac{6}{a^2}$, $f^{(4)} = 0$ \\newline (3) $f' = -\\tan t$, $f'' = -\\frac{1}{\\cos^2 t} \\cdot \\frac{1}{a \\cos t} = -\\frac{1}{a \\cos^3 t}$",
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 17.5",
+      "tema": "tecna_a_normala_krivky",
+      "metodicky_pokyn": "Napište rovnici tečny a normály",
+      "obsah_latex": "Napište rovnici tečny a normály ke křivce zadané parametricky rovnicemi: $x = t^2 - 4t + 4$, $y = t^2 - 3t + 2$ v bodě $A = [1, 0]$",
+      "postup_latex": "$y - y_0 = k(x - x_0)$, $[x_0, y_0] = [1, 0]$, $f' = \\frac{2t-3}{2t-4}$. Musíme určit parametr $t$: $t^2 - 4t + 4 = 1 \\Rightarrow t^2 - 4t + 3 = 0$ má řešení $1, 3$. $t^2 - 3t + 2 = 0$ má řešení $1, 2$. Bodu $A$ odpovídá parametr $t = 1$. $k = \\frac{2-3}{2-4} = \\frac{1}{2}$",
+      "vysledek_latex": "t: x - 2y - 1 = 0, n: 2x + y - 2 = 0"
+    },
+    {
+      "typ_bloku": "poznamka",
+      "oznaceni": "Poznámka 17.4",
+      "tema": "polarni_souoradnice",
+      "metodicky_pokyn": null,
+      "obsah_latex": "Křivka daná polárně. Poloha bodu $A$ v rovině je jednoznačně určena: kartézskými souřadnicemi $x, y$, tj. $A = [x, y]$ nebo polopřímkou vycházející z počátku pod úhlem $\\varphi$, na níž naneseme od počátku úsečku o velikosti $\\rho$ (polární souřadnice $\\rho, \\varphi$). Převodní vztahy: $x = \\rho \\cos \\varphi, y = \\rho \\sin \\varphi, \\rho = \\sqrt{x^2 + y^2}, \\varphi = \\arctan \\frac{y}{x}$",
+      "postup_latex": null,
+      "vysledek_latex": null
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 17.8",
+      "tema": "tecna_a_normala_krivky",
+      "metodicky_pokyn": "Určete rovnici tečny a normály",
+      "obsah_latex": "Určete rovnici tečny a normály ke křivce $\\rho = \\frac{\\pi}{\\varphi}$. Bod dotyku odpovídá úhlu $\\varphi = \\frac{\\pi}{2}$.",
+      "postup_latex": "Převod na param. rovnice: $x = \\frac{\\pi}{\\varphi} \\cos \\varphi$, $y = \\frac{\\pi}{\\varphi} \\sin \\varphi$. Bod dotyku: $x = 0, y = 2, A = [0, 2]$. $f' = \\frac{-\\frac{\\pi}{\\varphi^2} \\sin \\varphi + \\frac{\\pi}{\\varphi} \\cos \\varphi}{-\\frac{\\pi}{\\varphi^2} \\cos \\varphi - \\frac{\\pi}{\\varphi} \\sin \\varphi}$, $k = f'(\\frac{\\pi}{2}) = \\frac{2}{\\pi}$.",
+      "vysledek_latex": "t: 2x - \\pi y + 2\\pi = 0, n: \\pi x + 2y - 4 = 0"
+    },
+    {
+      "typ_bloku": "reseny_priklad",
+      "oznaceni": "Příklad 17.9",
+      "tema": "tecna_a_normala_krivky",
+      "metodicky_pokyn": "Určete rovnici tečny a normály",
+      "obsah_latex": "Určete rovnici tečny a normály ke křivce $\\rho = 2\\varphi$ v bodě, který odpovídá úhlu $\\varphi = \\frac{\\pi}{2}$.",
+      "postup_latex": "Převod na param. rovnice: $x = 2\\varphi \\cos \\varphi$, $y = 2\\varphi \\sin \\varphi$. Bod dotyku: $x_0 = \\pi \\cos \\frac{\\pi}{2} = 0, y_0 = \\pi \\sin \\frac{\\pi}{2} = \\pi, A = [0, \\pi]$. $f' = \\frac{2 \\sin \\varphi + 2\\varphi \\cos \\varphi}{2 \\cos \\varphi - 2\\varphi \\sin \\varphi}$, $k_t = f'(\\frac{\\pi}{2}) = -\\frac{2}{\\pi}, k_n = \\frac{\\pi}{2}$.",
+      "vysledek_latex": "t: 2x + \\pi y - \\pi^2 = 0, n: \\pi x - 2y + 2\\pi = 0"
+    }
+  ]
+}
