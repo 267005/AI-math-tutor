@@ -10,3 +10,6 @@ matplotlib
 pillow
 pydantic
 python-dotenv
+sentence-transformers
+pymupdf
+google-genai
